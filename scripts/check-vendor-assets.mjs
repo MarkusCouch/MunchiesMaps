@@ -51,8 +51,18 @@ async function readTextFile(relativePath) {
   return readFile(resolvePath(relativePath), 'utf8');
 }
 
+// MapLibre keeps an XMLHttpRequest fallback for file:// URLs; it is the real library, not a
+// CDN-loading placeholder, so that one pattern is allowed for its files only.
+const allowedPatternsByPrefix = {
+  'vendor/maplibre-gl/': ['XMLHttpRequest']
+};
+
 function checkForbiddenPatterns(relativePath, text) {
+  const allowed = Object.entries(allowedPatternsByPrefix)
+    .filter(([prefix]) => relativePath.startsWith(prefix))
+    .flatMap(([, patterns]) => patterns);
   for (const pattern of forbiddenTextPatterns) {
+    if (allowed.includes(pattern)) continue;
     if (text.includes(pattern)) {
       addProblem(`${relativePath}: contains forbidden pattern "${pattern}".`);
     }
@@ -156,6 +166,13 @@ async function main() {
     signatures: ['SunCalc'],
     signatureName: 'SunCalc'
   });
+
+  await checkTextFile('vendor/maplibre-gl/maplibre-gl-csp.js', {
+    signatures: ['maplibregl', 'setWorkerUrl'],
+    signatureName: 'MapLibre GL'
+  });
+  await checkTextFile('vendor/maplibre-gl/maplibre-gl-csp-worker.js');
+  await checkTextFile('vendor/maplibre-gl/maplibre-gl.css');
 
   await checkTextFile('vendor/opening_hours/opening_hours.min.js', {
     signatures: openingHoursSignatures,

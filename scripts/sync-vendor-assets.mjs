@@ -141,6 +141,12 @@ async function main() {
   await copyFileChecked('node_modules/i18next/dist/umd/i18next.min.js', 'vendor/i18next/i18next.min.js', copied);
   await copyFileChecked('node_modules/suncalc/suncalc.js', 'vendor/suncalc/suncalc.js', copied);
 
+  // MapLibre GL (optional 3D view, lazy-loaded). The CSP build runs its worker from a same-origin
+  // file, so no `blob:` worker source is needed in the Content-Security-Policy.
+  for (const fileName of ['maplibre-gl-csp.js', 'maplibre-gl-csp-worker.js', 'maplibre-gl.css', 'LICENSE.txt']) {
+    await copyFileChecked(`node_modules/maplibre-gl/dist/${fileName}`, `vendor/maplibre-gl/${fileName}`, copied);
+  }
+
   const openingHoursTargetRelativePath = 'vendor/opening_hours/opening_hours.min.js';
   const openingHoursTarget = abs(openingHoursTargetRelativePath);
 

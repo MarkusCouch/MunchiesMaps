@@ -157,6 +157,7 @@ html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text);
   flex-direction: column;
   gap: 10px;
 }
+#map3dBtn,
 #rainRadarBtn,
 #layerDrawerToggle,
 #locateButton,
@@ -1081,3 +1082,27 @@ html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text);
 .theme-dark .rain-motion-tip .tip-halo { stroke: rgba(17, 24, 39, 0.8); }
 .theme-dark .rain-motion-marker i { background: #e5e7eb; box-shadow: 0 0 0 1px rgba(17, 24, 39, 0.7); }
 .theme-dark .rain-motion-marker b { color: #e5e7eb; text-shadow: 0 1px 2px #000, 1px 0 2px #000, -1px 0 2px #000, 0 -1px 2px #000; }
+
+/* Optional 3D view (js/map3d.js): MapLibre map laid over the Leaflet map. */
+/* #map3d (id, not class) so maplibre-gl.css's `.maplibregl-map { position: relative }` cannot win. */
+#map3d {
+  position: fixed;
+  inset: 0;
+  z-index: 1001; /* above Leaflet panes and controls, below the app's own controls */
+  background: var(--bg);
+}
+#map3d[hidden] { display: none; }
+#map3dBtn { font-size: 14px; letter-spacing: 0.02em; }
+#map3dBtn[hidden] { display: none; }
+#map3dBtn.is-active { outline: 2px solid #38bdf8; }
+#rainRadarBtn:disabled { opacity: 0.45; cursor: not-allowed; }
+.map3d-popup .maplibregl-popup-content { background: var(--panel); color: var(--text); border-radius: 12px; padding: 12px 14px; }
+.map3d-popup .maplibregl-popup-content a { color: #38bdf8; }
+.map3d-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+.map3d-popup.maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+.map3d-popup.maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip { border-top-color: var(--panel); }
+.map3d-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip,
+.map3d-popup.maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+.map3d-popup.maplibregl-popup-anchor-top-right .maplibregl-popup-tip { border-bottom-color: var(--panel); }
+.map3d-popup.maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: var(--panel); }
+.map3d-popup.maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color: var(--panel); }

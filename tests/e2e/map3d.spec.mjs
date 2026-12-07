@@ -1,0 +1,57 @@
+import { test, expect } from '@playwright/test';
+import { openApp, importGpx, closeDrawer } from './helpers.mjs';
+
+test('3D view opens lazily, keeps the URL in sync and closes again', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.__cspViolations = [];
+    document.addEventListener('securitypolicyviolation', (e) => {
+      window.__cspViolations.push(`${e.violatedDirective} ${e.blockedURI}`);
+    });
+  });
+  // Terrain tiles are external; CSP is still checked before the request is aborted.
+  await page.context().route(/elevation-tiles-prod/, (route) => route.abort());
+  const { pageErrors } = await openApp(page);
+
+  const button = page.locator('#map3dBtn');
+  test.skip(await button.isHidden(), 'No WebGL in this browser: the 3D button is hidden by design.');
+
+  // MapLibre must not be part of the initial page load.
+  expect(await page.evaluate(() => typeof window.maplibregl)).toBe('undefined');
+
+  await importGpx(page);
+  await closeDrawer(page);
+
+  await button.click();
+  await expect(button).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#map3d canvas.maplibregl-canvas')).toBeVisible();
+  await expect(page).toHaveURL(/[?&]3d=1/);
+  await expect(page.locator('#rainRadarBtn')).toBeDisabled();
+
+  // POIs are mirrored even though terrain tiles are blocked here.
+  await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getPoiCount())).toBeGreaterThan(10);
+
+  // The Leaflet map follows the 3D camera, so region loading and the share link keep working.
+  const zoomBefore = await page.evaluate(() => map.getZoom());
+  await page.locator('#map3d .maplibregl-ctrl-zoom-in').click();
+  await expect.poll(() => page.evaluate(() => map.getZoom())).toBe(zoomBefore + 1);
+
+  await button.click();
+  await expect(button).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('#map3d')).toBeHidden();
+  await expect(page).not.toHaveURL(/[?&]3d=1/);
+  await expect(page.locator('#rainRadarBtn')).toBeEnabled();
+
+  expect(await page.evaluate(() => window.__cspViolations)).toEqual([]);
+  expect(pageErrors).toEqual([]);
+});
+
+test('a shared 3D link opens the 3D view directly', async ({ page }) => {
+  await page.context().route(/elevation-tiles-prod/, (route) => route.abort());
+  await openApp(page, { url: 'index.html?v=2&a=52.52000&o=13.40500&z=13&3d=1&p=45&r=30' });
+  const button = page.locator('#map3dBtn');
+  test.skip(await button.isHidden(), 'No WebGL in this browser.');
+  await expect(button).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#map3d canvas.maplibregl-canvas')).toBeVisible();
+  await expect(page).toHaveURL(/[?&]p=45/);
+  await expect(page).toHaveURL(/[?&]r=30/);
+});

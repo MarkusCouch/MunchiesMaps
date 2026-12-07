@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <!-- CSP: scripts are still inline, so 'unsafe-inline' is required until the main script is moved to js/. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.tile.openstreetmap.org https://*.basemaps.cartocdn.com https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://api.rainviewer.com https://tilecache.rainviewer.com https://api.open-meteo.com https://*.tile.openstreetmap.org https://*.basemaps.cartocdn.com https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.tile.openstreetmap.org https://*.basemaps.cartocdn.com https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://s3.amazonaws.com https://api.rainviewer.com https://tilecache.rainviewer.com https://api.open-meteo.com https://*.tile.openstreetmap.org https://*.basemaps.cartocdn.com https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
   <!-- iOS/Firefox homescreen icon fallbacks -->
   <link rel="manifest" href="manifest.webmanifest?v=fe473d6e" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png?v=fe473d6e" />
@@ -57,7 +57,7 @@
   <link rel="stylesheet" href="./vendor/leaflet.markercluster/MarkerCluster.css" />
   <link rel="stylesheet" href="./vendor/leaflet.markercluster/MarkerCluster.Default.css" />
   <link rel="stylesheet" href="./vendor/fontawesome/css/all.min.css" />
-  <link rel="stylesheet" href="./css/app.css?v=070f9fc4ac83" />
+  <link rel="stylesheet" href="./css/app.css?v=a6b0ef10dcf6" />
   <script>
     (function() {
       const storedTheme = localStorage.getItem('theme');
@@ -69,7 +69,7 @@
     })();
   </script>
   <!-- Google Analytics is only loaded after explicit consent, see js/consent.js -->
-  <script src="./js/consent.js?v=070f9fc4ac83"></script>
+  <script src="./js/consent.js?v=a6b0ef10dcf6"></script>
 </head>
 <body>
 <script>
@@ -118,10 +118,12 @@
       <span class="rain-radar-legend__labels"><span>light</span><span>heavy</span></span>
       <span id="rainRadarMotion" class="rain-radar-legend__motion" hidden></span>
     </div>
+    <div id="map3d" class="map3d" hidden></div>
     <div class="map-controls-br">
       <button id="rainRadarBtn" type="button" aria-pressed="false" aria-label="Show rain radar" title="Rain radar">
         <i class="fa-solid fa-cloud-rain" aria-hidden="true"></i>
       </button>
+      <button id="map3dBtn" type="button" aria-pressed="false" aria-label="Switch to 3D map" title="3D map">3D</button>
       <button id="poiHideToggleBtn" type="button" class="poi-hide-toggle" aria-label="Toggle POI hide mode" title="POI hide mode" hidden>
         <i class="fa-solid fa-eye-slash" aria-hidden="true"></i>
       </button>
@@ -372,11 +374,12 @@
   <script src="./vendor/i18next/i18next.min.js"></script>
   <script src="./vendor/suncalc/suncalc.js"></script>
   <script src="./vendor/opening_hours/opening_hours.min.js"></script>
-  <script src="./js/offline-route-store.js?v=070f9fc4ac83"></script>
-  <script src="./js/gpx-utils.js?v=070f9fc4ac83"></script>
-  <script src="./js/route-state.js?v=070f9fc4ac83"></script>
-  <script src="./js/rain-radar.js?v=070f9fc4ac83"></script>
-  <script src="./js/rain-motion.js?v=070f9fc4ac83"></script>
+  <script src="./js/offline-route-store.js?v=a6b0ef10dcf6"></script>
+  <script src="./js/gpx-utils.js?v=a6b0ef10dcf6"></script>
+  <script src="./js/route-state.js?v=a6b0ef10dcf6"></script>
+  <script src="./js/rain-radar.js?v=a6b0ef10dcf6"></script>
+  <script src="./js/rain-motion.js?v=a6b0ef10dcf6"></script>
+  <script src="./js/map3d.js?v=a6b0ef10dcf6"></script>
 
   <script>
     const qs = (selector, root = document) => root.querySelector(selector);
@@ -1532,6 +1535,10 @@
         if (tokens.length) {
           params.set('c', tokens.join(','));
         }
+      }
+      const map3dParams = window.MunchiesMap3D?.getShareParams?.();
+      if (map3dParams) {
+        Object.entries(map3dParams).forEach(([key, value]) => params.set(key, value));
       }
       const base = window.location.origin + window.location.pathname;
       const hash = includeHash ? window.location.hash : '';
@@ -6230,6 +6237,11 @@
       const points = getVisiblePointIndices(bounds, paddingPx)
         .map((idx) => activePoints[idx])
         .filter(Boolean);
+      return filterDisplayablePoints(points);
+    }
+
+    // Hidden/favourite/badge filters shared by the 2D markers and the 3D view.
+    function filterDisplayablePoints(points) {
       const visibilityFiltered = points.filter((point) => {
         const isHidden = poiVisibilityState.hiddenPoiIds.has(point.id);
         if (isHidden && !poiVisibilityState.showHiddenActive) return false;
@@ -6326,6 +6338,7 @@
 
     function updateClusteringForViewport() {
       if (!map) return;
+      window.MunchiesMap3D?.notifyDataChanged?.();
       if (!shouldShowPoisAtCurrentZoom()) {
         updateVisiblePoiCountStatus(0);
         clearPoiLayers();
@@ -6360,6 +6373,20 @@
       refreshGpxKilometerMarkersForZoom({ reason: 'zoomend' });
     });
     map.on('moveend', debouncedGpxKmMarkerRefresh);
+
+    if (window.MunchiesMap3D) {
+      window.MunchiesMap3D.init({
+        getMap: () => map,
+        getPoints: () => (Array.isArray(activePoints) ? filterDisplayablePoints(activePoints) : []),
+        getRouteLatLngs: () => (Array.isArray(appState.gpxTrackLatLngs) ? appState.gpxTrackLatLngs : []),
+        getCategoryColor: (categoryId, props) => getLayerIconConfig(categoryId, props || {})?.config?.color || '#6b7280',
+        popupHtml: (point) => popupHtml(point.propsRef, point.categoryId, point.lat, point.lng),
+        isDark: () => document.documentElement.dataset.theme === 'dark',
+        toast: (message) => showMapToast(message),
+        updateUrl: () => updateUrlFromCurrentState({ replace: true }),
+        disableRainRadar: () => { if (window.rainRadar?.isActive?.()) document.getElementById('rainRadarBtn')?.click(); }
+      });
+    }
 
     async function loadGeoJSON(url) {
       const r = await fetch(url);
