@@ -22,6 +22,8 @@
   var TERRAIN_EXAGGERATION = 1.4;
   // Leaflet uses 256 px tiles, MapLibre zoom levels are based on 512 px: same scale = zoom - 1.
   var ZOOM_OFFSET = 1;
+  // Upper bound for DOM markers at once; clustering normally keeps it far below this.
+  var MAX_HTML_MARKERS = 600;
 
   var bridge = null;
   var map3d = null;
@@ -34,6 +36,14 @@
   var ignoreNextLeafletMove = false;
   var refreshTimer = null;
   var popup = null;
+  var maplibre = null;
+  // 'cluster' | 'plain' | 'hidden', decided by the same settings as the 2D map.
+  var displayMode = 'cluster';
+  var dataSignature = '';
+  var markerKey = '';
+  // HTML markers currently on the map, keyed by 'p<idx>' (POI) or 'c<cluster_id>:<count>' (cluster).
+  var markers = new Map();
+  var markerUpdateQueued = false;
   // isStyleLoaded() stays false while tiles are loading, so track our own layers separately.
   var layersReady = false;
 
@@ -147,7 +157,7 @@
       features.push({
         type: 'Feature',
         geometry: { type: 'Point', coordinates: [pt.lng, pt.lat] },
-        properties: { idx: i, color: bridge.getCategoryColor(pt.categoryId, pt.propsRef) }
+        properties: { idx: i }
       });
     }
     return { type: 'FeatureCollection', features: features };
@@ -165,24 +175,133 @@
     };
   }
 
+  function pointsSignature(points) {
+    var ids = new Array(points.length);
+    for (var i = 0; i < points.length; i++) ids[i] = points[i] && points[i].id;
+    return points.length + ':' + ids.join('|');
+  }
+
+  function applyDisplayMode() {
+    // Only the source of the active mode is rendered (and therefore loaded/clustered).
+    map3d.setLayoutProperty('poi-cluster-anchor', 'visibility', displayMode === 'cluster' ? 'visible' : 'none');
+    map3d.setLayoutProperty('poi-plain-anchor', 'visibility', displayMode === 'plain' ? 'visible' : 'none');
+  }
+
   function refreshData() {
     if (!map3d || !layersReady) return;
-    var poiSource = map3d.getSource('pois');
-    if (poiSource) {
-      currentPoints = bridge.getPoints() || [];
-      poiSource.setData(poisToGeoJson(currentPoints));
+    currentPoints = bridge.getPoints() || [];
+    var signature = pointsSignature(currentPoints);
+    if (signature !== dataSignature) {
+      dataSignature = signature;
+      var data = poisToGeoJson(currentPoints);
+      map3d.getSource('pois-cluster').setData(data);
+      map3d.getSource('pois-plain').setData(data);
     }
+    var nextMode = bridge.getPoiDisplayMode();
+    // Icons depend on settings (badges, hidden, favourites): rebuild markers only when the data,
+    // the mode or those settings changed, so plain camera moves do not make markers flicker.
+    var nextMarkerKey = signature + '#' + nextMode + '#' + bridge.getMarkerStateKey();
+    if (nextMarkerKey !== markerKey) {
+      markerKey = nextMarkerKey;
+      displayMode = nextMode;
+      applyDisplayMode();
+      clearMarkers();
+    }
+    queueMarkerUpdate();
+
     var routeSource = map3d.getSource('route');
     if (routeSource) {
       var latLngs = bridge.getRouteLatLngs() || [];
       var first = latLngs[0];
       var last = latLngs[latLngs.length - 1];
-      var signature = latLngs.length + ':' + (first ? first.lat + ',' + first.lng : '') + ':' + (last ? last.lat + ',' + last.lng : '');
-      if (signature !== routeSignature) {
-        routeSignature = signature;
+      var routeSig = latLngs.length + ':' + (first ? first.lat + ',' + first.lng : '') + ':' + (last ? last.lat + ',' + last.lng : '');
+      if (routeSig !== routeSignature) {
+        routeSignature = routeSig;
         routeSource.setData(routeToGeoJson(latLngs));
       }
     }
+  }
+
+  function clearMarkers() {
+    markers.forEach(function (marker) { marker.remove(); });
+    markers.clear();
+  }
+
+  function buildElement(spec) {
+    var el = document.createElement('div');
+    el.className = spec.className + ' map3d-marker';
+    el.style.width = spec.size + 'px';
+    el.style.height = spec.size + 'px';
+    el.innerHTML = spec.html;
+    return el;
+  }
+
+  function createPoiMarker(idx, coords) {
+    var pt = currentPoints[idx];
+    if (!pt) return null;
+    var el = buildElement(bridge.getMarkerSpec(pt));
+    el.addEventListener('click', function (event) {
+      event.stopPropagation();
+      if (popup) popup.remove();
+      popup = new maplibre.Popup({ maxWidth: '320px', className: 'map3d-popup', offset: 16 })
+        .setLngLat([pt.lng, pt.lat])
+        .setHTML(bridge.popupHtml(pt))
+        .addTo(map3d);
+    });
+    return new maplibre.Marker({ element: el, anchor: 'center' }).setLngLat(coords);
+  }
+
+  function createClusterMarker(clusterId, count, coords) {
+    var el = buildElement(bridge.getClusterSpec(count));
+    el.addEventListener('click', function (event) {
+      event.stopPropagation();
+      var source = map3d.getSource('pois-cluster');
+      Promise.resolve(source.getClusterExpansionZoom(clusterId)).then(function (zoom) {
+        map3d.easeTo({ center: coords, zoom: zoom });
+      }).catch(function () {});
+    });
+    return new maplibre.Marker({ element: el, anchor: 'center' }).setLngLat(coords);
+  }
+
+  // Classic MapLibre "HTML clusters" pattern: the GeoJSON source does the clustering, we place
+  // DOM markers (the very same markup as the 2D Leaflet markers) for what it currently returns.
+  function updateMarkers() {
+    markerUpdateQueued = false;
+    if (!map3d || !layersReady || !active) return;
+    if (displayMode === 'hidden') {
+      clearMarkers();
+      return;
+    }
+    var sourceId = displayMode === 'cluster' ? 'pois-cluster' : 'pois-plain';
+    if (!map3d.getSource(sourceId) || !map3d.isSourceLoaded(sourceId)) return;
+    var features = map3d.querySourceFeatures(sourceId);
+    var bounds = map3d.getBounds();
+    var next = new Map();
+    for (var i = 0; i < features.length && next.size < MAX_HTML_MARKERS; i++) {
+      var f = features[i];
+      var props = f.properties || {};
+      var coords = f.geometry.coordinates;
+      if (!bounds.contains(coords)) continue;
+      var key = props.cluster ? 'c' + props.cluster_id + ':' + props.point_count : 'p' + props.idx;
+      if (next.has(key)) continue; // features repeat across tile borders
+      var marker = markers.get(key);
+      if (!marker) {
+        marker = props.cluster
+          ? createClusterMarker(props.cluster_id, props.point_count, coords)
+          : createPoiMarker(props.idx, coords);
+        if (!marker) continue;
+        marker.addTo(map3d);
+      }
+      next.set(key, marker);
+    }
+    markers.forEach(function (marker, key) { if (!next.has(key)) marker.remove(); });
+    markers = next;
+  }
+
+  function queueMarkerUpdate() {
+    if (markerUpdateQueued) return;
+    markerUpdateQueued = true;
+    requestAnimationFrame(updateMarkers);
   }
 
   function scheduleRefresh() {
@@ -216,72 +335,38 @@
       paint: { 'line-color': '#ff0000', 'line-width': 4 }
     });
 
-    map3d.addSource('pois', {
+    // Two sources over the same data: MapLibre clustering is a per-source setting, and the 2D
+    // map switches between clustered and plain markers depending on the user's threshold.
+    // Leaflet stops clustering at zoom 18, i.e. MapLibre zoom 17 (see ZOOM_OFFSET).
+    map3d.addSource('pois-cluster', {
       type: 'geojson',
       data: poisToGeoJson([]),
       cluster: true,
-      clusterMaxZoom: 15,
-      clusterRadius: 50
+      clusterMaxZoom: 16,
+      clusterRadius: 60
     });
-    map3d.addLayer({
-      id: 'poi-clusters',
-      type: 'circle',
-      source: 'pois',
-      filter: ['has', 'point_count'],
-      paint: {
-        // No glyph server is configured, so clusters show their size by radius and colour only.
-        'circle-color': ['step', ['get', 'point_count'], '#4b5563', 25, '#1f2937', 100, '#111827'],
-        'circle-opacity': 0.85,
-        'circle-stroke-color': '#ffffff',
-        'circle-stroke-width': 2,
-        'circle-pitch-scale': 'viewport',
-        'circle-radius': ['step', ['get', 'point_count'], 14, 25, 18, 100, 24]
-      }
-    });
-    map3d.addLayer({
-      id: 'poi-points',
-      type: 'circle',
-      source: 'pois',
-      filter: ['!', ['has', 'point_count']],
-      paint: {
-        'circle-color': ['get', 'color'],
-        'circle-radius': ['interpolate', ['linear'], ['zoom'], 10, 5, 16, 9],
-        'circle-stroke-color': '#ffffff',
-        'circle-stroke-width': 2,
-        // Keep markers readable towards the horizon instead of shrinking them with perspective.
-        'circle-pitch-scale': 'viewport',
-        'circle-pitch-alignment': 'viewport'
-      }
+    map3d.addSource('pois-plain', { type: 'geojson', data: poisToGeoJson([]) });
+    // Invisible layers: they only make MapLibre load the sources so querySourceFeatures() works.
+    // The visible markers are DOM elements (see updateMarkers).
+    ['cluster', 'plain'].forEach(function (kind) {
+      map3d.addLayer({
+        id: 'poi-' + kind + '-anchor',
+        type: 'circle',
+        source: 'pois-' + kind,
+        paint: { 'circle-radius': 1, 'circle-opacity': 0, 'circle-stroke-opacity': 0 }
+      });
     });
   }
 
-  function wireInteractions(maplibregl) {
-    map3d.on('click', 'poi-points', function (e) {
-      var feature = e.features && e.features[0];
-      if (!feature) return;
-      var pt = currentPoints[feature.properties.idx];
-      if (!pt) return;
-      if (popup) popup.remove();
-      popup = new maplibregl.Popup({ maxWidth: '320px', className: 'map3d-popup' })
-        .setLngLat([pt.lng, pt.lat])
-        .setHTML(bridge.popupHtml(pt))
-        .addTo(map3d);
-    });
-    map3d.on('click', 'poi-clusters', function (e) {
-      var feature = e.features && e.features[0];
-      if (!feature) return;
-      var source = map3d.getSource('pois');
-      Promise.resolve(source.getClusterExpansionZoom(feature.properties.cluster_id)).then(function (zoom) {
-        map3d.easeTo({ center: feature.geometry.coordinates, zoom: zoom });
-      }).catch(function () {});
-    });
-    ['poi-points', 'poi-clusters'].forEach(function (layerId) {
-      map3d.on('mouseenter', layerId, function () { map3d.getCanvas().style.cursor = 'pointer'; });
-      map3d.on('mouseleave', layerId, function () { map3d.getCanvas().style.cursor = ''; });
+  function wireInteractions() {
+    map3d.on('moveend', queueMarkerUpdate);
+    map3d.on('sourcedata', function (e) {
+      if ((e.sourceId === 'pois-cluster' || e.sourceId === 'pois-plain') && e.isSourceLoaded) queueMarkerUpdate();
     });
   }
 
   function createMap(maplibregl) {
+    maplibre = maplibregl;
     var container = $('map3d');
     var view = leafletView();
     map3d = new maplibregl.Map({
@@ -297,10 +382,12 @@
     map3d.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'top-left');
     map3d.addControl(new maplibregl.TerrainControl({ source: 'dem', exaggeration: TERRAIN_EXAGGERATION }), 'top-left');
     // 3D -> 2D: move the Leaflet map so region loading, filters and the URL follow the 3D camera.
-    map3d.on('moveend', function () {
+    map3d.on('moveend', function (e) {
       if (!active) return;
       pitch = Math.round(map3d.getPitch());
       bearing = Math.round(map3d.getBearing());
+      // A move that mirrors the Leaflet map must not be written back (rounding could drift).
+      if (e && e.fromLeaflet) return;
       var c = map3d.getCenter();
       var lmap = bridge.getMap();
       var targetZoom = Math.round(map3d.getZoom() + ZOOM_OFFSET);
@@ -315,7 +402,7 @@
     // base tiles fail (offline, blocked), which would leave the 3D view without POIs.
     map3d.once('style.load', function () {
       addDataLayers();
-      wireInteractions(maplibregl);
+      wireInteractions();
       layersReady = true;
       applyTheme();
       refreshData();
@@ -374,6 +461,8 @@
     if (!active) return;
     active = false;
     if (popup) popup.remove();
+    clearMarkers();
+    markerKey = '';
     $('map3d').hidden = true;
     document.documentElement.classList.remove('map3d-active');
     setButtonState(false, false);
@@ -402,7 +491,7 @@
       }
       if (!active || !map3d) return;
       var view = leafletView();
-      map3d.jumpTo({ center: view.center, zoom: view.zoom });
+      map3d.jumpTo({ center: view.center, zoom: view.zoom }, { fromLeaflet: true });
     });
 
     new MutationObserver(applyTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
@@ -413,6 +502,12 @@
   root.MunchiesMap3D = {
     // For tests and debugging: number of POIs currently shown in 3D (null until layers are ready).
     getPoiCount: function () { return layersReady ? currentPoints.length : null; },
+    getDisplayMode: function () { return displayMode; },
+    getMarkerCounts: function () {
+      var counts = { poi: 0, cluster: 0 };
+      markers.forEach(function (_, key) { counts[key.charAt(0) === 'c' ? 'cluster' : 'poi'] += 1; });
+      return counts;
+    },
     init: init,
     open: open,
     close: close,

@@ -57,7 +57,7 @@
   <link rel="stylesheet" href="./vendor/leaflet.markercluster/MarkerCluster.css" />
   <link rel="stylesheet" href="./vendor/leaflet.markercluster/MarkerCluster.Default.css" />
   <link rel="stylesheet" href="./vendor/fontawesome/css/all.min.css" />
-  <link rel="stylesheet" href="./css/app.css?v=a6b0ef10dcf6" />
+  <link rel="stylesheet" href="./css/app.css?v=2cb2ff06aa24" />
   <script>
     (function() {
       const storedTheme = localStorage.getItem('theme');
@@ -69,7 +69,7 @@
     })();
   </script>
   <!-- Google Analytics is only loaded after explicit consent, see js/consent.js -->
-  <script src="./js/consent.js?v=a6b0ef10dcf6"></script>
+  <script src="./js/consent.js?v=2cb2ff06aa24"></script>
 </head>
 <body>
 <script>
@@ -374,12 +374,12 @@
   <script src="./vendor/i18next/i18next.min.js"></script>
   <script src="./vendor/suncalc/suncalc.js"></script>
   <script src="./vendor/opening_hours/opening_hours.min.js"></script>
-  <script src="./js/offline-route-store.js?v=a6b0ef10dcf6"></script>
-  <script src="./js/gpx-utils.js?v=a6b0ef10dcf6"></script>
-  <script src="./js/route-state.js?v=a6b0ef10dcf6"></script>
-  <script src="./js/rain-radar.js?v=a6b0ef10dcf6"></script>
-  <script src="./js/rain-motion.js?v=a6b0ef10dcf6"></script>
-  <script src="./js/map3d.js?v=a6b0ef10dcf6"></script>
+  <script src="./js/offline-route-store.js?v=2cb2ff06aa24"></script>
+  <script src="./js/gpx-utils.js?v=2cb2ff06aa24"></script>
+  <script src="./js/route-state.js?v=2cb2ff06aa24"></script>
+  <script src="./js/rain-radar.js?v=2cb2ff06aa24"></script>
+  <script src="./js/rain-motion.js?v=2cb2ff06aa24"></script>
+  <script src="./js/map3d.js?v=2cb2ff06aa24"></script>
 
   <script>
     const qs = (selector, root = document) => root.querySelector(selector);
@@ -6101,6 +6101,24 @@
       removeOutsideVisibleBounds: true,
       iconCreateFunction: createClusterIcon
     });
+    // leaflet.markercluster bug: with chunkedLoading, addLayers() keeps processing chunks in a
+    // timeout even after the group was removed from the map (cluster -> plain switch during fast
+    // zooming), and then throws on `this._map.getMinZoom()`. Skip those leftover chunks; the next
+    // renderWithMode() clears and re-adds the markers anyway.
+    const originalClusterAddLayer = poiCluster._addLayer;
+    poiCluster._addLayer = function guardedAddLayer(...args) {
+      if (!this._map) return undefined;
+      return originalClusterAddLayer.apply(this, args);
+    };
+    // The last chunk then calls _recursivelyAddChildrenToMap() on the top cluster, same problem.
+    if (L.MarkerCluster && !L.MarkerCluster.prototype.__mmGuarded) {
+      const originalAddChildrenToMap = L.MarkerCluster.prototype._recursivelyAddChildrenToMap;
+      L.MarkerCluster.prototype._recursivelyAddChildrenToMap = function guardedAddChildrenToMap(...args) {
+        if (!this._group || !this._group._map) return undefined;
+        return originalAddChildrenToMap.apply(this, args);
+      };
+      L.MarkerCluster.prototype.__mmGuarded = true;
+    }
 
     function pruneMarkerCache() {
       if (markerCache.size <= MARKER_CACHE_LIMIT) return;
@@ -6379,7 +6397,30 @@
         getMap: () => map,
         getPoints: () => (Array.isArray(activePoints) ? filterDisplayablePoints(activePoints) : []),
         getRouteLatLngs: () => (Array.isArray(appState.gpxTrackLatLngs) ? appState.gpxTrackLatLngs : []),
-        getCategoryColor: (categoryId, props) => getLayerIconConfig(categoryId, props || {})?.config?.color || '#6b7280',
+        // Same rules as updateClusteringForViewport: min POI zoom, then the clustering threshold.
+        getPoiDisplayMode: () => {
+          if (!shouldShowPoisAtCurrentZoom()) return 'hidden';
+          return getVisiblePoiCount(map.getBounds()) > viewportClusterThreshold ? 'cluster' : 'plain';
+        },
+        // Markup of the 2D Leaflet markers, reused for the 3D DOM markers.
+        getMarkerSpec: (point) => {
+          const opts = getLayerMarkerIcon(point.categoryId, point.propsRef).options;
+          const classes = [opts.className];
+          if (poiVisibilityState.hiddenPoiIds.has(point.id) && poiVisibilityState.showHiddenActive) classes.push('mm-marker--hidden');
+          if (hasActiveRoute() && isPoiFavorite(point.id)) classes.push('mm-marker--favorite');
+          const size = Array.isArray(opts.iconSize) ? opts.iconSize[0] : DEFAULT_MARKER_SIZE;
+          return { html: opts.html, className: classes.join(' '), size };
+        },
+        getMarkerStateKey: () => [
+          appState.showBadges ? 1 : 0,
+          poiVisibilityState.showHiddenActive ? 1 : 0,
+          Array.from(poiVisibilityState.hiddenPoiIds).join(','),
+          hasActiveRoute() ? Array.from(poiVisibilityState.favoritePoiIds).join(',') : ''
+        ].join('|'),
+        getClusterSpec: (count) => {
+          const opts = createClusterIcon({ getChildCount: () => count }).options;
+          return { html: opts.html, className: opts.className, size: opts.iconSize.x };
+        },
         popupHtml: (point) => popupHtml(point.propsRef, point.categoryId, point.lat, point.lng),
         isDark: () => document.documentElement.dataset.theme === 'dark',
         toast: (message) => showMapToast(message),
