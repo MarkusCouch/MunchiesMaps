@@ -55,3 +55,48 @@ test('a shared 3D link opens the 3D view directly', async ({ page }) => {
   await expect(page).toHaveURL(/[?&]p=45/);
   await expect(page).toHaveURL(/[?&]r=30/);
 });
+
+test('3D markers follow the clustering threshold and the minimum POI zoom, using the 2D icons', async ({ page }) => {
+  await page.context().route(/elevation-tiles-prod/, (route) => route.abort());
+  await openApp(page);
+  const button = page.locator('#map3dBtn');
+  test.skip(await button.isHidden(), 'No WebGL in this browser.');
+  await importGpx(page);
+  await closeDrawer(page);
+  await button.click();
+  await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getPoiCount())).toBeGreaterThan(10);
+
+  const setInput = async (selector, value) => {
+    await page.evaluate(({ selector, value }) => {
+      const input = document.querySelector(selector);
+      input.value = String(value);
+      input.dispatchEvent(new Event('change', { bubbles: true }));
+    }, { selector, value });
+  };
+
+  // Threshold above the visible count: no clusters, plain 2D-style icons only.
+  await setInput('#clusterThresholdInput', 100000);
+  await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getDisplayMode())).toBe('plain');
+  await expect.poll(() => page.locator('#map3d .map3d-marker .mm-marker').count()).toBeGreaterThan(0);
+  await expect(page.locator('#map3d .map3d-marker .cluster-icon')).toHaveCount(0);
+
+  // Threshold 0: clustering on, with the 2D cluster bubbles.
+  await setInput('#clusterThresholdInput', 0);
+  await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getDisplayMode())).toBe('cluster');
+  await expect.poll(() => page.locator('#map3d .map3d-marker .cluster-icon').count()).toBeGreaterThan(0);
+});
+
+test('3D view hides POIs below the minimum POI zoom like the 2D map', async ({ page }) => {
+  await page.context().route(/elevation-tiles-prod/, (route) => route.abort());
+  await openApp(page, { url: 'index.html?v=2&a=52.52000&o=13.40500&z=13&3d=1' });
+  const button = page.locator('#map3dBtn');
+  test.skip(await button.isHidden(), 'No WebGL in this browser.');
+  await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getDisplayMode())).not.toBe('hidden');
+  await page.evaluate(() => {
+    const input = document.querySelector('#minPoiZoomInput');
+    input.value = '15';
+    input.dispatchEvent(new Event('change', { bubbles: true }));
+  });
+  await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getDisplayMode())).toBe('hidden');
+  await expect(page.locator('#map3d .map3d-marker')).toHaveCount(0);
+});

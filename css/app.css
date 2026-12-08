@@ -1106,3 +1106,5 @@ html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text);
 .map3d-popup.maplibregl-popup-anchor-top-right .maplibregl-popup-tip { border-bottom-color: var(--panel); }
 .map3d-popup.maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: var(--panel); }
 .map3d-popup.maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color: var(--panel); }
+/* 3D DOM markers reuse the 2D marker markup (.mm-marker / .cluster-icon). */
+.map3d-marker { cursor: pointer; display: grid; place-items: center; }
