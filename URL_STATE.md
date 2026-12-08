@@ -33,6 +33,14 @@ The writer omits params that match current app defaults and only writes override
 
 Legacy URLs that include these params are still parsed.
 
+### 3D view (optional, `js/map3d.js`)
+
+- `3d=1` is written only while the 3D view is open; a link with `3d=1` opens it directly.
+- `p=<0-85>` camera pitch in degrees, omitted when it is the default `60`.
+- `r=<0-359>` camera bearing in degrees, omitted when `0`.
+- `a`, `o`, `z` stay the Leaflet (2D) values. The 3D camera uses zoom `z - 1`
+  (MapLibre zoom levels are based on 512 px tiles, Leaflet's on 256 px).
+
 ## Backward compatibility and normalization
 
 Still accepted on read:

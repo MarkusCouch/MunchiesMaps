@@ -68,7 +68,7 @@ const updatePoiHideControlsVisibility = new Function(
 const activePoints = [{ id: 'favorite-poi' }, { id: 'regular-poi' }];
 const getVisiblePoints = new Function(
   'getVisiblePointIndices', 'activePoints', 'poiVisibilityState', 'isPoiFavorite', 'appState',
-  `${extractFunction('getVisiblePoints')}; return getVisiblePoints;`
+  `${extractFunction('filterDisplayablePoints')}; ${extractFunction('getVisiblePoints')}; return getVisiblePoints;`
 )(
   () => [0, 1],
   activePoints,
