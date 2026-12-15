@@ -28,3 +28,12 @@ test('mobile: loading a saved route zooms to the whole route and shows POIs', as
   await expect.poll(() => page.evaluate(() => map.getBounds().pad(0.05).contains(appState.gpxLayer.getBounds()))).toBe(true);
   await expect.poll(() => page.locator('.leaflet-marker-icon').count()).toBeGreaterThan(5);
 });
+
+test('mobile: the 3D view is desktop-only, a shared 3D link opens the 2D map', async ({ page }) => {
+  await openApp(page, { url: 'index.html?v=2&a=52.52000&o=13.40500&z=13&3d=1' });
+  await expect(page.locator('#map3dBtn')).toBeHidden();
+  await expect(page.locator('#map3d')).toBeHidden();
+  await page.waitForTimeout(500);
+  expect(await page.evaluate(() => typeof window.maplibregl)).toBe('undefined');
+  expect(await page.evaluate(() => window.MunchiesMap3D.isActive())).toBe(false);
+});

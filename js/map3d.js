@@ -9,6 +9,7 @@
  *   - keeps its position in sync with the Leaflet map in both directions.
  *
  * index.html calls MunchiesMap3D.init(bridge) once the Leaflet map is set up.
+ * Desktop browsers only (mouse/trackpad + WebGL); the button stays hidden on phones/tablets.
  * Removing this file, its <script> tag and the #map3dBtn button switches the feature off.
  */
 (function (root) {
@@ -56,6 +57,20 @@
     } catch (_) {
       return false;
     }
+  }
+
+  // Desktop browsers only: a fine pointer that can hover (mouse/trackpad). Phones and tablets
+  // are left out on purpose (performance, and touch gestures already pan/zoom the 2D map).
+  function isDesktopBrowser() {
+    try {
+      return !!(root.matchMedia && root.matchMedia('(hover: hover) and (pointer: fine)').matches);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function isSupported() {
+    return isDesktopBrowser() && hasWebGl();
   }
 
   function loadScript(src) {
@@ -427,8 +442,8 @@
 
   function open() {
     if (active) return Promise.resolve();
-    if (!hasWebGl()) {
-      bridge.toast('3D view is not supported on this device.');
+    if (!isSupported()) {
+      bridge.toast('3D view is only available in desktop browsers.');
       return Promise.resolve();
     }
     if (navigator.onLine === false) {
@@ -475,10 +490,13 @@
     bridge = nextBridge;
     var btn = $('map3dBtn');
     if (!btn || !$('map3d')) return;
-    if (!hasWebGl()) {
+    // The button starts hidden in the HTML so it never flashes up on phones and tablets.
+    // Shared links with 3d=1 then simply open in 2D there.
+    if (!isSupported()) {
       btn.hidden = true;
       return;
     }
+    btn.hidden = false;
     btn.addEventListener('click', function () {
       if (active) close(); else open();
     });

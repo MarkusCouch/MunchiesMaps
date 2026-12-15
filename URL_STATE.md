@@ -35,7 +35,8 @@ Legacy URLs that include these params are still parsed.
 
 ### 3D view (optional, `js/map3d.js`)
 
-- `3d=1` is written only while the 3D view is open; a link with `3d=1` opens it directly.
+- `3d=1` is written only while the 3D view is open; a link with `3d=1` opens it directly in desktop
+  browsers. On phones/tablets (no hover-capable fine pointer) the 3D view is unavailable and the link opens in 2D.
 - `p=<0-85>` camera pitch in degrees, omitted when it is the default `60`.
 - `r=<0-359>` camera bearing in degrees, omitted when `0`.
 - `a`, `o`, `z` stay the Leaflet (2D) values. The 3D camera uses zoom `z - 1`
