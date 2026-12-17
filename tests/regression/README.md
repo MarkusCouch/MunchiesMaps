@@ -53,8 +53,12 @@ Verified: six full runs of identical code without a single difference; a border 
   what must not change.
 - Call `settle(page, rec)` after every action. It advances the paused clock until no request is pending,
   the DOM has been quiet for 1.5 s of page time and no toast is visible.
-- Open popups only for markers returned by `markersInView()`. On `main`, a popup that needs auto-pan closes
-  again when the next re-render removes its marker, so those markers are excluded.
+- Open popups through `snapshotPopups()` or for markers returned by `markersInView()`. On `main`, a popup
+  that needs auto-pan closes again when the next re-render removes its marker. `markersInView()` prefers
+  markers where popups usually fit, but that depends on the fonts of the machine (the GitHub runner renders
+  popups wider than the dev container). `snapshotPopups()` therefore reopens a popup that closed itself at
+  the marker's new position and adds a note to the snapshot, so the behaviour stays part of the comparison.
+- Actions time out after 15 s (`actionTimeout`), so a stuck step fails fast instead of after 2 minutes.
 
 ## Known behaviour on `main` (recorded as-is, not fixed in Phase 0)
 

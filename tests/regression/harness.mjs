@@ -277,16 +277,16 @@ export const poiMarkerSelector = '.leaflet-marker-pane .leaflet-marker-icon.mm-m
 
 /**
  * Clickable marker elements (not covered by other elements), sorted top→bottom, left→right.
- * By default only markers in the lower middle of the map are returned: their popup fits above
- * them without Leaflet auto-panning the map. (Known app behaviour on main: when a popup needs
- * auto-pan, the following re-render removes the marker and the popup closes again.)
+ * By default only markers in the lower middle of the map are returned, where a popup usually
+ * fits above the marker without Leaflet auto-panning the map. Whether it really fits depends on
+ * the fonts of the machine, so snapshotPopups() also handles popups that need auto-pan.
  */
 export async function markersInView(page, selector = poiMarkerSelector, { popupSafe = true } = {}) {
   return page.evaluate(({ sel, safe }) => {
     const vw = window.innerWidth; const vh = window.innerHeight;
     const narrow = vw < 600;
     const minTop = safe ? vh * 0.55 : 80;
-    // Popups are up to ~300 px wide: on phones only markers near the horizontal center fit.
+    // Popups are up to ~350 px wide: on phones only markers near the horizontal center fit.
     const minLeft = safe ? (narrow ? vw * 0.4 : 160) : 40;
     return Array.from(document.querySelectorAll(sel))
       .map((el, index) => ({ el, index, r: el.getBoundingClientRect() }))
@@ -304,33 +304,63 @@ export async function markersInView(page, selector = poiMarkerSelector, { popupS
   }, { sel: selector, safe: popupSafe });
 }
 
+/** Screen offset of the map pane: it changes when the map pans (DOM only, no app internals). */
+async function mapPaneOffset(page) {
+  const r = await page.locator('#map .leaflet-map-pane').boundingBox();
+  return { x: r.x, y: r.y };
+}
+
+/** Clickable marker with the given icon closest to a screen point (after a pan and re-render). */
+async function markerNear(page, signature, point) {
+  const candidates = (await markersInView(page, poiMarkerSelector, { popupSafe: false }))
+    .filter((m) => m.signature === signature)
+    .map((m) => ({ ...m, d: Math.hypot(m.x - point.x, m.y - point.y) }))
+    .sort((a, b) => a.d - b.d);
+  return candidates.length && candidates[0].d < 20 ? candidates[0] : null;
+}
+
 /**
  * Opens popups for up to `limit` markers with different icons (one per category/badge variant)
  * and snapshots their content. Each popup is closed again via its close button.
+ *
+ * Known app behaviour on main: when Leaflet auto-pans a popup into view, the re-render after the
+ * pan replaces the marker and the popup closes by itself. If that happens, the popup is opened a
+ * second time at the marker's new position (now it fits) and a note is added to the snapshot, so
+ * the behaviour stays visible in the comparison. Marker positions are read again before every
+ * click because a pan moves all markers.
  */
 export async function snapshotPopups(page, recorder, name, { limit = 6, screenshotFirst = true } = {}) {
-  const candidates = await markersInView(page);
+  const popup = page.locator('.leaflet-popup');
+  const content = popup.locator('.leaflet-popup-content');
   const seen = new Set();
-  const picked = [];
-  for (const m of candidates) {
-    if (seen.has(m.signature)) continue;
-    seen.add(m.signature);
-    picked.push(m);
-    if (picked.length >= limit) break;
-  }
-  expect(picked.length, 'markers available for popup snapshots').toBeGreaterThan(0);
   const popups = [];
-  for (let i = 0; i < picked.length; i += 1) {
-    await page.mouse.click(picked[i].x, picked[i].y);
-    const popup = page.locator('.leaflet-popup');
-    await expect(popup).toHaveCount(1);
+  while (popups.length < limit) {
+    const next = (await markersInView(page)).find((m) => !seen.has(m.signature));
+    if (!next) break;
+    seen.add(next.signature);
+    const paneBefore = await mapPaneOffset(page);
+    await page.mouse.click(next.x, next.y);
+    await expect(popup, 'a popup opens after the marker click').toHaveCount(1);
     await settle(page, recorder);
-    popups.push(normalizeText(await popup.locator('.leaflet-popup-content').innerHTML()));
-    if (screenshotFirst && i === 0) await expect(popup).toHaveScreenshot(`${name}.popup.png`);
+    let note = '';
+    if ((await popup.count()) === 0) {
+      const paneAfter = await mapPaneOffset(page);
+      const moved = { x: next.x + paneAfter.x - paneBefore.x, y: next.y + paneAfter.y - paneBefore.y };
+      const again = await markerNear(page, next.signature, moved);
+      expect(again, 'marker of the popup that closed itself, after the auto-pan').not.toBeNull();
+      await page.mouse.click(again.x, again.y);
+      await expect(popup, 'the popup opens again').toHaveCount(1);
+      await settle(page, recorder);
+      await expect(popup, 'the reopened popup stays open (no second auto-pan)').toHaveCount(1);
+      note = '<!-- popup closed itself after auto-pan and was opened again -->\n';
+    }
+    popups.push(note + normalizeText(await content.innerHTML()));
+    if (screenshotFirst && popups.length === 1) await expect(popup).toHaveScreenshot(`${name}.popup.png`);
     await popup.locator('.leaflet-popup-close-button').click();
     await settle(page, recorder); // the popup fades out on a (paused) timer
     await expect(popup).toHaveCount(0);
   }
+  expect(popups.length, 'markers available for popup snapshots').toBeGreaterThan(0);
   expect(popups.join('\n\n----\n\n') + '\n').toMatchSnapshot(`${name}.popups.html.txt`);
 }
 

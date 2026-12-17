@@ -18,6 +18,9 @@ const shared = {
   serviceWorkers: 'block',
   acceptDownloads: true,
   trace: 'off',
+  // The page clock is paused, so nothing waits on page timers: a stuck step fails fast instead of
+  // running into the 2-minute test timeout.
+  actionTimeout: 15_000,
   launchOptions: executablePath ? { executablePath } : {}
 };
 
