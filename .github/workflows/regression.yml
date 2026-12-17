@@ -1,0 +1,65 @@
+name: Regression vs. base
+
+# Renders the base commit and the pull request with the same data and fails on any difference in
+# screenshots, DOM or stored state (see tests/regression/README.md). For a deliberate visual or
+# behavioural change, add the label "intended-ui-change": the job then reports but does not fail.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+    paths-ignore:
+      - 'resources/geojson/**'
+      - 'map/**'
+      - 'sitemap.xml'
+      - '**/*.md'
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Reference branch, tag or commit
+        default: main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: regression-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  regression:
+    name: Regression vs. base
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the reference commit
+        run: git fetch --no-tags --depth=1 origin "$REF"
+        env:
+          REF: ${{ github.event.pull_request.base.sha || inputs.ref }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Compare with the reference
+        continue-on-error: ${{ contains(github.event.pull_request.labels.*.name, 'intended-ui-change') }}
+        run: node scripts/regression-compare.mjs --ref FETCH_HEAD
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: regression-report
+          path: |
+            .regression/report/
+            .regression/test-results/
+          if-no-files-found: ignore
+          retention-days: 7
