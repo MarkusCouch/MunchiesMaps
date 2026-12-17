@@ -110,3 +110,11 @@ Examples:
 - Only Germany: `country=germany`
 - Only fast food: `category=fast_food`
 - Two recovery rounds: `recovery_rounds=2`
+
+## Regression vs. base (`regression.yml`)
+
+Runs on pull requests that touch more than data, SEO pages or Markdown. It renders the PR's base commit and
+the PR with the same data in the same browser and fails on any difference in screenshots, DOM outline or
+stored state (`npm run regression`, see [`tests/regression/README.md`](../../tests/regression/README.md)).
+The HTML diff report is uploaded as the `regression-report` artifact. For a deliberate visual or behavioural
+change, add the label `intended-ui-change`: the job still reports the differences but does not fail.

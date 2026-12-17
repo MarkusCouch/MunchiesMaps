@@ -68,6 +68,8 @@ The accuracy, completeness and freshness of individual points of interest depend
 | `map/` | Generated SEO landing pages (do not edit) |
 | `legal/` | Imprint and privacy policy |
 | `tests/e2e/` | Playwright smoke tests |
+| `tests/regression/` | Differential regression suite (working tree vs. reference commit) |
+| `docs/refactor/` | Architecture refactor plan, contract inventory, performance baseline |
 | `vendor/` | Local copies of Leaflet, MarkerCluster, opening_hours.js, Font Awesome |
 | `.github/workflows/` | Data fetch automation and CI (see [`.github/workflows/README.md`](.github/workflows/README.md)) |
 
@@ -82,6 +84,15 @@ npm run test:e2e  # Playwright smoke tests (GPX, favorites, saved routes, backup
 CI (`.github/workflows/ci.yml`) runs the unit tests, the vendor check, the GeoJSON integrity check and the
 Playwright smoke tests on every pull request and on `main`. Use `npm run serve` to run the app locally on
 <http://localhost:4173/>.
+
+```bash
+npm run regression   # screenshots, DOM and stored state must match origin/main exactly
+npm run perf         # start-up / panning / GPX import timings (add -- --ref origin/main to compare)
+```
+
+`npm run regression` is the safety net for the ongoing architecture refactor (see
+[`docs/refactor/`](docs/refactor/README.md) and [`tests/regression/README.md`](tests/regression/README.md));
+CI runs it on pull requests (`regression.yml`).
 
 ### Service worker cache version
 

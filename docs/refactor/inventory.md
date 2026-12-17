@@ -1,0 +1,117 @@
+# Refactor inventory – contracts that must not change
+
+Phase 0 of the architecture refactor (see [`README.md`](README.md)). Everything listed here is either
+persisted on users' devices, part of shared links, or reachable from outside the app. A refactor step may
+move the code behind it, but must keep the observable contract **byte-for-byte**. Snapshot taken from
+`main` at `3ce36ec` (2026-12).
+
+## Features (user-visible)
+
+| Area | Feature | Entry point (UI) |
+|---|---|---|
+| Map | Leaflet 2D map, OSM tiles (light) / CARTO dark tiles (dark), attribution | `#map` |
+| Map | Optional 3D view (MapLibre, lazy-loaded, desktop browsers with WebGL only) | `#map3dBtn` |
+| POIs | 10 categories, region datasets loaded for the viewport, clustering above a threshold, min POI zoom | drawer |
+| POIs | Night badges (24/7 + moon) from `opening_hours`, "hide POIs without badge", "include missing hours" | `#badgesBody` |
+| POIs | Popup with name, category, details, links (Google Maps, Mapy.com for shelters), favorite + hide pills | marker click |
+| Filters | Category checklist (all/none), Country → Region checklist (manual on/off vs. automatic by viewport) | `#catList`, `#blList` |
+| Route | GPX import (radius around route, km markers), POIs near route only | `#gpxBody` |
+| Route | Hide POIs (single / multiple tap), show hidden, restore hidden (confirm dialog), favorites, favorites only, save hidden | `#poiHideMenu` |
+| Route | Save route offline (IndexedDB) incl. tile snapshot (`Offline Map detail`), load / delete saved route | `#gpxSaveBtn` |
+| Route | GPX export of visible POIs, JSON route backup export / import | `#gpxExportBtn`, `#exportRouteBackupBtn`, `#loadRouteBackupBtn` |
+| Sharing | Share popover: copy link, export GPX; compact URL state (see below); shared-view prompt | `#shareMainBtn`, `#sharedViewPrompt` |
+| Weather | Rain mode: RainViewer radar in Rainy's 5 classes, legend + time, motion arrow (+1 h … +4 h), wind fallback | `#rainRadarBtn` |
+| Location | Locate button, initial geolocation, last known location fallback, accuracy circle | `#locateButton` |
+| UI | Drawer with accordions, dark mode toggle, cluster threshold, min POI zoom, reset all, visible POI count | `#layerDrawer` |
+| UI | Intro popup (first visit, "don't show again"), map toasts, offline indicator, app version | — |
+| UI | Quick feedback form (Apps Script endpoint, honeypot, 60 s rate limit), support links | `#feedbackBody` |
+| Privacy | Analytics only after consent, privacy settings dialog | `#privacySettingsBtn` |
+| PWA | Service worker: offline app shell, GeoJSON cache, offline tile cache; installable manifest | `sw.js` |
+| SEO | Static landing pages `map/<category>/<country>/`, `sitemap.xml`, deep links into the app | `map/` |
+
+## URL parameters (share links, bookmarks)
+
+Full format: [`URL_STATE.md`](../../URL_STATE.md). Writer omits defaults; reader also accepts legacy names.
+
+| Param | Meaning | Legacy aliases on read |
+|---|---|---|
+| `v` | schema version (`2`; `1` still accepted) | — |
+| `a`, `o`, `z` | Leaflet center lat / lng (5 decimals) and zoom | `lat`, `lng`, `zoom` |
+| `s` | region state `cc:<base36 bitmask>;…` (only manual overrides) | `states`, long country ids |
+| `c` | categories as codes, only when ≠ default (`ff tp dw sh ac fu sm vc bc ki`) | full category ids |
+| `t` | theme `d` (omitted for light) | `theme` |
+| `b`, `h`, `m` | badges / hide-no-badges / include-missing (`0`/`1`, omitted when false) | `badges`, `hideNoBadges`, `includeMissing` |
+| `pz` | min POI zoom, omitted when `9` | `minPoiZoom` |
+| `3d`, `p`, `r` | 3D view open, pitch (default 60), bearing (default 0) | — |
+
+Region bit order comes from `REGION_ORDER` / the manifest and is **append-only**: reordering breaks old links.
+
+## Persistent browser storage
+
+### localStorage
+
+| Key | Content | Written by |
+|---|---|---|
+| `theme` | `light` / `dark` | theme toggle, URL `t` |
+| `clusterThreshold` | number (removed when default 200) | cluster control |
+| `minPoiZoom` | number (removed when default 9) | min POI zoom control, URL `pz` |
+| `munchiesMapsHideIntro` | `true` | intro popup |
+| `offlineMapDetail` | offline tile detail preset (default `standard`) | `#offlineMapDetailSelect` |
+| `quickFeedbackLastSubmit` | timestamp (rate limit) | feedback form |
+| `munchiesmaps_cached_gpx_route_v2` | last imported GPX route incl. hidden / favorite ids | route tools |
+| `munchiesmaps.lastKnownLocation` | `{lat,lng,accuracy,timestamp}` | geolocation |
+| `munchiesmaps.offlineRoutes` | offline routes, fallback when IndexedDB is unavailable | `js/offline-route-store.js` |
+| `munchiesmaps.savedGpxRoute` | legacy saved route, migrated to IndexedDB on start | migration only |
+| `munchiesAnalyticsConsent` | `granted` / `denied` | `js/consent.js` |
+
+### IndexedDB
+
+- Database `munchiesmaps-offline`, version `2`, object store `routes` (keyPath `id`).
+- Offline route package `version: '1.2.0'`: `{ id, createdAt, version, route: { gpxRaw, latlngs, bbox, radius }, view, filters, pois, mapTexture, … }`.
+
+### Cache Storage (service worker)
+
+| Cache | Content |
+|---|---|
+| `munchiesmaps-static-<BUILD_ID>` | app shell, vendor files, icons (replaced per release) |
+| `munchiesmaps-geojson-v2` | GeoJSON datasets + manifest (URL without query string) |
+| `munchiesmaps-offline-tiles-v1` | tile snapshots of saved routes (also opened from `index.html`) |
+
+## Data contracts
+
+- **POI id** (hidden / favorite state, backups, IndexedDB): `<datasetKey>-<category>-<n|w|r|u>-<osm id>`,
+  `datasetKey = <regionId>__<categoryId>`, e.g. `de-bb__shelters-shelters-w-1065858668`
+  (`js/route-state.js#getPoiStableId`). Changing region ids, category ids or this function orphans every
+  saved favorite and hidden POI.
+- **Route backup** (`*.json` download): `type: 'munchies-route-backup'`, `schemaVersion: 1`, fields
+  `gpxRaw, radiusMeters, hiddenPoiIds, hiddenPoiSnapshots, selectedCategories, selectedRegions,
+  favoritePoiIds, activeRouteSource, routeHash, createdAt` (`js/route-state.js`).
+- **GPX export**: GPX 1.1 with the track and one `wpt` per visible POI (`cmt` keyword per category).
+- **Data files**: `resources/geojson/manifest.json` (`regions[] {id,label,path,country,region,country_label,bbox}`,
+  `categories[] {id,label}`) and `resources/geojson/<path>/<category>.geojson` (FeatureCollection of Points,
+  properties from OSM incl. `id`, `osm_type`). Also consumed by `scripts/generate-seo-pages.mjs` and the SW.
+- **SEO deep links** in `map/**/index.html` and `sitemap.xml` use the URL format above.
+
+## Globals other code or tests rely on
+
+| Global | Defined in | Used by |
+|---|---|---|
+| `window.map`, `window.appState` | `index.html` | `js/map3d.js` callbacks, e2e tests |
+| top-level `poiVisibilityState`, `activeRouteSource`, `parseOpeningHours`, … | `index.html` (script scope) | e2e tests (`tests/e2e/helpers.mjs`, `smoke.spec.mjs`) |
+| `window.rainRadar` | `index.html` (`setupRainRadar`) | share URL writer, 3D view |
+| `MunchiesMap3D` | `js/map3d.js` | `index.html` |
+| `MunchiesRainRadar`, `MunchiesRainMotion` | `js/rain-*.js` | `index.html`, unit tests |
+| `MunchiesGpx`, `MunchiesRouteState` | `js/gpx-utils.js`, `js/route-state.js` | `index.html`, unit tests (UMD) |
+| `offlineRouteStore` | `js/offline-route-store.js` | `index.html` |
+| `munchiesConsent`, `dataLayer`, `gtag` | `js/consent.js` | drawer, Google Analytics |
+| `L`, `opening_hours`, `i18next`, `SunCalc`, `maplibregl` | `vendor/` | app (globals of the vendor builds) |
+
+The new regression harness (`tests/regression/`) deliberately uses **none** of these: it drives the app only
+through URLs, clicks and the DOM, so it keeps working when the internals move into modules.
+
+## External endpoints (CSP `connect-src` / `img-src`)
+
+`{a,b,c}.tile.openstreetmap.org`, `{a-d}.basemaps.cartocdn.com`, `api.rainviewer.com`, `tilecache.rainviewer.com`,
+`api.open-meteo.com`, `s3.amazonaws.com/elevation-tiles-prod` (3D terrain), `script.google.com` /
+`script.googleusercontent.com` (feedback), `www.googletagmanager.com` / `*.google-analytics.com` (after consent).
+Outbound links: Google Maps (web / Android intent / iOS scheme), Mapy.com, PayPal, Instagram, nightrides.cc.

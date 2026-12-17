@@ -46,8 +46,10 @@ Living plan for the project. Status as of 2026-11. Implementation details: see R
 4. Deep links: Google search by name for named POIs, exact position for unnamed ones; Mapy `showmap`
 
 ### Technical follow-ups
+- **Architecture refactor** ([`docs/refactor/`](docs/refactor/README.md)): Phase 0 (contract inventory,
+  differential regression suite `npm run regression`, performance baseline `npm run perf`) is done
 - Move the main inline script into `js/` modules (state, map, POI layer, route tools, sharing, UI), then drop
-  `'unsafe-inline'` from the CSP
+  `'unsafe-inline'` from the CSP (refactor Phase 1)
 - Pin GitHub Actions to commit SHAs
 - Rate limiting / length check in the feedback Apps Script
 - Consider moving GeoJSON data out of the main git history (data branch, releases or object storage)
