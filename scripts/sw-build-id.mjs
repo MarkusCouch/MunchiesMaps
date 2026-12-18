@@ -11,6 +11,9 @@
 // Firefox' icon cache and "Add to Home Screen" therefore fetch a changed logo immediately,
 // while unchanged icons keep their URLs (and stay cached) across releases.
 //
+// The ES modules of the app (js/app/*.js) are listed in sw.js between the <app-modules> markers,
+// so the service worker precaches every module for offline use. The list is generated here too.
+//
 //   node scripts/sw-build-id.mjs          # update BUILD_ID / ICON_VERSION stamps
 //   node scripts/sw-build-id.mjs --check  # exit 1 if anything is stale (used in CI)
 import { createHash } from 'node:crypto';
@@ -26,6 +29,8 @@ const ICON_DIR = 'assets/icons';
 const SHELL_FILES = ['index.html', 'manifest.webmanifest'];
 const SHELL_DIRS = ['css', 'js', 'vendor', 'assets/icons', 'resources/icons', 'legal'];
 const BUILD_ID_PATTERN = /const BUILD_ID = '([^']*)';/;
+const APP_MODULE_DIR = 'js/app';
+const APP_MODULES_PATTERN = /(\/\/ <app-modules>[^\n]*\n)[\s\S]*?([ \t]*\/\/ <\/app-modules>)/;
 // href="./css/app.css" / src="./js/x.js", optionally already carrying ?v=...
 const ASSET_REF_PATTERN = /((?:href|src)="\.\/(?:css|js)\/[^"?]+\.(?:css|js))(?:\?v=[^"]*)?"/g;
 
@@ -46,6 +51,13 @@ function stampIndex(html, buildId, iconVersion) {
     .replace(ASSET_REF_PATTERN, `$1?v=${buildId}"`)
     .replace(ICON_REF_PATTERN, `$1?v=${iconVersion}`)
     .replace(MANIFEST_LINK_PATTERN, `$1?v=${iconVersion}"`);
+}
+
+function stampSw(text, buildId, modules) {
+  const list = modules.map((file) => `  './${file}',`).join('\n');
+  return text
+    .replace(BUILD_ID_PATTERN, `const BUILD_ID = '${buildId}';`)
+    .replace(APP_MODULES_PATTERN, (_, open, close) => `${open}${list}\n${close}`);
 }
 
 function stampManifest(text, iconVersion) {
@@ -97,14 +109,21 @@ if (!match) {
   console.error('sw.js: BUILD_ID declaration not found.');
   process.exit(1);
 }
+if (!APP_MODULES_PATTERN.test(sw)) {
+  console.error('sw.js: <app-modules> markers not found.');
+  process.exit(1);
+}
 const expected = await computeBuildId();
 const iconVersion = await computeIconVersion();
+const appModules = (await listFiles(APP_MODULE_DIR)).filter((file) => file.endsWith('.js')).sort();
+const stampedSw = stampSw(sw, expected, appModules);
 const stampedHtml = stampIndex(html, expected, iconVersion);
 const stampedManifest = stampManifest(manifest, iconVersion);
 
 if (process.argv.includes('--check')) {
   const problems = [];
   if (match[1] !== expected) problems.push(`sw.js BUILD_ID is stale (${match[1]} != ${expected})`);
+  else if (stampedSw !== sw) problems.push('sw.js list of app modules is stale');
   if (stampedHtml !== html) problems.push('index.html asset/icon versions (?v=) are stale');
   if (stampedManifest !== manifest) problems.push('manifest.webmanifest icon versions (?v=) are stale');
   if (problems.length) {
@@ -114,8 +133,8 @@ if (process.argv.includes('--check')) {
   console.log(`BUILD_ID ${expected} and ICON_VERSION ${iconVersion} are up to date.`);
 } else {
   const changed = [];
-  if (match[1] !== expected) {
-    await writeFile(SW_PATH, sw.replace(BUILD_ID_PATTERN, `const BUILD_ID = '${expected}';`));
+  if (stampedSw !== sw) {
+    await writeFile(SW_PATH, stampedSw);
     changed.push('sw.js');
   }
   if (stampedHtml !== html) {
