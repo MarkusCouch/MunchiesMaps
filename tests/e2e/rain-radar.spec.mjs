@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { createHash } from 'node:crypto';
 import zlib from 'node:zlib';
 import { openApp } from './helpers.mjs';
 
@@ -218,16 +219,39 @@ test('arrow is shown even when radar images around the position are unavailable'
   await expect(page.locator('#rainRadarMotion')).toContainText('toward S · 20 km/h');
 });
 
-test('app CSS/JS references carry the current BUILD_ID', async ({ page, request }) => {
+test('app CSS/JS references carry the current BUILD_ID, app modules their own content hash', async ({ page, request }) => {
   const sw = await (await request.get('sw.js')).text();
   const buildId = sw.match(/const BUILD_ID = '([^']+)'/)[1];
+  const moduleRequests = [];
+  page.on('request', (req) => {
+    if (new URL(req.url()).pathname.includes('/js/app/')) moduleRequests.push(req.url());
+  });
   await openApp(page);
-  const refs = await page.evaluate(() => [
-    ...Array.from(document.querySelectorAll('link[rel="stylesheet"][href*="css/"]'), (el) => el.getAttribute('href')),
-    ...Array.from(document.querySelectorAll('script[src*="js/"]'), (el) => el.getAttribute('src'))
-  ].filter((ref) => ref.startsWith('./css/') || ref.startsWith('./js/')));
+  const { refs, moduleRefs } = await page.evaluate(() => {
+    const all = [
+      ...Array.from(document.querySelectorAll('link[rel="stylesheet"][href*="css/"]'), (el) => el.getAttribute('href')),
+      ...Array.from(document.querySelectorAll('link[rel="modulepreload"]'), (el) => el.getAttribute('href')),
+      ...Array.from(document.querySelectorAll('script[src*="js/"]'), (el) => el.getAttribute('src')),
+      ...Object.values(JSON.parse(document.querySelector('script[type="importmap"]').textContent).imports)
+    ].filter((ref) => ref.startsWith('./css/') || ref.startsWith('./js/'));
+    return {
+      refs: all.filter((ref) => !ref.startsWith('./js/app/')),
+      moduleRefs: [...new Set(all.filter((ref) => ref.startsWith('./js/app/')))]
+    };
+  });
   expect(refs.length).toBeGreaterThan(5);
   for (const ref of refs) expect(ref).toContain(`?v=${buildId}`);
+
+  // js/app/ modules (entry, import map, modulepreload) carry the hash of their own content ...
+  expect(moduleRefs.length).toBeGreaterThan(20);
+  for (const ref of moduleRefs) {
+    const [file, version] = ref.split('?v=');
+    const body = await (await request.get(file)).body();
+    expect(version, ref).toBe(createHash('sha256').update(body).digest('hex').slice(0, 8));
+  }
+  // ... and the import map is applied: every module was fetched by its versioned URL.
+  expect(moduleRequests.length).toBe(moduleRefs.length);
+  for (const url of moduleRequests) expect(url).toMatch(/\/js\/app\/[a-z0-9-]+\.js\?v=[0-9a-f]{8}$/);
 });
 
 test('no error text when wind data fails; the arrow appears once wind aloft is reachable', async ({ page }) => {
