@@ -75,7 +75,7 @@ Region bit order comes from `REGION_ORDER` / the manifest and is **append-only**
 |---|---|
 | `munchiesmaps-static-<BUILD_ID>` | app shell, vendor files, icons (replaced per release) |
 | `munchiesmaps-geojson-v2` | GeoJSON datasets + manifest (URL without query string) |
-| `munchiesmaps-offline-tiles-v1` | tile snapshots of saved routes (also opened from `index.html`) |
+| `munchiesmaps-offline-tiles-v1` | tile snapshots of saved routes (also opened from `js/app/offline.js`, name in `js/app/config.js`) |
 
 ## Data contracts
 
@@ -96,13 +96,13 @@ Region bit order comes from `REGION_ORDER` / the manifest and is **append-only**
 
 | Global | Defined in | Used by |
 |---|---|---|
-| `window.map`, `window.appState` | `index.html` | `js/map3d.js` callbacks, e2e tests |
-| top-level `poiVisibilityState`, `activeRouteSource`, `parseOpeningHours`, … | `index.html` (script scope) | e2e tests (`tests/e2e/helpers.mjs`, `smoke.spec.mjs`) |
-| `window.rainRadar` | `index.html` (`setupRainRadar`) | share URL writer, 3D view |
-| `MunchiesMap3D` | `js/map3d.js` | `index.html` |
-| `MunchiesRainRadar`, `MunchiesRainMotion` | `js/rain-*.js` | `index.html`, unit tests |
-| `MunchiesGpx`, `MunchiesRouteState` | `js/gpx-utils.js`, `js/route-state.js` | `index.html`, unit tests (UMD) |
-| `offlineRouteStore` | `js/offline-route-store.js` | `index.html` |
+| `window.map`, `window.appState` | `js/app/map.js`, `js/app/state.js` | `js/map3d.js` callbacks, e2e tests |
+| `poiVisibilityState`, `filterState`, `regionManualModeById`, `activeRouteSource` (getter), `parseOpeningHours`, `parseRegionStateParam`, `setManualRegionMode`, `refreshEffectiveRegionState` | put on `window` by `js/app/main.js` (former inline-script globals) | e2e tests (`tests/e2e/helpers.mjs`, `smoke.spec.mjs`, `seo.spec.mjs`) |
+| `window.rainRadar` | `js/app/rain.js` (`setupRainRadar`) | share URL writer, 3D view |
+| `MunchiesMap3D` | `js/map3d.js` | `js/app/main.js` |
+| `MunchiesRainRadar`, `MunchiesRainMotion` | `js/rain-*.js` | `js/app/rain.js`, unit tests |
+| `MunchiesGpx`, `MunchiesRouteState` | `js/gpx-utils.js`, `js/route-state.js` | `js/app/*`, unit tests (UMD) |
+| `offlineRouteStore` | `js/offline-route-store.js` | `js/app/*` |
 | `munchiesConsent`, `dataLayer`, `gtag` | `js/consent.js` | drawer, Google Analytics |
 | `L`, `opening_hours`, `i18next`, `SunCalc`, `maplibregl` | `vendor/` | app (globals of the vendor builds) |
 
