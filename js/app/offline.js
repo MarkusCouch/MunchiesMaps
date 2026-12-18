@@ -17,7 +17,7 @@ import {
 import {
   applyRouteFitBounds, computeRouteLengthKm, fitMapToGpxTrack, gpxBBoxToLatLngBounds, handleGpxApply,
   refreshGpxKilometerMarkersForZoom, refreshGpxUiState, refreshRouteDependentClustering,
-  renderGpxTrack, setCurrentKmMarkerIntervalKm, setCurrentKmMarkerRenderKey, setGpxUiMode,
+  renderGpxTrack, setCurrentKmMarkerRenderKey, setGpxUiMode,
   syncPoiZoomForRouteView, syncRouteClusterThresholdToVisible
 } from './route.js';
 import {
@@ -705,7 +705,6 @@ function renderOfflineRoutePackage(pkg) {
     requestAnimationFrame(() => {
       map.invalidateSize(false);
       gpxState.routeLengthKm = computeRouteLengthKm(appState.gpxTrackLatLngs);
-      setCurrentKmMarkerIntervalKm(null);
       setCurrentKmMarkerRenderKey(null);
       refreshGpxKilometerMarkersForZoom({ reason: 'offline-route-load-after-fit' });
       syncRouteClusterThresholdToVisible('offline-route-load-raf');
@@ -717,7 +716,6 @@ function renderOfflineRoutePackage(pkg) {
     });
   } else {
     gpxState.routeLengthKm = computeRouteLengthKm(appState.gpxTrackLatLngs);
-    setCurrentKmMarkerIntervalKm(null);
     setCurrentKmMarkerRenderKey(null);
     refreshGpxKilometerMarkersForZoom({ reason: 'offline-route-load-no-fit' });
   }

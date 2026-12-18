@@ -25,9 +25,7 @@ import { activeOfflineRouteId, setActiveOfflineRouteId, setActiveRouteSource } f
 import { updateSharePopoverGpxState } from './share.js';
 
 let gpxTrackLayer = null;
-export let currentKmMarkerIntervalKm = null;
-export function setCurrentKmMarkerIntervalKm(value) { currentKmMarkerIntervalKm = value; }
-export let currentKmMarkerRenderKey = null;
+let currentKmMarkerRenderKey = null;
 export function setCurrentKmMarkerRenderKey(value) { currentKmMarkerRenderKey = value; }
 
 export function clampRadiusKm(value) {
@@ -70,7 +68,8 @@ export function setupGpxApplyControls() {
 }
 
 // GPX parsing lives in js/gpx-utils.js (unit-testable without the app).
-export const { getElementsByLocalName, parseGpxText, buildGpxGeoJson, getBaseKmMarkerIntervalForZoom, getKmMarkerIntervalForZoom } = window.MunchiesGpx;
+const { buildGpxGeoJson, getKmMarkerIntervalForZoom } = window.MunchiesGpx;
+export const { parseGpxText } = window.MunchiesGpx;
 
 
 
@@ -240,7 +239,6 @@ export function refreshGpxKilometerMarkersForZoom({ reason = 'zoom-change' } = {
     return;
   }
 
-  currentKmMarkerIntervalKm = intervalKm;
   currentKmMarkerRenderKey = renderKey;
 
   console.log('[gpx-km-markers] refresh', {
@@ -560,7 +558,6 @@ export function resetGpxState() {
   gpxState.geoJson = null;
   gpxState.rawText = null;
   gpxState.routeLengthKm = 0;
-  currentKmMarkerIntervalKm = null;
   currentKmMarkerRenderKey = null;
   appState.hasImportedGpx = false;
   appState.clusterThresholdAutoDirty = true;
@@ -680,13 +677,11 @@ export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false
     await waitForMapStabilizedAfterFit();
     syncPoiZoomForRouteView('gpx-import-after-fit');
     gpxState.routeLengthKm = computeRouteLengthKm(appState.gpxTrackLatLngs);
-    currentKmMarkerIntervalKm = null;
     currentKmMarkerRenderKey = null;
     refreshGpxKilometerMarkersForZoom({ reason: 'gpx-import-after-fit' });
   } else {
     syncPoiZoomForRouteView('gpx-import-no-fit');
     gpxState.routeLengthKm = computeRouteLengthKm(appState.gpxTrackLatLngs);
-    currentKmMarkerIntervalKm = null;
     currentKmMarkerRenderKey = null;
     refreshGpxKilometerMarkersForZoom({ reason: 'gpx-import-no-fit' });
   }

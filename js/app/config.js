@@ -22,9 +22,7 @@ export const DEFAULT_MARKER_SIZE = 30;
 export const DEFAULT_MARKER_ICON_SIZE = 15;
 
 export const DEFAULT_GPX_RADIUS_KM = 0.3;
-const SAVED_GPX_ROUTE_KEY = 'munchiesmaps.savedGpxRoute';
 export const OFFLINE_PACKAGE_VERSION = '1.2.0';
-const OFFLINE_TILE_SNAPSHOT_DEFAULT = true;
 export const OFFLINE_TILE_SNAPSHOT_ZOOM = 13;
 export const OFFLINE_TILE_CORRIDOR_BUFFER_TILES = 1;
 export const OFFLINE_TILE_SNAPSHOT_MAX_TOTAL_BYTES = 60 * 1024 * 1024;
@@ -79,11 +77,8 @@ export const OFFLINE_MAP_DETAIL_PRESETS = {
   }
 };
 export const GPX_KM_MARKER_INTERVAL_KM = 5;
-const GPX_KM_MARKER_INTERVALS = window.MunchiesGpx.KM_MARKER_INTERVALS;
 export const GPX_MAX_KM_MARKERS = window.MunchiesGpx.MAX_KM_MARKERS;
 export const CLUSTER_DEBOUNCE_MS = 200;
 export const GRID_CELL_SIZE = 0.05; // ~5km cells for viewport counting
 export const MARKER_CACHE_LIMIT = 5000;
 export const DATASET_LOAD_CONCURRENCY = 4;
-const BACKGROUND_BATCH_SIZE_STATES = 2;
-const BACKGROUND_RENDER_DEBOUNCE_MS = 250;

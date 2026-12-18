@@ -1,8 +1,6 @@
 // Opening-hours badges (open 24h, open at night) based on opening_hours.js.
 import { resolveLayerKey } from './icons.js';
 
-const DEBUG_BADGES = false;
-
 const ASSUME_24H_LAYERS = new Set(['drinking_water', 'vending_snacks', 'shelters', 'toilets_public']);
 const NIGHT_OPEN_LAYERS = new Set(['supermarkets', 'kiosks', 'fuel', 'bakerys_cafes', 'fast_food', 'accommodation']);
 const OPEN_24H_PATTERNS = [
@@ -13,37 +11,6 @@ const OPEN_24H_PATTERNS = [
   /(^|[^\d])0?\s*:\s*00\s*-\s*24\s*:\s*00/i,
   /00\s*:\s*00\s*-\s*00\s*:\s*00/i
 ];
-
-export function runBadgeDiagnostics() {
-  if (!DEBUG_BADGES) return;
-  const samples = [
-    'Mo-Su,PH 08:00-01:00',
-    'Mo-Sa,PH 08:00-22:00',
-    '09:30-24:30',
-    '08:00+',
-    '24/24',
-    '24h',
-    '24 Stunden offen',
-    '0:00-24:00'
-  ];
-
-  samples.forEach((value) => {
-    const normalized = normalizeOpeningHours(value);
-    const parsed = parseOpeningHours(normalized);
-    const open24Match = OPEN_24H_PATTERNS.some((pattern) => pattern.test(normalized));
-    const alwaysOpen = parsed ? isAlwaysOpen(parsed) : null;
-    const openAt21ViaLib = parsed ? isOpenAfter21ViaLib(parsed) : null;
-    const openAt21Fallback = isOpenAfter21(normalized);
-    console.log('Badge diagnostics', {
-      opening_hours: value,
-      open24Match,
-      parsed: Boolean(parsed),
-      alwaysOpen,
-      openAt21ViaLib,
-      openAt21Fallback
-    });
-  });
-}
 
 export function normalizeOpeningHours(value) {
   if (typeof value !== 'string') return '';
@@ -182,64 +149,34 @@ export function parseOpeningHours(value) {
 export function getBadgeType(layerKey, props = {}) {
   const normalizedLayer = resolveLayerKey(layerKey, props);
   const openingHoursRaw = normalizeOpeningHours(props.opening_hours);
-  const assumes24h = ASSUME_24H_LAYERS.has(normalizedLayer);
-  const isNightLayer = NIGHT_OPEN_LAYERS.has(normalizedLayer);
-  let badgeType = null;
 
   if (!openingHoursRaw) {
-    badgeType = assumes24h ? 'twentyfour' : null;
-    if (DEBUG_BADGES && (assumes24h || isNightLayer)) {
-      console.log('Badge check', { layerKey: normalizedLayer, opening_hours: openingHoursRaw, badgeType });
-    }
-    return badgeType;
+    return ASSUME_24H_LAYERS.has(normalizedLayer) ? 'twentyfour' : null;
   }
 
   if (OPEN_24H_PATTERNS.some((pattern) => pattern.test(openingHoursRaw))) {
-    badgeType = 'twentyfour';
-    if (DEBUG_BADGES && (assumes24h || isNightLayer)) {
-      console.log('Badge check', { layerKey: normalizedLayer, opening_hours: openingHoursRaw, badgeType });
-    }
-    return badgeType;
+    return 'twentyfour';
   }
 
   const parsed = parseOpeningHours(openingHoursRaw);
   const alwaysOpen = parsed ? isAlwaysOpen(parsed) : null;
 
   if (alwaysOpen === true) {
-    badgeType = 'twentyfour';
-    if (DEBUG_BADGES && (assumes24h || isNightLayer)) {
-      console.log('Badge check', { layerKey: normalizedLayer, opening_hours: openingHoursRaw, badgeType });
-    }
-    return badgeType;
+    return 'twentyfour';
   }
-  if (!isNightLayer) {
-    if (DEBUG_BADGES && (assumes24h || isNightLayer)) {
-      console.log('Badge check', { layerKey: normalizedLayer, opening_hours: openingHoursRaw, badgeType });
-    }
+  if (!NIGHT_OPEN_LAYERS.has(normalizedLayer)) {
     return null;
   }
 
   if (parsed) {
     const openAt21 = isOpenAfter21ViaLib(parsed);
     if (openAt21 === true) {
-      badgeType = 'moon';
-      if (DEBUG_BADGES && (assumes24h || isNightLayer)) {
-        console.log('Badge check', { layerKey: normalizedLayer, opening_hours: openingHoursRaw, badgeType });
-      }
-      return badgeType;
+      return 'moon';
     }
     if (openAt21 === false) {
-      if (DEBUG_BADGES && (assumes24h || isNightLayer)) {
-        console.log('Badge check', { layerKey: normalizedLayer, opening_hours: openingHoursRaw, badgeType });
-      }
       return null;
     }
   }
 
-  const openLate = isOpenAfter21(openingHoursRaw);
-  badgeType = openLate ? 'moon' : null;
-  if (DEBUG_BADGES && (assumes24h || isNightLayer)) {
-    console.log('Badge check', { layerKey: normalizedLayer, opening_hours: openingHoursRaw, badgeType });
-  }
-  return badgeType;
+  return isOpenAfter21(openingHoursRaw) ? 'moon' : null;
 }

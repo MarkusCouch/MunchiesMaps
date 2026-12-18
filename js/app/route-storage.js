@@ -40,15 +40,6 @@ export function setCachedGpxRoute(route) {
   localStorage.setItem(GPX_CACHE_STORAGE_KEY, JSON.stringify(route));
 }
 
-function saveCachedGpxRoutePatch(patch = {}) {
-  const current = getCachedGpxRoute();
-  if (!current || typeof current.gpxRaw !== 'string' || !current.gpxRaw.trim()) return false;
-  const next = { ...current, ...patch };
-  setCachedGpxRoute(next);
-  return true;
-}
-
-
 export function updateCachedGpxHiddenPoiIds(hiddenPoiIds) {
   const hiddenIdsArray = Array.from(hiddenPoiIds || []);
   const rawText = typeof gpxState.rawText === 'string' ? gpxState.rawText.trim() : '';

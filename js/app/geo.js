@@ -34,20 +34,6 @@ export function lat2tile(lat, z) {
   return Math.floor((1 - Math.log(Math.tan(rad) + (1 / Math.cos(rad))) / Math.PI) / 2 * (2 ** z));
 }
 
-function tileToBBox(x, y, z) {
-  const n = 2 ** z;
-  const west = (x / n) * 360 - 180;
-  const east = ((x + 1) / n) * 360 - 180;
-  const north = (Math.atan(Math.sinh(Math.PI * (1 - (2 * y) / n))) * 180) / Math.PI;
-  const south = (Math.atan(Math.sinh(Math.PI * (1 - (2 * (y + 1)) / n))) * 180) / Math.PI;
-  return [west, south, east, north];
-}
-
-function tileCenterLatLng(x, y, z) {
-  const [west, south, east, north] = tileToBBox(x, y, z);
-  return L.latLng((south + north) / 2, (west + east) / 2);
-}
-
 export function downsamplePoints(points, maxPoints = 2000) {
   if (!Array.isArray(points) || !points.length) return [];
   const step = Math.max(1, Math.ceil(points.length / maxPoints));

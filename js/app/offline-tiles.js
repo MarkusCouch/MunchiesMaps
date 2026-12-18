@@ -270,60 +270,6 @@ async function fetchTileDataUrl(url, {
   }
 }
 
-async function loadTileDataUrlForOffline(url, {
-  isIosDevice = false,
-  timeoutMs = 10000,
-  size = 256
-} = {}) {
-  if (isIosDevice) {
-    try {
-      const res = await fetch(url, { mode: 'cors' });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const blob = await res.blob();
-      if (blob.size > OFFLINE_TILE_SNAPSHOT_MAX_TILE_BYTES) {
-        throw new Error(`tile too large: ${blob.size}`);
-      }
-      const dataUrl = await blobToDataUrl(blob);
-      if (!dataUrl || !dataUrl.startsWith('data:')) {
-        throw new Error('invalid fetch data URL');
-      }
-      return {
-        ok: true,
-        dataUrl,
-        method: 'fetch',
-        bytes: estimateDataUrlBytes(dataUrl)
-      };
-    } catch (fetchErr) {
-      console.log('[offline-tiles] iOS fetch failed, trying image fallback', {
-        url,
-        name: fetchErr?.name,
-        message: fetchErr?.message
-      });
-      const fallback = await tileUrlToDataUrlViaImage(url, size, timeoutMs);
-      if (fallback.ok) {
-        return {
-          ok: true,
-          dataUrl: fallback.dataUrl,
-          method: fallback.reason || 'image-canvas',
-          bytes: estimateDataUrlBytes(fallback.dataUrl)
-        };
-      }
-      return {
-        ok: false,
-        dataUrl: '',
-        method: 'none',
-        error: fallback.reason || fetchErr?.message || 'tile-load-failed',
-        name: fallback.name || fetchErr?.name || ''
-      };
-    }
-  }
-
-  return fetchTileDataUrl(url, {
-    timeoutMs,
-    size
-  });
-}
-
 export function getOfflineMapDetailSetting() {
   const value = localStorage.getItem(OFFLINE_MAP_DETAIL_KEY);
   if (['off', 'basic', 'standard', 'high', 'very_high'].includes(value)) return value;
@@ -352,10 +298,6 @@ export function formatOfflineSaveProgress(progress) {
     failed,
     text: `Saving offline map tiles: ${percent}%\n${total} tiles are loading, ${saved} saved, ${failed} failed`
   };
-}
-
-function getOfflineMapDetailPreset(detail) {
-  return OFFLINE_MAP_DETAIL_PRESETS[detail] || OFFLINE_MAP_DETAIL_PRESETS.standard;
 }
 
 export function getEffectiveOfflineMapDetailPreset(detail) {

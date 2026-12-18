@@ -32,10 +32,6 @@ function isAndroid() {
   return /Android/i.test(navigator.userAgent);
 }
 
-function isMobile() {
-  return isIOS() || isAndroid();
-}
-
 export function googleMapsWebUrl(lat, lon) {
   return `https://www.google.com/maps?q=${encodeURIComponent(lat + ',' + lon)}`;
 }

@@ -17,7 +17,7 @@ import {
 } from './url-state.js';
 import { setupIntroPopup } from './intro.js';
 import { createClusterIcon, getLayerMarkerIcon } from './icons.js';
-import { parseOpeningHours, runBadgeDiagnostics } from './badges.js';
+import { parseOpeningHours } from './badges.js';
 import { googleMapsIOSSchemeUrl, googleMapsWebUrl, isIOS, popupHtml } from './popup.js';
 import {
   debouncedAutoRegionUpdate, getRegionsIntersectingBounds, refreshEffectiveRegionState,
@@ -322,7 +322,6 @@ runRegionStateSelfChecks();
   setupQuickFeedbackForm();
   setupSharePopover();
   setupSharedViewPrompt();
-  runBadgeDiagnostics();
 
   if (!navigator.onLine) {
     appState.isOfflineMode = true;

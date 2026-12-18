@@ -272,13 +272,6 @@ function decodeActiveRegions(country, code) {
   return selected;
 }
 
-function getDefaultRegionStateByCountry() {
-  return REGION_COUNTRIES.reduce((acc, country) => {
-    acc[country] = new Set(getRegionOrder(country));
-    return acc;
-  }, {});
-}
-
 function normalizeRegionStateByUrlCountry(stateByCountry) {
   const normalized = {};
   for (const [rawCountry, selection] of Object.entries(stateByCountry || {})) {
@@ -738,7 +731,7 @@ export function setupSharedViewPrompt() {
   });
 }
 export let pendingSharedView = null;
-export let pendingSharedViewSeen = false;
+let pendingSharedViewSeen = false;
 export function setPendingSharedViewSeen(value) { pendingSharedViewSeen = value; }
 
 export function hasPendingSharedView() {

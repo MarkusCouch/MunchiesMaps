@@ -556,25 +556,6 @@ function updateAutoActiveRegionsFromViewport({ triggerFilters = true, rerenderCh
   return refreshEffectiveRegionState({ triggerFilters, rerenderChecklist, updateUrl });
 }
 
-function findRegionByLocationBbox(lat, lng, regions) {
-  if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
-  if (!Array.isArray(regions) || !regions.length) return null;
-  for (let i = 0; i < regions.length; i += 1) {
-    const region = regions[i];
-    const bbox = region?.bbox;
-    if (!Array.isArray(bbox) || bbox.length !== 4) continue;
-    const west = Number(bbox[0]);
-    const south = Number(bbox[1]);
-    const east = Number(bbox[2]);
-    const north = Number(bbox[3]);
-    if (![west, south, east, north].every(Number.isFinite)) continue;
-    if (lng >= west && lng <= east && lat >= south && lat <= north) {
-      return region || null;
-    }
-  }
-  return null;
-}
-
 function getRegionBBox(region) {
   const bbox = region?.bbox;
   if (!Array.isArray(bbox) || bbox.length !== 4) return null;

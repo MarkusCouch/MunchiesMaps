@@ -16,7 +16,6 @@ let zoomHintActive = false;
 export let activePoints = [];
 export function setActivePoints(value) { activePoints = value; }
 let gridIndex = new Map();
-let currentMode = null;
 let renderCounter = 0;
 export const markerCache = new Map();
 
@@ -237,7 +236,6 @@ export function clearPoiLayers() {
   poiPlain.clearLayers();
   if (map.hasLayer(poiPlain)) map.removeLayer(poiPlain);
   if (map.hasLayer(poiCluster)) map.removeLayer(poiCluster);
-  currentMode = null;
 }
 
 function renderWithMode(mode) {
@@ -256,7 +254,6 @@ function renderWithMode(mode) {
   if (!visiblePoints.length) {
     if (map.hasLayer(poiPlain)) map.removeLayer(poiPlain);
     if (map.hasLayer(poiCluster)) map.removeLayer(poiCluster);
-    currentMode = normalizedMode;
     pruneMarkerCache();
     return;
   }
@@ -276,7 +273,6 @@ function renderWithMode(mode) {
   }
 
   pruneMarkerCache();
-  currentMode = normalizedMode;
 }
 
 export function renderPois(pointsArray) {

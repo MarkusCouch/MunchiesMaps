@@ -33,25 +33,6 @@ export function debounce(fn, delay) {
   };
 }
 
-function idleYield(timeout = 1200) {
-  return new Promise((resolve) => {
-    if (typeof requestIdleCallback === 'function') {
-      requestIdleCallback(() => resolve(), { timeout });
-    } else {
-      setTimeout(resolve, 0);
-    }
-  });
-}
-
-function chunkArray(items, size) {
-  const chunks = [];
-  if (!Array.isArray(items) || size <= 0) return chunks;
-  for (let i = 0; i < items.length; i += size) {
-    chunks.push(items.slice(i, i + size));
-  }
-  return chunks;
-}
-
 export function readFileAsText(file) {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();

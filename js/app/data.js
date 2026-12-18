@@ -249,35 +249,6 @@ async function buildPointsFromCombos(combos, runId) {
   return points;
 }
 
-async function buildPointsFromReadySelected(selectedStates, selectedCats, runId) {
-  const points = [];
-  const stateArray = Array.from(selectedStates || []);
-  const catArray = Array.from(selectedCats || []);
-  for (const bundeslandId of stateArray) {
-    for (const categoryId of catArray) {
-      if (runId !== filterRunId) return null;
-      const key = comboKey(bundeslandId, categoryId);
-      const entry = datasetCache.get(key);
-      if (!entry || entry.status !== 'ready') continue;
-      const feats = filteredFeatures(entry);
-      for (const f of feats) {
-        const coords = f.geometry?.coordinates || [];
-        const lon = Number(coords[0]);
-        const lat = Number(coords[1]);
-        if (Number.isFinite(lat) && Number.isFinite(lon)) {
-          const poiId = getPoiStableId(f, key);
-          if (!poiId) continue;
-          points.push({ id: poiId, lat, lng: lon, categoryId: f.properties?.categoryId, propsRef: f.properties });
-        }
-      }
-    }
-    if (points.length % 2000 === 0) {
-      await new Promise(requestAnimationFrame);
-    }
-  }
-  return points;
-}
-
 export async function applyFilters() {
   if (appState.isOfflineMode) {
     renderPois(activePoints || []);
