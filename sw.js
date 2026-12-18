@@ -1,6 +1,6 @@
 // BUILD_ID is a content hash of the app shell, maintained by `npm run bump-sw`
 // (CI fails when it is stale). Changing it invalidates the static cache.
-const BUILD_ID = '319469322dce';
+const BUILD_ID = '9725be5e2091';
 const STATIC_CACHE = `munchiesmaps-static-${BUILD_ID}`;
 const GEOJSON_CACHE = 'munchiesmaps-geojson-v2';
 const OFFLINE_TILE_CACHE_NAME = 'munchiesmaps-offline-tiles-v1';
@@ -34,6 +34,8 @@ const APP_SHELL_CANDIDATES = [
   './',
   './index.html',
   './css/app.css',
+  './js/boot.js',
+  './js/app.js',
   './js/offline-route-store.js',
   './js/consent.js',
   './js/gpx-utils.js',

@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 
-const source = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+const source = await readFile(new URL('../js/app.js', import.meta.url), 'utf8');
 
 function extractFunction(name) {
   const start = source.indexOf(`function ${name}(`);
-  assert.notEqual(start, -1, `Expected ${name} to exist in index.html`);
+  assert.notEqual(start, -1, `Expected ${name} to exist in js/app.js`);
   const parametersStart = source.indexOf('(', start);
   let parameterDepth = 0;
   let bodyStart = -1;
@@ -24,7 +24,7 @@ function extractFunction(name) {
     if (source[index] === '}') depth -= 1;
     if (depth === 0) return source.slice(start, index + 1);
   }
-  throw new Error(`Could not extract ${name} from index.html`);
+  throw new Error(`Could not extract ${name} from js/app.js`);
 }
 
 const poiVisibilityState = {
