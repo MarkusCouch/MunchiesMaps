@@ -81,9 +81,14 @@ export async function openPoiPopup(page, { startIndex = 0, accept = () => true }
   const markers = poiMarkers(page);
   const count = await markers.count();
   for (let i = startIndex; i < count; i += 1) {
-    await markers.nth(i).click({ force: true });
     const popup = page.locator('.leaflet-popup');
-    await expect(popup).toHaveCount(1);
+    // After a filter change the markers are re-rendered in chunks (markercluster chunkedLoading).
+    // A marker that is replaced right while it is clicked fails a forced click at once
+    // ("Element is not visible", no retry with force), so retry click and popup check together.
+    await expect(async () => {
+      await markers.nth(i).click({ force: true, timeout: 2_000 });
+      await expect(popup).toHaveCount(1, { timeout: 2_000 });
+    }).toPass({ timeout: 15_000 });
     const idHolder = popup.locator('[data-poi-id]').first();
     const id = await idHolder.getAttribute('data-poi-id').catch(() => null);
     if (id && accept(id)) return id;

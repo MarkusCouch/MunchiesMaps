@@ -57,9 +57,10 @@ The accuracy, completeness and freshness of individual points of interest depend
 
 | Path | Purpose |
 |---|---|
-| `index.html` | The web app (markup + main script) |
+| `index.html` | The web app (markup; loads `js/boot.js` and the entry module `js/app/main.js`) |
 | `css/app.css` | App styles |
-| `js/` | Browser modules: `gpx-utils.js` (GPX parsing), `route-state.js` (POI ids, backup format), `offline-route-store.js` (IndexedDB), `consent.js` (analytics consent), `rain-radar.js` / `rain-motion.js` (radar overlay and motion arrow ported from Rainy) |
+| `js/app/` | The application as ES modules (map, data, POI layer, route, offline, UI, …), see [`docs/refactor/modules.md`](docs/refactor/modules.md) |
+| `js/` | `boot.js` (theme before first paint, service worker registration) and helper scripts: `gpx-utils.js` (GPX parsing), `route-state.js` (POI ids, backup format), `offline-route-store.js` (IndexedDB), `consent.js` (analytics consent), `rain-radar.js` / `rain-motion.js` (radar overlay and motion arrow ported from Rainy) |
 | `sw.js` | Service worker (offline app shell, GeoJSON + tile caching) |
 | `resources/geojson/` | Generated POI datasets per country / region / category + `manifest.json` |
 | `resources/icons/` | Category marker icons |
@@ -102,10 +103,13 @@ value is stamped as `?v=<BUILD_ID>` onto all `css/` and `js/` references in `ind
 never runs with CSS/JS from the previous one. Icons get their own `?v=<ICON_VERSION>` (hash of `assets/icons/`)
 in `index.html` and `manifest.webmanifest`, so a new logo is picked up immediately by browsers, Firefox' icon
 cache and "Add to Home Screen" – existing home screen shortcuts still need to be removed and re-added.
-After merges to `main`, the workflow `sw-build-id.yml` updates it automatically. Locally:
+The app modules (`js/app/*.js`) carry their own content hash instead: the script writes an import map with
+`?v=<hash>` per module, one `modulepreload` link per module and the import map's CSP hash into `index.html`,
+and the module list into the service worker's precache list (details: [docs/refactor/modules.md](docs/refactor/modules.md)).
+After merges to `main`, the workflow `sw-build-id.yml` updates all of this automatically. Locally:
 
 ```bash
-npm run bump-sw   # update BUILD_ID
+npm run bump-sw   # update BUILD_ID, versions, import map
 npm run check-sw  # verify it is current
 ```
 

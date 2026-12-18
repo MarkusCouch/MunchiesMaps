@@ -1,11 +1,15 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 
-const source = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+// The functions under test live in the ES modules of js/app/; they are extracted as text and run
+// with stubbed dependencies, so the test needs no browser.
+const appDir = new URL('../js/app/', import.meta.url);
+const source = (await Promise.all((await readdir(appDir)).filter((f) => f.endsWith('.js')).sort()
+  .map((f) => readFile(new URL(f, appDir), 'utf8')))).join('\n');
 
 function extractFunction(name) {
   const start = source.indexOf(`function ${name}(`);
-  assert.notEqual(start, -1, `Expected ${name} to exist in index.html`);
+  assert.notEqual(start, -1, `Expected ${name} to exist in js/app/`);
   const parametersStart = source.indexOf('(', start);
   let parameterDepth = 0;
   let bodyStart = -1;
@@ -24,7 +28,7 @@ function extractFunction(name) {
     if (source[index] === '}') depth -= 1;
     if (depth === 0) return source.slice(start, index + 1);
   }
-  throw new Error(`Could not extract ${name} from index.html`);
+  throw new Error(`Could not extract ${name} from js/app/`);
 }
 
 const poiVisibilityState = {
