@@ -40,6 +40,7 @@ const SCENARIOS = [
   { name: 'start-munich-z12-badges', url: 'index.html?v=2&a=48.13700&o=11.57500&z=12&b=1' },
   { name: 'start-central-germany-z10', url: 'index.html?v=2&a=51.00000&o=10.00000&z=10' },
   { name: 'pan-berlin-z13', url: 'index.html?v=2&a=52.52000&o=13.40500&z=13', action: panAround },
+  { name: 'pan-berlin-z13-badges', url: 'index.html?v=2&a=52.52000&o=13.40500&z=13&b=1', action: panAround },
   { name: 'gpx-import', url: 'index.html?v=2&a=52.52000&o=13.40500&z=13', action: importGpx }
 ];
 

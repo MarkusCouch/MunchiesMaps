@@ -145,6 +145,36 @@ export function parseOpeningHours(value) {
   }
 }
 
+// Parsing an opening_hours string and sampling it is the most expensive part of rendering with badges.
+// The results depend only on the string and on today's date (the samples cover the 7 days from today),
+// so they are computed once per string and day and shared by all POIs with the same string.
+const openingHoursFactsCache = new Map();
+let openingHoursFactsDay = '';
+
+function getOpeningHoursFacts(openingHoursRaw) {
+  const now = new Date();
+  const day = `${now.getFullYear()}-${now.getMonth()}-${now.getDate()}`;
+  if (day !== openingHoursFactsDay) {
+    openingHoursFactsCache.clear();
+    openingHoursFactsDay = day;
+  }
+  let facts = openingHoursFactsCache.get(openingHoursRaw);
+  if (!facts) {
+    // Only the results are kept, not the parsed object (it is large and there can be thousands).
+    const parsed = parseOpeningHours(openingHoursRaw);
+    const alwaysOpen = parsed ? isAlwaysOpen(parsed) : null;
+    facts = {
+      parsed: Boolean(parsed),
+      alwaysOpen,
+      // Only needed for night layers that are not open 24/7.
+      openAt21: parsed && alwaysOpen !== true ? isOpenAfter21ViaLib(parsed) : null,
+      openLate: undefined // regex fallback, computed on first use
+    };
+    openingHoursFactsCache.set(openingHoursRaw, facts);
+  }
+  return facts;
+}
+
 // Badge priority: 24h overrides 🌙; assume 24h if missing opening_hours for selected layers.
 export function getBadgeType(layerKey, props = {}) {
   const normalizedLayer = resolveLayerKey(layerKey, props);
@@ -158,25 +188,24 @@ export function getBadgeType(layerKey, props = {}) {
     return 'twentyfour';
   }
 
-  const parsed = parseOpeningHours(openingHoursRaw);
-  const alwaysOpen = parsed ? isAlwaysOpen(parsed) : null;
+  const facts = getOpeningHoursFacts(openingHoursRaw);
 
-  if (alwaysOpen === true) {
+  if (facts.alwaysOpen === true) {
     return 'twentyfour';
   }
   if (!NIGHT_OPEN_LAYERS.has(normalizedLayer)) {
     return null;
   }
 
-  if (parsed) {
-    const openAt21 = isOpenAfter21ViaLib(parsed);
-    if (openAt21 === true) {
+  if (facts.parsed) {
+    if (facts.openAt21 === true) {
       return 'moon';
     }
-    if (openAt21 === false) {
+    if (facts.openAt21 === false) {
       return null;
     }
   }
 
-  return isOpenAfter21(openingHoursRaw) ? 'moon' : null;
+  if (facts.openLate === undefined) facts.openLate = isOpenAfter21(openingHoursRaw);
+  return facts.openLate ? 'moon' : null;
 }
