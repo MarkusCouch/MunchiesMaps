@@ -6,10 +6,14 @@
 //   npm run perf                                  # working tree only
 //   npm run perf -- --ref origin/main             # reference vs. working tree, runs interleaved
 //   npm run perf -- --runs 7 --profile phone      # more runs, only the phone-like profile
+//   npm run perf -- --profile phone-rtt150        # phone with 150 ms per request (mobile network)
+//   npm run perf -- --profile all                 # desktop, phone and phone-rtt150 (default: both = desktop, phone)
+//   npm run perf -- --http2                       # serve over HTTPS + HTTP/2 like GitHub Pages (use with phone-rtt150)
 //   npm run perf -- --only start                  # only scenarios whose name contains "start"
 //   npm run perf -- --markdown out.md             # also write the result table as Markdown
-import { spawn } from 'node:child_process';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { execFileSync, spawn } from 'node:child_process';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import https from 'node:https';
 import path from 'node:path';
 import process from 'node:process';
 import { chromium, devices } from 'playwright';
@@ -26,6 +30,9 @@ const PROFILES = {
     context: (({ viewport, deviceScaleFactor, isMobile, hasTouch, userAgent }) => ({ viewport, deviceScaleFactor, isMobile, hasTouch, userAgent }))(devices['iPhone 13'])
   }
 };
+// The phone on a mobile network: every request waits 150 ms (round trip), bandwidth unlimited.
+// Shows costs that localhost hides, e.g. a chain of requests that can only start one after the other.
+PROFILES['phone-rtt150'] = { ...PROFILES.phone, latencyMs: 150 };
 
 const SCENARIOS = [
   { name: 'start-berlin-z13', url: 'index.html?v=2&a=52.52000&o=13.40500&z=13' },
@@ -49,7 +56,7 @@ const METRICS = [
 ];
 
 function parseArgs(argv) {
-  const args = { ref: null, runs: 5, profile: 'both', only: null, markdown: null };
+  const args = { ref: null, runs: 5, profile: 'both', only: null, markdown: null, http2: false };
   for (let i = 0; i < argv.length; i += 1) {
     const a = argv[i];
     if (a === '--ref') args.ref = argv[++i];
@@ -57,19 +64,43 @@ function parseArgs(argv) {
     else if (a === '--profile') args.profile = argv[++i];
     else if (a === '--only') args.only = argv[++i];
     else if (a === '--markdown') args.markdown = argv[++i];
+    else if (a === '--http2') args.http2 = true;
     else { console.error(`Unknown argument: ${a}`); process.exit(2); }
   }
   return args;
 }
 
-function startServer(root, port) {
-  const child = spawn(process.execPath, [path.join(repoRoot, 'scripts', 'serve-static.mjs'), String(port)], { cwd: root, stdio: 'ignore' });
+// Self-signed certificate for --http2 (browsers speak HTTP/2 only over TLS), kept in .regression/tls/.
+function ensureCertificate() {
+  const dir = path.join(workDir, 'tls');
+  const tls = { key: path.join(dir, 'key.pem'), cert: path.join(dir, 'cert.pem') };
+  if (!existsSync(tls.key) || !existsSync(tls.cert)) {
+    mkdirSync(dir, { recursive: true });
+    execFileSync('openssl', ['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-keyout', tls.key, '-out', tls.cert,
+      '-days', '365', '-subj', '/CN=localhost'], { stdio: 'ignore' });
+  }
+  return tls;
+}
+
+function isUp(port, tls) {
+  if (!tls) return fetch(`http://localhost:${port}/index.html`).then((r) => r.ok);
+  return new Promise((resolve, reject) => {
+    https.get(`https://localhost:${port}/index.html`, { rejectUnauthorized: false }, (res) => {
+      res.resume();
+      resolve(res.statusCode === 200);
+    }).on('error', reject);
+  });
+}
+
+function startServer(root, port, tls) {
+  const serverArgs = [path.join(repoRoot, 'scripts', 'serve-static.mjs'), String(port)];
+  if (tls) serverArgs.push('--http2', tls.key, tls.cert);
+  const child = spawn(process.execPath, serverArgs, { cwd: root, stdio: 'ignore' });
   return new Promise((resolve, reject) => {
     const deadline = Date.now() + 15_000;
     const probe = async () => {
       try {
-        const r = await fetch(`http://localhost:${port}/index.html`);
-        if (r.ok) return resolve(child);
+        if (await isUp(port, tls)) return resolve(child);
       } catch (_) { /* not yet */ }
       if (Date.now() > deadline) { child.kill(); reject(new Error(`server on ${port} did not start`)); return; }
       setTimeout(probe, 150);
@@ -143,7 +174,7 @@ async function importGpx(page, pending) {
 }
 
 async function measureOnce(browser, baseUrl, scenario, profile) {
-  const context = await browser.newContext({ ...profile.context, serviceWorkers: 'block' });
+  const context = await browser.newContext({ ...profile.context, serviceWorkers: 'block', ignoreHTTPSErrors: true });
   await context.route(/tile\.openstreetmap\.org/, (r) => r.fulfill({ contentType: 'image/png', body: LIGHT_TILE }));
   await context.route(/basemaps\.cartocdn\.com/, (r) => r.fulfill({ contentType: 'image/png', body: DARK_TILE }));
   await context.route(/rainviewer\.com|open-meteo\.com|elevation-tiles-prod|googletagmanager\.com|google-analytics\.com|script\.google/, (r) => r.abort());
@@ -151,6 +182,12 @@ async function measureOnce(browser, baseUrl, scenario, profile) {
   const page = await context.newPage();
   const cdp = await context.newCDPSession(page);
   if (profile.cpu > 1) await cdp.send('Emulation.setCPUThrottlingRate', { rate: profile.cpu });
+  if (profile.latencyMs) {
+    await cdp.send('Network.enable');
+    await cdp.send('Network.emulateNetworkConditions', {
+      offline: false, latency: profile.latencyMs, downloadThroughput: -1, uploadThroughput: -1
+    });
+  }
   await cdp.send('Performance.enable');
 
   const pending = new Set();
@@ -199,18 +236,25 @@ const fmt = (x) => (x === null || x === undefined ? '–' : (Number.isInteger(x)
 // --------------------------------------------------------------------------------------------
 
 const args = parseArgs(process.argv.slice(2));
-const profiles = args.profile === 'both' ? ['desktop', 'phone'] : [args.profile];
+const profiles = args.profile === 'both' ? ['desktop', 'phone']
+  : args.profile === 'all' ? Object.keys(PROFILES) : [args.profile];
+if (profiles.some((name) => !PROFILES[name])) {
+  console.error(`Unknown profile "${args.profile}". Use both, all or one of: ${Object.keys(PROFILES).join(', ')}`);
+  process.exit(1);
+}
 const scenarios = SCENARIOS.filter((s) => !args.only || s.name.includes(args.only));
-const sides = [{ label: 'current', root: repoRoot, port: 4191 }];
+// Not 4190: it is on the Fetch "bad ports" list, newer Node and Chromium refuse to connect to it.
+const sides = [{ label: 'current', root: repoRoot, port: 4195 }];
 if (args.ref) {
   const ref = resolveRef(args.ref);
-  sides.unshift({ label: `ref ${ref.sha.slice(0, 8)}`, root: exportReference(ref.sha), port: 4190 });
+  sides.unshift({ label: `ref ${ref.sha.slice(0, 8)}`, root: exportReference(ref.sha), port: 4194 });
   console.log(`Reference: ${ref.name} (${ref.sha.slice(0, 12)})`);
 }
 console.log(`Current:   ${describeWorkingTree()}`);
-console.log(`Runs per scenario: ${args.runs}, profiles: ${profiles.join(', ')}\n`);
+console.log(`Runs per scenario: ${args.runs}, profiles: ${profiles.join(', ')}, ${args.http2 ? 'HTTPS + HTTP/2' : 'HTTP/1.1'}\n`);
 
-const servers = await Promise.all(sides.map((s) => startServer(s.root, s.port)));
+const tls = args.http2 ? ensureCertificate() : null;
+const servers = await Promise.all(sides.map((s) => startServer(s.root, s.port, tls)));
 const browser = await chromium.launch(process.env.PW_CHROMIUM_PATH ? { executablePath: process.env.PW_CHROMIUM_PATH } : {});
 const raw = {};
 try {
@@ -221,7 +265,7 @@ try {
         const order = run % 2 ? [...sides].reverse() : sides;
         for (const side of order) {
           const key = `${profileName}|${scenario.name}|${side.label}`;
-          const r = await measureOnce(browser, `http://localhost:${side.port}/`, scenario, PROFILES[profileName]);
+          const r = await measureOnce(browser, `${tls ? 'https' : 'http'}://localhost:${side.port}/`, scenario, PROFILES[profileName]);
           (raw[key] ||= []).push(r);
           process.stdout.write('.');
         }
@@ -236,7 +280,9 @@ process.stdout.write('\n\n');
 
 const lines = [];
 for (const profileName of profiles) {
-  lines.push(`### Profile: ${profileName} (CPU ×${PROFILES[profileName].cpu}, ${PROFILES[profileName].context.viewport.width}×${PROFILES[profileName].context.viewport.height})`, '');
+  const p = PROFILES[profileName];
+  const net = p.latencyMs ? `, ${p.latencyMs} ms per request` : '';
+  lines.push(`### Profile: ${profileName} (CPU ×${p.cpu}, ${p.context.viewport.width}×${p.context.viewport.height}${net}, ${tls ? 'HTTP/2' : 'HTTP/1.1'})`, '');
   const header = ['Scenario', 'Metric', ...sides.map((s) => s.label)];
   if (sides.length === 2) header.push('Δ');
   lines.push(`| ${header.join(' | ')} |`, `|${header.map(() => '---').join('|')}|`);

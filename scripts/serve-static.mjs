@@ -1,13 +1,22 @@
 // Minimal static file server for local development and Playwright tests.
 // Usage: node scripts/serve-static.mjs [port]
+//        node scripts/serve-static.mjs <port> --http2 <key.pem> <cert.pem>
+// --http2 serves HTTPS with HTTP/2 like GitHub Pages: all requests share one connection. Over plain
+// HTTP/1.1 Chromium opens at most 6 connections per host, which distorts measurements with latency.
 import { createServer } from 'node:http';
-import { createReadStream } from 'node:fs';
+import { createSecureServer } from 'node:http2';
+import { createReadStream, readFileSync } from 'node:fs';
 import { stat } from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
 
 const ROOT = process.cwd();
 const PORT = Number(process.argv[2] || process.env.PORT || 4173);
+const http2Index = process.argv.indexOf('--http2');
+const TLS = http2Index === -1 ? null : {
+  key: readFileSync(process.argv[http2Index + 1]),
+  cert: readFileSync(process.argv[http2Index + 2])
+};
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -27,7 +36,7 @@ const MIME = {
   '.gpx': 'application/gpx+xml; charset=utf-8'
 };
 
-createServer(async (req, res) => {
+async function handle(req, res) {
   try {
     const url = new URL(req.url, `http://localhost:${PORT}`);
     let filePath = path.normalize(path.join(ROOT, decodeURIComponent(url.pathname)));
@@ -53,6 +62,9 @@ createServer(async (req, res) => {
   } catch (err) {
     res.writeHead(500).end(String(err?.message || err));
   }
-}).listen(PORT, () => {
-  console.log(`Serving ${ROOT} at http://localhost:${PORT}/`);
+}
+
+const server = TLS ? createSecureServer({ ...TLS, allowHTTP1: true }, handle) : createServer(handle);
+server.listen(PORT, () => {
+  console.log(`Serving ${ROOT} at ${TLS ? 'https' : 'http'}://localhost:${PORT}/${TLS ? ' (HTTP/2)' : ''}`);
 });
