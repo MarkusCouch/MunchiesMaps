@@ -80,3 +80,29 @@ precomputing badges in the data pipeline (opening hours depend on the date), a U
 
 Phase 1 changed the structure, not the speed. The speed-ups are Phase 2.
 
+
+## Phase 2: incremental panning (intended UI change)
+
+Own PR with the label `intended-ui-change`. A pan or zoom used to clear the POI layer and add all visible
+markers again. Now `renderWithMode()` (`js/app/poi-layer.js`) keeps the markers that stay in view, removes
+the ones that left and adds the new ones. Everything else (data, filters, settings, route) still rebuilds
+from scratch, as does a pan while a chunked cluster load is still running.
+
+Intended differences, visible in the regression scenarios `panning › …`:
+
+- **An open popup stays open during a pan.** Before, the re-render replaced its marker and the popup
+  closed. This also happened when Leaflet auto-panned a popup into view.
+- **Clusters stay stable.** markercluster groups by insertion order, so a rebuild could regroup clusters
+  after every pan. Now only clusters near the edges change. In `pan-berlin-z13-clusters` one cluster cut
+  off at the right edge looks different; the grouping off-screen differs more (172 → 178 cluster icons).
+- The clicked marker keeps its inline `outline-style: none` because it is no longer replaced.
+
+Performance (`npm run perf -- --ref origin/main --profile both --only pan --runs 5`, HTTP/1.1):
+
+| `pan-berlin-z13` | desktop | phone |
+|---|---|---|
+| Action until idle | 923 → 818 ms (−11 %) | 1215 → 935 ms (−23 %) |
+| Total blocking time | 391 → 35 ms (−91 %) | 1259 → 1093 ms (−13 %) |
+| Long tasks | 8 → 1 | 27 → 8 |
+
+Start-up metrics, heap, DOM nodes and requests are unchanged (within ±2 %).

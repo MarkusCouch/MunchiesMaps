@@ -2,7 +2,7 @@
 import { test, expect } from '@playwright/test';
 import {
   BERLIN, openApp, settle, snapshotAll, snapshotPopups, expandSection, collapseSection, openDrawer, closeDrawer,
-  domOutline, appState, CANVAS_THRESHOLD
+  domOutline, appState, markersInView, CANVAS_THRESHOLD
 } from './harness.mjs';
 
 const view = (lat, lng, z, extra = '') => `index.html?v=2&a=${lat}&o=${lng}&z=${z}${extra}`;
@@ -97,6 +97,36 @@ test.describe('POI display', () => {
   test('Turkey region state (more than 53 regions)', async ({ page }) => {
     await openApp(page, view('41.01000', '28.97000', 12, '&s=tr:' + (2n ** 80n + 5n).toString(36)));
     await snapshotAll(page, 'region-turkey');
+  });
+});
+
+// Panning with the arrow keys (Leaflet: 80 px per key press). Deterministic with the paused clock,
+// unlike a mouse drag with inertia.
+async function panWithKeys(page, rec, keys) {
+  await page.locator('#map').focus();
+  for (const key of keys) {
+    await page.keyboard.press(key);
+    await settle(page, rec);
+  }
+}
+
+test.describe('panning', () => {
+  test('pan in cluster mode', async ({ page }) => {
+    const rec = await openApp(page, BERLIN_Z13);
+    await panWithKeys(page, rec, ['ArrowRight', 'ArrowRight', 'ArrowRight', 'ArrowDown', 'ArrowDown']);
+    await snapshotAll(page, 'pan-berlin-z13-clusters');
+    expect(rec.pageErrors).toEqual([]);
+  });
+
+  test('pan with an open popup', async ({ page }) => {
+    const rec = await openApp(page, view('52.51000', '13.40000', 15), PLAIN);
+    const [marker] = await markersInView(page);
+    await page.mouse.click(marker.x, marker.y);
+    await settle(page, rec);
+    await expect(page.locator('.leaflet-popup')).toHaveCount(1);
+    await panWithKeys(page, rec, ['ArrowLeft']);
+    await snapshotAll(page, 'pan-with-open-popup');
+    expect(rec.pageErrors).toEqual([]);
   });
 });
 
