@@ -53,8 +53,8 @@ Verified: six full runs of identical code without a single difference; a border 
   what must not change.
 - Call `settle(page, rec)` after every action. It advances the paused clock until no request is pending,
   the DOM has been quiet for 1.5 s of page time and no toast is visible.
-- Open popups through `snapshotPopups()` or for markers returned by `markersInView()`. On `main`, a popup
-  that needs auto-pan closes again when the next re-render removes its marker. `markersInView()` prefers
+- Open popups through `snapshotPopups()` or for markers returned by `markersInView()`. Before incremental
+  panning, a popup that needed auto-pan closed again when the next re-render removed its marker. `markersInView()` prefers
   markers where popups usually fit, but that depends on the fonts of the machine (the GitHub runner renders
   popups wider than the dev container). `snapshotPopups()` therefore reopens a popup that closed itself at
   the marker's new position and adds a note to the snapshot, so the behaviour stays part of the comparison.
@@ -62,9 +62,11 @@ Verified: six full runs of identical code without a single difference; a border 
 
 ## Known behaviour on `main` (recorded as-is, not fixed in Phase 0)
 
-- A popup that does not fit and makes Leaflet auto-pan the map closes again about 0.7 s later (the re-render
-  after `moveend` removes and re-adds every marker). Most noticeable on phones.
-- Toggling a favorite in a popup closes the popup (same re-render).
+- ~~A popup that does not fit and makes Leaflet auto-pan the map closes again about 0.7 s later (the
+  re-render after `moveend` removes and re-adds every marker).~~ Changed by incremental panning
+  ([Phase 2](../../docs/refactor/README.md#phase-2-incremental-panning-intended-ui-change)): a pan keeps the
+  markers in view, so the popup stays open.
+- Toggling a favorite in a popup closes the popup (the favorite change rebuilds the marker layer).
 - Popups list the internal field `categoryLabel` (e.g. "categoryLabel: Bakerys & Cafes") because only `id`,
   `osm_type`, `bundeslandId` and `categoryId` are filtered.
 - Under CPU load, cluster counts differed slightly between runs of identical code (with a running clock);

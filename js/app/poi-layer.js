@@ -18,6 +18,13 @@ export function setActivePoints(value) { activePoints = value; }
 let gridIndex = new Map();
 let renderCounter = 0;
 export const markerCache = new Map();
+// What is on the map now: the layer group in use and the marker of every rendered point.
+// Lets a pan or zoom update only the markers that came into or left the view (renderWithMode).
+let renderedMode = null;
+let renderedMarkers = new Map();
+// True while a chunked poiCluster.addLayers() still has chunks to process. Markers of a pending chunk
+// are not in the group yet, so removeLayers() would miss them; renderWithMode() rebuilds instead.
+let clusterAddPending = false;
 
 const poiPlain = L.layerGroup();
 
@@ -29,12 +36,13 @@ const poiCluster = L.markerClusterGroup({
   chunkInterval: 50,
   chunkDelay: 25,
   removeOutsideVisibleBounds: true,
-  iconCreateFunction: createClusterIcon
+  iconCreateFunction: createClusterIcon,
+  chunkProgress: (processed, total) => { clusterAddPending = processed < total; }
 });
 // leaflet.markercluster bug: with chunkedLoading, addLayers() keeps processing chunks in a
 // timeout even after the group was removed from the map (cluster -> plain switch during fast
-// zooming), and then throws on `this._map.getMinZoom()`. Skip those leftover chunks; the next
-// renderWithMode() clears and re-adds the markers anyway.
+// zooming), and then throws on `this._map.getMinZoom()`. Skip those leftover chunks; a group that
+// is added to the map again is always filled from scratch by renderWithMode().
 const originalClusterAddLayer = poiCluster._addLayer;
 poiCluster._addLayer = function guardedAddLayer(...args) {
   if (!this._map) return undefined;
@@ -79,11 +87,7 @@ function markerFromPoint(point) {
       fee: propsRef?.fee,
       url: propsRef?.url
     };
-    const cachedEl = cached.marker.getElement?.();
-    if (cachedEl) {
-      cachedEl.classList.toggle('mm-marker--hidden', poiVisibilityState.hiddenPoiIds.has(id) && poiVisibilityState.showHiddenActive);
-      cachedEl.classList.toggle('mm-marker--favorite', hasActiveRoute() && isPoiFavorite(id));
-    }
+    syncMarkerStateClasses(cached.marker, id);
     return cached.marker;
   }
   const marker = L.marker([lat, lng], { icon: markerIcon });
@@ -109,13 +113,25 @@ function markerFromPoint(point) {
     url: propsRef?.url
   };
   markerCache.set(id, { marker, lastUsed: renderCounter });
-  marker.on('add', () => {
-    const el = marker.getElement?.();
-    if (!el) return;
-    el.classList.toggle('mm-marker--hidden', poiVisibilityState.hiddenPoiIds.has(id) && poiVisibilityState.showHiddenActive);
-    el.classList.toggle('mm-marker--favorite', hasActiveRoute() && isPoiFavorite(id));
-  });
+  marker.on('add', () => syncMarkerStateClasses(marker, id));
   return marker;
+}
+
+// Hidden / favorite look of a marker that is on the map.
+function syncMarkerStateClasses(marker, id) {
+  const el = marker.getElement?.();
+  if (!el) return;
+  el.classList.toggle('mm-marker--hidden', poiVisibilityState.hiddenPoiIds.has(id) && poiVisibilityState.showHiddenActive);
+  el.classList.toggle('mm-marker--favorite', hasActiveRoute() && isPoiFavorite(id));
+}
+
+// A marker that stays on the map during a pan or zoom: keep it, only follow a changed icon or state.
+function refreshRenderedMarker(marker, point) {
+  const cached = markerCache.get(point.id);
+  if (cached) cached.lastUsed = renderCounter;
+  const icon = getLayerMarkerIcon(point.categoryId, point.propsRef);
+  if (marker.options.icon !== icon) marker.setIcon(icon);
+  syncMarkerStateClasses(marker, point.id);
 }
 
 function gridKey(lng, lat) {
@@ -236,9 +252,49 @@ export function clearPoiLayers() {
   poiPlain.clearLayers();
   if (map.hasLayer(poiPlain)) map.removeLayer(poiPlain);
   if (map.hasLayer(poiCluster)) map.removeLayer(poiCluster);
+  renderedMode = null;
+  renderedMarkers = new Map();
 }
 
-function renderWithMode(mode) {
+// Pan or zoom with the same layer group: remove the markers that left the view, add the new ones and
+// keep the rest. Keeping them is what makes panning fast; it also keeps an open popup open and
+// the clusters stable (markercluster groups by insertion order, a rebuild could regroup them).
+function updateRenderedMarkers(mode, visiblePoints) {
+  const next = new Map();
+  const toAdd = [];
+  for (const point of visiblePoints) {
+    if (point?.id == null || next.has(point.id)) continue;
+    const existing = renderedMarkers.get(point.id);
+    if (existing) {
+      refreshRenderedMarker(existing, point);
+      next.set(point.id, existing);
+      continue;
+    }
+    const marker = markerFromPoint(point);
+    if (!marker) continue;
+    toAdd.push(marker);
+    next.set(point.id, marker);
+  }
+  const toRemove = [];
+  renderedMarkers.forEach((marker, id) => {
+    if (!next.has(id)) toRemove.push(marker);
+  });
+  if (mode === 'cluster') {
+    if (toRemove.length) poiCluster.removeLayers(toRemove);
+    if (toAdd.length) {
+      clusterAddPending = true;
+      poiCluster.addLayers(toAdd);
+    }
+  } else {
+    toRemove.forEach((marker) => poiPlain.removeLayer(marker));
+    toAdd.forEach((marker) => poiPlain.addLayer(marker));
+  }
+  renderedMarkers = next;
+}
+
+// incremental: only the view changed (pan/zoom). Anything else (data, filters, settings, route)
+// rebuilds the layer from scratch.
+function renderWithMode(mode, { incremental = false } = {}) {
   const normalizedMode = mode === 'cluster' ? 'cluster' : 'plain';
   if (!map) return;
 
@@ -248,8 +304,18 @@ function renderWithMode(mode) {
 
   const visiblePoints = getVisiblePoints(bounds, paddingPx);
 
+  const canUpdate = incremental && renderedMode === normalizedMode && visiblePoints.length
+    && !(normalizedMode === 'cluster' && clusterAddPending);
+  if (canUpdate) {
+    updateRenderedMarkers(normalizedMode, visiblePoints);
+    pruneMarkerCache();
+    return;
+  }
+
   poiCluster.clearLayers();
   poiPlain.clearLayers();
+  renderedMode = null;
+  renderedMarkers = new Map();
 
   if (!visiblePoints.length) {
     if (map.hasLayer(poiPlain)) map.removeLayer(poiPlain);
@@ -258,19 +324,32 @@ function renderWithMode(mode) {
     return;
   }
 
+  const remember = (pt, marker) => {
+    if (!renderedMarkers.has(pt.id)) renderedMarkers.set(pt.id, marker);
+  };
   if (normalizedMode === 'cluster') {
-    const markers = visiblePoints.map((pt) => markerFromPoint(pt)).filter(Boolean);
+    const markers = [];
+    visiblePoints.forEach((pt) => {
+      const marker = markerFromPoint(pt);
+      if (!marker) return;
+      markers.push(marker);
+      remember(pt, marker);
+    });
+    clusterAddPending = true;
     poiCluster.addLayers(markers);
     if (!map.hasLayer(poiCluster)) map.addLayer(poiCluster);
     if (map.hasLayer(poiPlain)) map.removeLayer(poiPlain);
   } else {
     visiblePoints.forEach((pt) => {
       const marker = markerFromPoint(pt);
-      if (marker) poiPlain.addLayer(marker);
+      if (!marker) return;
+      poiPlain.addLayer(marker);
+      remember(pt, marker);
     });
     if (!map.hasLayer(poiPlain)) map.addLayer(poiPlain);
     if (map.hasLayer(poiCluster)) map.removeLayer(poiCluster);
   }
+  renderedMode = normalizedMode;
 
   pruneMarkerCache();
 }
@@ -281,7 +360,7 @@ export function renderPois(pointsArray) {
   updateClusteringForViewport();
 }
 
-export function updateClusteringForViewport() {
+export function updateClusteringForViewport({ viewportOnly = false } = {}) {
   if (!map) return;
   window.MunchiesMap3D?.notifyDataChanged?.();
   if (!shouldShowPoisAtCurrentZoom()) {
@@ -298,7 +377,7 @@ export function updateClusteringForViewport() {
   const visibleCount = getVisiblePoiCount(bounds);
   updateVisiblePoiCountStatus(visibleCount);
   const nextMode = visibleCount > viewportClusterThreshold ? 'cluster' : 'plain';
-  renderWithMode(nextMode);
+  renderWithMode(nextMode, { incremental: viewportOnly });
 }
 
-export const debouncedViewportUpdate = debounce(() => updateClusteringForViewport(), CLUSTER_DEBOUNCE_MS);
+export const debouncedViewportUpdate = debounce(() => updateClusteringForViewport({ viewportOnly: true }), CLUSTER_DEBOUNCE_MS);

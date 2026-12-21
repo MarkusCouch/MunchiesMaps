@@ -323,8 +323,10 @@ async function markerNear(page, signature, point) {
  * Opens popups for up to `limit` markers with different icons (one per category/badge variant)
  * and snapshots their content. Each popup is closed again via its close button.
  *
- * Known app behaviour on main: when Leaflet auto-pans a popup into view, the re-render after the
- * pan replaces the marker and the popup closes by itself. If that happens, the popup is opened a
+ * Known app behaviour before incremental panning: when Leaflet auto-pans a popup into view, the
+ * re-render after the pan replaced the marker and the popup closed by itself. Since pans only add
+ * and remove the markers that enter or leave the view, markers in view and their popups stay. When
+ * comparing against an older ref the popup can still close: then it is opened a
  * second time at the marker's new position (now it fits) and a note is added to the snapshot, so
  * the behaviour stays visible in the comparison. Marker positions are read again before every
  * click because a pan moves all markers.
