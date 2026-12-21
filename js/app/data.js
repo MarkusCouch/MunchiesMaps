@@ -2,6 +2,7 @@
 import {
   APP_VERSION, DATASET_LOAD_CONCURRENCY, DEFAULT_CLUSTER_THRESHOLD, DEFAULT_MIN_POI_ZOOM
 } from './config.js';
+import { compareTextBase } from './util.js';
 import { map } from './map.js';
 import { appState, filterState, gpxState, regionManualModeById } from './state.js';
 import { haversineMeters, isPointInBBox } from './geo.js';
@@ -104,11 +105,11 @@ async function loadGeoJSON(url) {
 function sortRegions(a, b) {
   const countryA = (a?.country_label || a?.country || '').toString();
   const countryB = (b?.country_label || b?.country || '').toString();
-  const byCountry = countryA.localeCompare(countryB, undefined, { sensitivity: 'base' });
+  const byCountry = compareTextBase(countryA, countryB);
   if (byCountry !== 0) return byCountry;
   const labelA = (a?.label || a?.id || '').toString();
   const labelB = (b?.label || b?.id || '').toString();
-  return labelA.localeCompare(labelB, undefined, { sensitivity: 'base' });
+  return compareTextBase(labelA, labelB);
 }
 
 export async function loadManifest() {
