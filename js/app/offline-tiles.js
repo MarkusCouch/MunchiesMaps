@@ -434,7 +434,7 @@ export async function tryBuildTileSnapshotTexture(routeBBox, {
 }
 
 export function setupOfflineMapDetailControl() {
-  const select = document.getElementById('offlineMapDetailSelect');
+  const select = /** @type {HTMLSelectElement} */ (document.getElementById('offlineMapDetailSelect'));
   const hint = document.getElementById('offlineMapDetailHint');
   if (!select) return;
   if (hint) {

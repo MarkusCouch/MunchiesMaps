@@ -38,6 +38,9 @@ jobs:
       - name: Lint (ESLint)
         run: npm run lint
 
+      - name: Type check (tsc, JSDoc)
+        run: npm run typecheck
+
       - name: Vendor asset check
         run: npm run check-vendor
 

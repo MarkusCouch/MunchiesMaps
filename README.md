@@ -80,11 +80,12 @@ The accuracy, completeness and freshness of individual points of interest depend
 npm install
 npm test          # unit / regression tests (Node)
 npm run lint      # ESLint (config: eslint.config.mjs)
+npm run typecheck # type check of js/app/ with JSDoc (tsconfig.json, declarations in types/)
 npm run test:e2e  # Playwright smoke tests (GPX, favorites, saved routes, backup roundtrip)
                   # and compatibility tests against files and links of older versions
 ```
 
-CI (`.github/workflows/ci.yml`) runs the unit tests, ESLint, the vendor check, the GeoJSON integrity check and the
+CI (`.github/workflows/ci.yml`) runs the unit tests, ESLint, the type check, the vendor check, the GeoJSON integrity check and the
 Playwright smoke tests on every pull request and on `main`. Use `npm run serve` to run the app locally on
 <http://localhost:4173/>.
 

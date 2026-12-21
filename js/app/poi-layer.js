@@ -13,6 +13,7 @@ import { applyCurrentMapFiltersAndClustering } from './route.js';
 
 let zoomHintActive = false;
 
+/** @type {import('./state.js').PoiPoint[]} */
 export let activePoints = [];
 export function setActivePoints(value) { activePoints = value; }
 let gridIndex = new Map();

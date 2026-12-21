@@ -562,7 +562,7 @@ export function applyShareStateFromUrl(data) {
     const isDark = state.theme === 'dark';
     applyTheme(isDark);
     localStorage.setItem(THEME_KEY, state.theme);
-    const toggle = document.getElementById('darkModeToggle');
+    const toggle = /** @type {HTMLInputElement} */ (document.getElementById('darkModeToggle'));
     if (toggle) toggle.checked = isDark;
   }
 
@@ -612,20 +612,20 @@ export function applyShareStateFromUrl(data) {
 
   if (typeof state.b === 'boolean') {
     appState.showBadges = state.b;
-    const toggle = document.getElementById('toggleBadges');
+    const toggle = /** @type {HTMLInputElement} */ (document.getElementById('toggleBadges'));
     if (toggle) toggle.checked = state.b;
     updateBadgeDependentToggles(state.b, false);
   }
 
   if (typeof state.h === 'boolean') {
     appState.hideNoBadges = state.h;
-    const toggle = document.getElementById('toggleHideNoBadges');
+    const toggle = /** @type {HTMLInputElement} */ (document.getElementById('toggleHideNoBadges'));
     if (toggle) toggle.checked = state.h;
   }
 
   if (typeof state.m === 'boolean') {
     appState.includeMissingData = state.m;
-    const toggle = document.getElementById('toggleIncludeMissingOH');
+    const toggle = /** @type {HTMLInputElement} */ (document.getElementById('toggleIncludeMissingOH'));
     if (toggle) toggle.checked = state.m;
   }
 

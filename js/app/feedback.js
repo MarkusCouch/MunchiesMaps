@@ -46,10 +46,10 @@ async function sendQuickFeedback(payload) {
 export function setupQuickFeedbackForm() {
   const form = document.getElementById('quickFeedbackForm');
   if (!form) return;
-  const messageEl = document.getElementById('quickFeedbackMessage');
+  const messageEl = /** @type {HTMLTextAreaElement} */ (document.getElementById('quickFeedbackMessage'));
   const statusEl = document.getElementById('quickFeedbackStatus');
-  const sendBtn = document.getElementById('quickFeedbackSend');
-  const honeypotEl = document.getElementById('quickFeedbackHoneypot');
+  const sendBtn = /** @type {HTMLButtonElement} */ (document.getElementById('quickFeedbackSend'));
+  const honeypotEl = /** @type {HTMLInputElement} */ (document.getElementById('quickFeedbackHoneypot'));
 
   const setStatus = (message, tone) => setQuickFeedbackStatus(statusEl, message, tone);
 

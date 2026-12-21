@@ -48,7 +48,7 @@ function isAccommodationCamping(featureProps = {}) {
 }
 
 function getLayerIconConfig(layerKey, featureProps) {
-  const resolvedKey = resolveLayerKey(layerKey, featureProps);
+  const resolvedKey = resolveLayerKey(layerKey);
   const baseConfig = LAYER_ICON_CONFIG[resolvedKey] || LAYER_ICON_CONFIG.default;
   if (resolvedKey === 'accommodation' && isAccommodationCamping(featureProps)) {
     return {

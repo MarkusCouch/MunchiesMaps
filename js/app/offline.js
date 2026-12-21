@@ -74,6 +74,7 @@ function freezePoiForOffline(point) {
   };
 }
 
+/** @param {string} rawText @param {{ onProgress?: (progress: any) => void }} [options] */
 async function buildOfflineRoutePackage(rawText, { onProgress } = {}) {
   console.log('[offline-route] save start');
   const latlngs = (appState.gpxTrackLatLngs || []).map((pt) => [pt.lat ?? pt[0], pt.lng ?? pt[1]]).filter((pt) => Number.isFinite(pt[0]) && Number.isFinite(pt[1]));
@@ -150,6 +151,7 @@ async function clearExistingOfflineRoutesAndTiles() {
   activeOfflineRouteId = null;
 }
 
+/** @param {{ onProgress?: (progress: any) => void }} [options] */
 export async function saveCurrentRouteToCache({ onProgress } = {}) {
   if (!appState.hasImportedGpx) return { ok: false, reason: 'no-route' };
   const rawText = (typeof gpxState.rawText === 'string' && gpxState.rawText.trim()) ? gpxState.rawText.trim() : buildRawGpxFromTrackLatLngs();
