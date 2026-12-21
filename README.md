@@ -68,7 +68,7 @@ The accuracy, completeness and freshness of individual points of interest depend
 | `scripts/` | Maintenance scripts, tests, SEO page generator |
 | `map/` | Generated SEO landing pages (do not edit) |
 | `legal/` | Imprint and privacy policy |
-| `tests/e2e/` | Playwright smoke tests |
+| `tests/e2e/` | Playwright smoke tests and compatibility tests (`compat.spec.mjs`: old links, backups, saved routes, settings) |
 | `tests/regression/` | Differential regression suite (working tree vs. reference commit) |
 | `docs/refactor/` | Architecture refactor plan, contract inventory, performance baseline |
 | `vendor/` | Local copies of Leaflet, MarkerCluster, opening_hours.js, Font Awesome |
@@ -80,6 +80,7 @@ The accuracy, completeness and freshness of individual points of interest depend
 npm install
 npm test          # unit / regression tests (Node)
 npm run test:e2e  # Playwright smoke tests (GPX, favorites, saved routes, backup roundtrip)
+                  # and compatibility tests against files and links of older versions
 ```
 
 CI (`.github/workflows/ci.yml`) runs the unit tests, the vendor check, the GeoJSON integrity check and the

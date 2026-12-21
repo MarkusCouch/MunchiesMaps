@@ -1,6 +1,11 @@
 import { defineConfig, devices } from '@playwright/test';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const PORT = Number(process.env.E2E_PORT || 4173);
+// Folder to serve: the working tree, or an old version while scripts/compat-fixtures.mjs records.
+const repoRoot = path.dirname(fileURLToPath(import.meta.url));
+const APP_ROOT = path.resolve(process.env.E2E_APP_ROOT || repoRoot);
 // Use a pre-installed Chromium when provided (e.g. sandboxed dev containers).
 const executablePath = process.env.PW_CHROMIUM_PATH || undefined;
 
@@ -27,7 +32,8 @@ export default defineConfig({
     }
   ],
   webServer: {
-    command: `node scripts/serve-static.mjs ${PORT}`,
+    command: `node ${JSON.stringify(path.join(repoRoot, 'scripts', 'serve-static.mjs'))} ${PORT}`,
+    cwd: APP_ROOT,
     url: `http://localhost:${PORT}/index.html`,
     reuseExistingServer: !process.env.CI,
     timeout: 30_000

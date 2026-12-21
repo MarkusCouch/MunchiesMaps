@@ -5,6 +5,9 @@ persisted on users' devices, part of shared links, or reachable from outside the
 move the code behind it, but must keep the observable contract **byte-for-byte**. Snapshot taken from
 `main` at `3ce36ec` (2026-12).
 
+[`tests/e2e/compat.spec.mjs`](../../tests/e2e/compat.spec.mjs) checks these contracts against files and
+results recorded from that version (see [its fixtures](../../tests/e2e/fixtures/compat/README.md)).
+
 ## Features (user-visible)
 
 | Area | Feature | Entry point (UI) |
@@ -44,7 +47,10 @@ Full format: [`URL_STATE.md`](../../URL_STATE.md). Writer omits defaults; reader
 | `pz` | min POI zoom, omitted when `9` | `minPoiZoom` |
 | `3d`, `p`, `r` | 3D view open, pitch (default 60), bearing (default 0) | — |
 
-Region bit order comes from `REGION_ORDER` / the manifest and is **append-only**: reordering breaks old links.
+Region bit order comes from `REGION_ORDER` / the manifest and is **frozen per country**. Reordering breaks
+old links, and so does appending a region to an existing country: the decoder pads a mask to the current
+number of regions, so every old mask of that country then points to the next region. A new country is
+safe.
 
 ## Persistent browser storage
 

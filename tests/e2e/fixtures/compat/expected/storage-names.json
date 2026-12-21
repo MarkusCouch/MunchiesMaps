@@ -1,0 +1,14 @@
+{
+  "serviceWorkerCaches": [
+    "munchiesmaps-static-${BUILD_ID}",
+    "munchiesmaps-geojson-v2",
+    "munchiesmaps-offline-tiles-v1"
+  ],
+  "offlineDatabase": {
+    "name": "munchiesmaps-offline",
+    "version": 2,
+    "store": "routes",
+    "legacyKey": "munchiesmaps.savedGpxRoute",
+    "fallbackKey": "munchiesmaps.offlineRoutes"
+  }
+}

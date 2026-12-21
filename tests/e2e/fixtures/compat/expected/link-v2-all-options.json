@@ -1,0 +1,49 @@
+{
+  "search": "?v=2&a=48.13700&o=11.57495&z=13&t=d&b=1&h=1&m=1&pz=11&c=bc%2Cff%2Ctp",
+  "view": {
+    "lat": "48.13700",
+    "lng": "11.57495",
+    "zoom": 13
+  },
+  "theme": "dark",
+  "categories": [
+    "bakerys_cafes",
+    "fast_food",
+    "toilets_public"
+  ],
+  "germanRegions": [
+    "de-by"
+  ],
+  "regionModes": [],
+  "flags": {
+    "badges": true,
+    "hideNoBadges": true,
+    "includeMissing": true
+  },
+  "controls": {
+    "darkMode": true,
+    "badges": true,
+    "minPoiZoom": "11",
+    "clusterThreshold": "200",
+    "offlineMapDetail": "standard",
+    "radiusKm": "0.3"
+  },
+  "route": {
+    "trackPoints": 0,
+    "trackOnMap": false,
+    "favorites": [],
+    "hidden": [],
+    "favoritesOnly": false,
+    "source": null
+  },
+  "storage": {
+    "theme": "dark",
+    "clusterThreshold": null,
+    "minPoiZoom": "11",
+    "offlineMapDetail": null,
+    "cachedRoute": null,
+    "legacySavedRoute": false,
+    "fallbackRouteCount": 0
+  },
+  "toasts": []
+}

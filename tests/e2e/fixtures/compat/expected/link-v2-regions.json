@@ -1,0 +1,121 @@
+{
+  "search": "?v=2&a=52.51998&o=13.40504&z=13&s=de%3A9hc",
+  "view": {
+    "lat": "52.51998",
+    "lng": "13.40504",
+    "zoom": 13
+  },
+  "theme": "light",
+  "categories": [
+    "bakerys_cafes",
+    "drinking_water",
+    "fast_food",
+    "fuel",
+    "kiosks",
+    "shelters",
+    "supermarkets",
+    "toilets_public",
+    "vending_snacks"
+  ],
+  "germanRegions": [
+    "de-bb",
+    "de-be"
+  ],
+  "regionModes": [
+    [
+      "de-bb",
+      "forcedOn"
+    ],
+    [
+      "de-be",
+      "forcedOn"
+    ],
+    [
+      "de-bw",
+      "forcedOff"
+    ],
+    [
+      "de-by",
+      "forcedOff"
+    ],
+    [
+      "de-hb",
+      "forcedOff"
+    ],
+    [
+      "de-he",
+      "forcedOff"
+    ],
+    [
+      "de-hh",
+      "forcedOff"
+    ],
+    [
+      "de-mv",
+      "forcedOff"
+    ],
+    [
+      "de-ni",
+      "forcedOff"
+    ],
+    [
+      "de-nw",
+      "forcedOff"
+    ],
+    [
+      "de-rp",
+      "forcedOff"
+    ],
+    [
+      "de-sh",
+      "forcedOff"
+    ],
+    [
+      "de-sl",
+      "forcedOff"
+    ],
+    [
+      "de-sn",
+      "forcedOff"
+    ],
+    [
+      "de-st",
+      "forcedOff"
+    ],
+    [
+      "de-th",
+      "forcedOff"
+    ]
+  ],
+  "flags": {
+    "badges": false,
+    "hideNoBadges": false,
+    "includeMissing": false
+  },
+  "controls": {
+    "darkMode": false,
+    "badges": false,
+    "minPoiZoom": "9",
+    "clusterThreshold": "200",
+    "offlineMapDetail": "standard",
+    "radiusKm": "0.3"
+  },
+  "route": {
+    "trackPoints": 0,
+    "trackOnMap": false,
+    "favorites": [],
+    "hidden": [],
+    "favoritesOnly": false,
+    "source": null
+  },
+  "storage": {
+    "theme": null,
+    "clusterThreshold": null,
+    "minPoiZoom": null,
+    "offlineMapDetail": null,
+    "cachedRoute": null,
+    "legacySavedRoute": false,
+    "fallbackRouteCount": 0
+  },
+  "toasts": []
+}
