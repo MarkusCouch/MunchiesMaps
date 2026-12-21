@@ -70,6 +70,8 @@ The accuracy, completeness and freshness of individual points of interest depend
 | `legal/` | Imprint and privacy policy |
 | `tests/e2e/` | Playwright smoke tests and compatibility tests (`compat.spec.mjs`: old links, backups, saved routes, settings) |
 | `tests/regression/` | Differential regression suite (working tree vs. reference commit) |
+| `ARCHITECTURE.md` | How the app is built: overview, data flow, contracts, checks |
+| `types/` | Type declarations for the type check (`npm run typecheck`); not loaded by the browser |
 | `docs/refactor/` | Architecture refactor plan, contract inventory, performance baseline |
 | `vendor/` | Local copies of Leaflet, MarkerCluster, opening_hours.js, Font Awesome |
 | `.github/workflows/` | Data fetch automation and CI (see [`.github/workflows/README.md`](.github/workflows/README.md)) |
