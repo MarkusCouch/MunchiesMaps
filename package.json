@@ -13,7 +13,8 @@
     "generate-seo": "node scripts/generate-seo-pages.mjs",
     "regression": "node scripts/regression-compare.mjs",
     "perf": "node scripts/perf-measure.mjs",
-    "compat-fixtures": "node scripts/compat-fixtures.mjs"
+    "compat-fixtures": "node scripts/compat-fixtures.mjs",
+    "lint": "eslint ."
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "6.5.2",
@@ -25,6 +26,9 @@
     "suncalc": "1.9.0"
   },
   "devDependencies": {
-    "@playwright/test": "1.63.0"
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.63.0",
+    "eslint": "10.17.0",
+    "globals": "17.15.1"
   }
 }

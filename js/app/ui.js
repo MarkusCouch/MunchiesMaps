@@ -79,6 +79,9 @@ export function setAccordionHandlers() {
   const refreshDrawerLayout = () => {
     if (!drawerContent) return;
     requestAnimationFrame(() => {
+      // Re-setting scrollTop makes Safari recompute the tap areas of the drawer after an accordion
+      // toggle (commit 19fe1da).
+      // eslint-disable-next-line no-self-assign
       drawerContent.scrollTop = drawerContent.scrollTop;
       void drawerContent.offsetHeight;
     });

@@ -207,14 +207,14 @@
   }
 
   async function migrateLegacySavedRoute(buildPackageFromRawGpx) {
-    let rawLegacy = null;
+    let rawLegacy;
     try {
       rawLegacy = localStorage.getItem(LEGACY_KEY);
     } catch {
       return null;
     }
     if (!rawLegacy) return null;
-    let parsed = null;
+    let parsed;
     try {
       parsed = JSON.parse(rawLegacy);
     } catch {

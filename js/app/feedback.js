@@ -85,7 +85,7 @@ export function setupQuickFeedbackForm() {
     if (sendBtn) sendBtn.disabled = true;
     setStatus('', '');
 
-    let success = false;
+    let success;
     try {
       await sendQuickFeedback(payload);
       success = true;

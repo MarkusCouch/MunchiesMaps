@@ -674,7 +674,7 @@ function renderOfflineRoutePackage(pkg) {
   });
   rebuildGridIndex(activePoints);
 
-  let hasFittedToRoute = false;
+  let hasFittedToRoute;
   if (shouldUseOfflineTexture && hasTileTexture) {
     applyOfflineTexture(pkg);
     hasFittedToRoute = fitMapToOfflineRoutePackage(pkg);

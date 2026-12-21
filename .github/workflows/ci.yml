@@ -35,6 +35,9 @@ jobs:
       - name: Unit / regression tests
         run: npm test
 
+      - name: Lint (ESLint)
+        run: npm run lint
+
       - name: Vendor asset check
         run: npm run check-vendor
 
