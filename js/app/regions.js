@@ -1,6 +1,6 @@
 // Region selection: manual/auto modes, region checklist, viewport and route based selection.
 import { CLUSTER_DEBOUNCE_MS } from './config.js';
-import { debounce, setEquals } from './util.js';
+import { compareTextBase, debounce, setEquals } from './util.js';
 import { map } from './map.js';
 import { appState, filterState, regionManualModeById } from './state.js';
 import { bboxIntersects, bboxTouchesOrIntersects, getBoundsBbox } from './geo.js';
@@ -161,13 +161,13 @@ function groupRegionsByCountry(items) {
   });
 
   return Array.from(groups.values())
-    .sort((a, b) => a.countryLabel.localeCompare(b.countryLabel, undefined, { sensitivity: 'base' }))
+    .sort((a, b) => compareTextBase(a.countryLabel, b.countryLabel))
     .map((group) => ({
       ...group,
       regions: group.regions.sort((a, b) => {
         const labelA = (a?.label || a?.id || '').toString();
         const labelB = (b?.label || b?.id || '').toString();
-        return labelA.localeCompare(labelB, undefined, { sensitivity: 'base' });
+        return compareTextBase(labelA, labelB);
       })
     }));
 }

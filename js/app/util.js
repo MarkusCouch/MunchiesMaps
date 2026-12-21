@@ -4,6 +4,11 @@ export const qs = (selector, root = document) => root.querySelector(selector);
 export const qsa = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 export const on = (el, event, handler, options) => el && el.addEventListener(event, handler, options);
 
+// Case- and accent-insensitive text order, the same as a.localeCompare(b, undefined, { sensitivity: 'base' }).
+// localeCompare() with options sets up a new collator on every call, which makes sorting slow.
+const baseTextCollator = new Intl.Collator(undefined, { sensitivity: 'base' });
+export const compareTextBase = (a, b) => baseTextCollator.compare(a, b);
+
 function escapeText(value, { xml = false } = {}) {
   return String(value)
     .replace(/&/g, '&amp;')
