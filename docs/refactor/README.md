@@ -19,8 +19,8 @@ behaviour or appearance**. The refactor is done step by step in small pull reque
 |---|---|---|
 | 0 – Safety net | Inventory of contracts, differential regression suite, performance baseline | **done** |
 | 1 – Structure | Inline script of `index.html` split into 27 native ES modules (`js/app/`); `window` globals replaced by imports; CSP `script-src` without `'unsafe-inline'`; generated import map and `modulepreload` links (one content hash per module) and service-worker precache list; dead and debug code removed. Instead of the planned esbuild bundle, see [modules.md](modules.md#why-no-bundler-yet) | **done** |
-| 2 – Performance | Memoize badge evaluation per `opening_hours` string; cache marker icons; update markers by diff instead of clear + re-add; parse GeoJSON in a Web Worker; compact data files and manifest; lazy-load opening_hours / i18next / SunCalc | open |
-| 3 – Maintainability | JSDoc types checked by `tsc --checkJs`, ESLint in CI, compatibility tests for old URLs / backups / saved routes, data format version, `ARCHITECTURE.md` | open |
+| 2 – Performance | Opening-hours results cached per string and day, one shared collator ([PR 547](https://github.com/MarkusCouch/MunchiesMaps/pull/547)); incremental marker updates on pan and zoom, an intended UI change ([PR 548](https://github.com/MarkusCouch/MunchiesMaps/pull/548), see [below](#phase-2-incremental-panning-intended-ui-change)). Measured and dropped: marker icons were already cached, lazy-loading libraries saves under 50 ms, and parsing in a Web Worker gains little while the data format stays (compact data files were declined) | **done** |
+| 3 – Maintainability | Compatibility tests against the version before the refactor; ESLint in CI; type check of `js/app/` with JSDoc (`tsc --checkJs`) in CI; [`ARCHITECTURE.md`](../../ARCHITECTURE.md). Data format version: not done, the data stays as is. See [below](#phase-3-deliverables) | **done** |
 
 Not planned (would change the look or behaviour): MapLibre for the 2D map, canvas/WebGL marker rendering,
 precomputing badges in the data pipeline (opening hours depend on the date), a UI framework.
@@ -106,3 +106,36 @@ Performance (`npm run perf -- --ref origin/main --profile both --only pan --runs
 | Long tasks | 8 → 1 | 27 → 8 |
 
 Start-up metrics, heap, DOM nodes and requests are unchanged (within ±2 %).
+
+## Phase 3 deliverables
+
+- **Compatibility tests** ([`tests/e2e/compat.spec.mjs`](../../tests/e2e/compat.spec.mjs), part of
+  `npm run test:e2e`). 30 scenarios against files and results recorded from `3ce36ec`, the version before
+  the refactor: share links in every format (v2, v1 names, no version, SEO deep links, region masks,
+  country aliases, invalid values), the region bit order, route backup import and export, saved routes
+  (localStorage cache, IndexedDB package, linked entry, localStorage fallback without IndexedDB, legacy
+  `munchiesmaps.savedGpxRoute`), settings, POI ids and storage names. `npm run compat-fixtures` records the
+  fixtures ([README](../../tests/e2e/fixtures/compat/README.md)). Checked by breaking a category code and the
+  POI id format on purpose: 5 scenarios failed. Stable in 90 of 90 runs (3 × 30, 4 workers).
+- **ESLint** (`npm run lint`, [`eslint.config.mjs`](../../eslint.config.mjs)): recommended rules plus
+  `eqeqeq` (smart), `prefer-const`, `no-unused-expressions` and, in modules, `no-var`. 12 findings, none a
+  bug: unused initial values, missing global declarations, and the deliberate `scrollTop` self-assignment
+  (Safari fix), now commented.
+- **Type check** (`npm run typecheck`, [`tsconfig.json`](../../tsconfig.json)): TypeScript 7 checks the 27
+  modules through JSDoc, nothing is compiled. Declarations for the classic scripts and Leaflet internals in
+  [`types/`](../../types/); typedefs for the shared state in `state.js`. 153 findings at the start, none a
+  bug: DOM element types, globals, `[lat, lng]` tuples; two calls passed an ignored extra argument.
+- **[`ARCHITECTURE.md`](../../ARCHITECTURE.md)**: overview, data flow, contracts, service worker, checks.
+
+Each step: `npm run regression` identical to `main`, unit and e2e tests pass.
+
+**Found on the way.** Region masks in share links (`s=de:9hc`) are padded to the current number of regions
+of a country. Appending a region to an existing country therefore shifts all old links of that country by
+one region; the inventory said "append-only". The test `region bit order` now catches it; changing the
+format would be a separate decision.
+
+**Possible next steps** (not part of the plan):
+- Stricter type check: `strictNullChecks` reports about 110 places, `noImplicitAny` about 575.
+- `npm audit`: one moderate advisory in i18next 20.6.1 (DoS via `deepExtend`), also reported for
+  opening_hours 3.6.0, which depends on it. The fix is i18next 27 (major update) and opening_hours 3.16.0;
+  both are copied into `vendor/`, so an update needs its own regression check.

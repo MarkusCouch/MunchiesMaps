@@ -99,7 +99,7 @@ map.on('popupopen', (e) => {
       applyCurrentMapFiltersAndClustering({ reason: 'popup-favorite-toggle' });
     });
   }
-  const link = popupEl.querySelector('a.open-gmaps');
+  const link = /** @type {HTMLAnchorElement | null} */ (popupEl.querySelector('a.open-gmaps'));
   if (!link) return;
 
   if (link.__gmapsBound) return;
@@ -211,7 +211,7 @@ if (window.MunchiesMap3D) {
     ].join('|'),
     getClusterSpec: (count) => {
       const opts = createClusterIcon({ getChildCount: () => count }).options;
-      return { html: opts.html, className: opts.className, size: opts.iconSize.x };
+      return { html: opts.html, className: opts.className, size: /** @type {L.Point} */ (opts.iconSize).x };
     },
     popupHtml: (point) => popupHtml(point.propsRef, point.categoryId, point.lat, point.lng),
     isDark: () => document.documentElement.dataset.theme === 'dark',

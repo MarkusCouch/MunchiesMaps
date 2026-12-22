@@ -1,0 +1,164 @@
+{
+  "database": {
+    "version": 2,
+    "count": 1
+  },
+  "package": {
+    "keys": [
+      "createdAt",
+      "favoritePoiIds",
+      "filters",
+      "hiddenPoiIds",
+      "id",
+      "mapTexture",
+      "offlineSaveMeta",
+      "pois",
+      "route",
+      "version",
+      "view"
+    ],
+    "version": "1.2.0",
+    "route": {
+      "keys": [
+        "bbox",
+        "gpxRaw",
+        "latlngs",
+        "radius"
+      ],
+      "gpxRawLength": 4109,
+      "latlngs": 71,
+      "bbox": [
+        52.508,
+        13.3501,
+        52.5219,
+        13.456
+      ],
+      "radius": 500
+    },
+    "view": {
+      "center": [
+        52.514967298868314,
+        13.402976989746094
+      ],
+      "zoom": 13
+    },
+    "filters": {
+      "categories": [
+        "bakerys_cafes",
+        "drinking_water",
+        "fast_food",
+        "toilets_public"
+      ],
+      "regions": [
+        "de-be",
+        "de-bb"
+      ]
+    },
+    "pois": true,
+    "hiddenPoiIds": [
+      "de-be__fast_food-fast_food-w-881527237"
+    ],
+    "favoritePoiIds": [
+      "de-be__toilets_public-toilets_public-n-4776824886"
+    ],
+    "mapTexture": [
+      "detail",
+      "fallbackColor",
+      "snapshotZoom",
+      "type"
+    ]
+  },
+  "poiKeys": [
+    "category",
+    "id",
+    "lat",
+    "lng",
+    "properties"
+  ],
+  "afterSave": {
+    "search": "?v=2&a=52.51497&o=13.40298&z=13&c=bc%2Cdw%2Cff%2Ctp",
+    "view": {
+      "lat": "52.51497",
+      "lng": "13.40298",
+      "zoom": 13
+    },
+    "theme": "light",
+    "categories": [
+      "bakerys_cafes",
+      "drinking_water",
+      "fast_food",
+      "toilets_public"
+    ],
+    "germanRegions": [
+      "de-bb",
+      "de-be"
+    ],
+    "regionModes": [
+      [
+        "de-bb",
+        "forcedOn"
+      ],
+      [
+        "de-be",
+        "forcedOn"
+      ]
+    ],
+    "flags": {
+      "badges": false,
+      "hideNoBadges": false,
+      "includeMissing": false
+    },
+    "controls": {
+      "darkMode": false,
+      "badges": false,
+      "minPoiZoom": "9",
+      "clusterThreshold": "<visible POI count>",
+      "offlineMapDetail": "off",
+      "radiusKm": "0.5"
+    },
+    "route": {
+      "trackPoints": 71,
+      "trackOnMap": true,
+      "favorites": [
+        "de-be__toilets_public-toilets_public-n-4776824886"
+      ],
+      "hidden": [
+        "de-be__fast_food-fast_food-w-881527237"
+      ],
+      "favoritesOnly": false,
+      "source": "offline-route-package"
+    },
+    "storage": {
+      "theme": null,
+      "clusterThreshold": "<visible POI count>",
+      "minPoiZoom": null,
+      "offlineMapDetail": "off",
+      "cachedRoute": {
+        "keys": [
+          "favoritePoiIds",
+          "gpxRaw",
+          "hiddenPoiIds",
+          "offlineRouteId",
+          "savedAt"
+        ],
+        "gpxRawLength": 4109,
+        "hiddenPoiIds": [
+          "de-be__fast_food-fast_food-w-881527237"
+        ],
+        "favoritePoiIds": [
+          "de-be__toilets_public-toilets_public-n-4776824886"
+        ],
+        "hasOfflineRouteId": true
+      },
+      "legacySavedRoute": false,
+      "fallbackRouteCount": 0
+    },
+    "toasts": [
+      "2 region(s) along the route activated.",
+      "Route backup loaded",
+      "Offline map detail: No map",
+      "Refreshing and saving offline route…",
+      "Route saved without offline map tiles."
+    ]
+  }
+}

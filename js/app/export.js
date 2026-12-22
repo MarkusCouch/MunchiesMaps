@@ -205,8 +205,8 @@ function buildRouteBackupPayload() {
 
 export function setupGpxExportButton() {
   const exportBtn = document.getElementById('gpxExportBtn');
-  const saveBtn = document.getElementById('gpxSaveBtn');
-  const refreshTilesBtn = document.getElementById('gpxRefreshTilesBtn');
+  const saveBtn = /** @type {HTMLButtonElement} */ (document.getElementById('gpxSaveBtn'));
+  const refreshTilesBtn = /** @type {HTMLButtonElement} */ (document.getElementById('gpxRefreshTilesBtn'));
   const loadSavedBtn = document.getElementById('gpxLoadSavedBtn');
   const deleteSavedBtn = document.getElementById('gpxDeleteSavedBtn');
   const importNewBtn = document.getElementById('gpxImportNewBtn');
@@ -392,7 +392,7 @@ export function setupGpxExportButton() {
           if (backup.radiusMeters) {
             const radiusKm = clampRadiusKm(backup.radiusMeters / 1000);
             gpxState.radiusMeters = radiusKm * 1000;
-            const radiusInput = document.getElementById('gpxRadiusKm');
+            const radiusInput = /** @type {HTMLInputElement} */ (document.getElementById('gpxRadiusKm'));
             if (radiusInput) radiusInput.value = radiusKm.toFixed(1);
           }
           if (backup.selectedCategories) filterState.kategorien = new Set(backup.selectedCategories);

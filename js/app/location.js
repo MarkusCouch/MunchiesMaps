@@ -109,7 +109,7 @@ export function loadLastKnownLocation() {
 
 export function updateUserLocationLayers(fix, { isStale = false } = {}) {
   if (!fix) return;
-  const ll = [fix.lat, fix.lng];
+  const ll = /** @type {L.LatLngTuple} */ ([fix.lat, fix.lng]);
   const acc = Number(fix.accuracy);
 
   if (!userLocationMarker) {

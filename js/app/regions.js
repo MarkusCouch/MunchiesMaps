@@ -270,7 +270,7 @@ function renderRegionChecklist(containerId, items, _selectedSet, setName) {
 
     countryCb.addEventListener('change', (e) => {
       e.stopPropagation();
-      const shouldSelect = e.target.checked;
+      const shouldSelect = /** @type {HTMLInputElement} */ (e.target).checked;
       group.regions.forEach((region) => {
         const nextMode = computeManualModeFromCheckbox(region.id, shouldSelect);
         setManualRegionMode(region.id, nextMode);
@@ -360,7 +360,7 @@ function renderRegionChecklist(containerId, items, _selectedSet, setName) {
           cb.id = `${setName}-region-${countryIndex}-${regionIndex}`;
           regionIndex += 1;
           cb.addEventListener('change', (e) => {
-            const nextMode = computeManualModeFromCheckbox(region.id, e.target.checked);
+            const nextMode = computeManualModeFromCheckbox(region.id, /** @type {HTMLInputElement} */ (e.target).checked);
             setManualRegionMode(region.id, nextMode);
             const changed = refreshEffectiveRegionState({ triggerFilters: false, rerenderChecklist: false, updateUrl: false });
             renderRegionChecklist(containerId, items, filterState.bundeslaender, setName);
@@ -415,7 +415,7 @@ export function renderChecklist(containerId, items, selectedSet, setName) {
     cb.checked = selectedSet.has(item.id);
     cb.id = `${setName}-${idx}`;
     cb.addEventListener('change', (e) => {
-      if (e.target.checked) {
+      if (/** @type {HTMLInputElement} */ (e.target).checked) {
         selectedSet.add(item.id);
       } else {
         selectedSet.delete(item.id);
@@ -621,6 +621,14 @@ export function buildCombosForStates(stateIdsSet, categoryIdsSet) {
   return combos;
 }
 
+/**
+ * @param {object} [options]
+ * @param {L.LatLngBounds | null} [options.mapBounds]
+ * @param {Iterable<string>} [options.selectedStates]
+ * @param {any} [options.manifestData]
+ * @param {boolean} [options.gpxActive]
+ * @param {L.Layer | null} [options.gpxLayer]
+ */
 export function getRegionsToLoad({
   mapBounds,
   selectedStates,

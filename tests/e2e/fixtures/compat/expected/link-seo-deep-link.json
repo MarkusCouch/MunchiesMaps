@@ -1,0 +1,49 @@
+{
+  "search": "?v=2&a=52.51998&o=13.40469&z=11&c=ff",
+  "view": {
+    "lat": "52.51998",
+    "lng": "13.40469",
+    "zoom": 11
+  },
+  "theme": "light",
+  "categories": [
+    "fast_food"
+  ],
+  "germanRegions": [
+    "de-bb",
+    "de-be",
+    "de-st"
+  ],
+  "regionModes": [],
+  "flags": {
+    "badges": false,
+    "hideNoBadges": false,
+    "includeMissing": false
+  },
+  "controls": {
+    "darkMode": false,
+    "badges": false,
+    "minPoiZoom": "9",
+    "clusterThreshold": "200",
+    "offlineMapDetail": "standard",
+    "radiusKm": "0.3"
+  },
+  "route": {
+    "trackPoints": 0,
+    "trackOnMap": false,
+    "favorites": [],
+    "hidden": [],
+    "favoritesOnly": false,
+    "source": null
+  },
+  "storage": {
+    "theme": null,
+    "clusterThreshold": null,
+    "minPoiZoom": null,
+    "offlineMapDetail": null,
+    "cachedRoute": null,
+    "legacySavedRoute": false,
+    "fallbackRouteCount": 0
+  },
+  "toasts": []
+}

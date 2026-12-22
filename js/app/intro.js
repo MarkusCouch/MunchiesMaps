@@ -116,10 +116,10 @@ function buildIntroPopup() {
 export function setupIntroPopup() {
   if (!shouldShowIntro()) return;
   const { backdrop, modal, checkbox, closeBtn } = buildIntroPopup();
-  const previousFocus = document.activeElement;
+  const previousFocus = /** @type {HTMLElement | null} */ (document.activeElement);
 
   const focusableElements = () => {
-    return Array.from(modal.querySelectorAll('button, input, [href], [tabindex]:not([tabindex="-1"])'))
+    return Array.from(/** @type {NodeListOf<HTMLElement>} */ (modal.querySelectorAll('button, input, [href], [tabindex]:not([tabindex="-1"])')))
       .filter((el) => !el.hasAttribute('disabled'));
   };
 

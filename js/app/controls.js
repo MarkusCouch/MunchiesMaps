@@ -69,7 +69,7 @@ export function setMinPoiZoom(value) {
 }
 
 export function setupClusterThresholdControl() {
-  const input = document.getElementById('clusterThresholdInput');
+  const input = /** @type {HTMLInputElement} */ (document.getElementById('clusterThresholdInput'));
   if (!input) return;
 
   const applyThreshold = () => {
@@ -83,7 +83,7 @@ export function setupClusterThresholdControl() {
 }
 
 export function setupMinPoiZoomControl() {
-  const input = document.getElementById('minPoiZoomInput');
+  const input = /** @type {HTMLInputElement} */ (document.getElementById('minPoiZoomInput'));
   if (!input) return;
 
   const applyMinPoiZoom = () => {
@@ -98,12 +98,12 @@ export function setupMinPoiZoomControl() {
 }
 
 export function syncClusterThresholdInput() {
-  const input = document.getElementById('clusterThresholdInput');
+  const input = /** @type {HTMLInputElement} */ (document.getElementById('clusterThresholdInput'));
   if (input) input.value = String(viewportClusterThreshold);
 }
 
 export function syncMinPoiZoomInput() {
-  const input = document.getElementById('minPoiZoomInput');
+  const input = /** @type {HTMLInputElement} */ (document.getElementById('minPoiZoomInput'));
   if (input) input.value = String(minPoiZoom);
 }
 
@@ -114,7 +114,7 @@ export function shouldShowPoisAtCurrentZoom() {
 }
 
 export function setupBadgeToggle() {
-  const toggle = document.getElementById('toggleBadges');
+  const toggle = /** @type {HTMLInputElement} */ (document.getElementById('toggleBadges'));
   if (!toggle) return;
   toggle.checked = appState.showBadges;
   toggle.addEventListener('change', () => {
@@ -129,7 +129,7 @@ export function setupBadgeToggle() {
 }
 
 export function setupHideNoBadgesToggle() {
-  const toggle = document.getElementById('toggleHideNoBadges');
+  const toggle = /** @type {HTMLInputElement} */ (document.getElementById('toggleHideNoBadges'));
   if (!toggle) return;
   toggle.checked = appState.hideNoBadges;
   toggle.addEventListener('change', () => {
@@ -142,7 +142,7 @@ export function setupHideNoBadgesToggle() {
 }
 
 export function setupIncludeMissingToggle() {
-  const toggle = document.getElementById('toggleIncludeMissingOH');
+  const toggle = /** @type {HTMLInputElement} */ (document.getElementById('toggleIncludeMissingOH'));
   if (!toggle) return;
   toggle.checked = appState.includeMissingData;
   toggle.addEventListener('change', () => {
@@ -155,8 +155,8 @@ export function setupIncludeMissingToggle() {
 }
 
 export function updateBadgeDependentToggles(enabled, resetState) {
-  const hideToggle = document.getElementById('toggleHideNoBadges');
-  const includeToggle = document.getElementById('toggleIncludeMissingOH');
+  const hideToggle = /** @type {HTMLInputElement} */ (document.getElementById('toggleHideNoBadges'));
+  const includeToggle = /** @type {HTMLInputElement} */ (document.getElementById('toggleIncludeMissingOH'));
   if (!hideToggle || !includeToggle) return;
   hideToggle.disabled = !enabled;
   includeToggle.disabled = !enabled;

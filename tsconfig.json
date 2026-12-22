@@ -1,0 +1,21 @@
+// Type check of the app modules with JSDoc (`npm run typecheck`, also in CI). Nothing is compiled:
+// the browser loads js/app/ as it is. Globals of the classic scripts and vendor libraries are
+// declared in types/.
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    // Not strict yet: strictNullChecks alone reports about 110 places (state of Phase 3).
+    "strict": false,
+    // Leaflet (L) is a global from vendor/, not an import.
+    "allowUmdGlobalAccess": true,
+    "types": ["leaflet", "leaflet.markercluster", "suncalc"],
+    "skipLibCheck": true
+  },
+  "include": ["js/app/**/*.js", "types/**/*.d.ts"]
+}

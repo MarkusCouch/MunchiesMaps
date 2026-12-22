@@ -1,0 +1,58 @@
+{
+  "search": "?v=2&a=52.51998&o=13.40504&z=12&t=d&b=1&pz=12",
+  "view": {
+    "lat": "52.51998",
+    "lng": "13.40504",
+    "zoom": 12
+  },
+  "theme": "dark",
+  "categories": [
+    "bakerys_cafes",
+    "drinking_water",
+    "fast_food",
+    "fuel",
+    "kiosks",
+    "shelters",
+    "supermarkets",
+    "toilets_public",
+    "vending_snacks"
+  ],
+  "germanRegions": [
+    "de-bb",
+    "de-be"
+  ],
+  "regionModes": [],
+  "flags": {
+    "badges": true,
+    "hideNoBadges": false,
+    "includeMissing": false
+  },
+  "controls": {
+    "darkMode": true,
+    "badges": true,
+    "minPoiZoom": "12",
+    "clusterThreshold": "77",
+    "offlineMapDetail": "very_high",
+    "radiusKm": "0.3"
+  },
+  "route": {
+    "trackPoints": 0,
+    "trackOnMap": false,
+    "favorites": [],
+    "hidden": [],
+    "favoritesOnly": false,
+    "source": null
+  },
+  "storage": {
+    "theme": "dark",
+    "clusterThreshold": "77",
+    "minPoiZoom": "12",
+    "offlineMapDetail": "very_high",
+    "cachedRoute": null,
+    "legacySavedRoute": false,
+    "fallbackRouteCount": 0
+  },
+  "toasts": [
+    "Offline map detail: Very high"
+  ]
+}

@@ -325,7 +325,7 @@ export function fitMapToGpxTrack({ padding = 28, maxZoom = 16 } = {}) {
 
 function waitForMapStabilizedAfterFit(timeoutMs = 1200) {
   if (!map) return Promise.resolve();
-  return new Promise((resolve) => {
+  return new Promise(/** @param {(value?: void) => void} resolve */ (resolve) => {
     let settled = false;
     const done = () => {
       if (settled) return;
@@ -434,8 +434,8 @@ function routeHasUnsavedChanges() {
 }
 
 export function refreshGpxUiState() {
-  const exportBtn = document.getElementById('gpxExportBtn');
-  const saveBtn = document.getElementById('gpxSaveBtn');
+  const exportBtn = /** @type {HTMLButtonElement} */ (document.getElementById('gpxExportBtn'));
+  const saveBtn = /** @type {HTMLButtonElement} */ (document.getElementById('gpxSaveBtn'));
   const loadSavedBtn = document.getElementById('gpxLoadSavedBtn');
   const deleteSavedBtn = document.getElementById('gpxDeleteSavedBtn');
   const importNewBtn = document.getElementById('gpxImportNewBtn');
@@ -445,7 +445,7 @@ export function refreshGpxUiState() {
   const offlineStatus = document.getElementById('offlineRouteStatus');
   const cacheActions = document.getElementById('gpxCacheActions');
   const importMenu = document.getElementById('gpxImportMenu');
-  const offlineGroup = document.querySelector('[data-route-action-group="offline-save"]');
+  const offlineGroup = /** @type {HTMLElement | null} */ (document.querySelector('[data-route-action-group="offline-save"]'));
   const hasRoute = Boolean(gpxState.active);
   const hasSaved = hasSavedGpxRoute();
   const showImportMenu = gpxState.uiMode === 'import-open';
@@ -520,13 +520,13 @@ export function refreshGpxUiState() {
 
 
 function syncGpxRouteActionGroups() {
-  const groups = Array.from(document.querySelectorAll('.gpx-route-action-group'));
+  const groups = Array.from(/** @type {NodeListOf<HTMLElement>} */ (document.querySelectorAll('.gpx-route-action-group')));
   groups.forEach((group) => {
     if (group.hidden) {
       group.classList.add('is-empty');
       return;
     }
-    const controls = Array.from(group.querySelectorAll('button, input, select, label, p, div'));
+    const controls = Array.from(/** @type {NodeListOf<HTMLElement>} */ (group.querySelectorAll('button, input, select, label, p, div')));
     const hasVisibleControl = controls.some((control) => {
       if (control === group) return false;
       if (control.hidden) return false;
@@ -564,8 +564,8 @@ export function resetGpxState() {
   if (navigator.onLine) appState.isOfflineMode = false;
   appState.gpxTrackLatLngs = [];
   appState.gpxLayer = null;
-  const fileInput = document.getElementById('gpxFileInput');
-  const radiusInput = document.getElementById('gpxRadiusKm');
+  const fileInput = /** @type {HTMLInputElement} */ (document.getElementById('gpxFileInput'));
+  const radiusInput = /** @type {HTMLInputElement} */ (document.getElementById('gpxRadiusKm'));
   const err = document.getElementById('gpxError');
   clearGpxTrack();
   if (fileInput) fileInput.value = '';
@@ -579,8 +579,8 @@ export function resetGpxState() {
 
 export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false, autoSelectRegions = true, uiModeAfterApply = 'import-open', routeSource = 'new-gpx-import', hiddenPoiIds = null, favoritePoiIds = null } = {}) {
   const errorEl = document.getElementById('gpxError');
-  const radiusInput = document.getElementById('gpxRadiusKm');
-  const fileInput = document.getElementById('gpxFileInput');
+  const radiusInput = /** @type {HTMLInputElement} */ (document.getElementById('gpxRadiusKm'));
+  const fileInput = /** @type {HTMLInputElement} */ (document.getElementById('gpxFileInput'));
   if (errorEl) errorEl.textContent = '';
 
   const clampedKm = clampRadiusKm(radiusInput ? radiusInput.value : DEFAULT_GPX_RADIUS_KM);

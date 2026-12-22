@@ -1,0 +1,241 @@
+{
+  "search": "?v=2&a=52.51998&o=13.40504&z=13&s=de%3A9hc%3Bcz%3A1o%3Bpl%3Apa8",
+  "view": {
+    "lat": "52.51998",
+    "lng": "13.40504",
+    "zoom": 13
+  },
+  "theme": "light",
+  "categories": [
+    "bakerys_cafes",
+    "drinking_water",
+    "fast_food",
+    "fuel",
+    "kiosks",
+    "shelters",
+    "supermarkets",
+    "toilets_public",
+    "vending_snacks"
+  ],
+  "germanRegions": [
+    "de-bb",
+    "de-be"
+  ],
+  "regionModes": [
+    [
+      "cz-jihocesky",
+      "forcedOff"
+    ],
+    [
+      "cz-jihomoravsky",
+      "forcedOff"
+    ],
+    [
+      "cz-karlovarsky",
+      "forcedOff"
+    ],
+    [
+      "cz-kralovehradecky",
+      "forcedOff"
+    ],
+    [
+      "cz-liberecky",
+      "forcedOff"
+    ],
+    [
+      "cz-moravskoslezsky",
+      "forcedOff"
+    ],
+    [
+      "cz-olomoucky",
+      "forcedOff"
+    ],
+    [
+      "cz-pardubicky",
+      "forcedOff"
+    ],
+    [
+      "cz-plzensky",
+      "forcedOn"
+    ],
+    [
+      "cz-praha",
+      "forcedOn"
+    ],
+    [
+      "cz-stredocesky",
+      "forcedOn"
+    ],
+    [
+      "cz-ustecky",
+      "forcedOn"
+    ],
+    [
+      "cz-vysocina",
+      "forcedOff"
+    ],
+    [
+      "cz-zlinsky",
+      "forcedOff"
+    ],
+    [
+      "de-bb",
+      "forcedOn"
+    ],
+    [
+      "de-be",
+      "forcedOn"
+    ],
+    [
+      "de-bw",
+      "forcedOff"
+    ],
+    [
+      "de-by",
+      "forcedOff"
+    ],
+    [
+      "de-hb",
+      "forcedOff"
+    ],
+    [
+      "de-he",
+      "forcedOff"
+    ],
+    [
+      "de-hh",
+      "forcedOff"
+    ],
+    [
+      "de-mv",
+      "forcedOff"
+    ],
+    [
+      "de-ni",
+      "forcedOff"
+    ],
+    [
+      "de-nw",
+      "forcedOff"
+    ],
+    [
+      "de-rp",
+      "forcedOff"
+    ],
+    [
+      "de-sh",
+      "forcedOff"
+    ],
+    [
+      "de-sl",
+      "forcedOff"
+    ],
+    [
+      "de-sn",
+      "forcedOff"
+    ],
+    [
+      "de-st",
+      "forcedOff"
+    ],
+    [
+      "de-th",
+      "forcedOff"
+    ],
+    [
+      "pl-02",
+      "forcedOn"
+    ],
+    [
+      "pl-04",
+      "forcedOff"
+    ],
+    [
+      "pl-06",
+      "forcedOff"
+    ],
+    [
+      "pl-08",
+      "forcedOff"
+    ],
+    [
+      "pl-10",
+      "forcedOff"
+    ],
+    [
+      "pl-12",
+      "forcedOff"
+    ],
+    [
+      "pl-14",
+      "forcedOff"
+    ],
+    [
+      "pl-16",
+      "forcedOff"
+    ],
+    [
+      "pl-18",
+      "forcedOff"
+    ],
+    [
+      "pl-20",
+      "forcedOff"
+    ],
+    [
+      "pl-22",
+      "forcedOff"
+    ],
+    [
+      "pl-24",
+      "forcedOff"
+    ],
+    [
+      "pl-26",
+      "forcedOff"
+    ],
+    [
+      "pl-28",
+      "forcedOff"
+    ],
+    [
+      "pl-30",
+      "forcedOff"
+    ],
+    [
+      "pl-32",
+      "forcedOff"
+    ]
+  ],
+  "flags": {
+    "badges": false,
+    "hideNoBadges": false,
+    "includeMissing": false
+  },
+  "controls": {
+    "darkMode": false,
+    "badges": false,
+    "minPoiZoom": "9",
+    "clusterThreshold": "200",
+    "offlineMapDetail": "standard",
+    "radiusKm": "0.3"
+  },
+  "route": {
+    "trackPoints": 0,
+    "trackOnMap": false,
+    "favorites": [],
+    "hidden": [],
+    "favoritesOnly": false,
+    "source": null
+  },
+  "storage": {
+    "theme": null,
+    "clusterThreshold": null,
+    "minPoiZoom": null,
+    "offlineMapDetail": null,
+    "cachedRoute": null,
+    "legacySavedRoute": false,
+    "fallbackRouteCount": 0
+  },
+  "toasts": []
+}

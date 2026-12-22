@@ -131,7 +131,8 @@ export function setupSharePopover() {
 
   document.addEventListener('click', (event) => {
     if (!popover.classList.contains('is-open')) return;
-    if (popover.contains(event.target) || button.contains(event.target)) return;
+    const target = /** @type {Node} */ (event.target);
+    if (popover.contains(target) || button.contains(target)) return;
     setSharePopoverOpen(false);
   });
 

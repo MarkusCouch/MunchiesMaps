@@ -36,7 +36,7 @@ export function comboKey(bundeslandId, categoryId) {
 
 async function runQueue(tasks, limit, runId) {
   if (!Array.isArray(tasks) || !tasks.length) return;
-  return new Promise((resolve) => {
+  return new Promise(/** @param {(value?: void) => void} resolve */ (resolve) => {
     let index = 0;
     let active = 0;
     const next = () => {
@@ -307,10 +307,10 @@ export function resetAllFilters() {
   appState.showBadges = false;
   appState.hideNoBadges = false;
   appState.includeMissingData = false;
-  const badgeToggle = document.getElementById('toggleBadges');
+  const badgeToggle = /** @type {HTMLInputElement} */ (document.getElementById('toggleBadges'));
   if (badgeToggle) badgeToggle.checked = false;
-  const hideToggle = document.getElementById('toggleHideNoBadges');
-  const includeToggle = document.getElementById('toggleIncludeMissingOH');
+  const hideToggle = /** @type {HTMLInputElement} */ (document.getElementById('toggleHideNoBadges'));
+  const includeToggle = /** @type {HTMLInputElement} */ (document.getElementById('toggleIncludeMissingOH'));
   if (hideToggle) hideToggle.checked = false;
   if (includeToggle) includeToggle.checked = false;
   updateBadgeDependentToggles(false, false);

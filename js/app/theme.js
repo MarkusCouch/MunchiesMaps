@@ -46,7 +46,7 @@ function updateMapTheme(theme) {
 }
 
 export function setupThemeToggle() {
-  const toggle = document.getElementById('darkModeToggle');
+  const toggle = /** @type {HTMLInputElement} */ (document.getElementById('darkModeToggle'));
   if (!toggle) return;
   const initial = document.documentElement.dataset.theme === 'dark';
   toggle.checked = initial;

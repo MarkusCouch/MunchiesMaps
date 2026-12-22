@@ -177,7 +177,7 @@ function getOpeningHoursFacts(openingHoursRaw) {
 
 // Badge priority: 24h overrides 🌙; assume 24h if missing opening_hours for selected layers.
 export function getBadgeType(layerKey, props = {}) {
-  const normalizedLayer = resolveLayerKey(layerKey, props);
+  const normalizedLayer = resolveLayerKey(layerKey);
   const openingHoursRaw = normalizeOpeningHours(props.opening_hours);
 
   if (!openingHoursRaw) {
