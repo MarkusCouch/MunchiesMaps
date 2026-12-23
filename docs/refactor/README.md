@@ -155,3 +155,7 @@ format would be a separate decision.
   better (`Pon-Nie 6.00-23.00` → 🌙, `summer` no longer 24h), some worse (`Mo-So 6-23 Uhr`, `9AM-11PM`
   no longer 🌙, `e` and `on` parsed as weekdays). The build is 1.2 MB (154 KB gzip; 109 KB minified with
   terser) instead of 580 KB (72 KB); unminified it fails `check-vendor` (word "placeholder" in comments).
+- **Trap:** the version in `package.json` alone does not change the app. `npm run sync-vendor` keeps an
+  existing valid `vendor/opening_hours/opening_hours.min.js`; to update it, delete that file first.
+  Dependabot PR #541 set opening_hours to 3.16.0 in `package.json` only, while `vendor/` still held 3.6.0;
+  this update sets `package.json` back to 3.6.0, the version the app actually ships.
