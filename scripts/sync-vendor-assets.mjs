@@ -138,6 +138,8 @@ async function main() {
 
   // opening_hours.js expects the globals `i18next` and `SunCalc` (UMD build).
   // Without them the library throws during load and `window.opening_hours` stays undefined.
+  // i18next is newer than the range opening_hours 3.6.0 declares; `overrides` in package.json
+  // aligns them (see docs/refactor/README.md, "After phase 3").
   await copyFileChecked('node_modules/i18next/dist/umd/i18next.min.js', 'vendor/i18next/i18next.min.js', copied);
   await copyFileChecked('node_modules/suncalc/suncalc.js', 'vendor/suncalc/suncalc.js', copied);
 

@@ -53,8 +53,10 @@ async function readTextFile(relativePath) {
 
 // MapLibre keeps an XMLHttpRequest fallback for file:// URLs; it is the real library, not a
 // CDN-loading placeholder, so that one pattern is allowed for its files only.
+// The i18next build (27.x) has the word "placeholder" in a logger message about nesting options.
 const allowedPatternsByPrefix = {
-  'vendor/maplibre-gl/': ['XMLHttpRequest']
+  'vendor/maplibre-gl/': ['XMLHttpRequest'],
+  'vendor/i18next/': ['placeholder']
 };
 
 function checkForbiddenPatterns(relativePath, text) {

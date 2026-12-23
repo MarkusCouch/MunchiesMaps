@@ -136,6 +136,26 @@ format would be a separate decision.
 
 **Possible next steps** (not part of the plan):
 - Stricter type check: `strictNullChecks` reports about 110 places, `noImplicitAny` about 575.
-- `npm audit`: one moderate advisory in i18next 20.6.1 (DoS via `deepExtend`), also reported for
-  opening_hours 3.6.0, which depends on it. The fix is i18next 27 (major update) and opening_hours 3.16.0;
-  both are copied into `vendor/`, so an update needs its own regression check.
+- ~~`npm audit`: moderate advisory in i18next 20.6.1~~: done, see below.
+
+## After phase 3: i18next update
+
+`npm audit` reported a moderate advisory in i18next 20.6.1 (DoS via `deepExtend`), also for opening_hours
+3.6.0, which depends on it. i18next is in the app only because opening_hours 3.6.0 needs the global
+`i18next` (its warning texts); the badges only use `getState`.
+
+- **Done:** i18next 27.2.16 in `vendor/`, opening_hours stays at 3.6.0. An `overrides` entry in
+  `package.json` gives opening_hours the same i18next (its own range is `^20.2.1`), so `npm audit` reports 0.
+  Badges for all 152,771 distinct `opening_hours` strings of the data (470,362 POIs) × 11 layers × 4 dates
+  (2026-12-22, 12-24, 2027-03-26, 07-15, `TZ=Europe/Berlin`): 0 differences to i18next 20.6.1.
+  `npm run regression` identical; perf within noise; +4 KB gzip.
+- **Not done, for a later decision: opening_hours 3.16.0.** It no longer uses i18next at runtime (the
+  vendor file `i18next` could go), parses about 10–15 % faster and understands more languages. But: badges
+  change for 68 strings (119 POIs) on at least one of the dates, almost all invalid OSM values. Some get
+  better (`Pon-Nie 6.00-23.00` → 🌙, `summer` no longer 24h), some worse (`Mo-So 6-23 Uhr`, `9AM-11PM`
+  no longer 🌙, `e` and `on` parsed as weekdays). The build is 1.2 MB (154 KB gzip; 109 KB minified with
+  terser) instead of 580 KB (72 KB); unminified it fails `check-vendor` (word "placeholder" in comments).
+- **Trap:** the version in `package.json` alone does not change the app. `npm run sync-vendor` keeps an
+  existing valid `vendor/opening_hours/opening_hours.min.js`; to update it, delete that file first.
+  Dependabot PR #541 set opening_hours to 3.16.0 in `package.json` only, while `vendor/` still held 3.6.0;
+  this update sets `package.json` back to 3.6.0, the version the app actually ships.
