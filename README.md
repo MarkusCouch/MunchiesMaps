@@ -14,7 +14,7 @@ Live: <https://nightrides.cc/munchiesmaps/>
 
 ## What works today
 - Night-friendly points of interest: food, fuel, water, toilets, shelters, vending, accommodation
-- Filters for categories, countries/regions (grouped **Country → Region**) and night availability
+- Filters for categories and night availability; the regions in view load automatically
 - Option to include POIs with missing or unknown opening hours
 - **Route tools:** GPX import (POIs near the route), GPX export of visible POIs
 - Hide POIs and mark favorites along a route (`Restore hidden`, `Show favorites only`)

@@ -18,7 +18,16 @@ links and bookmarks, route backups, saved routes, settings in `localStorage`, PO
   - `legacy-saved-gpx-route.json`: `munchiesmaps.savedGpxRoute`, which versions before IndexedDB wrote
     (`{ rawText }`); the app migrates it on start.
 - **`expected/`**: what the version before the refactor showed and stored in each scenario (URL, view,
-  filters, route, favorites, stored values, toasts, …).
+  filters, route, favorites, stored values, toasts, …), with one deliberate change since (below).
+
+## Deliberate changes
+
+- **Region menu removed** (the regions follow the viewport, `s=` and `states=` in links are ignored): the
+  expected files were re-recorded from the new version, and the diff was checked field by field. Only these
+  values changed: `regionModes` is gone; the URL keeps no `s=` after opening a link with one; the toast
+  "2 region(s) along the route activated." after loading a route is gone; `link-v2-regions-country-off`
+  (`s=de:0`, all of Germany off) now has the regions in view active (`de-bb`, `de-be`). The test
+  `region bit order` and `expected/region-order.json` were removed.
 
 Values that follow the POI data of the day are compared by their form only: the cluster threshold the
 app derives from the visible POIs, the POI snapshot in an exported backup and the waypoints of a GPX
@@ -32,17 +41,15 @@ node scripts/compat-fixtures.mjs
 
 Serves commit `3ce36ec` with the GeoJSON data of the working tree and records `expected/` from it.
 With `--inputs` it also records `inputs/` anew. Normally the inputs stay as they are: they are what users
-have on their devices.
+have on their devices. A recording from `3ce36ec` brings back the values of the region menu (see
+"Deliberate changes"); to record `expected/` anew, use `--ref <commit>` with a commit after that change
+and check the diff field by field.
 
 ## When a test fails
 
 - **After a code change:** a link, file or stored value that users have now behaves differently. Fix the
   code; do not re-record.
 - **After a data update** (e.g. a new region or category in `resources/geojson/manifest.json`): check the
-  diff. A new country is harmless; re-record with `node scripts/compat-fixtures.mjs` and commit the
-  changed `expected/` files. A region added to an **existing** country changes the meaning of that
-  country's `s=<country>:<mask>` links (test `region bit order`): the decoder pads a mask to the current
-  number of regions, so every old mask of that country then points to the next region. That needs a
-  decision, not a re-recording.
+  diff. New regions and countries are harmless, since links no longer carry regions.
 - **A deliberate format change** (e.g. backup `schemaVersion: 2`): keep the old input files, add new ones
   next to them, and keep the old scenarios passing.

@@ -19,7 +19,7 @@ import { DEFAULT_GPX_RADIUS_KM } from './config.js';
 
 /**
  * @typedef {object} FilterState
- * @property {Set<string>} bundeslaender Ids of the active regions (`de-be`, `cz-10`, …).
+ * @property {Set<string>} bundeslaender Ids of the active regions, the ones in the viewport (`de-be`, `cz-10`, …).
  * @property {Set<string>} kategorien Ids of the selected categories (`fast_food`, …).
  */
 
@@ -28,11 +28,6 @@ export const filterState = {
   bundeslaender: new Set(),
   kategorien: new Set()
 };
-/**
- * Regions switched on or off in the menu; regions without an entry follow the viewport.
- * @type {Map<string, 'forcedOn' | 'forcedOff'>}
- */
-export const regionManualModeById = new Map();
 
 /**
  * App flags, shared with js/map3d.js through `window.appState`.

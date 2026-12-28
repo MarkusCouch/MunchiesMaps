@@ -170,7 +170,6 @@ export async function captureState(page) {
       theme: document.documentElement.dataset.theme || null,
       categories: [...filterState.kategorien].sort(),
       germanRegions: [...filterState.bundeslaender].filter((id) => /^de-/.test(id)).sort(),
-      regionModes: [...regionManualModeById.entries()].sort((a, b) => a[0].localeCompare(b[0])),
       flags: {
         badges: appState.showBadges ?? null,
         hideNoBadges: appState.hideNoBadges ?? null,

@@ -39,8 +39,8 @@ sets the map view (shared view, geolocation or fallback) and runs the first `app
 
 **From data to markers.**
 
-1. `regions.js` decides which regions are active: the ones in the viewport (automatic), plus or minus the
-   ones switched on or off in the menu (`regionManualModeById`), plus the regions along a GPX route.
+1. `regions.js` decides which regions are active: the ones whose area intersects the viewport. With a
+   route, only those that also touch the route are loaded. There is no region menu.
 2. `data.js` (`applyFilters`) loads the GeoJSON of every active region × selected category, with a dataset
    cache, and builds `PoiPoint` objects (`{ id, lat, lng, categoryId, propsRef }`, typed in `state.js`).
    With a route, only POIs within the route radius are kept.
@@ -67,11 +67,9 @@ routes, settings, POI ids, cache names. The full list is in
 [docs/refactor/inventory.md](docs/refactor/inventory.md); `tests/e2e/compat.spec.mjs` checks it against
 files and results of the version before the refactor.
 
-Two traps:
-- **POI ids** (`js/route-state.js#getPoiStableId`) contain region and category ids. Renaming either
-  orphans all favorites and hidden POIs.
-- **Region masks in links** (`s=de:9hc`) are frozen per country. Appending a region to an existing
-  country shifts the meaning of that country's old links.
+One trap: **POI ids** (`js/route-state.js#getPoiStableId`) contain region and category ids. Renaming
+either orphans all favorites and hidden POIs. Links carry no regions (`s=` of older links is ignored), so
+new regions in the manifest are safe.
 
 ## Service worker and versions
 
@@ -108,7 +106,6 @@ workflow `sw-build-id.yml` runs it anyway.
 - **Change a stored format** (backup, saved route, URL): keep reading the old one, add a new input file
   next to the old ones in `tests/e2e/fixtures/compat/` ([README](tests/e2e/fixtures/compat/README.md)).
 - **Data:** the pipeline in `fetch_data/` and the fetch workflows update `resources/geojson/`
-  ([.github/workflows/README.md](.github/workflows/README.md)). Check the region-mask trap above when
-  the manifest gets new regions.
+  ([.github/workflows/README.md](.github/workflows/README.md)). Never rename a region id (POI ids above).
 
 Background on how the code got here: [docs/refactor/README.md](docs/refactor/README.md).

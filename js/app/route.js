@@ -8,7 +8,6 @@ import { appState, gpxState, poiVisibilityState } from './state.js';
 import { computeExpandedBBox, downsamplePoints, haversineMeters } from './geo.js';
 import { debouncedUrlUpdate } from './url-state.js';
 import { isIOS } from './popup.js';
-import { autoSelectRegionsByGpxRoute } from './regions.js';
 import { applyFilters, resetAllFilters } from './data.js';
 import {
   activePoints, getVisiblePoiCount, rebuildGridIndex, updateClusteringForViewport
@@ -577,7 +576,7 @@ export function resetGpxState() {
   refreshRouteDependentClustering({ reason: 'gpx-reset' });
 }
 
-export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false, autoSelectRegions = true, uiModeAfterApply = 'import-open', routeSource = 'new-gpx-import', hiddenPoiIds = null, favoritePoiIds = null } = {}) {
+export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false, uiModeAfterApply = 'import-open', routeSource = 'new-gpx-import', hiddenPoiIds = null, favoritePoiIds = null } = {}) {
   const errorEl = document.getElementById('gpxError');
   const radiusInput = /** @type {HTMLInputElement} */ (document.getElementById('gpxRadiusKm'));
   const fileInput = /** @type {HTMLInputElement} */ (document.getElementById('gpxFileInput'));
@@ -666,9 +665,6 @@ export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false
   console.log('GPX points:', trackPoints.length, 'sampled:', sampled.length, 'radiusMeters:', radiusMeters);
 
   renderGpxTrack(gpxGeoJson);
-  if (autoSelectRegions && (hasNewFile || hasRawTextInput)) {
-    autoSelectRegionsByGpxRoute();
-  }
   let hasFittedToTrack = false;
   if (!skipFitToTrack && (hasNewFile || hasRawTextInput)) {
     hasFittedToTrack = fitMapToGpxTrack({ padding: 28, maxZoom: 16 });

@@ -132,7 +132,7 @@ Each step: `npm run regression` identical to `main`, unit and e2e tests pass.
 **Found on the way.** Region masks in share links (`s=de:9hc`) are padded to the current number of regions
 of a country. Appending a region to an existing country therefore shifts all old links of that country by
 one region; the inventory said "append-only". The test `region bit order` now catches it; changing the
-format would be a separate decision.
+format would be a separate decision. *Resolved later by removing the region menu, see below.*
 
 **Possible next steps** (not part of the plan):
 - Stricter type check: `strictNullChecks` reports about 110 places, `noImplicitAny` about 575.
@@ -159,3 +159,34 @@ format would be a separate decision.
   existing valid `vendor/opening_hours/opening_hours.min.js`; to update it, delete that file first.
   Dependabot PR #541 set opening_hours to 3.16.0 in `package.json` only, while `vendor/` still held 3.6.0;
   this update sets `package.json` back to 3.6.0, the version the app actually ships.
+
+## After phase 3: region menu removed (intended UI change)
+
+Own PR with the label `intended-ui-change`. The regions now always follow the viewport: the app loads the
+regions whose area intersects the map, as it did before for every region nobody had switched in the menu.
+
+- **Removed:** the "Regions" section under Options (country → region checklist), the manual modes
+  (`regionManualModeById`, forced on / off), the region masks in links (`s=`, `REGION_ORDER`, encoder and
+  decoder) and the toast "N region(s) along the route activated." after loading a route. About 1,000 lines.
+- **Why:** a region switched on outside the view showed nothing on the map (only POIs in view are drawn,
+  and only regions in or next to the view are loaded); only "off" for a region in view had an effect. Links depended on the order of regions per country (see "Found
+  on the way" above); now they carry only the view, and new regions in the manifest cannot break them.
+- **Old links** with `s=` or `states=` open normally; the region part is ignored and disappears from the
+  address bar at the next URL update. A link that hid a region now shows its POIs.
+- **Unchanged:** which data is loaded for a view or a route, offline save, GPX export, backups. Backups
+  and saved routes still contain the active regions (`selectedRegions`, `filters.regions`) for format
+  compatibility.
+
+Checked with `npm run regression` against `main`, all differences reviewed (assertions temporarily soft, so
+that every snapshot was compared):
+
+- DOM: in every snapshot, only the `#regionSection` subtree is missing; in the three scenarios with old
+  region links (`region-berlin-off`, `-reload`, `region-turkey`), markers are shown now.
+- Screenshots: the Options section and the sections below it in the drawer (one row less), the drawer in
+  `settings-changed` / `settings-reset` (scrolled content one row higher), and the old region links.
+- State: no `s=` in the URL after opening an old region link; the toast after a route import is gone.
+  Routes, exports, offline packages, popups and storage are identical.
+
+Compatibility fixtures: re-recorded, diff checked field by field
+([README](../../tests/e2e/fixtures/compat/README.md#deliberate-changes)).
+

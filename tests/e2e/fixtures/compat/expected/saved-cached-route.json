@@ -22,7 +22,6 @@
       "de-bb",
       "de-be"
     ],
-    "regionModes": [],
     "flags": {
       "badges": false,
       "hideNoBadges": false,
@@ -93,16 +92,6 @@
       "de-bb",
       "de-be"
     ],
-    "regionModes": [
-      [
-        "de-bb",
-        "forcedOn"
-      ],
-      [
-        "de-be",
-        "forcedOn"
-      ]
-    ],
     "flags": {
       "badges": false,
       "hideNoBadges": false,
@@ -153,7 +142,6 @@
       "fallbackRouteCount": 0
     },
     "toasts": [
-      "2 region(s) along the route activated.",
       "Saved route loaded."
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "search": "?v=2&a=52.51998&o=13.40504&z=13&s=de%3A9hc",
+  "search": "?v=2&a=52.51998&o=13.40504&z=13",
   "view": {
     "lat": "52.51998",
     "lng": "13.40504",
@@ -20,72 +20,6 @@
   "germanRegions": [
     "de-bb",
     "de-be"
-  ],
-  "regionModes": [
-    [
-      "de-bb",
-      "forcedOn"
-    ],
-    [
-      "de-be",
-      "forcedOn"
-    ],
-    [
-      "de-bw",
-      "forcedOff"
-    ],
-    [
-      "de-by",
-      "forcedOff"
-    ],
-    [
-      "de-hb",
-      "forcedOff"
-    ],
-    [
-      "de-he",
-      "forcedOff"
-    ],
-    [
-      "de-hh",
-      "forcedOff"
-    ],
-    [
-      "de-mv",
-      "forcedOff"
-    ],
-    [
-      "de-ni",
-      "forcedOff"
-    ],
-    [
-      "de-nw",
-      "forcedOff"
-    ],
-    [
-      "de-rp",
-      "forcedOff"
-    ],
-    [
-      "de-sh",
-      "forcedOff"
-    ],
-    [
-      "de-sl",
-      "forcedOff"
-    ],
-    [
-      "de-sn",
-      "forcedOff"
-    ],
-    [
-      "de-st",
-      "forcedOff"
-    ],
-    [
-      "de-th",
-      "forcedOff"
-    ]
   ],
   "flags": {
     "badges": false,

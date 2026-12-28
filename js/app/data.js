@@ -4,13 +4,13 @@ import {
 } from './config.js';
 import { compareTextBase } from './util.js';
 import { map } from './map.js';
-import { appState, filterState, gpxState, regionManualModeById } from './state.js';
+import { appState, filterState, gpxState } from './state.js';
 import { haversineMeters, isPointInBBox } from './geo.js';
 import { debouncedUrlUpdate, defaultCategoryIds } from './url-state.js';
 import {
-  autoActiveRegionIds, buildCombosForStates, buildRegionGeometryCache, getEffectiveActiveRegions,
-  getRegionsIntersectingBounds, getRegionsToLoad, getVisibleStateIds, isRomaniaRegion,
-  normalizeRegionId, normalizeTextToken, renderChecklist, setAutoActiveRegionIds
+  buildCombosForStates, buildRegionGeometryCache, getRegionsIntersectingBounds, getRegionsToLoad,
+  getVisibleStateIds, isRomaniaRegion, normalizeRegionId, normalizeTextToken, refreshActiveRegions,
+  renderChecklist, setAutoActiveRegionIds
 } from './regions.js';
 import { activePoints, renderPois, updateClusteringForViewport } from './poi-layer.js';
 import { getPoiStableId } from './poi-visibility.js';
@@ -293,15 +293,9 @@ export async function applyFilters() {
 }
 
 export function resetAllFilters() {
-  regionManualModeById.clear();
   setAutoActiveRegionIds(getRegionsIntersectingBounds(map.getBounds(), manifestData));
-  filterState.bundeslaender = getEffectiveActiveRegions({
-    autoRegionIds: autoActiveRegionIds,
-    manualModeById: regionManualModeById,
-    allRegionIds: (manifestData.regions || []).map((b) => b.id)
-  });
+  refreshActiveRegions({ triggerFilters: false });
   filterState.kategorien = defaultCategoryIds(manifestData.categories);
-  renderChecklist('blList', manifestData.regions, filterState.bundeslaender, 'bl');
   renderChecklist('catList', manifestData.categories, filterState.kategorien, 'cat');
   resetGpxState();
   appState.showBadges = false;
