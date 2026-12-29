@@ -12,6 +12,12 @@
     return typeof indexedDB !== 'undefined';
   }
 
+  function isQuotaError(err) {
+    return Boolean(err) && (err.name === 'QuotaExceededError' || err.name === 'NS_ERROR_DOM_QUOTA_REACHED' || err.code === 22);
+  }
+
+  // Only when saved routes became unreachable: the database was deleted and recreated, or reading it
+  // failed. A failed write or delete reports its own result instead.
   function notifyOfflineReset() {
     if (hasNotifiedReset) return;
     hasNotifiedReset = true;
@@ -105,28 +111,41 @@
     }
   }
 
-  async function saveOfflineRoute(pkg) {
+  /**
+   * Stores a package. `replace: true` (one saved route at a time): in the localStorage fallback the
+   * stored routes become just this one in a single write, so no room for two copies is needed and the
+   * old ones stay if the write fails. With IndexedDB the caller deletes the others after the write.
+   * Resolves false if the fallback could not store it; rejects with a QuotaExceededError if
+   * IndexedDB is full (nothing was reset, and nothing was written).
+   */
+  async function saveOfflineRoute(pkg, options) {
     if (!pkg || !pkg.id) throw new Error('Offline route package requires id');
-    const db = await openDb();
-    if (!db || !(await ensureRoutesStore(db))) {
-      const map = readFallbackMap();
+    const replace = Boolean(options && options.replace);
+    const writeToFallback = () => {
+      const map = replace ? {} : readFallbackMap();
       map[pkg.id] = pkg;
       return writeFallbackMap(map);
+    };
+    const db = await openDb();
+    if (!db || !(await ensureRoutesStore(db))) {
+      return writeToFallback();
     }
     try {
       return await new Promise((resolve, reject) => {
         const tx = db.transaction(STORE_NAME, 'readwrite');
-        tx.objectStore(STORE_NAME).put(pkg);
+        const req = tx.objectStore(STORE_NAME).put(pkg);
         tx.oncomplete = () => resolve(true);
-        tx.onerror = () => reject(tx.error || new Error('saveOfflineRoute failed'));
-        tx.onabort = () => reject(tx.error || new Error('saveOfflineRoute transaction aborted'));
+        tx.onerror = () => reject(req.error || tx.error || new Error('saveOfflineRoute failed'));
+        tx.onabort = () => reject(tx.error || req.error || new Error('saveOfflineRoute transaction aborted'));
       });
     } catch (err) {
+      if (isQuotaError(err)) {
+        console.warn('[offline-store] saveOfflineRoute: storage full.', err);
+        throw err;
+      }
+      // The route goes to the fallback instead; nothing was reset, so no notice here.
       console.warn('[offline-store] saveOfflineRoute failed, using fallback.', err);
-      notifyOfflineReset();
-      const map = readFallbackMap();
-      map[pkg.id] = pkg;
-      return writeFallbackMap(map);
+      return writeToFallback();
     }
   }
 
@@ -171,8 +190,8 @@
         tx.onabort = () => reject(tx.error || new Error('deleteOfflineRoute transaction aborted'));
       });
     } catch (err) {
+      // A failed delete resets nothing: no notice.
       console.warn('[offline-store] deleteOfflineRoute failed, using fallback.', err);
-      notifyOfflineReset();
       const map = readFallbackMap();
       if (!(id in map)) return false;
       delete map[id];
@@ -225,9 +244,8 @@
     if (!rawText || typeof buildPackageFromRawGpx !== 'function') return null;
     try {
       const pkg = await buildPackageFromRawGpx(rawText);
-      if (pkg?.id) {
-        await saveOfflineRoute(pkg);
-      }
+      // The legacy route stays until it is stored (a GPX without points has nothing to migrate).
+      if (pkg?.id && (await saveOfflineRoute(pkg)) === false) return null;
       localStorage.removeItem(LEGACY_KEY);
       return pkg || null;
     } catch (err) {

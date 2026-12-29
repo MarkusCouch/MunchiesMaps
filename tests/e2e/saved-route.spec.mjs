@@ -3,7 +3,7 @@
 import { test, expect } from '@playwright/test';
 import { writeFile } from 'node:fs/promises';
 import {
-  closeDrawer, getRouteState, importGpx, openApp, openDrawerSection, openPoiPopup, poiMarkers
+  closeDrawer, getRouteState, importGpx, openApp, openDrawerSection, poiMarkers
 } from './helpers.mjs';
 import { readInput, readOfflineDb, seedOfflineDb } from './compat-lib.mjs';
 
@@ -22,15 +22,42 @@ async function saveWithoutTiles(page) {
   await page.addInitScript(() => localStorage.setItem('offlineMapDetail', 'off'));
 }
 
+/** Records every map toast in window.__toasts. */
+async function recordToasts(page) {
+  await page.addInitScript(() => {
+    window.__toasts = [];
+    document.addEventListener('DOMContentLoaded', () => {
+      const toast = document.getElementById('mapToast');
+      new MutationObserver(() => {
+        const text = toast.textContent.trim();
+        if (text) window.__toasts.push(text);
+      }).observe(toast, { childList: true, characterData: true, subtree: true });
+    });
+  });
+}
+
+/** Writes a GPX track of `count` points around Berlin and returns its path. */
+async function writeTrack(testInfo, count, name = 'track.gpx') {
+  const lines = [];
+  for (let i = 0; i < count; i += 1) {
+    const lat = 52.45 + (i / count) * 0.1;
+    const lng = 13.35 + Math.sin(i / 2000) * 0.03;
+    lines.push(`<trkpt lat="${lat.toFixed(6)}" lon="${lng.toFixed(6)}"></trkpt>`);
+  }
+  const gpxPath = testInfo.outputPath(name);
+  await writeFile(gpxPath, `<?xml version="1.0"?><gpx version="1.1" creator="e2e"><trk><trkseg>\n${lines.join('\n')}\n</trkseg></trk></gpx>`);
+  return gpxPath;
+}
+
 async function clickSave(page) {
   await openDrawerSection(page, 'gpxBody');
   await page.click('#gpxSaveBtn');
-  await expect(page.locator('#offlineSaveProgress')).toHaveText(/saved|Could not save/i, { timeout: 60_000 });
+  await expect(page.locator('#offlineSaveProgress')).toHaveText(/saved|Could not save|Not enough storage/i, { timeout: 60_000 });
   return page.locator('#offlineSaveProgress').textContent();
 }
 
 test('a very long GPX track can be saved and replaces the older saved route', async ({ page }, testInfo) => {
-  test.setTimeout(180_000);
+  test.slow();
   // 1 Hz for about 42 hours: Math.min(...lats) used to exceed the call stack here.
   const count = 150_000;
   const lines = [];
@@ -76,26 +103,85 @@ test('a very long GPX track can be saved and replaces the older saved route', as
   expect(pageErrors).toEqual([]);
 });
 
-for (const failure of ['throws', 'returns false']) {
-  test(`a failed save keeps the previously saved route (store ${failure})`, async ({ page }) => {
+const failures = [
+  {
+    name: 'IndexedDB is full',
+    mode: 'quota',
+    message: 'Not enough storage. Your saved route is kept – delete it to save this one.'
+  },
+  { name: 'the localStorage fallback has no room', mode: 'false', message: 'Not enough storage to save this route. Your saved route is kept.' },
+  { name: 'the store fails otherwise', mode: 'error', message: 'Could not save route: broken (test)' }
+];
+for (const failure of failures) {
+  test(`a failed save keeps the previously saved route (${failure.name})`, async ({ page }) => {
     await seedOfflineDb(page, [oldPackage()]);
     await saveWithoutTiles(page);
     const { pageErrors } = await openApp(page, { url: START_URL });
     await importGpx(page);
-    // Writing the new package fails, e.g. because the storage quota is exhausted.
     await page.evaluate((mode) => {
-      window.offlineRouteStore.saveOfflineRoute = mode === 'throws'
-        ? () => Promise.reject(new DOMException('Quota exceeded (test)', 'QuotaExceededError'))
-        : () => Promise.resolve(false);
-    }, failure);
+      window.offlineRouteStore.saveOfflineRoute = {
+        quota: () => Promise.reject(new DOMException('Quota exceeded (test)', 'QuotaExceededError')),
+        false: () => Promise.resolve(false),
+        error: () => Promise.reject(new Error('broken (test)'))
+      }[mode];
+    }, failure.mode);
 
-    expect(await clickSave(page)).toMatch(/^Could not save route/);
+    expect(await clickSave(page)).toBe(failure.message);
     const db = await readOfflineDb(page);
     expect(db.routes.map((route) => route.id)).toEqual([oldPackage().id]);
     expect(await page.evaluate((key) => localStorage.getItem(key), CACHED_ROUTE_KEY)).toBeNull();
     expect(pageErrors).toEqual([]);
   });
 }
+
+test('a full IndexedDB keeps the saved route, writes nothing elsewhere and resets nothing', async ({ page }) => {
+  await seedOfflineDb(page, [oldPackage()]);
+  await recordToasts(page);
+  await saveWithoutTiles(page);
+  const { pageErrors } = await openApp(page, { url: START_URL });
+  await importGpx(page);
+  // Every write fails as with an exhausted quota; reading still works.
+  await page.evaluate(() => {
+    const transaction = IDBDatabase.prototype.transaction;
+    IDBDatabase.prototype.transaction = function quotaTransaction(names, mode, ...rest) {
+      if (mode === 'readwrite') throw new DOMException('Quota exceeded (test)', 'QuotaExceededError');
+      return transaction.call(this, names, mode, ...rest);
+    };
+  });
+
+  expect(await clickSave(page)).toBe('Not enough storage. Your saved route is kept – delete it to save this one.');
+  const db = await readOfflineDb(page);
+  expect(db.routes.map((route) => route.id)).toEqual([oldPackage().id]);
+  expect(await page.evaluate(() => localStorage.getItem('munchiesmaps.offlineRoutes'))).toBeNull();
+  expect(await page.evaluate(() => window.__toasts)).not.toContain(RESET_NOTICE);
+  expect(pageErrors).toEqual([]);
+});
+
+test('without IndexedDB, saving a large route again needs no room for two copies', async ({ page }, testInfo) => {
+  // About 2 MB per package: two packages and the cached GPX copy do not fit into localStorage at once.
+  const count = 30_000;
+  const gpxPath = await writeTrack(testInfo, count);
+  await page.addInitScript(() => Object.defineProperty(window, 'indexedDB', { configurable: true, get: () => undefined }));
+  await saveWithoutTiles(page);
+  const { pageErrors } = await openApp(page, { url: `${START_URL}&c=dw` });
+  await openDrawerSection(page, 'gpxBody');
+  await page.click('#gpxImportNewBtn');
+  await page.setInputFiles('#gpxFileInput', gpxPath);
+  await page.click('#gpxApplyBtn');
+  await expect.poll(async () => (await getRouteState(page)).trackPoints, { timeout: 30_000 }).toBe(count);
+
+  const fallbackIds = () => page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('munchiesmaps.offlineRoutes') || '{}')));
+  expect(await clickSave(page)).toBe('Route saved without offline map tiles.');
+  const [firstId] = await fallbackIds();
+  await page.evaluate(() => { document.getElementById('offlineSaveProgress').textContent = ''; });
+  expect(await clickSave(page)).toBe('Route saved without offline map tiles.');
+  const ids = await fallbackIds();
+  expect(ids).toHaveLength(1);
+  expect(ids[0]).not.toBe(firstId);
+  const cached = await page.evaluate((key) => JSON.parse(localStorage.getItem(key)), CACHED_ROUTE_KEY);
+  expect(cached.offlineRouteId).toBe(ids[0]);
+  expect(pageErrors).toEqual([]);
+});
 
 test('saving again replaces the saved route only after the new one is stored', async ({ page }) => {
   await seedOfflineDb(page, [oldPackage()]);
@@ -164,10 +250,15 @@ test.describe('popups of a saved route package', () => {
       await page.click('#poiHideToggleBtn');
       await expect(page.locator('#poiHideMenu')).toBeVisible();
 
-      const id = await openPoiPopup(page);
       const popup = page.locator('.leaflet-popup');
-      await expect(popup.locator('.popup-favorite-toggle')).toHaveAttribute('data-poi-id', id);
-      await expect(popup.locator('.popup-hide-pill')).toHaveAttribute('data-poi-id', id);
+      await expect(async () => {
+        await poiMarkers(page).first().click({ force: true, timeout: 2_000 });
+        await expect(popup).toHaveCount(1, { timeout: 2_000 });
+      }).toPass({ timeout: 15_000 });
+      const favorite = popup.locator('.popup-favorite-toggle');
+      await expect(favorite, 'favorite button in the popup of a package POI').toHaveAttribute('data-poi-id', /.+/, { timeout: 3_000 });
+      const id = await favorite.getAttribute('data-poi-id');
+      await expect(popup.locator('.popup-hide-pill'), 'hide button in the popup').toHaveAttribute('data-poi-id', id, { timeout: 3_000 });
       if (variant === 'package of version 1.2.0') expect(packageIds.has(id)).toBe(true);
 
       await popup.locator('.popup-favorite-toggle').click();
@@ -178,15 +269,8 @@ test.describe('popups of a saved route package', () => {
 });
 
 test('a broken offline storage shows the reset notice', async ({ page }) => {
+  await recordToasts(page);
   await page.addInitScript(() => {
-    window.__toasts = [];
-    document.addEventListener('DOMContentLoaded', () => {
-      const toast = document.getElementById('mapToast');
-      new MutationObserver(() => {
-        const text = toast.textContent.trim();
-        if (text) window.__toasts.push(text);
-      }).observe(toast, { childList: true, characterData: true, subtree: true });
-    });
     // Every IndexedDB transaction fails, as with a corrupted database.
     IDBDatabase.prototype.transaction = function brokenTransaction() {
       throw new DOMException('broken for the test', 'InvalidStateError');
@@ -194,4 +278,27 @@ test('a broken offline storage shows the reset notice', async ({ page }) => {
   });
   await openApp(page, { url: START_URL });
   await expect.poll(() => page.evaluate(() => window.__toasts)).toContain(RESET_NOTICE);
+});
+
+test('a legacy saved route stays until it could be migrated', async ({ page }) => {
+  const legacyKey = 'munchiesmaps.savedGpxRoute';
+  await recordToasts(page);
+  await page.addInitScript(([key, value]) => {
+    if (!sessionStorage.getItem('legacySeeded')) {
+      sessionStorage.setItem('legacySeeded', '1');
+      localStorage.setItem(key, value);
+    }
+    // IndexedDB is full: the migration cannot store the package.
+    const transaction = IDBDatabase.prototype.transaction;
+    IDBDatabase.prototype.transaction = function quotaTransaction(names, mode, ...rest) {
+      if (mode === 'readwrite') throw new DOMException('Quota exceeded (test)', 'QuotaExceededError');
+      return transaction.call(this, names, mode, ...rest);
+    };
+  }, [legacyKey, readInput('legacy-saved-gpx-route.json').trim()]);
+  const { pageErrors } = await openApp(page, { url: START_URL });
+  await expect.poll(() => page.locator('.leaflet-marker-icon').count()).toBeGreaterThan(0);
+  expect(await page.evaluate((key) => localStorage.getItem(key), legacyKey)).not.toBeNull();
+  expect(await page.evaluate(() => localStorage.getItem('munchiesmaps.offlineRoutes'))).toBeNull();
+  expect(await page.evaluate(() => window.__toasts)).not.toContain(RESET_NOTICE);
+  expect(pageErrors).toEqual([]);
 });

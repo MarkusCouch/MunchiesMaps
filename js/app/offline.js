@@ -141,8 +141,10 @@ async function buildOfflineRoutePackage(rawText, { onProgress } = {}) {
  * Deletes every saved route package except `keptPkg`, with the tiles they stored in Cache Storage.
  * Only called once `keptPkg` is written, so a failed save never leaves the user without a route.
  * @param {OfflineRoutePackage} keptPkg
+ * @param {OfflineRoutePackage[]} previousRows the saved routes before the save (the localStorage
+ *   fallback has already replaced them, but their cached tile URLs may still need deleting)
  */
-async function deleteOtherOfflineRoutesAndTiles(keptPkg) {
+async function deleteOtherOfflineRoutesAndTiles(keptPkg, previousRows) {
   // Packages of this version keep their tiles inline (dataUrl); only older ones referenced tile URLs
   // in the tile cache. Never delete a URL that the kept package still uses.
   const keptTileUrls = new Set((Array.isArray(keptPkg?.mapTexture?.tiles) ? keptPkg.mapTexture.tiles : [])
@@ -154,14 +156,20 @@ async function deleteOtherOfflineRoutesAndTiles(keptPkg) {
     console.warn('[offline-route] new package not listed, older saved routes kept');
     return;
   }
-  for (const row of rows) {
-    if (row.id === keptPkg.id) continue;
-    const pkg = await window.offlineRouteStore.loadOfflineRoute(row.id);
-    if (pkg?.mapTexture?.tiles?.length) {
-      await deleteOfflineTilesForPackage(pkg, { keepUrls: keptTileUrls }).catch(() => {});
+  const others = new Map();
+  [...previousRows, ...rows].forEach((row) => {
+    if (row?.id && row.id !== keptPkg.id) others.set(row.id, row);
+  });
+  for (const row of others.values()) {
+    if (row.mapTexture?.tiles?.length) {
+      await deleteOfflineTilesForPackage(row, { keepUrls: keptTileUrls }).catch(() => {});
     }
     await window.offlineRouteStore.deleteOfflineRoute(row.id);
   }
+}
+
+function isQuotaError(err) {
+  return err?.name === 'QuotaExceededError' || err?.name === 'NS_ERROR_DOM_QUOTA_REACHED' || err?.code === 22;
 }
 
 /** @param {{ onProgress?: (progress: any) => void }} [options] */
@@ -169,15 +177,23 @@ export async function saveCurrentRouteToCache({ onProgress } = {}) {
   if (!appState.hasImportedGpx) return { ok: false, reason: 'no-route' };
   const rawText = (typeof gpxState.rawText === 'string' && gpxState.rawText.trim()) ? gpxState.rawText.trim() : buildRawGpxFromTrackLatLngs();
   if (!rawText) return { ok: false, reason: 'no-raw-gpx' };
+  const previousRows = await listSavedOfflineRoutes();
+  const hasPreviousRoute = previousRows.length > 0;
   try {
     // The previous package stays until the new one is written: building can fail (tiles, memory)
     // and so can writing (storage quota).
     const pkg = await buildOfflineRoutePackage(rawText, { onProgress });
     if (!pkg) return { ok: false, reason: 'package-failed' };
-    // false: neither IndexedDB nor the localStorage fallback could store the package.
-    if (await window.offlineRouteStore.saveOfflineRoute(pkg) === false) {
-      return { ok: false, reason: 'storage-failed' };
+    let stored;
+    try {
+      stored = await window.offlineRouteStore.saveOfflineRoute(pkg, { replace: true });
+    } catch (err) {
+      // IndexedDB is full. The previous route stays; deleting it frees the room.
+      if (isQuotaError(err)) return { ok: false, reason: 'quota-exceeded', hasPreviousRoute };
+      throw err;
     }
+    // false: the localStorage fallback (no IndexedDB) has no room even for this package alone.
+    if (stored === false) return { ok: false, reason: 'storage-failed', hasPreviousRoute };
     const cachedCopy = setCachedGpxRoute({
       gpxRaw: rawText,
       hiddenPoiIds: Array.from(poiVisibilityState.hiddenPoiIds || []),
@@ -194,7 +210,7 @@ export async function saveCurrentRouteToCache({ onProgress } = {}) {
     activeRouteSource = 'offline-route-package';
     // One saved route at a time: the older packages go only now.
     try {
-      await deleteOtherOfflineRoutesAndTiles(pkg);
+      await deleteOtherOfflineRoutesAndTiles(pkg, previousRows);
     } catch (err) {
       console.warn('[offline-route] could not delete older saved routes', err);
     }
@@ -549,6 +565,16 @@ export async function loadSavedRouteFromCache() {
   return renderOfflineRoutePackage(pkg);
 }
 
+/** Writes the updated saved route; false if the store could not (full storage), so callers can say so. */
+async function storeLinkedOfflineRoute(pkg) {
+  try {
+    return (await window.offlineRouteStore.saveOfflineRoute(pkg)) !== false;
+  } catch (err) {
+    console.warn('[offline-route] saved route could not be updated', err);
+    return false;
+  }
+}
+
 export async function updateLinkedOfflineRouteHiddenPoiIds(hiddenIds) {
   if (!window.offlineRouteStore) return false;
   const cached = getCachedGpxRoute();
@@ -560,7 +586,7 @@ export async function updateLinkedOfflineRouteHiddenPoiIds(hiddenIds) {
   const pkgRaw = typeof pkg?.route?.gpxRaw === 'string' ? pkg.route.gpxRaw.trim() : '';
   if (currentRaw && pkgRaw && currentRaw !== pkgRaw) return false;
   pkg.hiddenPoiIds = Array.from(hiddenIds || []);
-  await window.offlineRouteStore.saveOfflineRoute(pkg);
+  if (!(await storeLinkedOfflineRoute(pkg))) return false;
   await listSavedOfflineRoutes();
   return true;
 }
@@ -578,7 +604,7 @@ export async function updateLinkedOfflineRouteFavoritePoiIds(favoriteIds) {
   pkg.favoritePoiIds = Array.isArray(favoriteIds)
     ? favoriteIds.map(String).filter(Boolean)
     : [];
-  await window.offlineRouteStore.saveOfflineRoute(pkg);
+  if (!(await storeLinkedOfflineRoute(pkg))) return false;
   await listSavedOfflineRoutes();
   return true;
 }

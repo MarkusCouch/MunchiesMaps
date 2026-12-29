@@ -285,7 +285,16 @@ export function setupGpxExportButton() {
           }
         } else {
           console.warn('[offline-route] save failed reason', result?.reason);
-          if (result?.reason === 'no-route' || result?.reason === 'no-raw-gpx') {
+          if (result?.reason === 'quota-exceeded' || result?.reason === 'storage-failed') {
+            // Nothing was deleted: the saved route is still there.
+            const message = !result.hasPreviousRoute
+              ? 'Not enough storage to save this route.'
+              : (result.reason === 'quota-exceeded'
+                ? 'Not enough storage. Your saved route is kept – delete it to save this one.'
+                : 'Not enough storage to save this route. Your saved route is kept.');
+            showMapToast(message);
+            setOfflineSaveProgress(message);
+          } else if (result?.reason === 'no-route' || result?.reason === 'no-raw-gpx') {
             showMapToast('No route to save.');
             setOfflineSaveProgress(`Could not save route: ${result?.reason || 'unknown error'}`);
           } else {
