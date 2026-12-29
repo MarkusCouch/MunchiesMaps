@@ -43,7 +43,9 @@ sets the map view (shared view, geolocation or fallback) and runs the first `app
    route, only those that also touch the route are loaded. There is no region menu.
 2. `data.js` (`applyFilters`) loads the GeoJSON of every active region × selected category, with a dataset
    cache, and builds `PoiPoint` objects (`{ id, lat, lng, categoryId, propsRef }`, typed in `state.js`).
-   With a route, only POIs within the route radius are kept.
+   With a route, only POIs within the route radius are kept. A file that does not exist (HTTP 404) is
+   not requested again; any other failed request is retried by the next `applyFilters()`, which also
+   runs when the browser comes back online.
 3. `poi-layer.js` decides which points are shown (hidden POIs, favorites only, badge filters; badges from
    `badges.js`, cached per `opening_hours` string and day) and puts those in view on the map: single
    markers, or clusters above the cluster threshold. A pan or zoom only adds and removes the markers that

@@ -23,6 +23,8 @@ export function setCategoryLabelMap(value) { categoryLabelMap = value; }
 const MANIFEST_URL = `resources/geojson/manifest.json?v=${APP_VERSION}`;
 
 const datasetCache = new Map();
+// Datasets that do not exist (HTTP 404). Other failures (network, 5xx, the service worker's offline
+// 503) are not remembered, so the next applyFilters() tries again.
 const missingCache = new Set();
 export let manifestData = { regions: [], bundeslaender: [], categories: [] };
 export function setManifestData(value) { manifestData = value; }
@@ -98,7 +100,11 @@ export function triggerApplyFilters() {
 
 async function loadGeoJSON(url) {
   const r = await fetch(url);
-  if (!r.ok) throw new Error(`Fetch failed for ${url}: HTTP ${r.status}`);
+  if (!r.ok) {
+    const err = /** @type {Error & { status?: number }} */ (new Error(`Fetch failed for ${url}: HTTP ${r.status}`));
+    err.status = r.status;
+    throw err;
+  }
   return await r.json();
 }
 
@@ -210,7 +216,7 @@ async function ensureDataset(bundeslandId, categoryId) {
           category: categoryId
         });
       }
-      missingCache.add(key);
+      if (err?.status === 404) missingCache.add(key);
     }
     return null;
   }
