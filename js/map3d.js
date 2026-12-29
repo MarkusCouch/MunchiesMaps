@@ -36,6 +36,8 @@
   var currentPoints = [];
   var routeSignature = '';
   var ignoreNextLeafletMove = false;
+  // Box zoom (Shift+drag) moves the camera without an originalEvent; the move after 'boxzoomend' is the user's.
+  var boxZoomPending = false;
   // A shared link with 3d=1: opened by openFromUrl() once the app has applied the link's view.
   var openFromUrlPending = false;
   var refreshTimer = null;
@@ -399,6 +401,7 @@
     });
     map3d.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'top-left');
     map3d.addControl(new maplibregl.TerrainControl({ source: 'dem', exaggeration: TERRAIN_EXAGGERATION }), 'top-left');
+    map3d.on('boxzoomend', function () { boxZoomPending = true; });
     // 3D -> 2D: move the Leaflet map so region loading, filters and the URL follow the 3D camera.
     map3d.on('moveend', function (e) {
       if (!active) return;
@@ -407,9 +410,11 @@
       // A move that mirrors the Leaflet map must not be written back (rounding could drift).
       if (e && e.fromLeaflet) return;
       // Only camera moves of the user (mouse, keyboard, controls, cluster click) carry an
-      // originalEvent. Anything else (resize, a re-open) must not overwrite the Leaflet view, which
-      // stays the source of truth.
-      if (!e || !e.originalEvent) {
+      // originalEvent, plus the box zoom flagged above. Anything else (resize, a re-open) must not
+      // overwrite the Leaflet view, which stays the source of truth.
+      var byUser = Boolean((e && e.originalEvent) || boxZoomPending);
+      boxZoomPending = false;
+      if (!byUser) {
         bridge.updateUrl();
         return;
       }
@@ -445,9 +450,12 @@
     btn.setAttribute('aria-label', isOn ? 'Switch to 2D map' : 'Switch to 3D map');
     btn.title = isOn ? '2D map' : '3D map';
     btn.textContent = isLoading ? '…' : (isOn ? '2D' : '3D');
+    if (isLoading) btn.setAttribute('aria-busy', 'true'); else btn.removeAttribute('aria-busy');
     btn.classList.toggle('is-active', isOn);
+    // Also while loading (a shared 3D link waits for the start view): rain mode would remember the
+    // view of that moment and restore it when the 3D view switches it off.
     var rainBtn = $('rainRadarBtn');
-    if (rainBtn) rainBtn.disabled = isOn;
+    if (rainBtn) rainBtn.disabled = isOn || Boolean(isLoading);
   }
 
   function open() {
