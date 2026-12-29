@@ -108,4 +108,21 @@ workflow `sw-build-id.yml` runs it anyway.
 - **Data:** the pipeline in `fetch_data/` and the fetch workflows update `resources/geojson/`
   ([.github/workflows/README.md](.github/workflows/README.md)). Never rename a region id (POI ids above).
 
+### Agent team (Claude Code)
+
+Six subagents in [`.claude/agents/`](.claude/agents/), each with its role, the project's rules and the checks
+it must run:
+
+| Agent | Role |
+|---|---|
+| `tech-lead` | plans a request as tasks for the others, reviews changes (does not edit code) |
+| `frontend-dev` | app modules, `index.html`, CSS, Leaflet, service worker |
+| `data-engineer` | `fetch_data/` pipeline, `manifest.json`, data checks, SEO pages |
+| `qa-engineer` | e2e, compatibility and regression tests, performance measurements |
+| `devops-release` | CI workflows, dependencies, `vendor/`, stamps, deployment |
+| `ux-a11y` | usability and accessibility audits (WCAG 2.2 AA), proposals for visible changes |
+
+Usual flow: `tech-lead` plans → `frontend-dev` / `data-engineer` implement → `qa-engineer` (and `ux-a11y`
+for visible changes) check → `tech-lead` reviews. A PR is opened or merged only on the user's request.
+
 Background on how the code got here: [docs/refactor/README.md](docs/refactor/README.md).
