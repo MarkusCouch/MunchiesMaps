@@ -45,7 +45,10 @@ test('a very long GPX track can be saved and replaces the older saved route', as
   const gpxPath = testInfo.outputPath('long-track.gpx');
   await writeFile(gpxPath, `<?xml version="1.0"?><gpx version="1.1" creator="e2e"><trk><trkseg>\n${lines.join('\n')}\n</trkseg></trk></gpx>`);
 
+  // The older saved route as users have it: the package and the cached copy linked to it.
   await seedOfflineDb(page, [oldPackage()]);
+  await page.evaluate(([key, value]) => localStorage.setItem(key, value),
+    [CACHED_ROUTE_KEY, readInput('cached-gpx-route-v2-linked.json').trim()]);
   await saveWithoutTiles(page);
   const { pageErrors } = await openApp(page, { url: START_URL });
   await openDrawerSection(page, 'gpxBody');
@@ -115,6 +118,29 @@ test('saving again replaces the saved route only after the new one is stored', a
   expect(db.routes).toHaveLength(1);
   const cached = await page.evaluate((key) => JSON.parse(localStorage.getItem(key)), CACHED_ROUTE_KEY);
   expect(cached.offlineRouteId).toBe(db.routes[0].id);
+});
+
+test('without IndexedDB, saving replaces the route stored in localStorage', async ({ page }) => {
+  const fallbackKey = 'munchiesmaps.offlineRoutes';
+  const oldIds = Object.keys(JSON.parse(readInput('offline-routes-fallback.json')));
+  await page.addInitScript(([key, value]) => {
+    Object.defineProperty(window, 'indexedDB', { configurable: true, get: () => undefined });
+    if (!sessionStorage.getItem('fallbackSeeded')) {
+      sessionStorage.setItem('fallbackSeeded', '1');
+      localStorage.setItem(key, value);
+    }
+  }, [fallbackKey, readInput('offline-routes-fallback.json').trim()]);
+  await saveWithoutTiles(page);
+  const { pageErrors } = await openApp(page, { url: START_URL });
+  await importGpx(page);
+
+  expect(await clickSave(page)).toBe('Route saved without offline map tiles.');
+  const ids = await page.evaluate((key) => Object.keys(JSON.parse(localStorage.getItem(key))), fallbackKey);
+  expect(ids).toHaveLength(1);
+  expect(oldIds).not.toContain(ids[0]);
+  const cached = await page.evaluate((key) => JSON.parse(localStorage.getItem(key)), CACHED_ROUTE_KEY);
+  expect(cached.offlineRouteId).toBe(ids[0]);
+  expect(pageErrors).toEqual([]);
 });
 
 test.describe('popups of a saved route package', () => {
