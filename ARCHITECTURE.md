@@ -35,7 +35,8 @@ flowchart LR
 **Start.** `js/boot.js` sets the theme before the first paint and registers the service worker. The
 vendor libraries and classic scripts load, then `main.js` and the modules it imports. `main.js` wires
 everything in a fixed order: it loads the manifest (`data.js`), applies the URL state (`url-state.js`),
-sets the map view (shared view, geolocation or fallback) and runs the first `applyFilters()`.
+sets the map view (shared view, geolocation or fallback), opens the 3D view if the link asks for it
+(`3d=1`, only now so that it starts at the link's view) and runs the first `applyFilters()`.
 
 **From data to markers.**
 

@@ -100,3 +100,30 @@ test('3D view hides POIs below the minimum POI zoom like the 2D map', async ({ p
   await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getDisplayMode())).toBe('hidden');
   await expect(page.locator('#map3d .map3d-marker')).toHaveCount(0);
 });
+
+test('a shared 3D link keeps its view when the manifest arrives late', async ({ page }) => {
+  // The 3D view used to open before the app had applied the link's view: it then wrote the fallback
+  // view (zoom 11) into the URL and the Leaflet map.
+  await page.context().route(/elevation-tiles-prod/, (route) => route.abort());
+  await page.route(/resources\/geojson\/manifest\.json/, async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+    await route.continue();
+  });
+  const { pageErrors } = await openApp(page, { url: 'index.html?v=2&a=52.52000&o=13.40500&z=13&3d=1&p=45&r=30' });
+  const button = page.locator('#map3dBtn');
+  test.skip(await button.isHidden(), 'No WebGL in this browser.');
+  await expect(button).toHaveAttribute('aria-pressed', 'true', { timeout: 20_000 });
+  await expect(page.locator('#map3d canvas.maplibregl-canvas')).toBeVisible();
+  await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getPoiCount())).not.toBeNull();
+  // Give a late camera event the chance to overwrite the view.
+  await page.waitForTimeout(1500);
+  const view = await page.evaluate(() => ({ zoom: map.getZoom(), lat: map.getCenter().lat, lng: map.getCenter().lng }));
+  expect(view.zoom).toBe(13);
+  expect(view.lat).toBeCloseTo(52.52, 3);
+  expect(view.lng).toBeCloseTo(13.405, 3);
+  await expect(page).toHaveURL(/[?&]z=13(&|$)/);
+  await expect(page).toHaveURL(/[?&]3d=1/);
+  await expect(page).toHaveURL(/[?&]p=45/);
+  await expect(page).toHaveURL(/[?&]r=30/);
+  expect(pageErrors).toEqual([]);
+});

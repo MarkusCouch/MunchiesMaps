@@ -55,6 +55,8 @@ interface MunchiesGpxApi {
 /** js/map3d.js */
 interface MunchiesMap3DApi {
   init(options: any): void;
+  /** Opens the 3D view if the start URL asked for it (3d=1); called once the start view is set. */
+  openFromUrl(): Promise<void>;
   open(): void;
   close(): void;
   isActive(): boolean;

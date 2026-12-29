@@ -365,6 +365,8 @@ updatePoiHideControlsVisibility();
     }
     updateUrlFromCurrentState({ replace: true });
   }
+  // A shared link with 3d=1 opens the 3D view only now, at the view of the link.
+  window.MunchiesMap3D?.openFromUrl();
   setAutoActiveRegionIds(getRegionsIntersectingBounds(map.getBounds(), manifestData));
   refreshActiveRegions({ triggerFilters: false });
   map.whenReady(() => map.invalidateSize());
@@ -378,4 +380,5 @@ updatePoiHideControlsVisibility();
   console.warn('Loading warning:', err);
   showMapToast('Loading warning. Running in reduced mode.');
   map.setView(FALLBACK_VIEW.center, FALLBACK_VIEW.zoom);
+  window.MunchiesMap3D?.openFromUrl();
 });
