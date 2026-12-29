@@ -1,27 +1,13 @@
 # URL state format
 
-## Region state (v=2)
+## Regions: not part of the URL
 
-The region filter uses a compact URL state in the query string:
+The regions follow the map view: the app loads the regions whose area intersects the viewport. Links and
+bookmarks therefore carry no region selection; the view (`a`, `o`, `z`) decides which POIs are shown.
 
-- `v=2`
-- `s=<country-code>:<base36-bitmask>[;<country-code>:<base36-bitmask>...]`
-- Example: `?v=2&s=de:8;cz:3f2`
-
-Encoding rules:
-
-1. Every country has a fixed region order (`REGION_ORDER` in `index.html`).
-2. Active region = `1`, inactive region = `0`.
-3. Bit string is converted to an integer and then to Base36.
-4. Missing country entries in `s` mean default selection for that country.
-5. Generated URLs only write canonical short country codes (for example `de`, `cz`, `ch`, `at`, `gb`).
-6. Generated URLs omit countries whose bitmask is `0` or equal to the default selection.
-7. Only regions the user switched on/off in the region menu are written. Regions that are merely active
-   because they are inside the current viewport ("auto") are recomputed on load and never written, so a
-   reload or bookmark cannot freeze them.
-8. On read, only the countries present in `s` are forced on/off; all other regions stay automatic.
-9. German region ids are ISO 3166-2 (`de-bw` … `de-th`) in the same order as the former long ids, so old
-   `de:<mask>` links keep their meaning.
+Older links can still contain a region selection from the former region menu: `s=<country-code>:<base36-bitmask>[;…]`
+(`v=2`) or `states=` (older). They open normally; the region part is ignored and dropped from the address bar
+at the next URL update.
 
 ## Additional share-state params
 
@@ -46,13 +32,10 @@ Legacy URLs that include these params are still parsed.
 
 Still accepted on read:
 
-- Current compact `v=2&s=...` URLs.
-- Older legacy `states=` (and legacy `s=` list) URLs.
-- Country aliases and long IDs already seen in old links (for example `de` and `germany`, `cz` and `czechia`, `gb` and `great-britain`).
+- `v=2` and `v=1` links, and links without a version.
+- Legacy parameter names: `lat`, `lng`, `zoom`, `theme`, `badges`, `hideNoBadges`, `includeMissing`,
+  `minPoiZoom`, `categories`.
+- Region selections (`s=`, `states=`): accepted and ignored, see above.
 
-If old URLs contain duplicate country aliases, values are merged safely. A `0` bitmask from one alias never overwrites a non-zero bitmask from another alias.
-Example normalization:
-- Input: `cz:1o;pl:pa8;czechia:1o;germany:cnc;poland:pa8`
-- Output: `cz:1o;de:cnc;pl:pa8`
-
-After parsing a legacy/expanded URL, the app normalizes it once with `history.replaceState` to the minimal canonical URL (no reload, no extra history entry).
+Once the map shows the view, the app writes the minimal canonical URL with `history.replaceState` (no
+reload, no extra history entry).

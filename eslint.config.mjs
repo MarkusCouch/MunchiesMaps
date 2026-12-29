@@ -27,13 +27,8 @@ const pageGlobalsForTests = {
   appState: 'readonly',
   filterState: 'readonly',
   poiVisibilityState: 'readonly',
-  regionManualModeById: 'readonly',
   activeRouteSource: 'readonly',
-  parseOpeningHours: 'readonly',
-  parseRegionStateParam: 'readonly',
-  setManualRegionMode: 'readonly',
-  refreshEffectiveRegionState: 'readonly',
-  REGION_ORDER: 'readonly' // only in the version before the refactor (tests/e2e/compat.spec.mjs)
+  parseOpeningHours: 'readonly'
 };
 
 const sharedRules = {

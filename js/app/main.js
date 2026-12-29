@@ -2,7 +2,7 @@
 import { DEFAULT_GPX_RADIUS_KM, DEFAULT_MARKER_SIZE, OFFLINE_PACKAGE_VERSION } from './config.js';
 import { on, qs } from './util.js';
 import { FALLBACK_VIEW, map } from './map.js';
-import { appState, filterState, gpxState, poiVisibilityState, regionManualModeById } from './state.js';
+import { appState, filterState, gpxState, poiVisibilityState } from './state.js';
 import {
   activeBaseLayer, applyTheme, DARK_TILES, handleTileLayerError, LIGHT_TILES, setActiveBaseLayer,
   setBaseLayers, setupThemeToggle
@@ -11,17 +11,17 @@ import {
   setAccordionHandlers, setAppVersion, setupDrawer, setupDrawerWidthMeasurement, showMapToast
 } from './ui.js';
 import {
-  applyShareStateFromUrl, debouncedUrlUpdate, hasPendingSharedView, parseRegionStateParam,
-  pendingSharedView, runRegionStateSelfChecks, setPendingSharedViewSeen, setupSharedViewPrompt,
-  syncRegionOrderFromManifest, updateSharedViewPromptVisibility, updateUrlFromCurrentState
+  applyShareStateFromUrl, debouncedUrlUpdate, hasPendingSharedView, pendingSharedView,
+  setPendingSharedViewSeen, setupSharedViewPrompt, updateSharedViewPromptVisibility,
+  updateUrlFromCurrentState
 } from './url-state.js';
 import { setupIntroPopup } from './intro.js';
 import { createClusterIcon, getLayerMarkerIcon } from './icons.js';
 import { parseOpeningHours } from './badges.js';
 import { googleMapsIOSSchemeUrl, googleMapsWebUrl, isIOS, popupHtml } from './popup.js';
 import {
-  debouncedAutoRegionUpdate, getRegionsIntersectingBounds, refreshEffectiveRegionState,
-  renderChecklist, selectAll, selectNone, setAutoActiveRegionIds, setManualRegionMode
+  debouncedAutoRegionUpdate, getRegionsIntersectingBounds, refreshActiveRegions, renderChecklist,
+  selectAll, selectNone, setAutoActiveRegionIds
 } from './regions.js';
 import { applyFilters, loadManifest, manifestData, setCategoryLabelMap, setManifestData } from './data.js';
 import {
@@ -60,11 +60,7 @@ import { goToUserLocation, tryGetInitialGeolocation, updateUserLocationLayers } 
 Object.assign(window, {
   poiVisibilityState,
   filterState,
-  regionManualModeById,
-  parseOpeningHours,
-  parseRegionStateParam,
-  setManualRegionMode,
-  refreshEffectiveRegionState
+  parseOpeningHours
 });
 Object.defineProperty(window, 'activeRouteSource', { get: () => activeRouteSource, configurable: true });
 
@@ -276,7 +272,6 @@ on(qs('#poiHideMenu'), 'click', async (event) => {
   updatePoiHideControlsVisibility();
 });
 updatePoiHideControlsVisibility();
-runRegionStateSelfChecks();
 
 (async () => {
   setAccordionHandlers();
@@ -335,7 +330,6 @@ runRegionStateSelfChecks();
       setManifestData({ regions: [], bundeslaender: [], categories: [] });
     }
   }
-  syncRegionOrderFromManifest(manifestData.regions);
 
   setCategoryLabelMap((manifestData.categories || []).reduce((acc, cat) => {
     acc[cat.id] = cat.label;
@@ -345,7 +339,6 @@ runRegionStateSelfChecks();
   applyShareStateFromUrl(manifestData);
   setAutoActiveRegionIds(getRegionsIntersectingBounds(map.getBounds(), manifestData));
 
-  renderChecklist('blList', manifestData.regions, filterState.bundeslaender, 'bl');
   renderChecklist('catList', manifestData.categories, filterState.kategorien, 'cat');
 
   const hasShared = hasPendingSharedView();
@@ -366,7 +359,7 @@ runRegionStateSelfChecks();
     updateUrlFromCurrentState({ replace: true });
   }
   setAutoActiveRegionIds(getRegionsIntersectingBounds(map.getBounds(), manifestData));
-  refreshEffectiveRegionState({ triggerFilters: false, rerenderChecklist: true, updateUrl: false });
+  refreshActiveRegions({ triggerFilters: false });
   map.whenReady(() => map.invalidateSize());
   await applyFilters();
   await autoLoadSavedRouteWhenOffline();

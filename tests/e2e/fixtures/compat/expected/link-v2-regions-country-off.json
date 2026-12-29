@@ -17,72 +17,9 @@
     "toilets_public",
     "vending_snacks"
   ],
-  "germanRegions": [],
-  "regionModes": [
-    [
-      "de-bb",
-      "forcedOff"
-    ],
-    [
-      "de-be",
-      "forcedOff"
-    ],
-    [
-      "de-bw",
-      "forcedOff"
-    ],
-    [
-      "de-by",
-      "forcedOff"
-    ],
-    [
-      "de-hb",
-      "forcedOff"
-    ],
-    [
-      "de-he",
-      "forcedOff"
-    ],
-    [
-      "de-hh",
-      "forcedOff"
-    ],
-    [
-      "de-mv",
-      "forcedOff"
-    ],
-    [
-      "de-ni",
-      "forcedOff"
-    ],
-    [
-      "de-nw",
-      "forcedOff"
-    ],
-    [
-      "de-rp",
-      "forcedOff"
-    ],
-    [
-      "de-sh",
-      "forcedOff"
-    ],
-    [
-      "de-sl",
-      "forcedOff"
-    ],
-    [
-      "de-sn",
-      "forcedOff"
-    ],
-    [
-      "de-st",
-      "forcedOff"
-    ],
-    [
-      "de-th",
-      "forcedOff"
-    ]
+  "germanRegions": [
+    "de-bb",
+    "de-be"
   ],
   "flags": {
     "badges": false,

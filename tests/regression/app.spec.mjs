@@ -131,7 +131,7 @@ test.describe('panning', () => {
 });
 
 test.describe('drawer', () => {
-  const SECTIONS = ['catSection', 'badgesBody', 'gpxBody', 'optionsBody', 'blSection', 'clusterBody', 'zoomBody', 'feedbackBody'];
+  const SECTIONS = ['catSection', 'badgesBody', 'gpxBody', 'optionsBody', 'clusterBody', 'zoomBody', 'feedbackBody'];
 
   test('every drawer section', async ({ page }) => {
     const rec = await openApp(page, BERLIN_Z13);
@@ -144,7 +144,7 @@ test.describe('drawer', () => {
       await settle(page, rec);
       await expect(page.locator('#layerDrawer')).toHaveScreenshot(`drawer-${target}.png`);
       expect(await domOutline(page, '#layerDrawer')).toMatchSnapshot(`drawer-${target}.dom.txt`);
-      // Nested sections (region, cluster, zoom) live inside "optionsBody": keep that one open.
+      // Nested sections (cluster, zoom) live inside "optionsBody": keep that one open.
       if (target !== 'optionsBody') await collapseSection(page, rec, target);
     }
     await collapseSection(page, rec, 'optionsBody');
@@ -152,16 +152,10 @@ test.describe('drawer', () => {
     expect(await appState(page)).toMatchSnapshot('drawer-closed.state.json');
   });
 
-  test('country group expanded, region switched off and kept after reload', async ({ page }) => {
-    const rec = await openApp(page, view('52.52000', '13.40500', 14));
-    await expandSection(page, rec, 'blSection');
-    const group = page.locator('#blList .country-group', { has: page.locator('input[value="de-be"]') });
-    await group.locator('.country-header-toggle').click();
-    await settle(page, rec);
-    await group.locator('input[value="de-be"]').scrollIntoViewIfNeeded();
-    await expect(page.locator('#layerDrawer')).toHaveScreenshot('region-germany-expanded.png');
-    await group.locator('input[value="de-be"]').click();
-    await settle(page, rec);
+  test('old link with Berlin switched off in the former region menu', async ({ page }) => {
+    // s=de:<mask>: all German regions except de-be (Berlin). The region menu was removed; such a
+    // link now shows the POIs of the viewport, Berlin included.
+    const rec = await openApp(page, view('52.52000', '13.40500', 14, '&s=de%3A188v'));
     await snapshotAll(page, 'region-berlin-off');
     await page.reload();
     await settle(page, rec);

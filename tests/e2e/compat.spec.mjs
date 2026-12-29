@@ -9,7 +9,7 @@ import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import {
-  APP_ROOT, BERLIN_GPX, CACHED_ROUTE_KEY, EXPECTED_DIR, FALLBACK_ROUTES_KEY, LEGACY_ROUTE_KEY, RECORD, START_URL,
+  APP_ROOT, BERLIN_GPX, CACHED_ROUTE_KEY, FALLBACK_ROUTES_KEY, LEGACY_ROUTE_KEY, RECORD, START_URL,
   captureState, closeDrawer, download, importBackup, importRoute, inputPath, loadSavedRoute,
   matchExpected, normalizeBackup, openApp, openDrawerSection, preparePage, readInput, readOfflineDb,
   seedOfflineDb, settle, summarizeGpx, summarizeRoutePackage, waitFor, writeInput
@@ -78,7 +78,8 @@ test.describe('compatibility', () => {
 
   test.describe('share links and bookmarks', () => {
     // Every format a link out there may have: current (v=2), v=1 names, no version, SEO deep links,
-    // region masks, country aliases and invalid values.
+    // region masks, country aliases and invalid values. Region selections (s=, states=) are ignored
+    // since the region menu was removed: the regions follow the viewport.
     const LINKS = {
       'v2-basic': 'v=2&a=52.52000&o=13.40500&z=13',
       'v2-all-options': 'v=2&a=48.13700&o=11.57500&z=13&t=d&b=1&h=1&m=1&pz=11&c=bc,ff,tp',
@@ -105,22 +106,6 @@ test.describe('compatibility', () => {
         expect(tracker.pageErrors).toEqual([]);
       });
     }
-
-    test('region bit order', async ({ page }) => {
-      // Each bit of an s=<country>:<mask> link must still mean the same region.
-      const tracker = await preparePage(page);
-      await openApp(page, tracker);
-      const order = RECORD === 'expected'
-        ? await page.evaluate(() => REGION_ORDER) // a script global in the old version
-        : JSON.parse(readFileSync(path.join(EXPECTED_DIR, 'region-order.json'), 'utf8')).order;
-      const probes = await page.evaluate((orderByCountry) => Object.fromEntries(
-        Object.entries(orderByCountry).map(([country, ids]) => [country, ids.map((_, index) => {
-          const mask = (1n << BigInt(ids.length - 1 - index)).toString(36);
-          return [...(parseRegionStateParam(`${country}:${mask}`)[country] || [])];
-        })])
-      ), order);
-      matchExpected('region-order', { order, probes });
-    });
   });
 
   test.describe('route backups', () => {

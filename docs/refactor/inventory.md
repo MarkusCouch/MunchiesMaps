@@ -17,7 +17,7 @@ results recorded from that version (see [its fixtures](../../tests/e2e/fixtures/
 | POIs | 10 categories, region datasets loaded for the viewport, clustering above a threshold, min POI zoom | drawer |
 | POIs | Night badges (24/7 + moon) from `opening_hours`, "hide POIs without badge", "include missing hours" | `#badgesBody` |
 | POIs | Popup with name, category, details, links (Google Maps, Mapy.com for shelters), favorite + hide pills | marker click |
-| Filters | Category checklist (all/none), Country → Region checklist (manual on/off vs. automatic by viewport) | `#catList`, `#blList` |
+| Filters | Category checklist (all/none); regions follow the viewport (the region menu was removed) | `#catList` |
 | Route | GPX import (radius around route, km markers), POIs near route only | `#gpxBody` |
 | Route | Hide POIs (single / multiple tap), show hidden, restore hidden (confirm dialog), favorites, favorites only, save hidden | `#poiHideMenu` |
 | Route | Save route offline (IndexedDB) incl. tile snapshot (`Offline Map detail`), load / delete saved route | `#gpxSaveBtn` |
@@ -40,17 +40,15 @@ Full format: [`URL_STATE.md`](../../URL_STATE.md). Writer omits defaults; reader
 |---|---|---|
 | `v` | schema version (`2`; `1` still accepted) | — |
 | `a`, `o`, `z` | Leaflet center lat / lng (5 decimals) and zoom | `lat`, `lng`, `zoom` |
-| `s` | region state `cc:<base36 bitmask>;…` (only manual overrides) | `states`, long country ids |
+| `s` | region selection of older links, **ignored** on read and never written (regions follow the viewport) | `states` |
 | `c` | categories as codes, only when ≠ default (`ff tp dw sh ac fu sm vc bc ki`) | full category ids |
 | `t` | theme `d` (omitted for light) | `theme` |
 | `b`, `h`, `m` | badges / hide-no-badges / include-missing (`0`/`1`, omitted when false) | `badges`, `hideNoBadges`, `includeMissing` |
 | `pz` | min POI zoom, omitted when `9` | `minPoiZoom` |
 | `3d`, `p`, `r` | 3D view open, pitch (default 60), bearing (default 0) | — |
 
-Region bit order comes from `REGION_ORDER` / the manifest and is **frozen per country**. Reordering breaks
-old links, and so does appending a region to an existing country: the decoder pads a mask to the current
-number of regions, so every old mask of that country then points to the next region. A new country is
-safe.
+Since the region menu was removed, links carry no regions: `s` and `states` are ignored, so new or
+reordered regions in the manifest cannot break a link.
 
 ## Persistent browser storage
 
@@ -103,7 +101,7 @@ safe.
 | Global | Defined in | Used by |
 |---|---|---|
 | `window.map`, `window.appState` | `js/app/map.js`, `js/app/state.js` | `js/map3d.js` callbacks, e2e tests |
-| `poiVisibilityState`, `filterState`, `regionManualModeById`, `activeRouteSource` (getter), `parseOpeningHours`, `parseRegionStateParam`, `setManualRegionMode`, `refreshEffectiveRegionState` | put on `window` by `js/app/main.js` (former inline-script globals) | e2e tests (`tests/e2e/helpers.mjs`, `smoke.spec.mjs`, `seo.spec.mjs`) |
+| `poiVisibilityState`, `filterState`, `activeRouteSource` (getter), `parseOpeningHours` | put on `window` by `js/app/main.js` (former inline-script globals) | e2e tests (`tests/e2e/helpers.mjs`, `smoke.spec.mjs`, `seo.spec.mjs`) |
 | `window.rainRadar` | `js/app/rain.js` (`setupRainRadar`) | share URL writer, 3D view |
 | `MunchiesMap3D` | `js/map3d.js` | `js/app/main.js` |
 | `MunchiesRainRadar`, `MunchiesRainMotion` | `js/rain-*.js` | `js/app/rain.js`, unit tests |

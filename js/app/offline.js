@@ -508,7 +508,6 @@ export async function loadSavedRouteFromCache() {
     await handleGpxApply({
       rawGpxText: cached.gpxRaw,
       skipFitToTrack: false,
-      autoSelectRegions: true,
       uiModeAfterApply: 'cache-found',
       routeSource: 'gpx-cache',
       hiddenPoiIds: Array.isArray(cached.hiddenPoiIds) ? cached.hiddenPoiIds : [],

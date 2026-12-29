@@ -386,8 +386,7 @@ export function setupGpxExportButton() {
             hiddenPoiIds,
             favoritePoiIds: backup.favoritePoiIds,
             uiModeAfterApply: 'import-open',
-            skipFitToTrack: false,
-            autoSelectRegions: true
+            skipFitToTrack: false
           });
           if (backup.radiusMeters) {
             const radiusKm = clampRadiusKm(backup.radiusMeters / 1000);

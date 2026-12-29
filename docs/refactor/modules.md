@@ -35,12 +35,12 @@ The only additions are `import`/`export` lines and a few setter functions (see [
 | `geo.js` | Geometry helpers: bounding boxes, distances, tile coordinates |
 | `theme.js` | Light/dark theme and the matching base tile layers |
 | `ui.js` | Generic UI: toast, clipboard, drawer, accordions, app version |
-| `url-state.js` | Share URL format: region/category encoding, reading and writing the URL, shared-view prompt |
+| `url-state.js` | Share URL format: reading and writing the URL (view, categories, settings), shared-view prompt |
 | `intro.js` | Intro popup on the first visit |
 | `icons.js` | Category icons, marker and cluster icons |
 | `badges.js` | Opening-hours badges (open 24h, open at night) based on opening_hours.js |
 | `popup.js` | POI popup content, map app links, field formatting |
-| `regions.js` | Region selection: manual/auto modes, region checklist, viewport- and route-based selection |
+| `regions.js` | Active regions (the ones in the viewport), regions to load for the view or a route, category checklist |
 | `data.js` | Manifest and GeoJSON loading, dataset cache, filter pipeline (`applyFilters`) |
 | `poi-layer.js` | POI markers on the map: marker cache, grid index, plain vs. cluster rendering |
 | `poi-visibility.js` | Favorite and hidden POIs on a route, hide menu |
