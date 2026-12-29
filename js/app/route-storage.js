@@ -36,8 +36,15 @@ export function getCachedGpxRoute() {
   return null;
 }
 
+/** @returns {boolean} false if localStorage refused it (quota: a long GPX track does not fit). */
 export function setCachedGpxRoute(route) {
-  localStorage.setItem(GPX_CACHE_STORAGE_KEY, JSON.stringify(route));
+  try {
+    localStorage.setItem(GPX_CACHE_STORAGE_KEY, JSON.stringify(route));
+    return true;
+  } catch (err) {
+    console.warn('[gpx-cache] route could not be cached', err);
+    return false;
+  }
 }
 
 export function updateCachedGpxHiddenPoiIds(hiddenPoiIds) {
@@ -47,24 +54,22 @@ export function updateCachedGpxHiddenPoiIds(hiddenPoiIds) {
 
   const cached = getCachedGpxRoute();
   if (cached?.gpxRaw && cached.gpxRaw.trim() === rawText) {
-    setCachedGpxRoute({
+    return setCachedGpxRoute({
       ...cached,
       gpxRaw: cached.gpxRaw,
       hiddenPoiIds: hiddenIdsArray,
       savedAt: cached.savedAt || new Date().toISOString()
     });
-    return true;
   }
 
   const hasSavedRouteState = hasSavedGpxRoute();
   if (!hasSavedRouteState) return false;
-  setCachedGpxRoute({
+  return setCachedGpxRoute({
     ...(cached && typeof cached === 'object' ? cached : {}),
     gpxRaw: rawText,
     hiddenPoiIds: hiddenIdsArray,
     savedAt: cached?.savedAt || new Date().toISOString()
   });
-  return true;
 }
 
 export function updateCachedGpxFavoritePoiIds(favoritePoiIds) {
@@ -76,24 +81,22 @@ export function updateCachedGpxFavoritePoiIds(favoritePoiIds) {
 
   const cached = getCachedGpxRoute();
   if (cached?.gpxRaw && cached.gpxRaw.trim() === rawText) {
-    setCachedGpxRoute({
+    return setCachedGpxRoute({
       ...cached,
       gpxRaw: cached.gpxRaw,
       favoritePoiIds: favoriteIdsArray,
       savedAt: cached.savedAt || new Date().toISOString()
     });
-    return true;
   }
 
   const hasSavedRouteState = hasSavedGpxRoute();
   if (!hasSavedRouteState) return false;
-  setCachedGpxRoute({
+  return setCachedGpxRoute({
     ...(cached && typeof cached === 'object' ? cached : {}),
     gpxRaw: rawText,
     favoritePoiIds: favoriteIdsArray,
     savedAt: cached?.savedAt || new Date().toISOString()
   });
-  return true;
 }
 
 export async function listSavedOfflineRoutes() {

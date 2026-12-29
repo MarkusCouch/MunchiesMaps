@@ -57,8 +57,9 @@ sets the map view (shared view, geolocation or fallback) and runs the first `app
 
 **Route.** `route.js` imports a GPX file (`js/gpx-utils.js`), draws the track and kilometre markers and
 shows only POIs near the track. `offline.js` saves a route package to IndexedDB
-(`js/offline-route-store.js`) with map tiles from `offline-tiles.js`; `export.js` writes GPX exports and
-JSON route backups (`js/route-state.js`).
+(`js/offline-route-store.js`) with map tiles from `offline-tiles.js`; the previously saved package is
+deleted only once the new one is stored. `export.js` writes GPX exports and JSON route backups
+(`js/route-state.js`).
 
 ## Contracts
 

@@ -28,6 +28,28 @@ export function bboxTouchesOrIntersects(a, b, marginDeg = 0.15) {
   return bboxIntersects(bboxA, bboxB);
 }
 
+/**
+ * Bounding box `[minLat, minLng, maxLat, maxLng]` of `[lat, lng]` pairs (route package format).
+ * A loop on purpose: `Math.min(...values)` exceeds the call stack for long tracks (100k+ points).
+ * @param {number[][]} latlngs
+ * @returns {number[]}
+ */
+export function computeLatLngBBox(latlngs) {
+  let minLat = Infinity;
+  let minLng = Infinity;
+  let maxLat = -Infinity;
+  let maxLng = -Infinity;
+  for (let i = 0; i < latlngs.length; i += 1) {
+    const lat = latlngs[i][0];
+    const lng = latlngs[i][1];
+    if (lat < minLat) minLat = lat;
+    if (lat > maxLat) maxLat = lat;
+    if (lng < minLng) minLng = lng;
+    if (lng > maxLng) maxLng = lng;
+  }
+  return [minLat, minLng, maxLat, maxLng];
+}
+
 export function lon2tile(lon, z) { return Math.floor(((lon + 180) / 360) * (2 ** z)); }
 export function lat2tile(lat, z) {
   const rad = (lat * Math.PI) / 180;

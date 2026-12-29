@@ -3,6 +3,7 @@ import { DEFAULT_GPX_RADIUS_KM, DEFAULT_MARKER_SIZE, OFFLINE_PACKAGE_VERSION } f
 import { on, qs } from './util.js';
 import { FALLBACK_VIEW, map } from './map.js';
 import { appState, filterState, gpxState, poiVisibilityState } from './state.js';
+import { computeLatLngBBox } from './geo.js';
 import {
   activeBaseLayer, applyTheme, DARK_TILES, handleTileLayerError, LIGHT_TILES, setActiveBaseLayer,
   setBaseLayers, setupThemeToggle
@@ -56,11 +57,13 @@ import { setupRainRadar } from './rain.js';
 import { goToUserLocation, tryGetInitialGeolocation, updateUserLocationLayers } from './location.js';
 
 // Kept on window for the e2e tests (tests/e2e) and debugging in the console. They used to be
-// globals of the classic inline script.
+// globals of the classic inline script. js/offline-route-store.js shows its "storage was reset"
+// notice through window.showMapToast.
 Object.assign(window, {
   poiVisibilityState,
   filterState,
-  parseOpeningHours
+  parseOpeningHours,
+  showMapToast
 });
 Object.defineProperty(window, 'activeRouteSource', { get: () => activeRouteSource, configurable: true });
 
@@ -209,7 +212,7 @@ if (window.MunchiesMap3D) {
       const opts = createClusterIcon({ getChildCount: () => count }).options;
       return { html: opts.html, className: opts.className, size: /** @type {L.Point} */ (opts.iconSize).x };
     },
-    popupHtml: (point) => popupHtml(point.propsRef, point.categoryId, point.lat, point.lng),
+    popupHtml: (point) => popupHtml(point.propsRef, point.categoryId, point.lat, point.lng, point.id),
     isDark: () => document.documentElement.dataset.theme === 'dark',
     toast: (message) => showMapToast(message),
     updateUrl: () => updateUrlFromCurrentState({ replace: true }),
@@ -293,8 +296,6 @@ updatePoiHideControlsVisibility();
       const parsed = parseGpxText(rawText);
       const latlngs = parsed.points.map((pt) => [pt.lat, pt.lon]);
       if (!latlngs.length) return null;
-      const lats = latlngs.map((pt) => pt[0]);
-      const lngs = latlngs.map((pt) => pt[1]);
       return {
         id: `route-${Date.now().toString(36)}`,
         createdAt: Date.now(),
@@ -302,7 +303,7 @@ updatePoiHideControlsVisibility();
         route: {
           gpxRaw: rawText,
           latlngs,
-          bbox: [Math.min(...lats), Math.min(...lngs), Math.max(...lats), Math.max(...lngs)],
+          bbox: computeLatLngBBox(latlngs),
           radius: DEFAULT_GPX_RADIUS_KM * 1000
         },
         view: { center: FALLBACK_VIEW.center, zoom: FALLBACK_VIEW.zoom },

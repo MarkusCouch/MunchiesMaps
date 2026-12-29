@@ -102,6 +102,7 @@ reordered regions in the manifest cannot break a link.
 |---|---|---|
 | `window.map`, `window.appState` | `js/app/map.js`, `js/app/state.js` | `js/map3d.js` callbacks, e2e tests |
 | `poiVisibilityState`, `filterState`, `activeRouteSource` (getter), `parseOpeningHours` | put on `window` by `js/app/main.js` (former inline-script globals) | e2e tests (`tests/e2e/helpers.mjs`, `smoke.spec.mjs`, `seo.spec.mjs`) |
+| `window.showMapToast` | put on `window` by `js/app/main.js` (from `js/app/ui.js`) | `js/offline-route-store.js` (notice "Offline storage was reset") |
 | `window.rainRadar` | `js/app/rain.js` (`setupRainRadar`) | share URL writer, 3D view |
 | `MunchiesMap3D` | `js/map3d.js` | `js/app/main.js` |
 | `MunchiesRainRadar`, `MunchiesRainMotion` | `js/rain-*.js` | `js/app/rain.js`, unit tests |

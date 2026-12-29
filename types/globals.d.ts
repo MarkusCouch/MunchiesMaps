@@ -83,6 +83,8 @@ interface Window {
   MunchiesRainRadar: { createRainRadarController(leaflet: typeof L, map: L.Map, options: any): RainRadarController; [key: string]: any };
   MunchiesRainMotion: Record<string, any>;
   munchiesConsent?: { getChoice(): string | null; openSettings(): void; grant(): void; deny(): void };
+  /** js/app/ui.js, put on window by js/app/main.js for js/offline-route-store.js. */
+  showMapToast(message: string): void;
 
   /** Set by js/boot.js before the first paint. */
   __isDarkTheme?: boolean;
