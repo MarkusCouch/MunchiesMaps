@@ -63,3 +63,19 @@ test('a dataset that does not exist (HTTP 404) is requested only once', async ({
   await rerunFilters(page);
   expect(requests).toBe(1);
 });
+
+test('coming back online without a failed dataset changes nothing on the map', async ({ page, context }) => {
+  const { pageErrors } = await openApp(page, { url: URL });
+  await expect.poll(() => poiMarkers(page).count()).toBeGreaterThan(0);
+  const popup = page.locator('.leaflet-popup');
+  await expect(async () => {
+    await poiMarkers(page).first().click({ force: true, timeout: 2_000 });
+    await expect(popup).toHaveCount(1, { timeout: 2_000 });
+  }).toPass({ timeout: 15_000 });
+  // A filter run would rebuild the markers and close the popup.
+  await context.setOffline(true);
+  await context.setOffline(false);
+  await page.waitForTimeout(1000);
+  await expect(popup).toHaveCount(1);
+  expect(pageErrors).toEqual([]);
+});

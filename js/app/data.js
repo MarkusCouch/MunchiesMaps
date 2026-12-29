@@ -23,9 +23,12 @@ export function setCategoryLabelMap(value) { categoryLabelMap = value; }
 const MANIFEST_URL = `resources/geojson/manifest.json?v=${APP_VERSION}`;
 
 const datasetCache = new Map();
-// Datasets that do not exist (HTTP 404). Other failures (network, 5xx, the service worker's offline
-// 503) are not remembered, so the next applyFilters() tries again.
+// Datasets that do not exist (HTTP 404): never requested again.
 const missingCache = new Set();
+// Datasets whose last request failed otherwise (network, 5xx, the service worker's offline 503): the
+// next applyFilters() tries them again, and retryFailedDatasets() starts one when the browser is
+// back online.
+const failedDatasets = new Set();
 export let manifestData = { regions: [], bundeslaender: [], categories: [] };
 export function setManifestData(value) { manifestData = value; }
 
@@ -96,6 +99,13 @@ function filteredFeatures(entry) {
 export function triggerApplyFilters() {
   clearTimeout(applyFiltersTimer);
   applyFiltersTimer = setTimeout(() => applyFilters().catch(err => console.error(err)), 150);
+}
+
+/** Runs the filters again if a dataset failed to load; does nothing (no re-render) otherwise. */
+export function retryFailedDatasets() {
+  if (!failedDatasets.size) return false;
+  triggerApplyFilters();
+  return true;
 }
 
 async function loadGeoJSON(url) {
@@ -202,6 +212,7 @@ async function ensureDataset(bundeslandId, categoryId) {
     });
     const entry = { status: 'ready', originalFeatures: normalized };
     datasetCache.set(key, entry);
+    failedDatasets.delete(key);
     return entry;
   } catch (err) {
     if (!missingCache.has(key)) {
@@ -216,7 +227,12 @@ async function ensureDataset(bundeslandId, categoryId) {
           category: categoryId
         });
       }
-      if (err?.status === 404) missingCache.add(key);
+      if (err?.status === 404) {
+        missingCache.add(key);
+        failedDatasets.delete(key);
+      } else {
+        failedDatasets.add(key);
+      }
     }
     return null;
   }

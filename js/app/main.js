@@ -25,7 +25,7 @@ import {
   selectAll, selectNone, setAutoActiveRegionIds
 } from './regions.js';
 import {
-  applyFilters, loadManifest, manifestData, setCategoryLabelMap, setManifestData, triggerApplyFilters
+  applyFilters, loadManifest, manifestData, retryFailedDatasets, setCategoryLabelMap, setManifestData
 } from './data.js';
 import {
   activePoints, debouncedViewportUpdate, filterDisplayablePoints, getVisiblePoiCount
@@ -173,8 +173,8 @@ Object.assign(appState, {
 window.addEventListener('offline', () => { appState.isOfflineMode = true; });
 window.addEventListener('online', () => {
   if (!appState.hasImportedGpx) appState.isOfflineMode = false;
-  // Datasets that failed while the connection was gone are loaded now (data.js keeps no record of them).
-  triggerApplyFilters();
+  // Datasets that failed while the connection was gone are loaded now (nothing happens without one).
+  retryFailedDatasets();
 });
 appState.clusterThresholdManual = appState.clusterThresholdManual ?? Boolean(storedClusterThresholdValue);
 appState.clusterThresholdAutoDirty = appState.clusterThresholdAutoDirty ?? true;

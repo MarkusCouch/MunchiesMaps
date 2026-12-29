@@ -46,7 +46,10 @@ sets the map view (shared view, geolocation or fallback), opens the 3D view if t
    cache, and builds `PoiPoint` objects (`{ id, lat, lng, categoryId, propsRef }`, typed in `state.js`).
    With a route, only POIs within the route radius are kept. A file that does not exist (HTTP 404) is
    not requested again; any other failed request is retried by the next `applyFilters()`, which also
-   runs when the browser comes back online.
+   runs when the browser comes back online and a request had failed. Exception: with a route on the
+   map, `appState.isOfflineMode` stays true once the connection dropped, also after it returns
+   (`main.js` `online` handler; only `resetGpxState()` in `route.js` clears it). Until the route is
+   cleared, `applyFilters()` then only redraws the current POIs and fetches nothing.
 3. `poi-layer.js` decides which points are shown (hidden POIs, favorites only, badge filters; badges from
    `badges.js`, cached per `opening_hours` string and day) and puts those in view on the map: single
    markers, or clusters above the cluster threshold. A pan or zoom only adds and removes the markers that
