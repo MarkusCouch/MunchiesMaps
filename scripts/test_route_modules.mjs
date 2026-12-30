@@ -72,6 +72,18 @@ for (const bad of [-1, 'abc', null, undefined, true, {}, [], Infinity, NaN, 0.04
   assert.equal(RouteState.sanitizeHidePoisKm(bad), 0, `sanitizeHidePoisKm(${String(bad)})`);
 }
 assert.equal(RouteState.sanitizeHidePoisKm(' 7.25 '), 7.3);
+// Decimal comma: "2,5" is 2.5 km, not 25 (a number field in Chromium dropped the comma).
+assert.equal(RouteState.sanitizeHidePoisKm('2,5'), 2.5);
+assert.equal(RouteState.sanitizeHidePoisKm('1,25'), 1.3);
+assert.equal(RouteState.parseKmText('1,25'), 1.25);
+assert.equal(RouteState.parseKmText(' 10 '), 10);
+assert.equal(RouteState.parseKmText('2.'), 2);
+assert.equal(RouteState.parseKmText('.5'), 0.5);
+assert.equal(RouteState.parseKmText('-3'), -3);
+for (const garbage of ['', ' ', 'abc', '2,5,1', '1.2.3', '1e3', '0x10', 'Infinity', '-', '.', '2 5', '2km']) {
+  assert.equal(RouteState.parseKmText(garbage), null, `parseKmText(${JSON.stringify(garbage)})`);
+  assert.equal(RouteState.sanitizeHidePoisKm(garbage), 0);
+}
 assert.deepEqual(RouteState.hidePoisKmFields(0, 0), {});
 assert.deepEqual(RouteState.hidePoisKmFields(1.5, 'x'), { hidePoisStartKm: 1.5 });
 

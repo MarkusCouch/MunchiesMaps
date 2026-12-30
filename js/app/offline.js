@@ -13,7 +13,7 @@ import { categoryLabelMap } from './data.js';
 import { activePoints, clearPoiLayers, markerCache, rebuildGridIndex, setActivePoints } from './poi-layer.js';
 import {
   getCurrentFavoritePoiIdsArray, getRouteTrimFields, restoreFavoritePoiIds, setRouteTrimKm,
-  syncRouteTrimControls, updatePoiHideControlsVisibility
+  updatePoiHideControlsVisibility
 } from './poi-visibility.js';
 import {
   applyRouteFitBounds, computeRouteLengthKm, fitMapToGpxTrack, gpxBBoxToLatLngBounds, handleGpxApply,
@@ -544,8 +544,8 @@ export async function loadSavedRouteFromCache() {
       routeSource: 'gpx-cache',
       hiddenPoiIds: Array.isArray(cached.hiddenPoiIds) ? cached.hiddenPoiIds : [],
       favoritePoiIds: Array.isArray(cached.favoritePoiIds) ? cached.favoritePoiIds : [],
-      hidePoisStartKm: cached.hidePoisStartKm,
-      hidePoisEndKm: cached.hidePoisEndKm
+      hidePoisStartKm: cached.hidePoisStartKm ?? 0,
+      hidePoisEndKm: cached.hidePoisEndKm ?? 0
     });
     return true;
   }
@@ -688,10 +688,8 @@ function renderOfflineRoutePackage(pkg) {
   poiVisibilityState.hideMultipleActive = false;
   poiVisibilityState.showHiddenActive = false;
   restoreFavoritePoiIds(Array.isArray(pkg.favoritePoiIds) ? pkg.favoritePoiIds : [], { refreshMap: false });
-  setRouteTrimKm(pkg.hidePoisStartKm, pkg.hidePoisEndKm);
   poiVisibilityState.unsavedChanges = false;
   appState.hasImportedGpx = true;
-  updatePoiHideControlsVisibility();
   appState.clusterThresholdManual = false;
   appState.clusterThresholdAutoDirty = true;
   appState.isOfflineMode = shouldUseOfflineTexture;
@@ -699,8 +697,9 @@ function renderOfflineRoutePackage(pkg) {
   gpxState.points = appState.gpxTrackLatLngs.map((ll) => ({ lat: ll.lat, lon: ll.lng }));
   gpxState.sampledPoints = downsamplePoints(gpxState.points);
   gpxState.bbox = computeExpandedBBox(gpxState.sampledPoints, gpxState.radiusMeters);
-  // The hint for start + end longer than the route needs the track of this package.
-  syncRouteTrimControls();
+  // Once the track of this package is in place: "Hide first / last … km" is measured along it.
+  setRouteTrimKm(pkg.hidePoisStartKm, pkg.hidePoisEndKm);
+  updatePoiHideControlsVisibility();
   map.setMinZoom(0);
   map.setMaxZoom(19);
 

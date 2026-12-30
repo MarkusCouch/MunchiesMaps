@@ -109,6 +109,18 @@ async function loadSavedRoute(page) {
   await expect.poll(async () => (await getRouteState(page)).trackOnMap).toBe(true);
 }
 
+/** The number of POI markers once it stopped changing (markercluster adds them in chunks). */
+async function stableMarkerCount(page) {
+  let last = -1;
+  await expect.poll(async () => {
+    const count = await poiMarkers(page).count();
+    const stable = count === last;
+    last = count;
+    return stable;
+  }, { intervals: [500] }).toBe(true);
+  return last;
+}
+
 const readCachedRoute = (page) => page.evaluate((k) => JSON.parse(localStorage.getItem(k) || 'null'), CACHED_ROUTE_KEY);
 
 async function berlinGeometry() {
@@ -125,10 +137,12 @@ test('POIs near the first and last km are left out and come back at 0', async ({
   const keptPart = (poi) => nearPart(poi, dense, 2000, length - 1500);
   const onlyNearEnds = all.filter((poi) => !keptPart(poi));
   expect(onlyNearEnds.length, 'POIs only near the first 2 km or the last 1.5 km').toBeGreaterThan(0);
-  const markersBefore = await poiMarkers(page).count();
+  const markersBefore = await stableMarkerCount(page);
 
   await setHiddenKm(page, 2, 1.5);
   await expect.poll(() => poiMarkers(page).count()).toBeLessThan(markersBefore);
+  // A short confirmation in the live line of the menu.
+  await expect(page.locator('#poiTrimHint')).toHaveText(/^\d+ POIs near start\/end hidden$/);
   const trimmed = await exportedPois(page);
   expect(trimmed.filter((poi) => !keptPart(poi)), 'POIs shown although only near the ends').toEqual([]);
   expect(keys(trimmed).filter((k) => keys(onlyNearEnds).includes(k))).toEqual([]);
@@ -137,21 +151,24 @@ test('POIs near the first and last km are left out and come back at 0', async ({
 
   await setHiddenKm(page, 0, 0);
   expect(keys(await exportedPois(page))).toEqual(keys(all));
-  await expect.poll(() => poiMarkers(page).count()).toBe(markersBefore);
+  expect(await stableMarkerCount(page)).toBe(markersBefore);
   expect(pageErrors).toEqual([]);
 });
 
 test('typing applies after a short pause; a negative value becomes 0', async ({ page }) => {
   await openApp(page, { url: START_URL });
   await importGpx(page);
-  const markersBefore = await poiMarkers(page).count();
+  const markersBefore = await stableMarkerCount(page);
   await openHideMenu(page);
-  await page.locator('#poiTrimStartKm').fill('2');
-  await expect.poll(() => poiMarkers(page).count()).toBeLessThan(markersBefore);
+  await page.locator('#poiTrimStartKm').fill('2'); // no Enter, no blur
+  await expect(page.locator('#poiTrimHint')).toHaveText(/^\d+ POIs near start\/end hidden$/);
+  await expect(page.locator('#poiHideToggleBtn')).toHaveClass(/has-route-trim/);
   await page.locator('#poiTrimStartKm').fill('-3');
   await page.locator('#poiTrimStartKm').blur();
   await expect(page.locator('#poiTrimStartKm')).toHaveValue('0');
-  await expect.poll(() => poiMarkers(page).count()).toBe(markersBefore);
+  await expect(page.locator('#poiTrimHint')).toBeHidden();
+  await expect(page.locator('#poiHideToggleBtn')).not.toHaveClass(/has-route-trim/);
+  expect(await stableMarkerCount(page)).toBe(markersBefore);
 });
 
 test('an out-and-back route keeps POIs near the start that it passes again', async ({ page }, testInfo) => {
@@ -180,48 +197,175 @@ test('favorites stay visible near the hidden start', async ({ page }) => {
   await importGpx(page);
   const { dense, length } = await berlinGeometry();
   const keptPart = (poi) => nearPart(poi, dense, 2000, length);
+  const nearStartOnly = new Set(keys((await exportedPois(page)).filter((poi) => !keptPart(poi))));
+  expect(nearStartOnly.size).toBeGreaterThan(0);
 
-  // The westernmost marker is a POI at the start of the route.
-  const lefts = await poiMarkers(page).evaluateAll((els) => els.map((el) => el.getBoundingClientRect().left));
-  const index = lefts.indexOf(Math.min(...lefts));
-  await expect(async () => {
-    await poiMarkers(page).nth(index).click({ force: true, timeout: 2_000 });
-    await expect(page.locator('.leaflet-popup')).toHaveCount(1, { timeout: 2_000 });
-  }).toPass({ timeout: 15_000 });
-  await page.locator('.leaflet-popup .popup-favorite-toggle').click();
+  // Open popups from west to east until one belongs to a POI only near the first 2 km (its
+  // coordinates are on the "Open in Google Maps" link), and make it a favorite.
+  const lefts = await poiMarkers(page).evaluateAll((els) => els.map((el, i) => [el.getBoundingClientRect().left, i]));
+  const order = lefts.sort((a, b) => a[0] - b[0]).map(([, i]) => i);
+  let favoriteKey = null;
+  for (const index of order.slice(0, 10)) {
+    await expect(async () => {
+      await poiMarkers(page).nth(index).click({ force: true, timeout: 2_000 });
+      await expect(page.locator('.leaflet-popup')).toHaveCount(1, { timeout: 2_000 });
+    }).toPass({ timeout: 15_000 });
+    const link = page.locator('.leaflet-popup a.open-gmaps');
+    const poiKey = key({ lat: Number(await link.getAttribute('data-lat')), lon: Number(await link.getAttribute('data-lng')) });
+    if (nearStartOnly.has(poiKey)) {
+      await page.locator('.leaflet-popup .popup-favorite-toggle').click();
+      favoriteKey = poiKey;
+      break;
+    }
+    await page.evaluate(() => map.closePopup());
+  }
+  expect(favoriteKey, 'a marker of a POI near the first 2 km only').not.toBeNull();
   await expect.poll(async () => (await getRouteState(page)).favorites.length).toBe(1);
 
   await setHiddenKm(page, 2, 0);
   await expect(page.locator('.mm-marker--favorite')).toHaveCount(1);
   const shown = await exportedPois(page);
   // The favorite is the only POI near the hidden first 2 km that is still shown.
-  expect(shown.filter((poi) => !keptPart(poi))).toHaveLength(1);
+  expect(keys(shown.filter((poi) => !keptPart(poi)))).toEqual([favoriteKey]);
 });
 
 test('start + end as long as the route: a hint, and nothing is left out', async ({ page }) => {
   await openApp(page, { url: START_URL });
   await importGpx(page);
   const all = await exportedPois(page);
-  const markersBefore = await poiMarkers(page).count();
+  const markersBefore = await stableMarkerCount(page);
+  const hint = page.locator('#poiTrimHint');
+  await openHideMenu(page);
+  await expect(hint).toBeHidden();
+  // The hint lives in a polite status line that is always there (announced when it appears).
+  await expect(page.locator('#poiHideMenu [role="status"]')).toHaveCount(1);
 
   await setHiddenKm(page, 5, 5); // the route is 7.7 km
-  const hint = page.locator('#poiTrimHint');
-  await expect(hint).toHaveText('Covers the whole 7.7 km route. Not applied.');
-  await expect(hint).toHaveAttribute('aria-live', 'polite');
-  await expect(page.locator('#poiTrimStartKm')).toHaveAttribute('aria-invalid', 'true');
+  await expect(hint).toBeVisible();
+  await expect(hint).toHaveText('5 + 5 km is longer than the 7.7 km route – nothing hidden.');
+  await expect(page.locator('#poiHideMenu [role="status"]')).toContainText('nothing hidden');
+  // Only the field just changed is marked.
   await expect(page.locator('#poiTrimEndKm')).toHaveAttribute('aria-invalid', 'true');
+  await expect(page.locator('#poiTrimStartKm')).not.toHaveAttribute('aria-invalid', /.*/);
+  // Not applied: no dot on the eye button either.
+  await expect(page.locator('#poiHideToggleBtn')).not.toHaveClass(/has-route-trim/);
   expect(keys(await exportedPois(page))).toEqual(keys(all));
-  expect(await poiMarkers(page).count()).toBe(markersBefore);
+  expect(await stableMarkerCount(page)).toBe(markersBefore);
 
-  // The first km alone longer than the route: the same.
+  // The first km alone longer than the route: the same; the field at 0 is not marked.
   await setHiddenKm(page, 8, 0);
-  await expect(hint).toHaveText('Covers the whole 7.7 km route. Not applied.');
-  expect(await poiMarkers(page).count()).toBe(markersBefore);
+  await expect(hint).toHaveText('8 km is longer than the 7.7 km route – nothing hidden.');
+  await expect(page.locator('#poiTrimStartKm')).toHaveAttribute('aria-invalid', 'true');
+  await expect(page.locator('#poiTrimEndKm')).not.toHaveAttribute('aria-invalid', /.*/);
+  expect(await stableMarkerCount(page)).toBe(markersBefore);
 
   await setHiddenKm(page, 5, 1);
-  await expect(hint).toHaveText('');
+  await expect(hint).not.toHaveClass(/is-error/);
+  await expect(hint).toHaveText(/^\d+ POIs near start\/end hidden$/);
   await expect(page.locator('#poiTrimStartKm')).not.toHaveAttribute('aria-invalid', /.*/);
   expect((await exportedPois(page)).length).toBeLessThan(all.length);
+});
+
+test('decimal comma and point are both understood; other text keeps the value', async ({ page }) => {
+  await openApp(page, { url: START_URL });
+  await importGpx(page);
+  await openHideMenu(page);
+  const field = page.locator('#poiTrimStartKm');
+  const stored = () => page.evaluate(() => poiVisibilityState.hidePoisStartKm);
+  for (const [typed, shown, km] of [['2,5', '2.5', 2.5], ['1,25', '1.3', 1.3], ['2.5', '2.5', 2.5], [' 3 ', '3', 3]]) {
+    await field.fill(typed);
+    await field.press('Enter');
+    await expect(field).toHaveValue(shown);
+    expect(await stored(), `typed "${typed}"`).toBe(km);
+  }
+  for (const garbage of ['abc', '2,5,1', '1e3', '-']) {
+    await field.fill(garbage);
+    await field.press('Enter');
+    await expect(field).toHaveValue('3');
+    expect(await stored(), `typed "${garbage}"`).toBe(3);
+  }
+  // Typed with a comma and left alone (no Enter): applied after the pause as 2.5, not 25.
+  await field.fill('');
+  await field.pressSequentially('2,5');
+  await expect.poll(stored).toBe(2.5);
+  await expect(field).toHaveValue('2,5');
+});
+
+test('the menu: focus moves in, Esc and × close it, a dot on the eye button shows applied values', async ({ page }) => {
+  await openApp(page, { url: START_URL });
+  await importGpx(page);
+  await closeDrawer(page);
+  const toggle = page.locator('#poiHideToggleBtn');
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  await toggle.click();
+  await expect(page.locator('#poiHideMenu')).toBeVisible();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+  expect(await page.evaluate(() => document.getElementById('poiHideMenu').contains(document.activeElement))).toBe(true);
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#poiHideMenu')).toBeHidden();
+  await expect(toggle).toBeFocused();
+
+  // Esc while typing applies the value and closes the menu.
+  await toggle.click();
+  await page.locator('#poiTrimStartKm').fill('2');
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#poiHideMenu')).toBeHidden();
+  await expect(toggle).toBeFocused();
+  await expect(toggle).toHaveClass(/has-route-trim/);
+  await expect(toggle).toHaveAttribute('aria-label', 'Toggle POI hide mode – POIs near start/end hidden');
+
+  await toggle.click();
+  await expect(page.locator('#poiTrimStartKm')).toHaveValue('2');
+  await page.click('#poiHideMenu [data-action="close-menu"]');
+  await expect(page.locator('#poiHideMenu')).toBeHidden();
+  await expect(toggle).toBeFocused();
+
+  await setHiddenKm(page, 0, 0);
+  await expect(toggle).not.toHaveClass(/has-route-trim/);
+  await expect(toggle).toHaveAttribute('aria-label', 'Toggle POI hide mode');
+});
+
+test('a low window (200 % zoom): the menu scrolls and covers no map button', async ({ page }) => {
+  await page.setViewportSize({ width: 640, height: 360 });
+  await openApp(page, { url: START_URL });
+  await importGpx(page);
+  await setHiddenKm(page, 5, 5); // with the hint
+  const menu = await page.locator('#poiHideMenu').boundingBox();
+  expect(menu.y + menu.height).toBeLessThanOrEqual(360);
+  const buttons = await page.locator('.map-controls-br > button:visible, #shareMainBtn').evaluateAll(
+    (els) => els.map((el) => { const r = el.getBoundingClientRect(); return { id: el.id, x: r.x, y: r.y, width: r.width, height: r.height }; })
+  );
+  expect(buttons.length).toBeGreaterThanOrEqual(5);
+  const covered = buttons.filter((b) => menu.x < b.x + b.width && b.x < menu.x + menu.width && menu.y < b.y + b.height && b.y < menu.y + menu.height);
+  expect(covered).toEqual([]);
+  await expect(page.locator('#poiTrimHint')).toBeInViewport();
+  await page.click('#poiHideToggleBtn');
+  await expect(page.locator('#poiHideMenu')).toBeHidden();
+});
+
+test('"Apply" with a new radius keeps the values for the same route', async ({ page }, testInfo) => {
+  await openApp(page, { url: START_URL });
+  await importGpx(page);
+  await setHiddenKm(page, 2, 1.5);
+  expect((await getRouteState(page)).unsavedChanges).toBe(true);
+  await closeHideMenu(page);
+  await openDrawerSection(page, 'gpxBody');
+  await page.fill('#gpxRadiusKm', '0.5');
+  await page.click('#gpxApplyBtn');
+  await expect(page.locator('#gpxRadiusKm')).toHaveValue('0.5');
+  await expect.poll(async () => (await getRouteState(page)).trackOnMap).toBe(true);
+  await expect(page.locator('#poiTrimStartKm')).toHaveValue('2');
+  await expect(page.locator('#poiTrimEndKm')).toHaveValue('1.5');
+  expect((await getRouteState(page)).unsavedChanges).toBe(true);
+  await expect(page.locator('#poiHideToggleBtn')).toHaveClass(/has-route-trim/);
+
+  // Another route starts at 0.
+  const { file } = await writeOutAndBack(testInfo);
+  await page.setInputFiles('#gpxFileInput', file);
+  await page.click('#gpxApplyBtn');
+  await expect(page.locator('#poiTrimStartKm')).toHaveValue('0');
+  await expect(page.locator('#poiTrimEndKm')).toHaveValue('0');
+  await expect(page.locator('#poiHideToggleBtn')).not.toHaveClass(/has-route-trim/);
 });
 
 test('the values are saved with the route and restored after a reload', async ({ page }) => {
@@ -316,7 +460,7 @@ test('the route backup carries the values; removing the route resets them', asyn
   expect(keys(await exportedPois(page))).toEqual(trimmed);
 });
 
-test('with both values at 0 no new fields are written; a new import starts at 0', async ({ page }, testInfo) => {
+test('with both values at 0 no new fields are written; another route starts at 0', async ({ page }, testInfo) => {
   await openApp(page, { url: START_URL });
   await importGpx(page);
   await saveRoute(page);
@@ -332,7 +476,8 @@ test('with both values at 0 no new fields are written; a new import starts at 0'
   await closeHideMenu(page);
   await openDrawerSection(page, 'gpxBody');
   await page.click('#gpxImportNewBtn');
-  await page.setInputFiles('#gpxFileInput', BERLIN_GPX);
+  const { file } = await writeOutAndBack(testInfo);
+  await page.setInputFiles('#gpxFileInput', file);
   await page.click('#gpxApplyBtn');
   await expect.poll(async () => (await getRouteState(page)).routeSource).toBe('new-gpx-import');
   await expect(page.locator('#poiTrimStartKm')).toHaveValue('0');

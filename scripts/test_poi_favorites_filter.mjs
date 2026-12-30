@@ -52,7 +52,7 @@ const menu = {
   classList: { toggle() {} },
   querySelector: (selector) => selector === '[data-action="favorites-only"]' ? favoritesOnlyButton : null
 };
-const toggleButton = { hidden: false, classList: { toggle() {} } };
+const toggleButton = { hidden: false, classList: { toggle() {} }, setAttribute() {} };
 const qs = (selector) => selector === '#poiHideMenu' ? menu : toggleButton;
 const hasActiveRoute = () => true;
 

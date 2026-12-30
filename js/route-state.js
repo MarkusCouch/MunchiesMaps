@@ -53,14 +53,28 @@
     return out;
   }
 
+  var KM_TEXT = /^\s*[+-]?(\d+(\.\d*)?|\.\d+)\s*$/;
+
+  /**
+   * A number of kilometres as typed: "2.5" or "2,5" (decimal comma), surrounding spaces allowed.
+   * Returns the number, or null if the text is not a plain decimal number (e.g. "abc", "1e3", "0x10").
+   */
+  function parseKmText(text) {
+    var normalized = String(text).replace(',', '.');
+    return KM_TEXT.test(normalized) ? Number(normalized) : null;
+  }
+
   /**
    * Kilometres of "Hide POIs in the first / last … km" (hidePoisStartKm / hidePoisEndKm): a number
-   * >= 0 rounded to 0.1 km; anything else (missing, negative, not a number) is 0 = off.
+   * >= 0 rounded to 0.1 km (text as in parseKmText); anything else (missing, negative, not a
+   * number) is 0 = off.
    */
   function sanitizeHidePoisKm(value) {
-    if (typeof value !== 'number' && typeof value !== 'string') return 0;
-    var km = Number(value);
-    if (!Number.isFinite(km) || km <= 0) return 0;
+    var km;
+    if (typeof value === 'number') km = value;
+    else if (typeof value === 'string') km = parseKmText(value);
+    else return 0;
+    if (km === null || !Number.isFinite(km) || km <= 0) return 0;
     return Math.round(km * 10) / 10;
   }
 
@@ -154,6 +168,7 @@
     BACKUP_SCHEMA_VERSION: BACKUP_SCHEMA_VERSION,
     getPoiStableId: getPoiStableId,
     sanitizeIdList: sanitizeIdList,
+    parseKmText: parseKmText,
     sanitizeHidePoisKm: sanitizeHidePoisKm,
     hidePoisKmFields: hidePoisKmFields,
     buildHiddenPoiSnapshot: buildHiddenPoiSnapshot,

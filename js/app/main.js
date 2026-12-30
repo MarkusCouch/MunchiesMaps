@@ -31,9 +31,9 @@ import {
   updateClusteringForViewport
 } from './poi-layer.js';
 import {
-  getCurrentFavoritePoiIdsArray, getRouteTrimFields, hasActiveRoute, isPoiFavorite, setupRouteTrimControls,
-  showRestoreHiddenConfirmation, togglePoiFavorite, updatePoiHideControlsVisibility,
-  updatePopupFavoriteButtonState
+  closePoiHideMenu, countTrimmedPois, focusPoiHideMenu, getCurrentFavoritePoiIdsArray, getRouteTrimFields,
+  hasActiveRoute, isPoiFavorite, setupRouteTrimControls, showRestoreHiddenConfirmation, togglePoiFavorite,
+  updatePoiHideControlsVisibility, updatePopupFavoriteButtonState
 } from './poi-visibility.js';
 import {
   renderCategoryChecklist, selectAllCategories, selectNoCategories, setupBadgeToggle,
@@ -234,11 +234,27 @@ on(qs('#poiHideToggleBtn'), 'click', () => {
   poiVisibilityState.hideModeActive = !poiVisibilityState.hideModeActive;
   updatePoiHideControlsVisibility();
   applyCurrentMapFiltersAndClustering();
+  if (poiVisibilityState.hideModeActive) focusPoiHideMenu();
+});
+// Esc closes the hide menu while the focus is in it (or on the eye button); not while a dialog
+// above it (restore confirmation) handles Esc itself.
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || event.defaultPrevented) return;
+  const menu = qs('#poiHideMenu');
+  if (!menu || menu.hidden) return;
+  const active = document.activeElement;
+  if (!menu.contains(active) && active !== qs('#poiHideToggleBtn')) return;
+  event.preventDefault();
+  closePoiHideMenu();
 });
 
 on(qs('#poiHideMenu'), 'click', async (event) => {
   const action = event?.target?.getAttribute?.('data-action');
   if (!action) return;
+  if (action === 'close-menu') {
+    closePoiHideMenu();
+    return;
+  }
   if (action === 'show-hidden') poiVisibilityState.showHiddenActive = !poiVisibilityState.showHiddenActive;
   if (action === 'favorites-only') {
     if (!hasActiveRoute()) return;
@@ -309,7 +325,8 @@ updatePoiHideControlsVisibility();
     onChange: () => {
       updateClusteringForViewport();
       refreshGpxUiState();
-    }
+    },
+    countTrimmed: () => countTrimmedPois(Array.isArray(activePoints) ? activePoints : [])
   });
   if (window.offlineRouteStore?.migrateLegacySavedRoute) {
     await window.offlineRouteStore.migrateLegacySavedRoute(async (rawText) => {
