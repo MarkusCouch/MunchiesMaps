@@ -18,7 +18,8 @@ Live: <https://nightrides.cc/munchiesmaps/>
 - Option to include POIs with missing or unknown opening hours
 - **Route tools:** GPX import (POIs near the route), GPX export of visible POIs
 - Hide POIs and mark favorites along a route (`Restore hidden`, `Show favorites only`), hide the POIs near
-  the first / last km of the route (`Hide first … km`, `Hide last … km`)
+  the first / last km of the route (`Hide POIs near start/end`: `First km`, `Last km`; on loop and
+  out-and-back routes the POIs you pass again later stay visible; kept when the radius is applied again)
 - Save routes locally (IndexedDB) incl. an offline map tile snapshot (`Offline Map detail`)
 - JSON session backup (route, radius, filters, hidden POIs, favorites, hidden first / last km) – export and re-import
 - Shareable URLs with compact filter state (see [`URL_STATE.md`](URL_STATE.md))
