@@ -13,19 +13,8 @@
 
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("./sw.js")
-    .then((registration) => {
-      console.log("Service worker registered:", registration.scope);
-    })
     .catch((err) => {
       console.warn("Service worker registration failed:", err);
-    });
-
-  navigator.serviceWorker.ready
-    .then((registration) => {
-      console.log("Service worker ready:", registration.scope);
-    })
-    .catch((err) => {
-      console.warn("Service worker ready check failed:", err);
     });
 }
 

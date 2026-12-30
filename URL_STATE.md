@@ -9,10 +9,10 @@ The writer omits every parameter that has its default value and only writes over
 
 | Param | Written | Also read |
 |---|---|---|
-| `v` | always `2` | `1` or no `v`. Any other version: the whole link state is ignored and the app starts normally. |
+| `v` | always `2` | `1` or no `v`. Any other version: the link state is ignored and the app starts normally (except `3d`/`p`/`r`, which `js/map3d.js` reads on its own). |
 | `a`, `o` | map center latitude / longitude, 5 decimals | `lat`, `lng` |
 | `z` | Leaflet zoom | `zoom` |
-| `c` | selected categories as codes (see below), sorted, comma-separated; omitted when the selection is the default (all except accommodation) or empty | `categories`; full category ids. Unknown entries are dropped; if none is left, the default applies. |
+| `c` | selected categories as codes (see below), sorted, comma-separated; omitted when the selection is the default (all except accommodation) or empty, so an empty selection cannot be shared: such a link opens with the default | `categories`; full category ids. Unknown entries are dropped; if none is left, the default applies. |
 | `t` | `d` in dark mode, omitted in light mode | `theme`; `d`/`dark`, `l`/`light` |
 | `b`, `h`, `m` | `1` when on, omitted when off: night badges, hide POIs without badge, include POIs without opening hours | `badges`, `hideNoBadges`, `includeMissing`; `0`/`1` |
 | `pz` | minimum POI zoom, omitted when it is the default `9` | `minPoiZoom`; clamped to 6–19 |

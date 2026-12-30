@@ -76,6 +76,10 @@ export default [
     rules: noDebugConsole
   },
   {
+    files: ['js/boot.js'],
+    rules: noDebugConsole
+  },
+  {
     files: ['*.config.mjs'],
     languageOptions: { sourceType: 'module', globals: { ...globals.node } },
     rules: moduleRules
