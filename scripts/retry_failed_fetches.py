@@ -10,9 +10,12 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+# Failures that a retry cannot fix: the same query gives the same empty answer, and the existing
+# file was kept on purpose (fetch_overpass.py --allow-empty-overwrite replaces it deliberately).
+NON_RETRYABLE_ERROR_TYPES = {"empty_result_guard"}
 
 
-def load_tasks(failures_dir: Path) -> list[dict[str, str]]:
+def load_tasks(failures_dir: Path, skipped: list[dict[str, str]] | None = None) -> list[dict[str, str]]:
     tasks: dict[tuple[str, str, str], dict[str, str]] = {}
     for file in sorted(failures_dir.rglob("*.jsonl")):
         try:
@@ -27,6 +30,10 @@ def load_tasks(failures_dir: Path) -> list[dict[str, str]]:
                 region_key = str(item.get("region_key", "")).strip().lower()
                 category = str(item.get("category", "")).strip().lower()
                 if not (country and region_key and category):
+                    continue
+                if str(item.get("error_type", "")).strip() in NON_RETRYABLE_ERROR_TYPES:
+                    if skipped is not None:
+                        skipped.append({"country": country, "region_key": region_key, "category": category})
                     continue
                 tasks[(country, region_key, category)] = {
                     "country": country,
@@ -43,13 +50,24 @@ def main() -> int:
     p.add_argument("--failures-dir", required=True)
     p.add_argument("--max-workers", type=int, default=1)
     p.add_argument("--pause-seconds", type=float, default=7.0)
+    p.add_argument(
+        "--endpoint-state",
+        default=str(ROOT / "artifacts" / "endpoint-state.json"),
+        help="Endpoint health file shared by all retries (see fetch_overpass.py --endpoint-state)",
+    )
     args = p.parse_args()
 
     if args.max_workers != 1:
         print("[warn] max_workers>1 currently not implemented; running sequentially.")
 
     failures_dir = Path(args.failures_dir)
-    tasks = load_tasks(failures_dir)
+    skipped: list[dict[str, str]] = []
+    tasks = load_tasks(failures_dir, skipped)
+    for item in skipped:
+        print(
+            f"[retry] not retried (empty result, existing file kept): "
+            f"{item['country']}/{item['region_key']}:{item['category']}"
+        )
     if not tasks:
         print("No failed fetch tasks to retry")
         return 0
@@ -71,6 +89,10 @@ def main() -> int:
             task["category"],
             "--failure-log-jsonl",
             str(after_retry),
+            "--endpoint-state",
+            args.endpoint_state,
+            # The shared endpoint state replaces a smoke test of every endpoint before each task.
+            "--skip-smoke-test",
         ]
         proc = subprocess.run(cmd, cwd=ROOT)
         if proc.returncode == 0:
@@ -79,7 +101,18 @@ def main() -> int:
             print("[retry] failed")
         time.sleep(max(0.0, args.pause_seconds))
 
-    remaining = [line for line in after_retry.read_text(encoding="utf-8").splitlines() if line.strip()]
+    remaining = []
+    for line in after_retry.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        try:
+            error_type = str(json.loads(line).get("error_type", ""))
+        except json.JSONDecodeError:
+            error_type = ""
+        if error_type in NON_RETRYABLE_ERROR_TYPES:
+            print(f"[retry] empty result, existing file kept: {line.strip()[:200]}")
+            continue
+        remaining.append(line)
     if remaining:
         print(f"[retry] remaining failures: {len(remaining)}")
         return 1

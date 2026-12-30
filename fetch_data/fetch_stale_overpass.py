@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+"""Fetch a list of stale targets (from scripts/check_stale_json.py) one by one.
+
+Each target runs fetch_overpass.py in its own process; they share one endpoint state file, so an
+endpoint that was demoted for one target is not tried first again for the next one.
+"""
 from __future__ import annotations
 
 import argparse
@@ -10,6 +15,8 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# fetch_overpass.py exit code: only an empty result that was not written over existing data.
+EXIT_EMPTY_RESULT_KEPT = 3
 
 
 def parse_args() -> argparse.Namespace:
@@ -24,6 +31,12 @@ def parse_args() -> argparse.Namespace:
     p.add_argument('--skip-smoke-test', action='store_true')
     p.add_argument('--skip-manifest', action='store_true')
     p.add_argument('--total-country-targets', type=int)
+    p.add_argument('--endpoint-state', help='JSON file shared by all targets (default: next to --failed-output)')
+    p.add_argument(
+        '--time-budget-minutes',
+        type=float,
+        help='Start no new target after this many minutes; the rest is reported as not started',
+    )
     return p.parse_args()
 
 
@@ -36,7 +49,14 @@ def load_targets(path: Path) -> list[dict]:
     return data
 
 
-def run_target_via_legacy_cli(target: dict, output_dir: Path, debug: bool, skip_smoke_test: bool, skip_manifest: bool) -> tuple[bool, str]:
+def run_target_via_legacy_cli(
+    target: dict,
+    output_dir: Path,
+    debug: bool,
+    skip_smoke_test: bool,
+    skip_manifest: bool,
+    endpoint_state: Path | None = None,
+) -> tuple[bool, str]:
     country = str(target.get('country', '')).strip()
     region = str(target.get('region', '')).strip()
     category = str(target.get('category', '')).strip()
@@ -64,6 +84,8 @@ def run_target_via_legacy_cli(target: dict, output_dir: Path, debug: bool, skip_
         cmd.append('--skip-smoke-test')
     if skip_manifest:
         cmd.append('--skip-manifest')
+    if endpoint_state is not None:
+        cmd += ['--endpoint-state', str(endpoint_state)]
 
     proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
     if proc.stdout:
@@ -89,6 +111,8 @@ def run_target_via_legacy_cli(target: dict, output_dir: Path, debug: bool, skip_
         return True, ''
     if proc.returncode == 0 and not src.exists():
         return False, 'legacy_fetch_missing_expected_output'
+    if proc.returncode == EXIT_EMPTY_RESULT_KEPT:
+        return False, 'empty_result_kept_existing'
 
     err = f'legacy_fetch_exit_code={proc.returncode}'
     for line in reversed(proc.stdout.splitlines()):
@@ -103,14 +127,32 @@ def main() -> None:
     targets = load_targets(Path(args.targets))
     out_dir = Path(args.output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
+    failed_path = Path(args.failed_output)
+    endpoint_state = Path(args.endpoint_state) if args.endpoint_state else failed_path.parent / 'endpoint-state.json'
+    started = time.monotonic()
+    deadline = started + args.time_budget_minutes * 60 if args.time_budget_minutes else None
 
     failed: list[dict] = []
     successful = 0
+    not_started = 0
     total_targets = len(targets)
     total_country_targets = args.total_country_targets or total_targets
     print(f"[run] country={targets[0].get('country') if targets else '-'} | targets={total_targets} | total_country_targets={total_country_targets}")
 
     for index, target in enumerate(targets, start=1):
+        if deadline is not None and time.monotonic() >= deadline:
+            # Not a failure: these files stay stale and are picked up again by the next run.
+            not_started = total_targets - index + 1
+            print(
+                f"[budget] Time budget of {args.time_budget_minutes} min reached; "
+                f"{not_started} of {total_targets} targets not started"
+            )
+            for rest in targets[index - 1:]:
+                row = dict(rest)
+                row['error'] = 'not_started_time_budget'
+                row['retryable'] = False
+                failed.append(row)
+            break
         ok = False
         last_error = 'unknown'
         country_progress = index if index <= total_country_targets else total_country_targets
@@ -120,7 +162,7 @@ def main() -> None:
         )
         for attempt in range(1, args.retry_attempts + 1):
             ok, last_error = run_target_via_legacy_cli(
-                target, out_dir, args.debug, args.skip_smoke_test, args.skip_manifest
+                target, out_dir, args.debug, args.skip_smoke_test, args.skip_manifest, endpoint_state
             )
             if ok:
                 successful += 1
@@ -133,18 +175,24 @@ def main() -> None:
                 f"[target] failure country={target.get('country')} region={target.get('region')} "
                 f"category={target.get('category')} attempt={attempt} error={last_error}"
             )
+            if last_error == 'empty_result_kept_existing':
+                # Repeating the query gives the same empty answer; the existing file stays.
+                break
             if attempt < args.retry_attempts:
                 time.sleep(args.retry_sleep * attempt)
 
         if not ok:
             row = dict(target)
             row['error'] = last_error
+            row['retryable'] = last_error != 'empty_result_kept_existing'
             failed.append(row)
 
-    failed_path = Path(args.failed_output)
     failed_path.parent.mkdir(parents=True, exist_ok=True)
     failed_path.write_text(json.dumps(failed, indent=2, ensure_ascii=False), encoding='utf-8')
-    print(f"summary total={len(targets)} successful={successful} failed={len(failed)} skipped=0 failed_output={failed_path}")
+    print(
+        f"summary total={len(targets)} successful={successful} failed={len(failed) - not_started} "
+        f"not_started={not_started} failed_output={failed_path}"
+    )
 
 
 if __name__ == '__main__':
