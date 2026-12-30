@@ -1,12 +1,10 @@
-// Regions: the active regions follow the viewport (regions whose bbox intersects the map), which
-// regions to load for the view or a route, and the category checklist.
+// Regions: the active regions follow the viewport (regions whose bbox intersects the map), and which
+// regions to load for the view or a route.
 import { CLUSTER_DEBOUNCE_MS } from './config.js';
 import { debounce, setEquals } from './util.js';
 import { map } from './map.js';
 import { filterState } from './state.js';
 import { bboxIntersects, bboxTouchesOrIntersects, getBoundsBbox } from './geo.js';
-import { debouncedUrlUpdate } from './url-state.js';
-import { createCategoryIconElement } from './icons.js';
 import { comboKey, manifestData, triggerApplyFilters } from './data.js';
 
 export let autoActiveRegionIds = new Set();
@@ -24,53 +22,6 @@ export function normalizeRegionId(value) {
   return normalizeTextToken(value)
     .replace(/[^\w-]/g, '')
     .replace(/_+/g, '-');
-}
-
-export function renderChecklist(containerId, items, selectedSet, setName) {
-  const container = document.getElementById(containerId);
-  container.innerHTML = '';
-  items.forEach((item, idx) => {
-    const row = document.createElement('label');
-    row.classList.add('checkrow');
-    const cb = document.createElement('input');
-    cb.type = 'checkbox';
-    cb.value = item.id;
-    cb.checked = selectedSet.has(item.id);
-    cb.id = `${setName}-${idx}`;
-    cb.addEventListener('change', (e) => {
-      if (/** @type {HTMLInputElement} */ (e.target).checked) {
-        selectedSet.add(item.id);
-      } else {
-        selectedSet.delete(item.id);
-      }
-      triggerApplyFilters();
-      debouncedUrlUpdate();
-    });
-    let dot = null;
-    if (setName === 'cat') {
-      dot = createCategoryIconElement(item.id, 22, 'cat-icon--list');
-    }
-    const text = document.createElement('span');
-    text.textContent = item.filterLabel || item.label;
-    row.appendChild(cb);
-    if (dot) { row.appendChild(dot); }
-    row.appendChild(text);
-    container.appendChild(row);
-  });
-}
-
-export function selectAll(items, set, containerId, setName) {
-  items.forEach(v => set.add(v.id));
-  renderChecklist(containerId, items, set, setName);
-  triggerApplyFilters();
-  debouncedUrlUpdate();
-}
-
-export function selectNone(set, containerId, setName, items) {
-  set.clear();
-  renderChecklist(containerId, items, set, setName);
-  triggerApplyFilters();
-  debouncedUrlUpdate();
 }
 
 // Ids of the manifest regions whose bbox intersects the bounds, in manifest order.

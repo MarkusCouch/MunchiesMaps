@@ -9,11 +9,13 @@ import { haversineMeters, isPointInBBox } from './geo.js';
 import { debouncedUrlUpdate, defaultCategoryIds } from './url-state.js';
 import {
   buildCombosForStates, buildRegionGeometryCache, getRegionsIntersectingBounds, getRegionsToLoad,
-  normalizeRegionId, normalizeTextToken, refreshActiveRegions, renderChecklist, setAutoActiveRegionIds
+  normalizeRegionId, normalizeTextToken, refreshActiveRegions, setAutoActiveRegionIds
 } from './regions.js';
 import { activePoints, renderPois, updateClusteringForViewport } from './poi-layer.js';
 import { getPoiStableId } from './poi-visibility.js';
-import { setClusterThreshold, setMinPoiZoom, updateBadgeDependentToggles } from './controls.js';
+import {
+  renderCategoryChecklist, setClusterThreshold, setMinPoiZoom, updateBadgeDependentToggles
+} from './controls.js';
 import { resetGpxState } from './route.js';
 
 export let categoryLabelMap = {};
@@ -282,7 +284,7 @@ export function resetAllFilters() {
   setAutoActiveRegionIds(getRegionsIntersectingBounds(map.getBounds(), manifestData));
   refreshActiveRegions({ triggerFilters: false });
   filterState.kategorien = defaultCategoryIds(manifestData.categories);
-  renderChecklist('catList', manifestData.categories, filterState.kategorien, 'cat');
+  renderCategoryChecklist();
   resetGpxState();
   appState.showBadges = false;
   appState.hideNoBadges = false;

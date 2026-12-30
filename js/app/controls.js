@@ -1,11 +1,13 @@
-// Settings controls: cluster threshold, minimum POI zoom, badge toggles.
+// Drawer controls: category checklist, cluster threshold, minimum POI zoom, badge toggles.
 import {
   CLUSTER_THRESHOLD_KEY, DEFAULT_CLUSTER_THRESHOLD, DEFAULT_MIN_POI_ZOOM, MIN_POI_ZOOM_KEY,
   MIN_POI_ZOOM_MAX, MIN_POI_ZOOM_MIN
 } from './config.js';
 import { map } from './map.js';
-import { appState, gpxState } from './state.js';
+import { appState, filterState, gpxState } from './state.js';
 import { debouncedUrlUpdate } from './url-state.js';
+import { createCategoryIconElement } from './icons.js';
+import { manifestData, triggerApplyFilters } from './data.js';
 import { updateClusteringForViewport } from './poi-layer.js';
 
 export const storedClusterThresholdValue = localStorage.getItem(CLUSTER_THRESHOLD_KEY);
@@ -66,6 +68,53 @@ export function setMinPoiZoom(value) {
     localStorage.setItem(MIN_POI_ZOOM_KEY, String(clamped));
   }
   return clamped;
+}
+
+// Category checklist (#catList): one checkbox per manifest category, bound to the set that is
+// filterState.kategorien at render time.
+export function renderCategoryChecklist() {
+  const categories = manifestData.categories;
+  const selected = filterState.kategorien;
+  const container = document.getElementById('catList');
+  container.innerHTML = '';
+  categories.forEach((item, idx) => {
+    const row = document.createElement('label');
+    row.classList.add('checkrow');
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.value = item.id;
+    cb.checked = selected.has(item.id);
+    cb.id = `cat-${idx}`;
+    cb.addEventListener('change', (e) => {
+      if (/** @type {HTMLInputElement} */ (e.target).checked) {
+        selected.add(item.id);
+      } else {
+        selected.delete(item.id);
+      }
+      triggerApplyFilters();
+      debouncedUrlUpdate();
+    });
+    const text = document.createElement('span');
+    text.textContent = item.label;
+    row.appendChild(cb);
+    row.appendChild(createCategoryIconElement(item.id, 22, 'cat-icon--list'));
+    row.appendChild(text);
+    container.appendChild(row);
+  });
+}
+
+export function selectAllCategories() {
+  manifestData.categories.forEach((item) => filterState.kategorien.add(item.id));
+  renderCategoryChecklist();
+  triggerApplyFilters();
+  debouncedUrlUpdate();
+}
+
+export function selectNoCategories() {
+  filterState.kategorien.clear();
+  renderCategoryChecklist();
+  triggerApplyFilters();
+  debouncedUrlUpdate();
 }
 
 export function setupClusterThresholdControl() {

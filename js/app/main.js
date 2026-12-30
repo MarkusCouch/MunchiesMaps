@@ -21,8 +21,7 @@ import { createClusterIcon, getLayerMarkerIcon } from './icons.js';
 import { parseOpeningHours } from './badges.js';
 import { googleMapsIOSSchemeUrl, googleMapsWebUrl, isIOS, popupHtml } from './popup.js';
 import {
-  debouncedAutoRegionUpdate, getRegionsIntersectingBounds, refreshActiveRegions, renderChecklist,
-  selectAll, selectNone, setAutoActiveRegionIds
+  debouncedAutoRegionUpdate, getRegionsIntersectingBounds, refreshActiveRegions, setAutoActiveRegionIds
 } from './regions.js';
 import {
   applyFilters, loadManifest, manifestData, retryFailedDatasets, setCategoryLabelMap, setManifestData
@@ -35,7 +34,8 @@ import {
   togglePoiFavorite, updatePoiHideControlsVisibility, updatePopupFavoriteButtonState
 } from './poi-visibility.js';
 import {
-  setupBadgeToggle, setupClusterThresholdControl, setupHideNoBadgesToggle, setupIncludeMissingToggle,
+  renderCategoryChecklist, selectAllCategories, selectNoCategories, setupBadgeToggle,
+  setupClusterThresholdControl, setupHideNoBadgesToggle, setupIncludeMissingToggle,
   setupMinPoiZoomControl, shouldShowPoisAtCurrentZoom, storedClusterThresholdValue,
   viewportClusterThreshold
 } from './controls.js';
@@ -346,7 +346,7 @@ updatePoiHideControlsVisibility();
   applyShareStateFromUrl(manifestData);
   setAutoActiveRegionIds(getRegionsIntersectingBounds(map.getBounds(), manifestData));
 
-  renderChecklist('catList', manifestData.categories, filterState.kategorien, 'cat');
+  renderCategoryChecklist();
 
   const hasShared = hasPendingSharedView();
   if (hasShared) {
@@ -373,8 +373,8 @@ updatePoiHideControlsVisibility();
   await applyFilters();
   await autoLoadSavedRouteWhenOffline();
 
-  on(qs('#catSelectAll'), 'click', () => selectAll(manifestData.categories, filterState.kategorien, 'catList', 'cat'));
-  on(qs('#catSelectNone'), 'click', () => selectNone(filterState.kategorien, 'catList', 'cat', manifestData.categories));
+  on(qs('#catSelectAll'), 'click', selectAllCategories);
+  on(qs('#catSelectNone'), 'click', selectNoCategories);
 
 })().catch(err => {
   console.warn('Loading warning:', err);

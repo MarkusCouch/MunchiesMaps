@@ -40,11 +40,11 @@ The only additions are `import`/`export` lines and a few setter functions (see [
 | `icons.js` | Category icons, marker and cluster icons |
 | `badges.js` | Opening-hours badges (open 24h, open at night) based on opening_hours.js |
 | `popup.js` | POI popup content, map app links, field formatting |
-| `regions.js` | Active regions (the ones in the viewport), regions to load for the view or a route, category checklist |
+| `regions.js` | Active regions (the ones in the viewport), regions to load for the view or a route |
 | `data.js` | Manifest and GeoJSON loading, dataset cache, filter pipeline (`applyFilters`) |
 | `poi-layer.js` | POI markers on the map: marker cache, grid index, plain vs. cluster rendering |
 | `poi-visibility.js` | Favorite and hidden POIs on a route, hide menu |
-| `controls.js` | Settings controls: cluster threshold, minimum POI zoom, badge toggles |
+| `controls.js` | Drawer controls: category checklist, cluster threshold, minimum POI zoom, badge toggles |
 | `route.js` | GPX route: import, track and kilometre markers, route-dependent clustering, route UI |
 | `route-storage.js` | Cached GPX route and the list of saved offline routes |
 | `offline-tiles.js` | Offline map tiles: tile selection along the route, download, snapshot textures |
