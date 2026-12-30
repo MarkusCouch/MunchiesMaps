@@ -10,6 +10,8 @@ import re
 import sys
 import time
 import unicodedata
+from datetime import timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from textwrap import dedent, indent
 from typing import Any, Dict, Iterable, List
@@ -25,7 +27,23 @@ RESOURCE_DIR = ROOT_DIR / "resources" / "geojson"
 ARTIFACTS_DIR = ROOT_DIR / "artifacts"
 FAILOVER_STATUS_CODES = {406, 429, 500, 502, 503, 504}
 REQUEST_CONNECT_TIMEOUT = 20
-REQUEST_READ_TIMEOUT = 90
+# The HTTP read timeout follows the query's [timeout:N]: Overpass sends nothing until the query is done,
+# so a shorter client timeout abandons queries the server is still working on (and reruns them elsewhere).
+READ_TIMEOUT_MARGIN_SECONDS = 30
+SMOKE_QUERY_TIMEOUT = 25
+# An endpoint that fails this many requests in a row (timeout, connection error, 5xx/406, non-JSON)
+# is demoted for the rest of the run: it is no longer used while another endpoint is available.
+# HTTP 429 does not count: the endpoint is only paused for its Retry-After time.
+ENDPOINT_MAX_CONSECUTIVE_FAILURES = 2
+# HTTP 429: wait as long as Retry-After says before using that endpoint again (default / upper bound).
+RETRY_AFTER_DEFAULT_SECONDS = 60
+RETRY_AFTER_MAX_SECONDS = 300
+# A query that hits an Overpass runtime error (timeout, out of memory) is retried on at most this many
+# endpoints: the error usually depends on the query, not on the server.
+RUNTIME_ERROR_MAX_ENDPOINTS = 2
+RUNTIME_ERROR_REMARK_RE = re.compile(r"runtime error|timed out|out of memory", re.IGNORECASE)
+# Exit code when the only failures were empty results that were not written over existing data.
+EXIT_EMPTY_RESULT_KEPT = 3
 JITTER_MIN_SECONDS = 0.5
 JITTER_MAX_SECONDS = 1.5
 SMOKE_TEST_RETRIES = 3
@@ -98,6 +116,168 @@ class FetchRequestError(RuntimeError):
         self.status = status
         self.endpoint = endpoint
         self.attempts = attempts
+
+
+class EndpointPool:
+    """Order and health of the Overpass endpoints for one run.
+
+    - An endpoint with ``max_consecutive_failures`` failures in a row is demoted: it is not used again
+      while another endpoint is available. If every endpoint is demoted, all get a fresh start.
+    - After HTTP 429 an endpoint cools down for the Retry-After time; endpoints that are not cooling
+      down are tried first, and a cooling endpoint is only used once its wait is over.
+    - With ``state_path`` the state is kept in a JSON file, so runs that start one process per file
+      (fetch_stale_overpass.py, retry_failed_fetches.py) share it.
+    """
+
+    def __init__(
+        self,
+        endpoints: List[str],
+        *,
+        max_consecutive_failures: int = ENDPOINT_MAX_CONSECUTIVE_FAILURES,
+        state_path: Path | None = None,
+    ) -> None:
+        self.endpoints = list(dict.fromkeys(endpoints))
+        self.max_consecutive_failures = max(1, int(max_consecutive_failures))
+        self.state_path = state_path
+        self.failures: Dict[str, int] = {}
+        self.demoted: List[str] = []
+        self.cooldown_until: Dict[str, float] = {}
+        self._load()
+
+    def _load(self) -> None:
+        if not self.state_path or not self.state_path.exists():
+            return
+        try:
+            data = json.loads(self.state_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return
+        known = set(self.endpoints)
+        failures = data.get("failures") if isinstance(data, dict) else None
+        if isinstance(failures, dict):
+            self.failures = {k: int(v) for k, v in failures.items() if k in known and isinstance(v, int)}
+        demoted = data.get("demoted") if isinstance(data, dict) else None
+        if isinstance(demoted, list):
+            self.demoted = [k for k in demoted if k in known]
+        cooldown = data.get("cooldown_until") if isinstance(data, dict) else None
+        if isinstance(cooldown, dict):
+            self.cooldown_until = {
+                k: float(v) for k, v in cooldown.items() if k in known and isinstance(v, (int, float))
+            }
+
+    def _save(self) -> None:
+        if not self.state_path:
+            return
+        payload = {"failures": self.failures, "demoted": self.demoted, "cooldown_until": self.cooldown_until}
+        try:
+            ensure_directory(self.state_path.parent)
+            self.state_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+        except OSError as exc:
+            print(f"[endpoint] Could not write endpoint state {self.state_path}: {exc}")
+
+    def ordered(self) -> List[str]:
+        """Endpoints to try for the next request, best first."""
+        active = [endpoint for endpoint in self.endpoints if endpoint not in self.demoted]
+        if not active:
+            print("[endpoint] All endpoints demoted -> giving every endpoint a fresh start")
+            self.demoted = []
+            self.failures = {}
+            self._save()
+            active = list(self.endpoints)
+        now = time.time()
+        return sorted(active, key=lambda endpoint: self.cooldown_until.get(endpoint, 0.0) > now)
+
+    def wait_seconds(self, endpoint: str) -> float:
+        """Seconds until the endpoint may be used again after HTTP 429."""
+        return max(0.0, self.cooldown_until.get(endpoint, 0.0) - time.time())
+
+    def set_cooldown(self, endpoint: str, seconds: float) -> None:
+        self.cooldown_until[endpoint] = time.time() + max(0.0, seconds)
+        self._save()
+
+    def record_success(self, endpoint: str) -> None:
+        self.failures[endpoint] = 0
+        self.cooldown_until.pop(endpoint, None)
+        self._save()
+
+    def record_failure(self, endpoint: str, reason: str) -> bool:
+        """Count a failure; returns True when the endpoint was demoted by it."""
+        count = self.failures.get(endpoint, 0) + 1
+        self.failures[endpoint] = count
+        demoted_now = count >= self.max_consecutive_failures and endpoint not in self.demoted
+        if demoted_now:
+            self.demoted.append(endpoint)
+            print(
+                f"[endpoint] Demoted {endpoint} for the rest of the run after {count} consecutive failures "
+                f"(last: {reason})"
+            )
+        self._save()
+        return demoted_now
+
+
+def parse_retry_after(value: Any, now: float | None = None) -> float | None:
+    """Parse an HTTP Retry-After header (seconds or HTTP date) into seconds; None if unusable."""
+    text = normalize_text(value)
+    if not text:
+        return None
+    if re.fullmatch(r"\d+(\.\d+)?", text):
+        return float(text)
+    try:
+        retry_at = parsedate_to_datetime(text)
+    except (TypeError, ValueError, IndexError):
+        return None
+    if retry_at is None:
+        return None
+    if retry_at.tzinfo is None:
+        retry_at = retry_at.replace(tzinfo=timezone.utc)
+    current = time.time() if now is None else now
+    return max(0.0, retry_at.timestamp() - current)
+
+
+def overpass_runtime_error(response_json: Any) -> str | None:
+    """Return the remark when Overpass reports a runtime error (the elements are then incomplete)."""
+    if not isinstance(response_json, dict):
+        return None
+    remark = normalize_text(response_json.get("remark"))
+    if remark and RUNTIME_ERROR_REMARK_RE.search(remark):
+        return remark
+    return None
+
+
+def read_timeout_for(query_timeout: int) -> int:
+    """HTTP read timeout for a query with [timeout:query_timeout]."""
+    return int(query_timeout) + READ_TIMEOUT_MARGIN_SECONDS
+
+
+def worst_case_request_seconds(query_timeout: int) -> float:
+    """Longest one request can take: connect timeout + read timeout + jitter (232 s for 180 s queries)."""
+    return REQUEST_CONNECT_TIMEOUT + read_timeout_for(query_timeout) + JITTER_MAX_SECONDS
+
+
+def time_left(deadline: float | None) -> float | None:
+    """Seconds until a time.monotonic() deadline; None without a deadline."""
+    return None if deadline is None else deadline - time.monotonic()
+
+
+def count_features(path: Path) -> int | None:
+    """Number of features in a GeoJSON file; None if it is missing or not a valid FeatureCollection."""
+    if classify_geojson_file(path) not in {"populated", "empty_feature_collection"}:
+        return None
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return len(data["features"])
+
+
+def empty_result_guard(path: Path, new_feature_count: int, allow_empty_overwrite: bool = False) -> int | None:
+    """Return the existing POI count when an empty result must not replace the file, else None.
+
+    An empty result only replaces a file that is missing, invalid or already empty, unless
+    ``allow_empty_overwrite`` is set (CLI --allow-empty-overwrite).
+    """
+    if new_feature_count > 0 or allow_empty_overwrite:
+        return None
+    existing = count_features(path)
+    if existing:
+        return existing
+    return None
 
 
 def normalize_text(value: Any) -> str:
@@ -701,32 +881,57 @@ def build_query_attempts(region: Dict[str, Any]) -> List[Dict[str, str]]:
 
 
 def request_with_retry(
-    endpoints: List[str],
+    endpoints: List[str] | EndpointPool,
     query: str,
     timeout: int,
     context: Dict[str, Any] | None = None,
     run_stats: Dict[str, Any] | None = None,
+    deadline: float | None = None,
 ) -> Dict[str, Any]:
-    """Send POST request to Overpass API with endpoint failover."""
-    _ = timeout
+    """Send POST request to Overpass API with endpoint failover.
+
+    ``endpoints`` is a list or an EndpointPool shared by the run (demotion of failing endpoints,
+    Retry-After cooldowns). ``timeout`` is the query's [timeout:N]; the HTTP read timeout is
+    N + READ_TIMEOUT_MARGIN_SECONDS. A response whose remark reports a runtime error is a failure:
+    its elements are incomplete. With ``deadline`` (time.monotonic()) no request is started that
+    could still be running at the deadline (status ``time_budget``).
+    """
+    pool = endpoints if isinstance(endpoints, EndpointPool) else EndpointPool(list(endpoints))
+    read_timeout = read_timeout_for(timeout)
     last_exc: Exception | None = None
     last_endpoint: str | None = None
     last_status = "exception"
+    runtime_error_endpoints = 0
     context = context or {}
     context_region = context.get("region", "-")
     context_category = context.get("category", "-")
     context_country = context.get("country", "-")
     context_query_attempt = context.get("query_attempt", "-")
-    for endpoint_index, endpoint in enumerate(endpoints, start=1):
+    ordered_endpoints = pool.ordered()
+    for endpoint_index, endpoint in enumerate(ordered_endpoints, start=1):
         if run_stats is not None:
             run_stats["total_attempts"] += 1
         last_endpoint = endpoint
+        wait = min(pool.wait_seconds(endpoint), RETRY_AFTER_MAX_SECONDS)
+        remaining = time_left(deadline)
+        if remaining is not None and remaining < wait + worst_case_request_seconds(timeout):
+            last_exc = None
+            last_status = "time_budget"
+            print(
+                f"[req] Time budget: {max(remaining, 0):.0f}s left, a request may take "
+                f"{wait + worst_case_request_seconds(timeout):.0f}s -> not starting it"
+            )
+            break
+        if wait > 0:
+            print(f"[req] Endpoint={endpoint} | waiting {wait:.0f}s (Retry-After after HTTP 429)")
+            time.sleep(wait)
         jitter = random.uniform(JITTER_MIN_SECONDS, JITTER_MAX_SECONDS)
         print(
             "[req] "
             f"Endpoint={endpoint} | Region={context_region} | Country={context_country} "
             f"| Category={context_category} | QueryAttempt={context_query_attempt} "
-            f"| EndpointTry={endpoint_index}/{len(endpoints)} | jitter={jitter:.2f}s"
+            f"| EndpointTry={endpoint_index}/{len(ordered_endpoints)} | read_timeout={read_timeout}s "
+            f"| jitter={jitter:.2f}s"
         )
         time.sleep(jitter)
         try:
@@ -734,7 +939,7 @@ def request_with_retry(
                 endpoint,
                 data={"data": query},
                 headers=REQUEST_HEADERS,
-                timeout=(REQUEST_CONNECT_TIMEOUT, REQUEST_READ_TIMEOUT),
+                timeout=(REQUEST_CONNECT_TIMEOUT, read_timeout),
             )
         except (requests.Timeout, requests.ConnectionError) as exc:
             last_exc = exc
@@ -743,6 +948,7 @@ def request_with_retry(
                 "[req] "
                 f"Exception={type(exc).__name__} | Endpoint={endpoint} | failover=next"
             )
+            pool.record_failure(endpoint, type(exc).__name__)
             continue
         except requests.RequestException as exc:
             last_exc = exc
@@ -753,6 +959,19 @@ def request_with_retry(
             )
             break
 
+        if response.status_code == 429:
+            retry_after = parse_retry_after(response.headers.get("Retry-After"))
+            cooldown = min(
+                RETRY_AFTER_MAX_SECONDS,
+                retry_after if retry_after is not None else RETRY_AFTER_DEFAULT_SECONDS,
+            )
+            # Busy, not broken: pause this endpoint, but do not count it towards demotion.
+            pool.set_cooldown(endpoint, cooldown)
+            last_exc = requests.HTTPError("Overpass returned status 429 (too many requests).")
+            last_status = "http_error"
+            print(f"[req] Status=429 | Endpoint={endpoint} | cooldown={cooldown:.0f}s | failover=next")
+            continue
+
         if response.status_code in FAILOVER_STATUS_CODES:
             last_exc = requests.HTTPError(f"Overpass returned status {response.status_code}.")
             last_status = "http_error"
@@ -760,6 +979,7 @@ def request_with_retry(
                 "[req] "
                 f"Status={response.status_code} | Endpoint={endpoint} | failover=next"
             )
+            pool.record_failure(endpoint, f"HTTP {response.status_code}")
             continue
 
         if response.status_code == 400:
@@ -769,6 +989,7 @@ def request_with_retry(
         try:
             response.raise_for_status()
         except requests.HTTPError as exc:
+            # Other 4xx: a problem of the query, not of the endpoint (no demotion).
             last_exc = exc
             last_status = "http_error"
             print(f"[req] Exception=HTTPError | Endpoint={endpoint} | failover=next")
@@ -787,18 +1008,10 @@ def request_with_retry(
             )
             last_status = "parse_error"
             print(f"[req] Exception=NonJsonResponse | Endpoint={endpoint} | failover=next")
+            pool.record_failure(endpoint, "non-JSON response")
             continue
         try:
             response_json = response.json()
-            bytes_len = len(response.content or b"")
-            print(f"[req] Success | endpoint={endpoint} | bytes={bytes_len}")
-            if run_stats is not None:
-                run_stats["endpoints_used"].add(endpoint)
-                if endpoint_index > 1:
-                    run_stats["rescued_by_failover"] += 1
-            elements = response_json.get("elements", [])
-            print(f"[data] Received elements={len(elements)}")
-            return response_json
         except ValueError:
             last_exc = ValueError(
                 "Failed to decode JSON from "
@@ -806,21 +1019,59 @@ def request_with_retry(
                 f"body_prefix={text[:200]!r}"
             )
             last_status = "parse_error"
-            print("[req] Exception=InvalidJSON | Endpoint={endpoint} | failover=next")
+            print(f"[req] Exception=InvalidJSON | Endpoint={endpoint} | failover=next")
+            pool.record_failure(endpoint, "invalid JSON")
             continue
 
+        runtime_error = overpass_runtime_error(response_json)
+        if runtime_error:
+            # HTTP 200, but the result is incomplete: never use it. Usually caused by the query
+            # (too big for the timeout/memory), so it does not count against the endpoint.
+            runtime_error_endpoints += 1
+            last_exc = ValueError(f"Overpass runtime error from {endpoint}: {runtime_error}")
+            last_status = "runtime_error"
+            give_up = runtime_error_endpoints >= RUNTIME_ERROR_MAX_ENDPOINTS
+            print(
+                f"[req] OverpassRuntimeError | Endpoint={endpoint} | remark={runtime_error[:200]!r} "
+                f"| failover={'abort' if give_up else 'next'}"
+            )
+            if give_up:
+                break
+            continue
+        remark = normalize_text(response_json.get("remark")) if isinstance(response_json, dict) else ""
+        if remark:
+            print(f"[req] Remark (not an error) | Endpoint={endpoint} | remark={remark[:200]!r}")
+
+        pool.record_success(endpoint)
+        bytes_len = len(response.content or b"")
+        print(f"[req] Success | endpoint={endpoint} | bytes={bytes_len}")
+        if run_stats is not None:
+            run_stats["endpoints_used"].add(endpoint)
+            if endpoint_index > 1:
+                run_stats["rescued_by_failover"] += 1
+        elements = response_json.get("elements", []) if isinstance(response_json, dict) else []
+        print(f"[data] Received elements={len(elements)}")
+        return response_json
+
+    if last_status == "time_budget":
+        raise FetchRequestError(
+            "Time budget reached: no time left for another Overpass request.",
+            status="time_budget",
+            endpoint=last_endpoint,
+            attempts=len(ordered_endpoints),
+        )
     if last_exc is None:
         raise FetchRequestError(
             "All Overpass endpoints failed. Last error: unknown.",
             status=last_status,
             endpoint=last_endpoint,
-            attempts=len(endpoints),
+            attempts=len(ordered_endpoints),
         )
     raise FetchRequestError(
         f"All Overpass endpoints failed. Last error: {last_exc}",
         status=last_status,
         endpoint=last_endpoint,
-        attempts=len(endpoints),
+        attempts=len(ordered_endpoints),
     )
 
 
@@ -1220,8 +1471,8 @@ def write_csv(path: Path, rows: List[Dict[str, Any]], fieldnames: List[str]) -> 
 def build_smoke_test_query() -> str:
     """Return a tiny Overpass query used to validate endpoint availability."""
     return dedent(
-        """
-        [out:json][timeout:25];
+        f"""
+        [out:json][timeout:{SMOKE_QUERY_TIMEOUT}];
         relation(51477);
         out ids qt 1;
         """
@@ -1247,7 +1498,7 @@ def smoke_test_endpoints(endpoints: List[str]) -> List[str]:
                     endpoint,
                     data={"data": smoke_query},
                     headers=REQUEST_HEADERS,
-                    timeout=(REQUEST_CONNECT_TIMEOUT, REQUEST_READ_TIMEOUT),
+                    timeout=(REQUEST_CONNECT_TIMEOUT, read_timeout_for(SMOKE_QUERY_TIMEOUT)),
                 )
                 if response.status_code in {406, 504}:
                     print(
@@ -1297,8 +1548,21 @@ def run(
     only_missing_or_invalid: bool = False,
     skip_smoke_test: bool = False,
     skip_manifest: bool = False,
+    allow_empty_overwrite: bool = False,
+    endpoint_state: str | None = None,
+    time_budget_minutes: float | None = None,
 ) -> int:
-    """Run the fetch process for all configured regions and categories."""
+    """Run the fetch process for all configured regions and categories.
+
+    - ``allow_empty_overwrite``: let an empty result replace a file that has POIs (off by default:
+      such a result is reported as ``empty_result_guard`` and the file is kept).
+    - ``endpoint_state``: JSON file that keeps endpoint health between processes.
+    - ``time_budget_minutes``: no request is started that could still run after this time (a new
+      region/category needs room for one worst-case request), so a CI job can still write and
+      upload what it fetched before the job limit.
+    """
+    started_at = time.monotonic()
+    deadline = started_at + time_budget_minutes * 60 if time_budget_minutes else None
     region_filter = region_filter or set()
     layer_filter = layer_filter or set()
     country_filter = {normalize_filter_token(token) for token in (country_filter or set()) if token}
@@ -1399,11 +1663,15 @@ def run(
             f"- `{item['country']}/{item['region']}:{item['layer']}` → `{item['status']}`"
             for item in failures[:50]
         )
+        kept_existing = sum(1 for item in failures if item.get("status") == "empty_result_guard")
         summary = (
             "## Fetch Summary\n"
             f"- Successful updates: **{len(results)}**\n"
-            f"- Failed updates: **{len(failures)}**\n"
-            f"- Dry run: **{'yes' if dry_run else 'no'}**\n"
+            f"- Failed updates: **{len(failures)}**"
+            + (f" (incl. **{kept_existing}** empty results not written over existing data)" if kept_existing else "")
+            + "\n"
+            + (f"- Not started (time budget reached): **{run_stats['not_started']}**\n" if run_stats["not_started"] else "")
+            + f"- Dry run: **{'yes' if dry_run else 'no'}**\n"
             + ("### Failed region/layer updates\n" + failed_lines + "\n" if failures else "No failures.\n")
         )
         summary_path.write_text(summary, encoding="utf-8")
@@ -1417,13 +1685,16 @@ def run(
         "rescued_by_failover": 0,
         "endpoints_used": set(),
         "geojson_written": 0,
+        "kept_existing": 0,
+        "not_started": 0,
     }
     endpoints_display = ", ".join(endpoints)
     print(
         "[run] "
         f"Regions={len(selected_regions)}/{len(all_regions)} | Categories={len(selected_categories)}/{len(categories)} "
         f"| Countries={len({region['country'] for region in selected_regions})} | Endpoints={len(endpoints)} "
-        f"| Timeout={timeout}s | Delay={request_delay_seconds}s"
+        f"| Timeout={timeout}s (read timeout {read_timeout_for(timeout)}s) | Delay={request_delay_seconds}s"
+        + (f" | TimeBudget={time_budget_minutes}min" if time_budget_minutes else "")
     )
     print(f"[run] Endpoints: {endpoints_display}")
 
@@ -1524,7 +1795,33 @@ def run(
             flush_artifacts()
             return 1
 
+    endpoint_pool = EndpointPool(
+        healthy_endpoints,
+        state_path=Path(endpoint_state).resolve() if endpoint_state else None,
+    )
+
+    def categories_for_region(region: Dict[str, Any]) -> List[tuple[str, str]]:
+        region_categories_raw = region.get("categories")
+        if layer_filter:
+            return list(selected_categories)
+        if isinstance(region_categories_raw, list) and region_categories_raw:
+            allowed_region_categories = {
+                str(item).strip() for item in region_categories_raw if str(item).strip()
+            }
+            return [
+                (category, func_name)
+                for category, func_name in selected_categories
+                if category in allowed_region_categories
+            ]
+        return list(selected_categories)
+
+    total_tasks = sum(len(categories_for_region(region)) for region in selected_regions)
+    tasks_started = 0
+    budget_exhausted = False
+
     for region_index, region in enumerate(selected_regions, start=1):
+        if budget_exhausted:
+            break
         country_key = normalize_text(region.get("country"))
         configured_country_regions = all_regions_by_country.get(country_key, [])
         configured_country_total = len(configured_country_regions) or None
@@ -1536,23 +1833,20 @@ def run(
             f"| "
             f"id={region['id']} | country={region['country']} | label={region['label']}"
         )
-        region_categories_raw = region.get("categories")
-        if layer_filter:
-            region_categories = list(selected_categories)
-        elif isinstance(region_categories_raw, list) and region_categories_raw:
-            allowed_region_categories = {
-                str(item).strip() for item in region_categories_raw if str(item).strip()
-            }
-            region_categories = [
-                (category, func_name)
-                for category, func_name in selected_categories
-                if category in allowed_region_categories
-            ]
-        else:
-            region_categories = list(selected_categories)
+        region_categories = categories_for_region(region)
         if not region_categories:
             print(f"[cat]   No categories selected for region={region['id']} after filters")
         for category_index, (category, func_name) in enumerate(region_categories, start=1):
+            remaining = time_left(deadline)
+            if remaining is not None and remaining < worst_case_request_seconds(timeout):
+                budget_exhausted = True
+                run_stats["not_started"] = total_tasks - tasks_started
+                print(
+                    f"[budget] Time budget of {time_budget_minutes} min reached after {tasks_started}/{total_tasks} "
+                    f"tasks; {run_stats['not_started']} tasks not started (they stay stale for the next run)."
+                )
+                break
+            tasks_started += 1
             if only_missing_or_invalid:
                 target_path = RESOURCE_DIR / str(region["path"]) / f"{category}.geojson"
                 existing_status = classify_geojson_file(target_path)
@@ -1602,7 +1896,7 @@ def run(
                     if verbose_query:
                         print(f"[query] Full query:\n{query}")
                     response_json = request_with_retry(
-                        healthy_endpoints,
+                        endpoint_pool,
                         query,
                         timeout,
                         context={
@@ -1612,6 +1906,7 @@ def run(
                             "query_attempt": attempt_index,
                         },
                         run_stats=run_stats,
+                        deadline=deadline,
                     )
                     elements = response_json.get("elements", [])
                     print(
@@ -1639,26 +1934,65 @@ def run(
                 elif fallback_used:
                     print("[query] Fallback succeeded.")
                 geojson = convert_to_geojson(elements, category)
-                print(f"[diag] elements={len(elements)} | features={len(geojson.get('features', []))}")
-                updated_file = str((RESOURCE_DIR / str(region["path"]) / f"{category}.geojson").relative_to(ROOT_DIR))
-                if dry_run:
-                    print(f"[dry-run] Skipping write for {updated_file}")
+                feature_count = len(geojson.get("features", []))
+                print(f"[diag] elements={len(elements)} | features={feature_count}")
+                target_file = RESOURCE_DIR / str(region["path"]) / f"{category}.geojson"
+                updated_file = str(target_file.relative_to(ROOT_DIR))
+                kept_count = empty_result_guard(target_file, feature_count, allow_empty_overwrite)
+                if kept_count is not None:
+                    # An empty answer after a file with POIs is far more often a lookup or server problem
+                    # than real data: keep the file and report it instead of silently emptying it.
+                    message = (
+                        f"Empty result; kept existing {updated_file} with {kept_count} POIs "
+                        "(use --allow-empty-overwrite to replace it)"
+                    )
+                    print(f"[guard] {message}")
+                    print(f"[error] region={region['id']} / country={region['country']} / category={category} | {message}")
+                    run_stats["kept_existing"] += 1
+                    failures.append(
+                        {
+                            "country": region["country"],
+                            "region": region["id"],
+                            "layer": category,
+                            "status": "empty_result_guard",
+                            "error_message": message,
+                            "endpoint": "",
+                            "attempt_count": completed_attempts,
+                            "timestamp_utc": utc_timestamp(),
+                        }
+                    )
+                    append_jsonl(
+                        failure_log_path,
+                        {
+                            "country": region["country"],
+                            "region_key": region["id"],
+                            "region_name": region.get("label") or "",
+                            "category": category,
+                            "error_type": "empty_result_guard",
+                            "error_message": message,
+                            "endpoint": "",
+                            "timestamp": utc_timestamp(),
+                        },
+                    )
                 else:
-                    save_geojson(geojson, region, category)
-                    run_stats["geojson_written"] += 1
-                results.append(
-                    {
-                        "country": region["country"],
-                        "region": region["id"],
-                        "layer": category,
-                        "status": "success",
-                        "feature_count": len(geojson.get("features", [])),
-                        "updated_file": updated_file,
-                        "endpoint": endpoints_used[-1] if (endpoints_used := sorted(run_stats["endpoints_used"])) else "",
-                        "attempt_count": completed_attempts,
-                        "timestamp_utc": utc_timestamp(),
-                    }
-                )
+                    if dry_run:
+                        print(f"[dry-run] Skipping write for {updated_file}")
+                    else:
+                        save_geojson(geojson, region, category)
+                        run_stats["geojson_written"] += 1
+                    results.append(
+                        {
+                            "country": region["country"],
+                            "region": region["id"],
+                            "layer": category,
+                            "status": "success",
+                            "feature_count": feature_count,
+                            "updated_file": updated_file,
+                            "endpoint": endpoints_used[-1] if (endpoints_used := sorted(run_stats["endpoints_used"])) else "",
+                            "attempt_count": completed_attempts,
+                            "timestamp_utc": utc_timestamp(),
+                        }
+                    )
                 delay_seconds = request_delay_seconds + random.uniform(JITTER_MIN_SECONDS, JITTER_MAX_SECONDS)
                 time.sleep(delay_seconds)
                 print(f"[sleep] {delay_seconds:.2f}s before next request")
@@ -1735,6 +2069,11 @@ def run(
     print(f"[summary] total_attempts={run_stats['total_attempts']}")
     print(f"[summary] endpoints_used={', '.join(endpoints_used) if endpoints_used else '-'}")
     print(f"[summary] geojson_written={run_stats['geojson_written']}")
+    print(f"[summary] kept_existing_on_empty_result={run_stats['kept_existing']}")
+    if endpoint_pool.demoted:
+        print(f"[summary] endpoints_demoted={', '.join(endpoint_pool.demoted)}")
+    if run_stats["not_started"]:
+        print(f"[summary] not_started_time_budget={run_stats['not_started']}")
     if run_stats["failed_fetches"] > 0:
         print(f"[summary] All endpoints failed for {run_stats['failed_fetches']} fetches")
         for failure in failures[:5]:
@@ -1745,7 +2084,13 @@ def run(
 
     flush_artifacts()
 
-    if run_stats["successful_fetches"] == 0 and run_stats["failed_fetches"] > 0:
+    if not results and failures:
+        if all(item.get("status") == "empty_result_guard" for item in failures):
+            print(
+                "[summary] Only empty results that were not written over existing data "
+                f"-> exit code {EXIT_EMPTY_RESULT_KEPT}"
+            )
+            return EXIT_EMPTY_RESULT_KEPT
         print("[summary] No successful fetches -> exiting with error")
         return 1
 
@@ -1810,6 +2155,22 @@ def main() -> None:
         action="store_true",
         help="Skip manifest write for per-target runs.",
     )
+    parser.add_argument(
+        "--allow-empty-overwrite",
+        action="store_true",
+        help="Let an empty Overpass result replace a file that has POIs (off by default: the file is kept).",
+    )
+    parser.add_argument(
+        "--endpoint-state",
+        default=os.environ.get("OVERPASS_ENDPOINT_STATE") or None,
+        help="JSON file that keeps endpoint health (demotions, Retry-After) between processes "
+        "(default: $OVERPASS_ENDPOINT_STATE).",
+    )
+    parser.add_argument(
+        "--time-budget-minutes",
+        type=float,
+        help="Start no request that could still run after this many minutes (so CI jobs can still upload results).",
+    )
     args = parser.parse_args()
     layer_input = args.layers or args.categories
 
@@ -1824,6 +2185,9 @@ def main() -> None:
             only_missing_or_invalid=args.only_missing_or_invalid,
             skip_smoke_test=args.skip_smoke_test,
             skip_manifest=args.skip_manifest,
+            allow_empty_overwrite=args.allow_empty_overwrite,
+            endpoint_state=args.endpoint_state,
+            time_budget_minutes=args.time_budget_minutes,
         )
         if exit_code != 0:
             sys.exit(exit_code)

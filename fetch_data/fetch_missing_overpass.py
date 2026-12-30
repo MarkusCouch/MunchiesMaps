@@ -60,6 +60,11 @@ def main() -> int:
         action="store_true",
         help="Also include valid empty FeatureCollections as refetch targets.",
     )
+    parser.add_argument(
+        "--time-budget-minutes",
+        type=float,
+        help="Start no request that could still run after this many minutes (see fetch_overpass.py).",
+    )
     args = parser.parse_args()
 
     config = load_config()
@@ -92,7 +97,7 @@ def main() -> int:
         print("[problem-fetch] dry-run enabled; no fetch executed.")
         return 0
 
-    run(region_filter=region_ids, layer_filter=categories, country_filter=None)
+    run(region_filter=region_ids, layer_filter=categories, country_filter=None, time_budget_minutes=args.time_budget_minutes)
     return 0
 
 
