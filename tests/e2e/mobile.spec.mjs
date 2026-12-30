@@ -48,7 +48,7 @@ async function coveredMapButtons(page, box) {
     .map((b) => b.id);
 }
 
-test('mobile: "Hide first / last km" fields and the close button are touch-sized, no map button is covered', async ({ page }) => {
+test('mobile: "Hide POIs near start/end" — the menu stays top right, the dialog is touch-sized', async ({ page }) => {
   await openApp(page);
   await importGpx(page);
   await page.click('#layerDrawerClose');
@@ -56,26 +56,34 @@ test('mobile: "Hide first / last km" fields and the close button are touch-sized
   const menu = page.locator('#poiHideMenu');
   await expect(menu).toBeVisible();
   const menuBox = await menu.boundingBox();
-  for (const id of ['#poiTrimStartKm', '#poiTrimEndKm', '#poiHideMenu [data-action="close-menu"]']) {
-    const box = await page.locator(id).boundingBox();
-    expect(box.height, id).toBeGreaterThanOrEqual(44);
-    expect(box.x + box.width).toBeLessThanOrEqual(menuBox.x + menuBox.width + 1);
-  }
+  expect(Math.round(menuBox.y)).toBe(14);
+  expect(Math.round(menuBox.x + menuBox.width)).toBe(page.viewportSize().width - 14);
   expect(await coveredMapButtons(page, menuBox)).toEqual([]);
-  // The widest button sets the width of the menu, not the new fields.
+  // The long entry wraps: the widest old button still sets the width of the menu.
   const widths = await menu.evaluate((el) => ({
     menu: el.getBoundingClientRect().width,
     button: el.querySelector('[data-action="favorites-only"]').getBoundingClientRect().width
   }));
-  expect(widths.menu).toBeLessThanOrEqual(widths.button + 20);
-  // A typed value applies on the phone keyboard's "Done" (change) as well; a decimal comma too.
+  expect(widths.menu).toBeLessThanOrEqual(widths.button + 18);
+
+  await page.click('#poiHideMenu [data-action="route-trim"]');
+  const dialog = page.locator('.route-trim-dialog');
+  await expect(dialog).toBeVisible();
+  for (const selector of ['#poiTrimStartKm', '#poiTrimEndKm', '[data-trim-action="cancel"]', '[data-trim-action="apply"]']) {
+    const box = await page.locator(selector).boundingBox();
+    expect(box.height, selector).toBeGreaterThanOrEqual(44);
+  }
+  expect(await page.locator('#poiTrimStartKm').evaluate((el) => getComputedStyle(el).fontSize)).toBe('16px');
+  // A decimal comma, applied with the keyboard's "Done" (Enter).
   await page.fill('#poiTrimStartKm', '2,5');
-  await page.locator('#poiTrimStartKm').blur();
-  await expect(page.locator('#poiTrimStartKm')).toHaveValue('2.5');
+  await page.locator('#poiTrimStartKm').press('Enter');
+  await expect(dialog).toHaveCount(0);
+  await expect(page.locator('#mapToast')).toHaveText(/POIs near start\/end hidden$/);
+  expect(await page.evaluate(() => poiVisibilityState.hidePoisStartKm)).toBe(2.5);
   await expect.poll(async () => (await getRouteState(page)).unsavedChanges).toBe(true);
 });
 
-test('mobile landscape: the menu scrolls, covers no map button and closes with ×', async ({ page }) => {
+test('mobile landscape: the dialog fits, the menu covers no more map buttons than before', async ({ page }) => {
   await page.setViewportSize({ width: 750, height: 342 });
   await openApp(page);
   await importGpx(page);
@@ -83,16 +91,22 @@ test('mobile landscape: the menu scrolls, covers no map button and closes with �
   await page.click('#poiHideToggleBtn');
   const menu = page.locator('#poiHideMenu');
   await expect(menu).toBeVisible();
+  // Before the new entry the menu covered the rain, eye and locate buttons here, not share or drawer.
+  const covered = await coveredMapButtons(page, await menu.boundingBox());
+  expect(covered).not.toContain('shareMainBtn');
+  expect(covered).not.toContain('layerDrawerToggle');
+
+  await page.click('#poiHideMenu [data-action="route-trim"]');
+  const dialog = page.locator('.route-trim-dialog');
   await page.fill('#poiTrimStartKm', '5');
   await page.fill('#poiTrimEndKm', '5');
-  await page.locator('#poiTrimEndKm').press('Enter'); // with the hint, the menu is at its tallest
+  await page.locator('#poiTrimEndKm').press('Enter'); // with the hint, the dialog is at its tallest
   await expect(page.locator('#poiTrimHint')).toBeInViewport();
-  const menuBox = await menu.boundingBox();
-  expect(menuBox.y + menuBox.height).toBeLessThanOrEqual(342);
-  expect(await menu.evaluate((el) => el.scrollHeight > el.clientHeight)).toBe(true);
-  expect(await coveredMapButtons(page, menuBox)).toEqual([]);
-  await menu.evaluate((el) => { el.scrollTop = 0; });
-  await page.click('#poiHideMenu [data-action="close-menu"]');
-  await expect(menu).toBeHidden();
-  await expect(page.locator('#poiHideToggleBtn')).toBeFocused();
+  const box = await dialog.boundingBox();
+  expect(box.y).toBeGreaterThanOrEqual(0);
+  expect(box.y + box.height).toBeLessThanOrEqual(342);
+  await expect(dialog.locator('[data-trim-action="apply"]')).toBeInViewport();
+  await dialog.locator('[data-trim-action="cancel"]').click();
+  await expect(dialog).toHaveCount(0);
+  await expect(page.locator('#poiHideMenu [data-action="route-trim"]')).toBeFocused();
 });

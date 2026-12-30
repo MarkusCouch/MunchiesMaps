@@ -4,6 +4,7 @@ import { gpxState, poiVisibilityState } from './state.js';
 import {
   computeExpandedBBox, cumulativeTrackMeters, isPointInBBox, isWithinMetersOfAny, splitSampledTrack
 } from './geo.js';
+import { showMapToast } from './ui.js';
 import { applyCurrentMapFiltersAndClustering } from './route.js';
 
 export function getPoiStableId(feature, datasetKey) {
@@ -63,14 +64,9 @@ export function hasActiveRoute() {
 // Like hidden POIs this is a display filter (poi-layer.js filterDisplayablePoints, which also keeps
 // favorites): activePoints and saved route packages keep the trimmed POIs.
 
-const ROUTE_TRIM_INPUT_DELAY_MS = 600;
 const POI_HIDE_TOGGLE_LABEL = 'Toggle POI hide mode';
 const POI_HIDE_TOGGLE_TITLE = 'POI hide mode';
-
-// The field the user changed last (only that one is marked invalid) and the confirmation after a
-// change ("19 POIs near start/end hidden"), kept for the route trim it was counted for.
-let lastEditedRouteTrimInput = null;
-let routeTrimConfirmation = null;
+const ROUTE_TRIM_ENTRY_LABEL = 'Hide POIs near start/end';
 
 /** The values as they are stored with the route: `{ hidePoisStartKm?, hidePoisEndKm? }`, only those > 0. */
 export function getRouteTrimFields() {
@@ -87,8 +83,24 @@ export function setRouteTrimKm(startKm, endKm) {
   const changed = start !== poiVisibilityState.hidePoisStartKm || end !== poiVisibilityState.hidePoisEndKm;
   poiVisibilityState.hidePoisStartKm = start;
   poiVisibilityState.hidePoisEndKm = end;
-  lastEditedRouteTrimInput = null;
   return changed;
+}
+
+let routeAlongCache = null;
+
+/** Distances along the full track (not along the downsampled points) and the route length, per route. */
+function getRouteAlong() {
+  const points = Array.isArray(gpxState.points) ? gpxState.points : [];
+  if (routeAlongCache?.points !== points) {
+    const along = cumulativeTrackMeters(points);
+    routeAlongCache = { points, along, lengthMeters: points.length ? along[points.length - 1] : 0 };
+  }
+  return routeAlongCache;
+}
+
+/** True if start + end are as long as the route: then nothing is left out. */
+function isRouteTrimTooLong(startKm, endKm, lengthMeters) {
+  return (startKm > 0 || endKm > 0) && startKm * 1000 >= lengthMeters - endKm * 1000;
 }
 
 let routeTrimCache = null;
@@ -96,7 +108,7 @@ let routeTrimCache = null;
 /**
  * The trimmed parts of the current route, or null when both values are 0 or there is no route.
  * Cached until the route, the radius or a value changes. `invalid`: start + end cover the whole
- * route, then nothing is trimmed (the menu shows a hint instead).
+ * route, then nothing is trimmed.
  */
 function getRouteTrim() {
   const startKm = poiVisibilityState.hidePoisStartKm || 0;
@@ -108,13 +120,10 @@ function getRouteTrim() {
     && cached.radiusMeters === radiusMeters && cached.startKm === startKm && cached.endKm === endKm) {
     return cached;
   }
-  const track = Array.isArray(points) ? points : [];
-  // Distances along the full track, not along the downsampled points.
-  const along = cumulativeTrackMeters(track);
-  const lengthMeters = track.length ? along[track.length - 1] : 0;
+  const { points: track, along, lengthMeters } = getRouteAlong();
   const fromMeters = startKm * 1000;
   const toMeters = lengthMeters - endKm * 1000;
-  const invalid = fromMeters >= toMeters;
+  const invalid = isRouteTrimTooLong(startKm, endKm, lengthMeters);
   const parts = invalid
     ? { kept: [], trimmed: [] }
     : splitSampledTrack(track, along, Array.isArray(sampledPoints) ? sampledPoints : [], fromMeters, toMeters);
@@ -166,131 +175,205 @@ export function countTrimmedPois(points) {
   return count;
 }
 
-function writeRouteTrimInput(input, km) {
-  const text = String(km);
-  if (input.value !== text) input.value = text;
-}
-
 /** "5 + 5 km is longer than the 7.7 km route – nothing hidden." */
-function routeTrimInvalidText(trim) {
-  const values = [trim.startKm, trim.endKm].filter((km) => km > 0);
-  const total = values.join(' + ');
-  const length = trim.lengthKm.toFixed(1);
-  const longer = (trim.startKm + trim.endKm).toFixed(1) === length ? 'as long as' : 'longer than';
+function routeTrimInvalidText(startKm, endKm, lengthKm) {
+  const total = [startKm, endKm].filter((km) => km > 0).join(' + ');
+  const length = lengthKm.toFixed(1);
+  const longer = (startKm + endKm).toFixed(1) === length ? 'as long as' : 'longer than';
   return `${total} km is ${longer} the ${length} km route – nothing hidden.`;
 }
 
 /**
- * Shows the values in the hide menu (`values: false` leaves the fields as typed), the hint when
- * start + end are as long as the route or the confirmation of the last change, and the dot on the
- * eye button while POIs near start / end are left out.
+ * Shows whether POIs near start / end are left out: the menu entry in its active state (with the
+ * values in its accessible name) and a dot on the eye button, also while the menu is closed.
  */
-export function syncRouteTrimControls({ values = true } = {}) {
-  const startInput = /** @type {HTMLInputElement | null} */ (qs('#poiTrimStartKm'));
-  const endInput = /** @type {HTMLInputElement | null} */ (qs('#poiTrimEndKm'));
-  const hint = qs('#poiTrimHint');
-  const toggle = qs('#poiHideToggleBtn');
+export function syncRouteTrimControls() {
   const trim = getRouteTrim();
-  const invalid = Boolean(trim?.invalid);
-  if (startInput && endInput) {
-    if (values) {
-      writeRouteTrimInput(startInput, poiVisibilityState.hidePoisStartKm);
-      writeRouteTrimInput(endInput, poiVisibilityState.hidePoisEndKm);
-    }
-    // Only the field just changed is marked, unless it is 0 (then it is not the one that is too
-    // long); after loading a route with such values, every field above 0.
-    const nonZero = [startInput, endInput].filter((input, i) => (i ? trim?.endKm : trim?.startKm) > 0);
-    const invalidInputs = !invalid ? []
-      : (nonZero.includes(lastEditedRouteTrimInput) ? [lastEditedRouteTrimInput] : nonZero);
-    [startInput, endInput].forEach((input) => {
-      if (invalidInputs.includes(input)) input.setAttribute('aria-invalid', 'true');
-      else input.removeAttribute('aria-invalid');
-    });
-  }
-  if (hint) {
-    let text = '';
-    if (invalid) text = routeTrimInvalidText(trim);
-    else if (trim && routeTrimConfirmation?.trim === trim) text = routeTrimConfirmation.text;
-    if (hint.textContent !== text) hint.textContent = text;
-    hint.hidden = !text;
-    hint.classList.toggle('is-error', invalid);
-  }
+  const applied = Boolean(trim && !trim.invalid);
+  const toggle = qs('#poiHideToggleBtn');
   if (toggle) {
-    const applied = Boolean(trim && !trim.invalid);
     toggle.classList.toggle('has-route-trim', applied);
     toggle.setAttribute('aria-label', applied ? `${POI_HIDE_TOGGLE_LABEL} – POIs near start/end hidden` : POI_HIDE_TOGGLE_LABEL);
     toggle.setAttribute('title', applied ? `${POI_HIDE_TOGGLE_TITLE} (POIs near start/end hidden)` : POI_HIDE_TOGGLE_TITLE);
   }
+  const entry = qs('#poiHideMenu [data-action="route-trim"]');
+  if (entry) {
+    entry.classList.toggle('is-active', applied);
+    if (applied) {
+      entry.setAttribute('aria-label', `${ROUTE_TRIM_ENTRY_LABEL} (on: first ${trim.startKm} km, last ${trim.endKm} km)`);
+    } else {
+      entry.removeAttribute('aria-label');
+    }
+  }
 }
 
-/**
- * The value of a field: "2.5" and "2,5" both are 2.5 km; the previous value while the text is no
- * number (e.g. "abc" or "-"); 0 when empty.
- */
-function readRouteTrimInput(input, currentKm) {
+/** A dialog field: the km (0 when empty), or null if the text is no number ("abc", "-"). */
+function readRouteTrimField(input) {
   const { parseKmText, sanitizeHidePoisKm } = window.MunchiesRouteState;
   const raw = String(input.value || '').trim();
   if (!raw) return 0;
   const km = parseKmText(raw);
-  return km === null ? currentKm : sanitizeHidePoisKm(km);
+  return km === null ? null : sanitizeHidePoisKm(km);
+}
+
+function createRouteTrimElement(tag, { id = '', className = '', text = '' } = {}) {
+  const element = document.createElement(tag);
+  if (id) element.id = id;
+  if (className) element.className = className;
+  if (text) element.textContent = text;
+  return element;
 }
 
 /**
- * Wires the two fields of the hide menu: typing applies after a short pause, Enter and leaving the
- * field (change) at once, which also tidies the field (e.g. "2,5" → "2.5", "-3" → "0"). `onChange`
- * runs when a value changed and the POIs need to be drawn again; `countTrimmed` gives the number of
- * POIs left out for the confirmation.
- * @param {{ onChange?: () => void, countTrimmed?: () => number }} [options]
+ * The "Hide POIs near start/end" dialog, modal like the restore confirmation. The values apply only
+ * with Apply (or Enter in a field): then the POIs are drawn again (`onChange`, only if a value
+ * changed) and a toast tells how many POIs are left out (`countTrimmed`). Start + end as long as
+ * the route, or text that is no number, keep it open with a hint. Cancel, Esc and a click beside it
+ * change nothing. The focus stays in the dialog and goes back to `returnFocusTo` when it closes.
+ * @param {{ returnFocusTo?: HTMLElement | null, onChange?: () => void, countTrimmed?: () => number }} [options]
+ * @returns {Promise<boolean>} true if the values were applied
  */
-export function setupRouteTrimControls({ onChange = () => {}, countTrimmed = () => 0 } = {}) {
-  const startInput = /** @type {HTMLInputElement | null} */ (qs('#poiTrimStartKm'));
-  const endInput = /** @type {HTMLInputElement | null} */ (qs('#poiTrimEndKm'));
-  if (!startInput || !endInput) return;
-  let timer = null;
-  const apply = ({ commit, input }) => {
-    clearTimeout(timer);
-    timer = null;
-    const changed = setRouteTrimKm(
-      readRouteTrimInput(startInput, poiVisibilityState.hidePoisStartKm),
-      readRouteTrimInput(endInput, poiVisibilityState.hidePoisEndKm)
-    );
-    lastEditedRouteTrimInput = input;
-    if (changed) {
-      poiVisibilityState.unsavedChanges = true;
-      const trim = getRouteTrim();
-      if (trim && !trim.invalid) {
-        const count = countTrimmed();
-        routeTrimConfirmation = { trim, text: `${count} ${count === 1 ? 'POI' : 'POIs'} near start/end hidden` };
-      } else {
-        routeTrimConfirmation = null;
+export function showRouteTrimDialog({ returnFocusTo = null, onChange = () => {}, countTrimmed = () => 0 } = {}) {
+  return new Promise((resolve) => {
+    const backdrop = createRouteTrimElement('div', { className: 'intro-backdrop' });
+    backdrop.setAttribute('role', 'presentation');
+    const modal = createRouteTrimElement('div', { className: 'intro-modal route-trim-dialog' });
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.setAttribute('aria-labelledby', 'routeTrimDialogTitle');
+    modal.setAttribute('aria-describedby', 'routeTrimDialogInfo');
+    modal.tabIndex = -1;
+
+    const heading = createRouteTrimElement('h2', { id: 'routeTrimDialogTitle', text: ROUTE_TRIM_ENTRY_LABEL });
+    const body = createRouteTrimElement('div', { className: 'intro-body' });
+    const info = createRouteTrimElement('p', {
+      id: 'routeTrimDialogInfo',
+      text: 'POIs you pass again later stay visible. Favorites always stay.'
+    });
+    const fields = createRouteTrimElement('div', { className: 'route-trim-dialog__fields' });
+    const makeField = (id, labelText, km) => {
+      const field = createRouteTrimElement('div', { className: 'route-trim-dialog__field' });
+      const label = createRouteTrimElement('label', { text: labelText });
+      label.htmlFor = id;
+      const input = /** @type {HTMLInputElement} */ (createRouteTrimElement('input', { id }));
+      input.type = 'text';
+      input.value = String(km);
+      input.setAttribute('inputmode', 'decimal');
+      input.setAttribute('autocomplete', 'off');
+      input.setAttribute('spellcheck', 'false');
+      input.setAttribute('enterkeyhint', 'done');
+      input.setAttribute('aria-describedby', 'poiTrimHint');
+      field.append(label, input);
+      fields.append(field);
+      return input;
+    };
+    const startInput = makeField('poiTrimStartKm', 'First km', poiVisibilityState.hidePoisStartKm);
+    const endInput = makeField('poiTrimEndKm', 'Last km', poiVisibilityState.hidePoisEndKm);
+    // The hint lives in a polite status line that is always there, so it is announced when it appears.
+    const status = createRouteTrimElement('div', { className: 'route-trim-dialog__status' });
+    status.setAttribute('role', 'status');
+    const hint = createRouteTrimElement('p', { id: 'poiTrimHint', className: 'poi-trim__hint' });
+    hint.hidden = true;
+    status.append(hint);
+    body.append(info, fields, status);
+
+    const actions = createRouteTrimElement('div', { className: 'intro-actions' });
+    const cancelButton = createRouteTrimElement('button', { text: 'Cancel' });
+    const applyButton = createRouteTrimElement('button', { text: 'Apply' });
+    [cancelButton, applyButton].forEach((button) => { /** @type {HTMLButtonElement} */ (button).type = 'button'; });
+    cancelButton.dataset.trimAction = 'cancel';
+    applyButton.dataset.trimAction = 'apply';
+    actions.append(cancelButton, applyButton);
+    modal.append(heading, body, actions);
+    backdrop.append(modal);
+
+    const inputs = [startInput, endInput];
+    const focusables = [startInput, endInput, cancelButton, applyButton];
+    let lastEdited = null;
+    inputs.forEach((input) => input.addEventListener('input', () => { lastEdited = input; }));
+
+    const showHint = (text, invalidInputs) => {
+      hint.textContent = text;
+      hint.hidden = !text;
+      // On a low screen the dialog body scrolls: keep the hint in sight.
+      if (text) hint.scrollIntoView?.({ block: 'nearest' });
+      inputs.forEach((input) => {
+        if (invalidInputs.includes(input)) input.setAttribute('aria-invalid', 'true');
+        else input.removeAttribute('aria-invalid');
+      });
+    };
+
+    const close = (applied) => {
+      document.removeEventListener('keydown', onKeyDown, true);
+      backdrop.remove();
+      returnFocusTo?.focus?.();
+      resolve(applied);
+    };
+
+    const apply = () => {
+      const startKm = readRouteTrimField(startInput);
+      const endKm = readRouteTrimField(endInput);
+      const notNumbers = inputs.filter((input, i) => (i ? endKm : startKm) === null);
+      if (notNumbers.length) {
+        showHint('Enter the km as a number, e.g. 2.5.', notNumbers);
+        notNumbers[0].focus();
+        return;
       }
-    }
-    syncRouteTrimControls({ values: commit });
-    // In a low menu that scrolls (phone landscape) the new hint can be below the visible part.
-    const hint = qs('#poiTrimHint');
-    if (changed && hint && !hint.hidden) hint.scrollIntoView?.({ block: 'nearest' });
-    if (changed) onChange();
-  };
-  [startInput, endInput].forEach((input) => {
-    input.addEventListener('input', () => {
-      clearTimeout(timer);
-      timer = setTimeout(() => apply({ commit: false, input }), ROUTE_TRIM_INPUT_DELAY_MS);
+      const { lengthMeters } = getRouteAlong();
+      if (isRouteTrimTooLong(startKm, endKm, lengthMeters)) {
+        // Only the field just changed is marked, unless it is 0 (then it is not the one too long).
+        const nonZero = inputs.filter((input, i) => (i ? endKm : startKm) > 0);
+        showHint(routeTrimInvalidText(startKm, endKm, lengthMeters / 1000), nonZero.includes(lastEdited) ? [lastEdited] : nonZero);
+        return;
+      }
+      const changed = setRouteTrimKm(startKm, endKm);
+      if (changed) poiVisibilityState.unsavedChanges = true;
+      syncRouteTrimControls();
+      close(true);
+      if (changed) onChange();
+      const count = startKm > 0 || endKm > 0 ? countTrimmed() : 0;
+      showMapToast(count > 0 ? `${count} ${count === 1 ? 'POI' : 'POIs'} near start/end hidden` : 'No POIs hidden near start/end');
+    };
+
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        event.stopPropagation();
+        close(false);
+      } else if (event.key === 'Enter' && inputs.includes(event.target)) {
+        event.preventDefault();
+        apply();
+      } else if (event.key === 'Tab') {
+        // Keep the focus in the dialog.
+        event.preventDefault();
+        const index = focusables.indexOf(/** @type {any} */ (document.activeElement));
+        const next = event.shiftKey
+          ? (index <= 0 ? focusables.length - 1 : index - 1)
+          : (index + 1) % focusables.length;
+        focusables[next].focus();
+      }
+    };
+
+    cancelButton.addEventListener('click', () => close(false));
+    applyButton.addEventListener('click', apply);
+    backdrop.addEventListener('click', (event) => {
+      if (event.target === backdrop) close(false);
     });
-    input.addEventListener('change', () => apply({ commit: true, input }));
-    input.addEventListener('keydown', (event) => {
-      if (event.key === 'Enter') apply({ commit: true, input });
-    });
+    modal.addEventListener('click', (event) => event.stopPropagation());
+    document.addEventListener('keydown', onKeyDown, true);
+    document.body.appendChild(backdrop);
+    startInput.focus();
+    startInput.select();
   });
 }
 
-/** Moves the focus into the hide menu (its first control, the close button) after it opened. */
+/** Moves the focus into the hide menu (its first button) after it opened. */
 export function focusPoiHideMenu() {
-  /** @type {HTMLElement | null} */ (qs('#poiHideMenu')?.querySelector('button, input'))?.focus();
+  /** @type {HTMLElement | null} */ (qs('#poiHideMenu button'))?.focus();
 }
 
-/** Closes the hide menu (× button, Esc); the focus goes back to the eye button that opens it. */
+/** Closes the hide menu (Esc); the focus goes back to the eye button that opens it. */
 export function closePoiHideMenu() {
-  // Focus first: a field being edited commits its value (change) while it is still shown.
   /** @type {HTMLElement | null} */ (qs('#poiHideToggleBtn'))?.focus();
   poiVisibilityState.hideModeActive = false;
   updatePoiHideControlsVisibility();

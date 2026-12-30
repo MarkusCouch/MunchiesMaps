@@ -1,5 +1,6 @@
-// "Hide first / last … km" in the hide menu: POIs near the start and the end of the route are left
-// out, favorites stay, the values are saved with the route (saved route, cached route, backup).
+// "Hide POIs near start/end" (hide menu entry and its dialog): POIs near the start and the end of the
+// route are left out, favorites stay, the values are saved with the route (saved route, cached
+// route, backup).
 import { test, expect } from '@playwright/test';
 import { readFile, writeFile } from 'node:fs/promises';
 import {
@@ -75,13 +76,38 @@ async function closeHideMenu(page) {
   await expect(page.locator('#poiHideMenu')).toBeHidden();
 }
 
-/** Types both values into the hide menu and confirms each with Enter. */
-async function setHiddenKm(page, startKm, endKm) {
+const trimDialog = (page) => page.locator('.route-trim-dialog');
+const trimEntry = (page) => page.locator('#poiHideMenu [data-action="route-trim"]');
+const storedKm = (page) => page.evaluate(() => [poiVisibilityState.hidePoisStartKm, poiVisibilityState.hidePoisEndKm]);
+
+/** Opens the dialog from the menu entry "Hide POIs near start/end". */
+async function openTrimDialog(page) {
   await openHideMenu(page);
+  await trimEntry(page).click();
+  await expect(trimDialog(page)).toBeVisible();
+}
+
+async function fillTrimDialog(page, startKm, endKm) {
   await page.fill('#poiTrimStartKm', String(startKm));
-  await page.locator('#poiTrimStartKm').press('Enter');
   await page.fill('#poiTrimEndKm', String(endKm));
-  await page.locator('#poiTrimEndKm').press('Enter');
+}
+
+/** Sets both values in the dialog and applies them (Apply button, or Enter in a field). */
+async function setHiddenKm(page, startKm, endKm, { submit = 'click' } = {}) {
+  await openTrimDialog(page);
+  await fillTrimDialog(page, startKm, endKm);
+  if (submit === 'enter') await page.locator('#poiTrimEndKm').press('Enter');
+  else await trimDialog(page).locator('[data-trim-action="apply"]').click();
+  await expect(trimDialog(page)).toHaveCount(0);
+}
+
+/** The values the dialog shows (it is closed again with Esc, which changes nothing). */
+async function dialogValues(page) {
+  await openTrimDialog(page);
+  const values = [await page.inputValue('#poiTrimStartKm'), await page.inputValue('#poiTrimEndKm')];
+  await page.keyboard.press('Escape');
+  await expect(trimDialog(page)).toHaveCount(0);
+  return values;
 }
 
 /** The waypoints of "Export POIs with GPX" (share popover): the POIs shown in the map view. */
@@ -121,12 +147,24 @@ async function stableMarkerCount(page) {
   return last;
 }
 
+/** Map buttons (bottom right) that `box` covers. */
+async function coveredMapButtons(page, box) {
+  const buttons = await page.locator('.map-controls-br > button:visible, #shareMainBtn').evaluateAll(
+    (els) => els.map((el) => { const r = el.getBoundingClientRect(); return { id: el.id, x: r.x, y: r.y, width: r.width, height: r.height }; })
+  );
+  expect(buttons.length).toBeGreaterThanOrEqual(5);
+  return buttons.filter((b) => box.x < b.x + b.width && b.x < box.x + box.width && box.y < b.y + b.height && b.y < box.y + box.height)
+    .map((b) => b.id);
+}
+
 const readCachedRoute = (page) => page.evaluate((k) => JSON.parse(localStorage.getItem(k) || 'null'), CACHED_ROUTE_KEY);
 
 async function berlinGeometry() {
   const dense = densify(parseTrack(await readFile(BERLIN_GPX, 'utf8')));
   return { dense, length: dense[dense.length - 1].along };
 }
+
+const TOAST_HIDDEN = /^\d+ POIs near start\/end hidden$/;
 
 // --- Tests --------------------------------------------------------------------------------------
 test('POIs near the first and last km are left out and come back at 0', async ({ page }) => {
@@ -140,9 +178,8 @@ test('POIs near the first and last km are left out and come back at 0', async ({
   const markersBefore = await stableMarkerCount(page);
 
   await setHiddenKm(page, 2, 1.5);
+  await expect(page.locator('#mapToast')).toHaveText(TOAST_HIDDEN);
   await expect.poll(() => poiMarkers(page).count()).toBeLessThan(markersBefore);
-  // A short confirmation in the live line of the menu.
-  await expect(page.locator('#poiTrimHint')).toHaveText(/^\d+ POIs near start\/end hidden$/);
   const trimmed = await exportedPois(page);
   expect(trimmed.filter((poi) => !keptPart(poi)), 'POIs shown although only near the ends').toEqual([]);
   expect(keys(trimmed).filter((k) => keys(onlyNearEnds).includes(k))).toEqual([]);
@@ -150,25 +187,61 @@ test('POIs near the first and last km are left out and come back at 0', async ({
   expect((await getRouteState(page)).unsavedChanges).toBe(true);
 
   await setHiddenKm(page, 0, 0);
+  await expect(page.locator('#mapToast')).toHaveText('No POIs hidden near start/end');
   expect(keys(await exportedPois(page))).toEqual(keys(all));
   expect(await stableMarkerCount(page)).toBe(markersBefore);
   expect(pageErrors).toEqual([]);
 });
 
-test('typing applies after a short pause; a negative value becomes 0', async ({ page }) => {
+test('the dialog: Enter applies, Cancel / Esc / a click beside it change nothing, focus stays in it and returns', async ({ page }) => {
   await openApp(page, { url: START_URL });
   await importGpx(page);
-  const markersBefore = await stableMarkerCount(page);
   await openHideMenu(page);
-  await page.locator('#poiTrimStartKm').fill('2'); // no Enter, no blur
-  await expect(page.locator('#poiTrimHint')).toHaveText(/^\d+ POIs near start\/end hidden$/);
-  await expect(page.locator('#poiHideToggleBtn')).toHaveClass(/has-route-trim/);
-  await page.locator('#poiTrimStartKm').fill('-3');
-  await page.locator('#poiTrimStartKm').blur();
+  await expect(trimEntry(page)).toHaveText('Hide POIs near start/end');
+  await expect(trimEntry(page)).toHaveAttribute('aria-haspopup', 'dialog');
+
+  await openTrimDialog(page);
+  const dialog = trimDialog(page);
+  await expect(dialog).toHaveAttribute('role', 'dialog');
+  await expect(dialog).toHaveAttribute('aria-modal', 'true');
+  await expect(dialog.locator('h2')).toHaveText('Hide POIs near start/end');
+  await expect(page.locator('#poiTrimStartKm')).toBeFocused();
   await expect(page.locator('#poiTrimStartKm')).toHaveValue('0');
-  await expect(page.locator('#poiTrimHint')).toBeHidden();
-  await expect(page.locator('#poiHideToggleBtn')).not.toHaveClass(/has-route-trim/);
-  expect(await stableMarkerCount(page)).toBe(markersBefore);
+  // Typing alone applies nothing.
+  await page.locator('#poiTrimStartKm').fill('2');
+  await page.waitForTimeout(900);
+  expect(await storedKm(page)).toEqual([0, 0]);
+  // Focus stays in the dialog: Shift+Tab from the first field goes to Apply, Tab from Apply back.
+  await page.keyboard.press('Shift+Tab');
+  await expect(dialog.locator('[data-trim-action="apply"]')).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(page.locator('#poiTrimStartKm')).toBeFocused();
+
+  await page.keyboard.press('Escape');
+  await expect(dialog).toHaveCount(0);
+  await expect(page.locator('#poiHideMenu')).toBeVisible(); // Esc closed only the dialog
+  await expect(trimEntry(page)).toBeFocused();
+  expect(await storedKm(page)).toEqual([0, 0]);
+
+  await trimEntry(page).click();
+  await page.locator('#poiTrimStartKm').fill('2');
+  await dialog.locator('[data-trim-action="cancel"]').click();
+  await expect(dialog).toHaveCount(0);
+  await expect(trimEntry(page)).toBeFocused();
+  await trimEntry(page).click();
+  await page.locator('#poiTrimStartKm').fill('2');
+  await page.mouse.click(5, 300); // the backdrop beside the dialog
+  await expect(dialog).toHaveCount(0);
+  expect(await storedKm(page)).toEqual([0, 0]);
+  await expect(trimEntry(page)).not.toHaveClass(/is-active/);
+
+  await setHiddenKm(page, 2, 1.5, { submit: 'enter' });
+  expect(await storedKm(page)).toEqual([2, 1.5]);
+  await expect(page.locator('#mapToast')).toHaveText(TOAST_HIDDEN);
+  await expect(trimEntry(page)).toBeFocused();
+  await expect(trimEntry(page)).toHaveClass(/is-active/);
+  await expect(trimEntry(page)).toHaveAttribute('aria-label', 'Hide POIs near start/end (on: first 2 km, last 1.5 km)');
+  expect(await dialogValues(page)).toEqual(['2', '1.5']);
 });
 
 test('an out-and-back route keeps POIs near the start that it passes again', async ({ page }, testInfo) => {
@@ -229,69 +302,74 @@ test('favorites stay visible near the hidden start', async ({ page }) => {
   expect(keys(shown.filter((poi) => !keptPart(poi)))).toEqual([favoriteKey]);
 });
 
-test('start + end as long as the route: a hint, and nothing is left out', async ({ page }) => {
+test('start + end as long as the route: the dialog stays open with a hint, nothing changes', async ({ page }) => {
   await openApp(page, { url: START_URL });
   await importGpx(page);
   const all = await exportedPois(page);
   const markersBefore = await stableMarkerCount(page);
+  await openTrimDialog(page);
   const hint = page.locator('#poiTrimHint');
-  await openHideMenu(page);
+  const apply = trimDialog(page).locator('[data-trim-action="apply"]');
   await expect(hint).toBeHidden();
   // The hint lives in a polite status line that is always there (announced when it appears).
-  await expect(page.locator('#poiHideMenu [role="status"]')).toHaveCount(1);
+  await expect(trimDialog(page).locator('[role="status"]')).toHaveCount(1);
 
-  await setHiddenKm(page, 5, 5); // the route is 7.7 km
+  await fillTrimDialog(page, 5, 5); // the route is 7.7 km
+  await apply.click();
+  await expect(trimDialog(page)).toBeVisible();
   await expect(hint).toBeVisible();
   await expect(hint).toHaveText('5 + 5 km is longer than the 7.7 km route – nothing hidden.');
-  await expect(page.locator('#poiHideMenu [role="status"]')).toContainText('nothing hidden');
+  await expect(trimDialog(page).locator('[role="status"]')).toContainText('nothing hidden');
   // Only the field just changed is marked.
   await expect(page.locator('#poiTrimEndKm')).toHaveAttribute('aria-invalid', 'true');
   await expect(page.locator('#poiTrimStartKm')).not.toHaveAttribute('aria-invalid', /.*/);
-  // Not applied: no dot on the eye button either.
+  expect(await storedKm(page)).toEqual([0, 0]);
+
+  // The first km alone longer than the route: the same; the field at 0 is not marked.
+  await fillTrimDialog(page, 8, 0);
+  await page.locator('#poiTrimEndKm').press('Enter');
+  await expect(trimDialog(page)).toBeVisible();
+  await expect(hint).toHaveText('8 km is longer than the 7.7 km route – nothing hidden.');
+  await expect(page.locator('#poiTrimStartKm')).toHaveAttribute('aria-invalid', 'true');
+  await expect(page.locator('#poiTrimEndKm')).not.toHaveAttribute('aria-invalid', /.*/);
+  await page.keyboard.press('Escape');
+  await expect(trimDialog(page)).toHaveCount(0);
+  expect(await storedKm(page)).toEqual([0, 0]);
   await expect(page.locator('#poiHideToggleBtn')).not.toHaveClass(/has-route-trim/);
   expect(keys(await exportedPois(page))).toEqual(keys(all));
   expect(await stableMarkerCount(page)).toBe(markersBefore);
 
-  // The first km alone longer than the route: the same; the field at 0 is not marked.
-  await setHiddenKm(page, 8, 0);
-  await expect(hint).toHaveText('8 km is longer than the 7.7 km route – nothing hidden.');
-  await expect(page.locator('#poiTrimStartKm')).toHaveAttribute('aria-invalid', 'true');
-  await expect(page.locator('#poiTrimEndKm')).not.toHaveAttribute('aria-invalid', /.*/);
-  expect(await stableMarkerCount(page)).toBe(markersBefore);
-
-  await setHiddenKm(page, 5, 1);
-  await expect(hint).not.toHaveClass(/is-error/);
-  await expect(hint).toHaveText(/^\d+ POIs near start\/end hidden$/);
-  await expect(page.locator('#poiTrimStartKm')).not.toHaveAttribute('aria-invalid', /.*/);
+  // Corrected: applied.
+  await openTrimDialog(page);
+  await fillTrimDialog(page, 5, 1);
+  await page.locator('#poiTrimEndKm').press('Enter');
+  await expect(trimDialog(page)).toHaveCount(0);
+  expect(await storedKm(page)).toEqual([5, 1]);
   expect((await exportedPois(page)).length).toBeLessThan(all.length);
 });
 
-test('decimal comma and point are both understood; other text keeps the value', async ({ page }) => {
+test('decimal comma and point are both understood; other text keeps the dialog open', async ({ page }) => {
   await openApp(page, { url: START_URL });
   await importGpx(page);
-  await openHideMenu(page);
-  const field = page.locator('#poiTrimStartKm');
-  const stored = () => page.evaluate(() => poiVisibilityState.hidePoisStartKm);
-  for (const [typed, shown, km] of [['2,5', '2.5', 2.5], ['1,25', '1.3', 1.3], ['2.5', '2.5', 2.5], [' 3 ', '3', 3]]) {
-    await field.fill(typed);
-    await field.press('Enter');
-    await expect(field).toHaveValue(shown);
-    expect(await stored(), `typed "${typed}"`).toBe(km);
+  for (const [typed, km, shown] of [['2,5', 2.5, '2.5'], ['1,25', 1.3, '1.3'], ['2.5', 2.5, '2.5'], [' 3 ', 3, '3']]) {
+    await setHiddenKm(page, typed, 0);
+    expect((await storedKm(page))[0], `typed "${typed}"`).toBe(km);
+    expect((await dialogValues(page))[0]).toBe(shown);
   }
+  await openTrimDialog(page);
   for (const garbage of ['abc', '2,5,1', '1e3', '-']) {
-    await field.fill(garbage);
-    await field.press('Enter');
-    await expect(field).toHaveValue('3');
-    expect(await stored(), `typed "${garbage}"`).toBe(3);
+    await page.fill('#poiTrimStartKm', garbage);
+    await page.locator('#poiTrimStartKm').press('Enter');
+    await expect(trimDialog(page)).toBeVisible();
+    await expect(page.locator('#poiTrimHint')).toHaveText('Enter the km as a number, e.g. 2.5.');
+    await expect(page.locator('#poiTrimStartKm')).toHaveAttribute('aria-invalid', 'true');
+    expect(await storedKm(page), `typed "${garbage}"`).toEqual([3, 0]);
   }
-  // Typed with a comma and left alone (no Enter): applied after the pause as 2.5, not 25.
-  await field.fill('');
-  await field.pressSequentially('2,5');
-  await expect.poll(stored).toBe(2.5);
-  await expect(field).toHaveValue('2,5');
+  await page.keyboard.press('Escape');
+  expect(await storedKm(page)).toEqual([3, 0]);
 });
 
-test('the menu: focus moves in, Esc and × close it, a dot on the eye button shows applied values', async ({ page }) => {
+test('the menu: focus moves in, Esc closes it, a dot on the eye button shows applied values', async ({ page }) => {
   await openApp(page, { url: START_URL });
   await importGpx(page);
   await closeDrawer(page);
@@ -300,47 +378,44 @@ test('the menu: focus moves in, Esc and × close it, a dot on the eye button sho
   await toggle.click();
   await expect(page.locator('#poiHideMenu')).toBeVisible();
   await expect(toggle).toHaveAttribute('aria-expanded', 'true');
-  expect(await page.evaluate(() => document.getElementById('poiHideMenu').contains(document.activeElement))).toBe(true);
+  await expect(page.locator('#poiHideMenu [data-action="restore-hidden"]')).toBeFocused();
   await page.keyboard.press('Escape');
   await expect(page.locator('#poiHideMenu')).toBeHidden();
   await expect(toggle).toBeFocused();
 
-  // Esc while typing applies the value and closes the menu.
-  await toggle.click();
-  await page.locator('#poiTrimStartKm').fill('2');
-  await page.keyboard.press('Escape');
-  await expect(page.locator('#poiHideMenu')).toBeHidden();
-  await expect(toggle).toBeFocused();
+  await setHiddenKm(page, 2, 0);
+  await closeHideMenu(page);
   await expect(toggle).toHaveClass(/has-route-trim/);
   await expect(toggle).toHaveAttribute('aria-label', 'Toggle POI hide mode – POIs near start/end hidden');
-
-  await toggle.click();
-  await expect(page.locator('#poiTrimStartKm')).toHaveValue('2');
-  await page.click('#poiHideMenu [data-action="close-menu"]');
-  await expect(page.locator('#poiHideMenu')).toBeHidden();
-  await expect(toggle).toBeFocused();
-
   await setHiddenKm(page, 0, 0);
   await expect(toggle).not.toHaveClass(/has-route-trim/);
   await expect(toggle).toHaveAttribute('aria-label', 'Toggle POI hide mode');
+  await expect(trimEntry(page)).not.toHaveAttribute('aria-label', /.*/);
 });
 
-test('a low window (200 % zoom): the menu scrolls and covers no map button', async ({ page }) => {
+test('the menu stays top right; at 200 % zoom the dialog fits and the menu covers no more than before', async ({ page }) => {
   await page.setViewportSize({ width: 640, height: 360 });
   await openApp(page, { url: START_URL });
   await importGpx(page);
-  await setHiddenKm(page, 5, 5); // with the hint
+  await openHideMenu(page);
   const menu = await page.locator('#poiHideMenu').boundingBox();
-  expect(menu.y + menu.height).toBeLessThanOrEqual(360);
-  const buttons = await page.locator('.map-controls-br > button:visible, #shareMainBtn').evaluateAll(
-    (els) => els.map((el) => { const r = el.getBoundingClientRect(); return { id: el.id, x: r.x, y: r.y, width: r.width, height: r.height }; })
-  );
-  expect(buttons.length).toBeGreaterThanOrEqual(5);
-  const covered = buttons.filter((b) => menu.x < b.x + b.width && b.x < menu.x + menu.width && menu.y < b.y + b.height && b.y < menu.y + menu.height);
-  expect(covered).toEqual([]);
+  expect(Math.round(menu.y)).toBe(14);
+  expect(Math.round(menu.x + menu.width)).toBe(640 - 14);
+  // Before the new entry, the menu covered the rain, eye and locate buttons here, not share or drawer.
+  const covered = await coveredMapButtons(page, menu);
+  expect(covered).not.toContain('shareMainBtn');
+  expect(covered).not.toContain('layerDrawerToggle');
+
+  await trimEntry(page).click();
+  await fillTrimDialog(page, 5, 5);
+  await page.locator('#poiTrimEndKm').press('Enter'); // with the hint, the dialog is at its tallest
   await expect(page.locator('#poiTrimHint')).toBeInViewport();
-  await page.click('#poiHideToggleBtn');
-  await expect(page.locator('#poiHideMenu')).toBeHidden();
+  const dialog = await trimDialog(page).boundingBox();
+  expect(dialog.y).toBeGreaterThanOrEqual(0);
+  expect(dialog.y + dialog.height).toBeLessThanOrEqual(360);
+  await expect(trimDialog(page).locator('[data-trim-action="apply"]')).toBeInViewport();
+  await page.keyboard.press('Escape');
+  await expect(trimDialog(page)).toHaveCount(0);
 });
 
 test('"Apply" with a new radius keeps the values for the same route', async ({ page }, testInfo) => {
@@ -354,8 +429,7 @@ test('"Apply" with a new radius keeps the values for the same route', async ({ p
   await page.click('#gpxApplyBtn');
   await expect(page.locator('#gpxRadiusKm')).toHaveValue('0.5');
   await expect.poll(async () => (await getRouteState(page)).trackOnMap).toBe(true);
-  await expect(page.locator('#poiTrimStartKm')).toHaveValue('2');
-  await expect(page.locator('#poiTrimEndKm')).toHaveValue('1.5');
+  expect(await storedKm(page)).toEqual([2, 1.5]);
   expect((await getRouteState(page)).unsavedChanges).toBe(true);
   await expect(page.locator('#poiHideToggleBtn')).toHaveClass(/has-route-trim/);
 
@@ -363,9 +437,9 @@ test('"Apply" with a new radius keeps the values for the same route', async ({ p
   const { file } = await writeOutAndBack(testInfo);
   await page.setInputFiles('#gpxFileInput', file);
   await page.click('#gpxApplyBtn');
-  await expect(page.locator('#poiTrimStartKm')).toHaveValue('0');
-  await expect(page.locator('#poiTrimEndKm')).toHaveValue('0');
+  await expect.poll(() => storedKm(page)).toEqual([0, 0]);
   await expect(page.locator('#poiHideToggleBtn')).not.toHaveClass(/has-route-trim/);
+  expect(await dialogValues(page)).toEqual(['0', '0']);
 });
 
 test('the values are saved with the route and restored after a reload', async ({ page }) => {
@@ -387,9 +461,8 @@ test('the values are saved with the route and restored after a reload', async ({
   expect([cached.hidePoisStartKm, cached.hidePoisEndKm]).toEqual([2, 1.5]);
 
   await loadSavedRoute(page);
-  await openHideMenu(page);
-  await expect(page.locator('#poiTrimStartKm')).toHaveValue('2');
-  await expect(page.locator('#poiTrimEndKm')).toHaveValue('1.5');
+  expect(await dialogValues(page)).toEqual(['2', '1.5']);
+  await expect(trimEntry(page)).toHaveClass(/is-active/);
   expect(keys(await exportedPois(page))).toEqual(trimmed);
 
   // Changed and stored with "Save changes": a value of 0 removes its field again.
@@ -405,9 +478,7 @@ test('the values are saved with the route and restored after a reload', async ({
   expect('hidePoisEndKm' in cachedAfter).toBe(false);
 
   await loadSavedRoute(page);
-  await openHideMenu(page);
-  await expect(page.locator('#poiTrimStartKm')).toHaveValue('2');
-  await expect(page.locator('#poiTrimEndKm')).toHaveValue('0');
+  expect(await dialogValues(page)).toEqual(['2', '0']);
 });
 
 test('a cached route (without saved package) brings its values', async ({ page }) => {
@@ -422,9 +493,7 @@ test('a cached route (without saved package) brings its values', async ({ page }
   await openDrawerSection(page, 'gpxBody');
   await page.click('#gpxLoadSavedBtn');
   await expect.poll(async () => (await getRouteState(page)).routeSource).toBe('gpx-cache');
-  await openHideMenu(page);
-  await expect(page.locator('#poiTrimStartKm')).toHaveValue('2');
-  await expect(page.locator('#poiTrimEndKm')).toHaveValue('1.5');
+  expect(await dialogValues(page)).toEqual(['2', '1.5']);
 
   const { dense, length } = await berlinGeometry();
   const shown = await exportedPois(page);
@@ -448,15 +517,13 @@ test('the route backup carries the values; removing the route resets them', asyn
 
   await page.click('#gpxRemoveRouteBtn');
   await expect.poll(async () => (await getRouteState(page)).trackOnMap).toBe(false);
-  await expect(page.locator('#poiTrimStartKm')).toHaveValue('0');
-  await expect(page.locator('#poiTrimEndKm')).toHaveValue('0');
+  expect(await storedKm(page)).toEqual([0, 0]);
+  await expect(trimEntry(page)).not.toHaveClass(/is-active/);
 
   const [chooser] = await Promise.all([page.waitForEvent('filechooser'), page.click('#loadRouteBackupBtn')]);
   await chooser.setFiles(backupPath);
   await expect.poll(async () => (await getRouteState(page)).routeSource).toBe('backup-import');
-  await openHideMenu(page);
-  await expect(page.locator('#poiTrimStartKm')).toHaveValue('2');
-  await expect(page.locator('#poiTrimEndKm')).toHaveValue('1.5');
+  expect(await dialogValues(page)).toEqual(['2', '1.5']);
   expect(keys(await exportedPois(page))).toEqual(trimmed);
 });
 
@@ -480,6 +547,6 @@ test('with both values at 0 no new fields are written; another route starts at 0
   await page.setInputFiles('#gpxFileInput', file);
   await page.click('#gpxApplyBtn');
   await expect.poll(async () => (await getRouteState(page)).routeSource).toBe('new-gpx-import');
-  await expect(page.locator('#poiTrimStartKm')).toHaveValue('0');
-  await expect(page.locator('#poiTrimEndKm')).toHaveValue('0');
+  await expect.poll(() => storedKm(page)).toEqual([0, 0]);
+  expect(await dialogValues(page)).toEqual(['0', '0']);
 });

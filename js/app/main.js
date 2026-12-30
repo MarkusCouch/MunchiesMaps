@@ -32,7 +32,7 @@ import {
 } from './poi-layer.js';
 import {
   closePoiHideMenu, countTrimmedPois, focusPoiHideMenu, getCurrentFavoritePoiIdsArray, getRouteTrimFields,
-  hasActiveRoute, isPoiFavorite, setupRouteTrimControls, showRestoreHiddenConfirmation, togglePoiFavorite,
+  hasActiveRoute, isPoiFavorite, showRestoreHiddenConfirmation, showRouteTrimDialog, togglePoiFavorite,
   updatePoiHideControlsVisibility, updatePopupFavoriteButtonState
 } from './poi-visibility.js';
 import {
@@ -237,7 +237,7 @@ on(qs('#poiHideToggleBtn'), 'click', () => {
   if (poiVisibilityState.hideModeActive) focusPoiHideMenu();
 });
 // Esc closes the hide menu while the focus is in it (or on the eye button); not while a dialog
-// above it (restore confirmation) handles Esc itself.
+// above it (restore confirmation, "Hide POIs near start/end") handles Esc itself.
 document.addEventListener('keydown', (event) => {
   if (event.key !== 'Escape' || event.defaultPrevented) return;
   const menu = qs('#poiHideMenu');
@@ -251,8 +251,17 @@ document.addEventListener('keydown', (event) => {
 on(qs('#poiHideMenu'), 'click', async (event) => {
   const action = event?.target?.getAttribute?.('data-action');
   if (!action) return;
-  if (action === 'close-menu') {
-    closePoiHideMenu();
+  if (action === 'route-trim') {
+    // "Hide POIs near start/end": a display filter, so drawing the markers again is enough (no new
+    // filter run); the Save button of the route tools shows the unsaved change.
+    showRouteTrimDialog({
+      returnFocusTo: event.target,
+      onChange: () => {
+        updateClusteringForViewport();
+        refreshGpxUiState();
+      },
+      countTrimmed: () => countTrimmedPois(Array.isArray(activePoints) ? activePoints : [])
+    });
     return;
   }
   if (action === 'show-hidden') poiVisibilityState.showHiddenActive = !poiVisibilityState.showHiddenActive;
@@ -319,15 +328,6 @@ updatePoiHideControlsVisibility();
   setupHideNoBadgesToggle();
   setupIncludeMissingToggle();
   setupGpxApplyControls();
-  // "Hide first / last … km" in the hide menu: a display filter, so drawing the markers again is
-  // enough (no new filter run); the Save button of the route tools shows the unsaved change.
-  setupRouteTrimControls({
-    onChange: () => {
-      updateClusteringForViewport();
-      refreshGpxUiState();
-    },
-    countTrimmed: () => countTrimmedPois(Array.isArray(activePoints) ? activePoints : [])
-  });
   if (window.offlineRouteStore?.migrateLegacySavedRoute) {
     await window.offlineRouteStore.migrateLegacySavedRoute(async (rawText) => {
       const parsed = parseGpxText(rawText);
