@@ -8,7 +8,8 @@
  *   - mirrors the currently loaded POIs (clustered) and the GPX route,
  *   - keeps its position in sync with the Leaflet map in both directions.
  *
- * index.html calls MunchiesMap3D.init(bridge) once the Leaflet map is set up.
+ * js/app/main.js calls MunchiesMap3D.init(bridge) once the Leaflet map is set up, and
+ * MunchiesMap3D.openFromUrl() once it has applied the start view (a shared link with 3d=1).
  * Desktop browsers only (mouse/trackpad + WebGL); the button stays hidden on phones/tablets.
  * Removing this file, its <script> tag and the #map3dBtn button switches the feature off.
  */
@@ -35,6 +36,10 @@
   var currentPoints = [];
   var routeSignature = '';
   var ignoreNextLeafletMove = false;
+  // Box zoom (Shift+drag) moves the camera without an originalEvent; the move after 'boxzoomend' is the user's.
+  var boxZoomPending = false;
+  // A shared link with 3d=1: opened by openFromUrl() once the app has applied the link's view.
+  var openFromUrlPending = false;
   var refreshTimer = null;
   var popup = null;
   var maplibre = null;
@@ -272,7 +277,7 @@
       event.stopPropagation();
       var source = map3d.getSource('pois-cluster');
       Promise.resolve(source.getClusterExpansionZoom(clusterId)).then(function (zoom) {
-        map3d.easeTo({ center: coords, zoom: zoom });
+        map3d.easeTo({ center: coords, zoom: zoom }, { originalEvent: event });
       }).catch(function () {});
     });
     return new maplibre.Marker({ element: el, anchor: 'center' }).setLngLat(coords);
@@ -396,6 +401,7 @@
     });
     map3d.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'top-left');
     map3d.addControl(new maplibregl.TerrainControl({ source: 'dem', exaggeration: TERRAIN_EXAGGERATION }), 'top-left');
+    map3d.on('boxzoomend', function () { boxZoomPending = true; });
     // 3D -> 2D: move the Leaflet map so region loading, filters and the URL follow the 3D camera.
     map3d.on('moveend', function (e) {
       if (!active) return;
@@ -403,6 +409,15 @@
       bearing = Math.round(map3d.getBearing());
       // A move that mirrors the Leaflet map must not be written back (rounding could drift).
       if (e && e.fromLeaflet) return;
+      // Only camera moves of the user (mouse, keyboard, controls, cluster click) carry an
+      // originalEvent, plus the box zoom flagged above. Anything else (resize, a re-open) must not
+      // overwrite the Leaflet view, which stays the source of truth.
+      var byUser = Boolean((e && e.originalEvent) || boxZoomPending);
+      boxZoomPending = false;
+      if (!byUser) {
+        bridge.updateUrl();
+        return;
+      }
       var c = map3d.getCenter();
       var lmap = bridge.getMap();
       var targetZoom = Math.round(map3d.getZoom() + ZOOM_OFFSET);
@@ -435,9 +450,12 @@
     btn.setAttribute('aria-label', isOn ? 'Switch to 2D map' : 'Switch to 3D map');
     btn.title = isOn ? '2D map' : '3D map';
     btn.textContent = isLoading ? '…' : (isOn ? '2D' : '3D');
+    if (isLoading) btn.setAttribute('aria-busy', 'true'); else btn.removeAttribute('aria-busy');
     btn.classList.toggle('is-active', isOn);
+    // Also while loading (a shared 3D link waits for the start view): rain mode would remember the
+    // view of that moment and restore it when the 3D view switches it off.
     var rainBtn = $('rainRadarBtn');
-    if (rainBtn) rainBtn.disabled = isOn;
+    if (rainBtn) rainBtn.disabled = isOn || Boolean(isLoading);
   }
 
   function open() {
@@ -498,6 +516,8 @@
     }
     btn.hidden = false;
     btn.addEventListener('click', function () {
+      // A shared 3D link is still loading (the button shows the loading state): it opens by itself.
+      if (openFromUrlPending) return;
       if (active) close(); else open();
     });
 
@@ -514,7 +534,24 @@
 
     new MutationObserver(applyTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
-    if (readUrlState()) open();
+    // Not opened here: until the app has applied the link's view (after loading the manifest), the
+    // Leaflet map shows the fallback view, and opening would write that into the URL and the camera.
+    if (!readUrlState()) return;
+    if (navigator.onLine === false) {
+      open(); // only shows the "needs an internet connection" notice
+      return;
+    }
+    openFromUrlPending = true;
+    // Start the download right away, as before; open() shows the 3D view or the error.
+    setButtonState(false, true);
+    loadMapLibre().catch(function () {});
+  }
+
+  // Called by main.js once the start view (shared view, location or fallback) is set.
+  function openFromUrl() {
+    if (!openFromUrlPending) return Promise.resolve();
+    openFromUrlPending = false;
+    return open();
   }
 
   root.MunchiesMap3D = {
@@ -527,6 +564,7 @@
       return counts;
     },
     init: init,
+    openFromUrl: openFromUrl,
     open: open,
     close: close,
     isActive: function () { return active; },

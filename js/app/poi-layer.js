@@ -78,7 +78,7 @@ function markerFromPoint(point) {
     cached.lastUsed = renderCounter;
     cached.marker.setLatLng([lat, lng]);
     cached.marker.setIcon(markerIcon);
-    cached.marker.setPopupContent(() => popupHtml(propsRef, categoryId, lat, lng));
+    cached.marker.setPopupContent(() => popupHtml(propsRef, categoryId, lat, lng, id));
     cached.marker.options.poiData = {
       name: propsRef?.name,
       category: categoryId,
@@ -103,7 +103,7 @@ function markerFromPoint(point) {
     marker.closePopup();
     applyCurrentMapFiltersAndClustering({ reason: 'hide-multiple-tap' });
   });
-  marker.bindPopup(() => popupHtml(propsRef, categoryId, lat, lng));
+  marker.bindPopup(() => popupHtml(propsRef, categoryId, lat, lng, id));
   marker.options.poiData = {
     name: propsRef?.name,
     category: categoryId,

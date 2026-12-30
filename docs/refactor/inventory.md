@@ -62,9 +62,9 @@ reordered regions in the manifest cannot break a link.
 | `munchiesMapsHideIntro` | `true` | intro popup |
 | `offlineMapDetail` | offline tile detail preset (default `standard`) | `#offlineMapDetailSelect` |
 | `quickFeedbackLastSubmit` | timestamp (rate limit) | feedback form |
-| `munchiesmaps_cached_gpx_route_v2` | last imported GPX route incl. hidden / favorite ids | route tools |
+| `munchiesmaps_cached_gpx_route_v2` | last imported GPX route incl. hidden / favorite ids (removed when saving a route whose GPX does not fit into localStorage; the saved package then holds it, format unchanged) | route tools |
 | `munchiesmaps.lastKnownLocation` | `{lat,lng,accuracy,timestamp}` | geolocation |
-| `munchiesmaps.offlineRoutes` | offline routes, fallback when IndexedDB is unavailable | `js/offline-route-store.js` |
+| `munchiesmaps.offlineRoutes` | offline routes, fallback when IndexedDB is unavailable (saving a route replaces the stored map in one write) | `js/offline-route-store.js` |
 | `munchiesmaps.savedGpxRoute` | legacy saved route, migrated to IndexedDB on start | migration only |
 | `munchiesAnalyticsConsent` | `granted` / `denied` | `js/consent.js` |
 
@@ -102,6 +102,7 @@ reordered regions in the manifest cannot break a link.
 |---|---|---|
 | `window.map`, `window.appState` | `js/app/map.js`, `js/app/state.js` | `js/map3d.js` callbacks, e2e tests |
 | `poiVisibilityState`, `filterState`, `activeRouteSource` (getter), `parseOpeningHours` | put on `window` by `js/app/main.js` (former inline-script globals) | e2e tests (`tests/e2e/helpers.mjs`, `smoke.spec.mjs`, `seo.spec.mjs`) |
+| `window.showMapToast` | put on `window` by `js/app/main.js` (from `js/app/ui.js`) | `js/offline-route-store.js` (notice "Offline storage was reset") |
 | `window.rainRadar` | `js/app/rain.js` (`setupRainRadar`) | share URL writer, 3D view |
 | `MunchiesMap3D` | `js/map3d.js` | `js/app/main.js` |
 | `MunchiesRainRadar`, `MunchiesRainMotion` | `js/rain-*.js` | `js/app/rain.js`, unit tests |

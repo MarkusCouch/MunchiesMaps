@@ -35,6 +35,21 @@ test('3D view opens lazily, keeps the URL in sync and closes again', async ({ pa
   await page.locator('#map3d .maplibregl-ctrl-zoom-in').click();
   await expect.poll(() => page.evaluate(() => map.getZoom())).toBe(zoomBefore + 1);
 
+  // Box zoom (Shift+drag) moves the camera without an originalEvent; Leaflet and the URL follow too.
+  const zoomBeforeBox = await page.evaluate(() => map.getZoom());
+  const area = await page.locator('#map3d').boundingBox();
+  const cx = area.x + area.width / 2;
+  const cy = area.y + area.height / 2;
+  await page.keyboard.down('Shift');
+  await page.mouse.move(cx - 90, cy - 60);
+  await page.mouse.down();
+  await page.mouse.move(cx + 90, cy + 60, { steps: 8 });
+  await page.mouse.up();
+  await page.keyboard.up('Shift');
+  await expect.poll(() => page.evaluate(() => map.getZoom())).toBeGreaterThan(zoomBeforeBox);
+  const zoomAfterBox = await page.evaluate(() => map.getZoom());
+  await expect(page).toHaveURL(new RegExp(`[?&]z=${zoomAfterBox}(&|$)`));
+
   await button.click();
   await expect(button).toHaveAttribute('aria-pressed', 'false');
   await expect(page.locator('#map3d')).toBeHidden();
@@ -99,4 +114,40 @@ test('3D view hides POIs below the minimum POI zoom like the 2D map', async ({ p
   });
   await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getDisplayMode())).toBe('hidden');
   await expect(page.locator('#map3d .map3d-marker')).toHaveCount(0);
+});
+
+test('a shared 3D link keeps its view when the manifest arrives late', async ({ page }) => {
+  // The 3D view used to open before the app had applied the link's view: it then wrote the fallback
+  // view (Berlin, zoom 11) into the URL and the Leaflet map. Potsdam, so the fallback cannot pass.
+  await page.context().route(/elevation-tiles-prod|open-meteo\.com|rainviewer\.com/, (route) => route.abort());
+  await page.route(/resources\/geojson\/manifest\.json/, async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+    await route.continue();
+  });
+  const { pageErrors } = await openApp(page, { url: 'index.html?v=2&a=52.40000&o=13.06000&z=13&3d=1&p=45&r=30' });
+  const button = page.locator('#map3dBtn');
+  test.skip(await button.isHidden(), 'No WebGL in this browser.');
+
+  // While the link waits for the start view: loading state, and rain mode cannot be switched on
+  // (it would remember the fallback view and restore it when the 3D view switches it off).
+  await expect(button).toHaveAttribute('aria-busy', 'true');
+  await expect(button).toHaveText('…');
+  await expect(page.locator('#rainRadarBtn')).toBeDisabled();
+
+  await expect(button).toHaveAttribute('aria-pressed', 'true', { timeout: 20_000 });
+  await expect(button).not.toHaveAttribute('aria-busy', /.*/);
+  await expect(page.locator('#map3d canvas.maplibregl-canvas')).toBeVisible();
+  await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getPoiCount())).not.toBeNull();
+  // Give a late camera event the chance to overwrite the view.
+  await page.waitForTimeout(1500);
+  const mapView = await page.evaluate(() => ({ lat: map.getCenter().lat, lng: map.getCenter().lng, zoom: map.getZoom() }));
+  expect(mapView.zoom).toBe(13);
+  // Leaflet snaps the centre to whole pixels: a few 1e-5 degrees off the link, never more.
+  expect(Math.abs(mapView.lat - 52.4)).toBeLessThan(1e-4);
+  expect(Math.abs(mapView.lng - 13.06)).toBeLessThan(1e-4);
+  // The URL shows exactly this view, still with the 3D parameters.
+  const params = new URL(page.url()).searchParams;
+  expect({ a: params.get('a'), o: params.get('o'), z: params.get('z'), '3d': params.get('3d'), p: params.get('p'), r: params.get('r') })
+    .toEqual({ a: mapView.lat.toFixed(5), o: mapView.lng.toFixed(5), z: '13', '3d': '1', p: '45', r: '30' });
+  expect(pageErrors).toEqual([]);
 });

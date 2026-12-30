@@ -23,7 +23,12 @@ export function setCategoryLabelMap(value) { categoryLabelMap = value; }
 const MANIFEST_URL = `resources/geojson/manifest.json?v=${APP_VERSION}`;
 
 const datasetCache = new Map();
+// Datasets that do not exist (HTTP 404): never requested again.
 const missingCache = new Set();
+// Datasets whose last request failed otherwise (network, 5xx, the service worker's offline 503): the
+// next applyFilters() tries them again, and retryFailedDatasets() starts one when the browser is
+// back online.
+const failedDatasets = new Set();
 export let manifestData = { regions: [], bundeslaender: [], categories: [] };
 export function setManifestData(value) { manifestData = value; }
 
@@ -96,9 +101,20 @@ export function triggerApplyFilters() {
   applyFiltersTimer = setTimeout(() => applyFilters().catch(err => console.error(err)), 150);
 }
 
+/** Runs the filters again if a dataset failed to load; does nothing (no re-render) otherwise. */
+export function retryFailedDatasets() {
+  if (!failedDatasets.size) return false;
+  triggerApplyFilters();
+  return true;
+}
+
 async function loadGeoJSON(url) {
   const r = await fetch(url);
-  if (!r.ok) throw new Error(`Fetch failed for ${url}: HTTP ${r.status}`);
+  if (!r.ok) {
+    const err = /** @type {Error & { status?: number }} */ (new Error(`Fetch failed for ${url}: HTTP ${r.status}`));
+    err.status = r.status;
+    throw err;
+  }
   return await r.json();
 }
 
@@ -196,6 +212,7 @@ async function ensureDataset(bundeslandId, categoryId) {
     });
     const entry = { status: 'ready', originalFeatures: normalized };
     datasetCache.set(key, entry);
+    failedDatasets.delete(key);
     return entry;
   } catch (err) {
     if (!missingCache.has(key)) {
@@ -210,7 +227,12 @@ async function ensureDataset(bundeslandId, categoryId) {
           category: categoryId
         });
       }
-      missingCache.add(key);
+      if (err?.status === 404) {
+        missingCache.add(key);
+        failedDatasets.delete(key);
+      } else {
+        failedDatasets.add(key);
+      }
     }
     return null;
   }

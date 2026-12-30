@@ -95,7 +95,11 @@ function isUrlFieldKey(key) {
   return /(^|:)(website|url)$/i.test(String(key || ''));
 }
 
-export function popupHtml(props, categoryId, lat, lng) {
+/**
+ * @param {string} [poiId] id of the marker's POI (hidden / favorite state). Without it, the id is
+ *   derived from the properties, which lack the OSM id and region for POIs of a saved route package.
+ */
+export function popupHtml(props, categoryId, lat, lng, poiId) {
   const p = props || {};
   const name = p.name || '(unnamed)';
   const desc = p.description ? p.description : '';
@@ -137,7 +141,7 @@ export function popupHtml(props, categoryId, lat, lng) {
   const mapyHref = categoryId === 'shelters'
     ? `https://mapy.com/en/zakladni?x=${encodeURIComponent(lng)}&y=${encodeURIComponent(lat)}&z=17`
     : '';
-  const popupPoiId = getPoiStableId({ properties: p }, `${p.bundeslandId || ''}__${p.categoryId || categoryId || ''}`);
+  const popupPoiId = poiId || getPoiStableId({ properties: p }, `${p.bundeslandId || ''}__${p.categoryId || categoryId || ''}`);
   const isHidden = popupPoiId ? poiVisibilityState.hiddenPoiIds.has(popupPoiId) : false;
   const isFavorite = popupPoiId ? isPoiFavorite(popupPoiId) : false;
   const isRestoreAction = isHidden && poiVisibilityState.showHiddenActive;

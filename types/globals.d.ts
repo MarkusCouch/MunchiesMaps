@@ -21,7 +21,8 @@ interface OfflineRoutePackage {
 }
 
 interface OfflineRouteStore {
-  saveOfflineRoute(pkg: OfflineRoutePackage): Promise<boolean>;
+  /** `replace`: one saved route at a time (the localStorage fallback swaps the stored routes in one write). */
+  saveOfflineRoute(pkg: OfflineRoutePackage, options?: { replace?: boolean }): Promise<boolean>;
   loadOfflineRoute(id: string): Promise<OfflineRoutePackage | null>;
   deleteOfflineRoute(id: string): Promise<boolean>;
   listOfflineRoutes(): Promise<OfflineRoutePackage[]>;
@@ -55,6 +56,8 @@ interface MunchiesGpxApi {
 /** js/map3d.js */
 interface MunchiesMap3DApi {
   init(options: any): void;
+  /** Opens the 3D view if the start URL asked for it (3d=1); called once the start view is set. */
+  openFromUrl(): Promise<void>;
   open(): void;
   close(): void;
   isActive(): boolean;
@@ -83,6 +86,8 @@ interface Window {
   MunchiesRainRadar: { createRainRadarController(leaflet: typeof L, map: L.Map, options: any): RainRadarController; [key: string]: any };
   MunchiesRainMotion: Record<string, any>;
   munchiesConsent?: { getChoice(): string | null; openSettings(): void; grant(): void; deny(): void };
+  /** js/app/ui.js, put on window by js/app/main.js for js/offline-route-store.js. */
+  showMapToast?(message: string): void;
 
   /** Set by js/boot.js before the first paint. */
   __isDarkTheme?: boolean;

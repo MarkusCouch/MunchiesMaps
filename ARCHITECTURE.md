@@ -35,7 +35,8 @@ flowchart LR
 **Start.** `js/boot.js` sets the theme before the first paint and registers the service worker. The
 vendor libraries and classic scripts load, then `main.js` and the modules it imports. `main.js` wires
 everything in a fixed order: it loads the manifest (`data.js`), applies the URL state (`url-state.js`),
-sets the map view (shared view, geolocation or fallback) and runs the first `applyFilters()`.
+sets the map view (shared view, geolocation or fallback), opens the 3D view if the link asks for it
+(`3d=1`, only now so that it starts at the link's view) and runs the first `applyFilters()`.
 
 **From data to markers.**
 
@@ -43,7 +44,12 @@ sets the map view (shared view, geolocation or fallback) and runs the first `app
    route, only those that also touch the route are loaded. There is no region menu.
 2. `data.js` (`applyFilters`) loads the GeoJSON of every active region × selected category, with a dataset
    cache, and builds `PoiPoint` objects (`{ id, lat, lng, categoryId, propsRef }`, typed in `state.js`).
-   With a route, only POIs within the route radius are kept.
+   With a route, only POIs within the route radius are kept. A file that does not exist (HTTP 404) is
+   not requested again; any other failed request is retried by the next `applyFilters()`, which also
+   runs when the browser comes back online and a request had failed. Exception: with a route on the
+   map, `appState.isOfflineMode` stays true once the connection dropped, also after it returns
+   (`main.js` `online` handler; only `resetGpxState()` in `route.js` clears it). Until the route is
+   cleared, `applyFilters()` then only redraws the current POIs and fetches nothing.
 3. `poi-layer.js` decides which points are shown (hidden POIs, favorites only, badge filters; badges from
    `badges.js`, cached per `opening_hours` string and day) and puts those in view on the map: single
    markers, or clusters above the cluster threshold. A pan or zoom only adds and removes the markers that
@@ -57,8 +63,10 @@ sets the map view (shared view, geolocation or fallback) and runs the first `app
 
 **Route.** `route.js` imports a GPX file (`js/gpx-utils.js`), draws the track and kilometre markers and
 shows only POIs near the track. `offline.js` saves a route package to IndexedDB
-(`js/offline-route-store.js`) with map tiles from `offline-tiles.js`; `export.js` writes GPX exports and
-JSON route backups (`js/route-state.js`).
+(`js/offline-route-store.js`) with map tiles from `offline-tiles.js`; the previously saved package is
+deleted only once the new one is stored (the localStorage fallback without IndexedDB swaps it in one
+write). `export.js` writes GPX exports and JSON route backups
+(`js/route-state.js`).
 
 ## Contracts
 

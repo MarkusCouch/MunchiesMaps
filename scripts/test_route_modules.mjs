@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
@@ -70,6 +71,18 @@ assert.equal(Gpx.getKmMarkerIntervalForZoom(15, 50), 1);
 assert.equal(Gpx.getKmMarkerIntervalForZoom(15, 600), 5);
 assert.equal(Gpx.parseGpxText('<gpx/>', { DOMParser: null }).points.length, 0);
 assert.equal(Gpx.buildGpxGeoJson(null), null);
+
+// --- bounding box of a route (js/app/geo.js) -----------------------------
+// geo.js imports nothing, so it loads as a module from its text (no "type": "module" needed).
+const Geo = await import(`data:text/javascript,${encodeURIComponent(readFileSync(new URL('../js/app/geo.js', import.meta.url), 'utf8'))}`);
+// A long recording: Math.min(...lats) threw "Maximum call stack size exceeded" from about 130k points.
+const longTrack = Array.from({ length: 200_000 }, (_, i) => [52.4 + (i / 200_000) * 0.25, 13.3 + Math.sin(i / 3000) * 0.05]);
+longTrack[123_456] = [52.39, 13.2]; // southernmost and westernmost point
+longTrack[7] = [52.7, 13.31]; // northernmost
+longTrack[199_999] = [52.6, 13.5]; // easternmost
+assert.deepEqual(Geo.computeLatLngBBox(longTrack), [52.39, 13.2, 52.7, 13.5]);
+assert.deepEqual(Geo.computeLatLngBBox([[52.5, 13.4]]), [52.5, 13.4, 52.5, 13.4]);
+assert.deepEqual(Geo.computeLatLngBBox([[-33.9, 151.2], [-34.1, 150.9]]), [-34.1, 150.9, -33.9, 151.2]);
 
 console.log('route module tests passed');
 
