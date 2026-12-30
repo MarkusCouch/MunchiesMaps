@@ -76,7 +76,6 @@ function freezePoiForOffline(point) {
 
 /** @param {string} rawText @param {{ onProgress?: (progress: any) => void }} [options] */
 async function buildOfflineRoutePackage(rawText, { onProgress } = {}) {
-  console.log('[offline-route] save start');
   const latlngs = (appState.gpxTrackLatLngs || []).map((pt) => [pt.lat ?? pt[0], pt.lng ?? pt[1]]).filter((pt) => Number.isFinite(pt[0]) && Number.isFinite(pt[1]));
   if (!latlngs.length) return null;
   const pois = activePoints.map(freezePoiForOffline).filter(Boolean);
@@ -86,7 +85,6 @@ async function buildOfflineRoutePackage(rawText, { onProgress } = {}) {
   const snapshotZoom = Number.isFinite(preset.snapshotZoom)
     ? preset.snapshotZoom
     : OFFLINE_TILE_SNAPSHOT_ZOOM;
-  console.log('[offline-route] save setting', { detail, preset });
   let mapTexture = buildGridTexturePackage();
   if (!preset.enabled) {
     mapTexture.detail = detail;
@@ -308,7 +306,6 @@ function applyOfflineTexture(pkg) {
     || OFFLINE_TILE_SNAPSHOT_ZOOM;
   const contextZoom = Number(pkg.mapTexture.contextZoom)
     || OFFLINE_CONTEXT_TILE_ZOOM;
-  let createTileLogCount = 0;
   const drawFallbackGrid = (ctx, size, color = (pkg.mapTexture.fallbackColor || '#3b4252')) => {
     ctx.fillStyle = color;
     ctx.fillRect(0, 0, size, size);
@@ -459,19 +456,8 @@ function applyOfflineTexture(pkg) {
     (async () => {
       drawFallbackGrid(ctx, size);
 
-      const drewContext = await drawContextBaseForTile(ctx, coords, size, contextTileMap, contextZoom);
-      const drewRoute = await drawRouteOverlayForTile(ctx, coords, size, routeTileMap, routeZoom);
-
-      if (createTileLogCount < 30) {
-        console.log('[offline-tiles] render tile', {
-          requested: `${coords.z}/${coords.x}/${coords.y}`,
-          routeZoom,
-          contextZoom,
-          drewContext,
-          drewRoute
-        });
-        createTileLogCount += 1;
-      }
+      await drawContextBaseForTile(ctx, coords, size, contextTileMap, contextZoom);
+      await drawRouteOverlayForTile(ctx, coords, size, routeTileMap, routeZoom);
 
       done?.(null, tileCanvas);
     })().catch((err) => {
@@ -502,11 +488,6 @@ async function deleteOfflineTilesForPackage(pkg, { keepUrls = new Set() } = {}) 
     if (ok) deleted += 1;
   }
 
-  console.log('[offline-tiles] deleted old route tiles', {
-    deleted,
-    total: urlTiles.length
-  });
-
   return {
     deleted,
     total: urlTiles.length
@@ -516,7 +497,7 @@ async function deleteOfflineTilesForPackage(pkg, { keepUrls = new Set() } = {}) 
 function fitMapToOfflineRoutePackage(pkg, { padding = 28, maxZoom = 14 } = {}) {
   const expandedBounds = gpxBBoxToLatLngBounds(gpxState.bbox);
   if (expandedBounds) {
-    return applyRouteFitBounds(expandedBounds, { padding, maxZoom, reason: 'offline-expanded-bbox' });
+    return applyRouteFitBounds(expandedBounds, { padding, maxZoom });
   }
   const latlngs = Array.isArray(pkg?.route?.latlngs)
     ? pkg.route.latlngs
@@ -526,13 +507,12 @@ function fitMapToOfflineRoutePackage(pkg, { padding = 28, maxZoom = 14 } = {}) {
   if (!latlngs.length) return false;
   const bounds = L.latLngBounds(latlngs);
   if (!bounds.isValid()) return false;
-  return applyRouteFitBounds(bounds, { padding, maxZoom, reason: 'offline-track-fallback' });
+  return applyRouteFitBounds(bounds, { padding, maxZoom });
 }
 
 export async function loadSavedRouteFromCache() {
   const cached = getCachedGpxRoute();
   if (cached?.gpxRaw) {
-    console.debug('[gpx-cache] loading cached route hiddenPoiIds', Array.isArray(cached.hiddenPoiIds) ? cached.hiddenPoiIds.length : 0);
     if (cached.offlineRouteId && window.offlineRouteStore) {
       try {
         const pkg = await window.offlineRouteStore.loadOfflineRoute(cached.offlineRouteId);
@@ -616,14 +596,10 @@ export async function autoLoadSavedRouteWhenOffline() {
 
   try {
     const pkg = await getMostRecentSavedRoute();
-    if (!pkg) {
-      console.log('[offline-route] auto-load skipped: no saved route');
-      return false;
-    }
+    if (!pkg) return false;
 
     const ok = renderOfflineRoutePackage(pkg);
     if (ok) {
-      console.log('[offline-route] auto-loaded saved route');
       showMapToast('Saved route loaded for offline use.');
       return true;
     }
@@ -720,14 +696,6 @@ function renderOfflineRoutePackage(pkg) {
       }
     };
   }).filter((point) => Number.isFinite(point.lat) && Number.isFinite(point.lng)));
-  const restoredHiddenCount = poiVisibilityState.hiddenPoiIds.size;
-  const hasRestoredHiddenPoiMatch = restoredHiddenCount > 0
-    && activePoints.some((point) => poiVisibilityState.hiddenPoiIds.has(point.id));
-  console.debug('[offline-route] restored hidden POIs', {
-    restoredHiddenCount,
-    hasRestoredHiddenPoiMatch,
-    offlinePoiCount: activePoints.length
-  });
   rebuildGridIndex(activePoints);
 
   let hasFittedToRoute;
@@ -754,26 +722,26 @@ function renderOfflineRoutePackage(pkg) {
       }
     }
   }
-  syncPoiZoomForRouteView('offline-route-load');
-  syncRouteClusterThresholdToVisible('offline-route-load');
-  refreshRouteDependentClustering({ reason: hasFittedToRoute ? 'offline-route-load-after-fit' : 'offline-route-load-no-fit' });
+  syncPoiZoomForRouteView();
+  syncRouteClusterThresholdToVisible();
+  refreshRouteDependentClustering();
   if (hasFittedToRoute) {
     requestAnimationFrame(() => {
       map.invalidateSize(false);
       gpxState.routeLengthKm = computeRouteLengthKm(appState.gpxTrackLatLngs);
       setCurrentKmMarkerRenderKey(null);
-      refreshGpxKilometerMarkersForZoom({ reason: 'offline-route-load-after-fit' });
-      syncRouteClusterThresholdToVisible('offline-route-load-raf');
-      refreshRouteDependentClustering({ reason: 'offline-route-load-after-fit-raf' });
+      refreshGpxKilometerMarkersForZoom();
+      syncRouteClusterThresholdToVisible();
+      refreshRouteDependentClustering();
       setTimeout(() => {
-        syncRouteClusterThresholdToVisible('offline-route-load-timeout');
-        refreshRouteDependentClustering({ reason: 'offline-route-load-after-fit-timeout' });
+        syncRouteClusterThresholdToVisible();
+        refreshRouteDependentClustering();
       }, 100);
     });
   } else {
     gpxState.routeLengthKm = computeRouteLengthKm(appState.gpxTrackLatLngs);
     setCurrentKmMarkerRenderKey(null);
-    refreshGpxKilometerMarkersForZoom({ reason: 'offline-route-load-no-fit' });
+    refreshGpxKilometerMarkersForZoom();
   }
   setGpxUiMode('cache-found');
   refreshGpxUiState();

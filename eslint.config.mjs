@@ -40,6 +40,9 @@ const sharedRules = {
 };
 // Modern files only: the classic scripts in js/ and sw.js keep their ES5 style.
 const moduleRules = { 'no-var': 'error' };
+// App code and service worker: no debug output in production, only warnings and errors that help
+// diagnose a failure.
+const noDebugConsole = { 'no-console': ['error', { allow: ['warn', 'error'] }] };
 
 export default [
   {
@@ -57,7 +60,7 @@ export default [
       sourceType: 'module',
       globals: { ...globals.browser, ...appScriptGlobals }
     },
-    rules: moduleRules
+    rules: { ...moduleRules, ...noDebugConsole }
   },
   {
     // Classic scripts; the UMD helpers are also loaded by the Node unit tests.
@@ -69,7 +72,12 @@ export default [
   },
   {
     files: ['sw.js'],
-    languageOptions: { sourceType: 'script', globals: { ...globals.serviceworker } }
+    languageOptions: { sourceType: 'script', globals: { ...globals.serviceworker } },
+    rules: noDebugConsole
+  },
+  {
+    files: ['js/boot.js'],
+    rules: noDebugConsole
   },
   {
     files: ['*.config.mjs'],

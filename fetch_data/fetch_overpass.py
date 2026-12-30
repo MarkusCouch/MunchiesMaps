@@ -1022,7 +1022,6 @@ def build_manifest(regions: List[Dict[str, Any]], categories: Dict[str, str]) ->
 
     return {
         "regions": manifest_regions,
-        "bundeslaender": manifest_regions,
         "categories": manifest_categories,
     }
 

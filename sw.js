@@ -1,6 +1,6 @@
 // BUILD_ID is a content hash of the app shell, maintained by `npm run bump-sw`
 // (CI fails when it is stale). Changing it invalidates the static cache.
-const BUILD_ID = '94f4bd3e5321';
+const BUILD_ID = '10e2fe656a06';
 const STATIC_CACHE = `munchiesmaps-static-${BUILD_ID}`;
 const GEOJSON_CACHE = 'munchiesmaps-geojson-v2';
 const OFFLINE_TILE_CACHE_NAME = 'munchiesmaps-offline-tiles-v1';
@@ -125,7 +125,7 @@ function createOfflineGeoJsonFallback(requestUrl) {
   const isManifest = requestUrl.pathname.endsWith('/manifest.json');
   if (isManifest) {
     console.warn('[sw] manifest.json unavailable offline:', requestUrl.toString());
-    return new Response(JSON.stringify({ regions: [], bundeslaender: [], categories: [] }), {
+    return new Response(JSON.stringify({ regions: [], categories: [] }), {
       status: 503,
       statusText: 'Service Unavailable',
       headers: {
@@ -159,17 +159,14 @@ async function safePrecache(cache, urlLike) {
 }
 
 self.addEventListener('install', (event) => {
-  console.log('[sw] install start');
   event.waitUntil((async () => {
     const cache = await caches.open(STATIC_CACHE);
     await Promise.all(APP_SHELL_CANDIDATES.map((asset) => safePrecache(cache, asset)));
-    console.log('[sw] install done');
     self.skipWaiting();
   })());
 });
 
 self.addEventListener('activate', (event) => {
-  console.log('[sw] activate');
   event.waitUntil((async () => {
     const cacheNames = await caches.keys();
     const KEEP_CACHES = new Set([
@@ -192,7 +189,6 @@ self.addEventListener('activate', (event) => {
 });
 
 async function handleNavigationRequest(event) {
-  console.log('[sw] navigation intercepted', event.request.url);
   const staticCache = await caches.open(STATIC_CACHE);
 
   try {
@@ -211,7 +207,6 @@ async function handleNavigationRequest(event) {
       (await caches.match(APP_ROOT_URL));
 
     if (cachedShell) {
-      console.log('[sw] offline app shell fallback used');
       return cachedShell;
     }
 

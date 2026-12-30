@@ -34,11 +34,13 @@ results recorded from that version (see [its fixtures](../../tests/e2e/fixtures/
 
 ## URL parameters (share links, bookmarks)
 
-Full format: [`URL_STATE.md`](../../URL_STATE.md). Writer omits defaults; reader also accepts legacy names.
+Full format and the rules on read (views at or below the min POI zoom are ignored; `t` and `pz` from a link are
+stored in `localStorage`): [`URL_STATE.md`](../../URL_STATE.md). Writer omits defaults; reader also accepts legacy
+names.
 
 | Param | Meaning | Legacy aliases on read |
 |---|---|---|
-| `v` | schema version (`2`; `1` still accepted) | — |
+| `v` | schema version (`2`; `1` or none still accepted, any other: link state ignored, except `3d`/`p`/`r` read by `js/map3d.js`) | — |
 | `a`, `o`, `z` | Leaflet center lat / lng (5 decimals) and zoom | `lat`, `lng`, `zoom` |
 | `s` | region selection of older links, **ignored** on read and never written (regions follow the viewport) | `states` |
 | `c` | categories as codes, only when ≠ default (`ff tp dw sh ac fu sm vc bc ki`) | full category ids |
@@ -94,6 +96,8 @@ reordered regions in the manifest cannot break a link.
 - **Data files**: `resources/geojson/manifest.json` (`regions[] {id,label,path,country,region,country_label,bbox}`,
   `categories[] {id,label}`) and `resources/geojson/<path>/<category>.geojson` (FeatureCollection of Points,
   properties from OSM incl. `id`, `osm_type`). Also consumed by `scripts/generate-seo-pages.mjs` and the SW.
+  Manifests up to December 2026 also carried a copy of `regions` as `bundeslaender`; `data.js` (`loadManifest`)
+  still accepts a manifest with only that key, so keep that fallback.
 - **SEO deep links** in `map/**/index.html` and `sitemap.xml` use the URL format above.
 
 ## Globals other code or tests rely on

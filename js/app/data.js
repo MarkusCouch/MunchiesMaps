@@ -9,12 +9,13 @@ import { haversineMeters, isPointInBBox } from './geo.js';
 import { debouncedUrlUpdate, defaultCategoryIds } from './url-state.js';
 import {
   buildCombosForStates, buildRegionGeometryCache, getRegionsIntersectingBounds, getRegionsToLoad,
-  getVisibleStateIds, isRomaniaRegion, normalizeRegionId, normalizeTextToken, refreshActiveRegions,
-  renderChecklist, setAutoActiveRegionIds
+  normalizeRegionId, normalizeTextToken, refreshActiveRegions, setAutoActiveRegionIds
 } from './regions.js';
 import { activePoints, renderPois, updateClusteringForViewport } from './poi-layer.js';
 import { getPoiStableId } from './poi-visibility.js';
-import { setClusterThreshold, setMinPoiZoom, updateBadgeDependentToggles } from './controls.js';
+import {
+  renderCategoryChecklist, setClusterThreshold, setMinPoiZoom, updateBadgeDependentToggles
+} from './controls.js';
 import { resetGpxState } from './route.js';
 
 export let categoryLabelMap = {};
@@ -29,7 +30,7 @@ const missingCache = new Set();
 // next applyFilters() tries them again, and retryFailedDatasets() starts one when the browser is
 // back online.
 const failedDatasets = new Set();
-export let manifestData = { regions: [], bundeslaender: [], categories: [] };
+export let manifestData = { regions: [], categories: [] };
 export function setManifestData(value) { manifestData = value; }
 
 let filterRunId = 0;
@@ -145,7 +146,7 @@ export async function loadManifest() {
     .sort(sortRegions);
   const categories = Array.isArray(data.categories) ? data.categories : [];
   buildRegionGeometryCache(regions);
-  return { regions, bundeslaender: regions, categories };
+  return { regions, categories };
 }
 
 function getRegionById(regionId) {
@@ -176,24 +177,6 @@ async function ensureDataset(bundeslandId, categoryId) {
   const regionPath = getGeoJsonPath(region);
   const url = `resources/geojson/${regionPath}/${categoryId}.geojson?v=${APP_VERSION}`;
 
-  console.log('[dataset-load]', {
-    regionId: bundeslandId,
-    country: region?.country || region?.country_label || 'unknown',
-    path: regionPath,
-    category: categoryId
-  });
-  if (isRomaniaRegion(region)) {
-    console.log('[dataset-load][ro]', {
-      regionId: bundeslandId,
-      country: region?.country,
-      countryLabel: region?.country_label,
-      manifestRegion: region?.region,
-      manifestPath: region?.path,
-      resolvedPath: regionPath,
-      category: categoryId
-    });
-  }
-
   try {
     const geojson = await loadGeoJSON(url);
     const features = Array.isArray(geojson.features) ? geojson.features : [];
@@ -217,16 +200,6 @@ async function ensureDataset(bundeslandId, categoryId) {
   } catch (err) {
     if (!missingCache.has(key)) {
       console.warn(`GeoJSON missing for ${regionPath}/${categoryId} (region ${bundeslandId}):`, err);
-      if (isRomaniaRegion(region)) {
-        console.warn('[dataset-load-failed][ro]', {
-          regionId: bundeslandId,
-          country: region?.country,
-          countryLabel: region?.country_label,
-          regionIdNormalized: normalizeRegionId(region?.id || region?.region),
-          attemptedPath: regionPath,
-          category: categoryId
-        });
-      }
       if (err?.status === 404) {
         missingCache.add(key);
         failedDatasets.delete(key);
@@ -286,24 +259,17 @@ export async function applyFilters() {
     return;
   }
 
-  const mapBounds = map?.getBounds?.() || null;
-  const visibleStates = getVisibleStateIds(mapBounds, selectedStates, manifestData);
   let regionsToLoad = getRegionsToLoad({
-    mapBounds,
+    mapBounds: map?.getBounds?.() || null,
     selectedStates,
     manifestData,
     gpxActive: gpxState.active || Boolean(appState.gpxLayer),
     gpxLayer: appState.gpxLayer
   });
-
-  if (!regionsToLoad.size && visibleStates.size) {
-    regionsToLoad = visibleStates;
-  }
   if (!regionsToLoad.size) {
     const fallbackState = Array.from(selectedStates)[0];
     if (fallbackState) regionsToLoad = new Set([fallbackState]);
   }
-  console.log('[filters] visible=%d selected=%d regionsToLoad=%d', visibleStates.size, selectedStates.size, regionsToLoad.size);
 
   const combos = buildCombosForStates(regionsToLoad, selectedCats);
   await loadDatasetsForCombos(combos, runId);
@@ -318,7 +284,7 @@ export function resetAllFilters() {
   setAutoActiveRegionIds(getRegionsIntersectingBounds(map.getBounds(), manifestData));
   refreshActiveRegions({ triggerFilters: false });
   filterState.kategorien = defaultCategoryIds(manifestData.categories);
-  renderChecklist('catList', manifestData.categories, filterState.kategorien, 'cat');
+  renderCategoryChecklist();
   resetGpxState();
   appState.showBadges = false;
   appState.hideNoBadges = false;
@@ -334,7 +300,5 @@ export function resetAllFilters() {
   setMinPoiZoom(DEFAULT_MIN_POI_ZOOM);
   updateClusteringForViewport();
   triggerApplyFilters();
-  if (typeof debouncedUrlUpdate === 'function') {
-    debouncedUrlUpdate();
-  }
+  debouncedUrlUpdate();
 }

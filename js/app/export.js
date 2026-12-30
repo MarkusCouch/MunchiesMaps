@@ -254,7 +254,6 @@ export function setupGpxExportButton() {
             setOfflineSaveProgress(formatted.text);
           }
         });
-        console.log('[offline-route] save result', result);
         if (result?.ok) {
           if (result.tileCount > 0) {
             const sizeMb = (Number(result.totalBytes || 0) / 1024 / 1024).toFixed(1);
@@ -404,6 +403,8 @@ export function setupGpxExportButton() {
             if (radiusInput) radiusInput.value = radiusKm.toFixed(1);
           }
           if (backup.selectedCategories) filterState.kategorien = new Set(backup.selectedCategories);
+          // Backups still carry the active regions (format compatibility). Restoring them is harmless:
+          // the regions follow the viewport again at the next map move (debouncedAutoRegionUpdate).
           if (backup.selectedRegions) filterState.bundeslaender = new Set(backup.selectedRegions);
           poiVisibilityState.hiddenPoiIds = new Set(hiddenPoiIds);
           poiVisibilityState.hideModeActive = false;
@@ -413,7 +414,7 @@ export function setupGpxExportButton() {
           poiVisibilityState.unsavedChanges = false;
           updatePoiHideControlsVisibility();
           refreshGpxUiState();
-          await applyCurrentMapFiltersAndClustering({ reason: 'backup-import', refreshRouteClustering: true });
+          await applyCurrentMapFiltersAndClustering({ refreshRouteClustering: true });
           showMapToast('Route backup loaded');
         } catch (error) {
           console.error('Route backup import failed', error);

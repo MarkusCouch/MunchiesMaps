@@ -40,16 +40,16 @@ The only additions are `import`/`export` lines and a few setter functions (see [
 | `icons.js` | Category icons, marker and cluster icons |
 | `badges.js` | Opening-hours badges (open 24h, open at night) based on opening_hours.js |
 | `popup.js` | POI popup content, map app links, field formatting |
-| `regions.js` | Active regions (the ones in the viewport), regions to load for the view or a route, category checklist |
+| `regions.js` | Active regions (the ones in the viewport), regions to load for the view or a route |
 | `data.js` | Manifest and GeoJSON loading, dataset cache, filter pipeline (`applyFilters`) |
 | `poi-layer.js` | POI markers on the map: marker cache, grid index, plain vs. cluster rendering |
 | `poi-visibility.js` | Favorite and hidden POIs on a route, hide menu |
-| `controls.js` | Settings controls: cluster threshold, minimum POI zoom, badge toggles |
+| `controls.js` | Drawer controls: category checklist, cluster threshold, minimum POI zoom, badge toggles |
 | `route.js` | GPX route: import, track and kilometre markers, route-dependent clustering, route UI |
 | `route-storage.js` | Cached GPX route and the list of saved offline routes |
 | `offline-tiles.js` | Offline map tiles: tile selection along the route, download, snapshot textures |
 | `offline.js` | Offline route packages: save, load, delete, render a saved route |
-| `export.js` | GPX export with POIs, route backups |
+| `export.js` | GPX export with POIs, route backups; `setupGpxExportButton` also wires saving, loading and deleting the offline route |
 | `share.js` | Share popover: copy link, export, GPX import shortcut |
 | `feedback.js` | Quick feedback form |
 | `rain.js` | Rain radar mode (RainViewer frames, wind motion) |
@@ -68,14 +68,18 @@ These stay classic scripts with globals (loaded before `main.js`):
 
 1. **Modules only declare.** Event wiring and the startup sequence are in `main.js`, in the original
    order. Only a few modules run code when they are imported:
+   - `config.js`: `GPX_MAX_KM_MARKERS` from `window.MunchiesGpx` (`js/gpx-utils.js`).
    - `map.js`: library check, map instance.
    - `theme.js`: tile layers.
    - `poi-layer.js`: cluster group and markercluster guards.
    - `state.js`: `appState` object.
-   - `controls.js`: stored cluster threshold.
+   - `controls.js`: stored cluster threshold and minimum POI zoom (`localStorage`).
+   - `route.js`: GPX helpers from `window.MunchiesGpx` (`js/gpx-utils.js`).
+   - `location.js`: watch timeout (tests lower it with `window.__mmLocationWatchTimeoutMs`).
    - The `debounced…` handlers.
 
-   None of them depends on another module's startup code.
+   None of them depends on another module's startup code; `config.js` and `route.js` need the classic script
+   `js/gpx-utils.js`, which `index.html` loads before `main.js`.
 2. **No module imports `main.js`.** That keeps `main.js` the last module to run, after all others are
    ready.
 3. **Exported `let` variables are read-only for importers.** ES modules forbid assigning an imported

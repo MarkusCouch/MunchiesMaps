@@ -21,8 +21,7 @@ import { createClusterIcon, getLayerMarkerIcon } from './icons.js';
 import { parseOpeningHours } from './badges.js';
 import { googleMapsIOSSchemeUrl, googleMapsWebUrl, isIOS, popupHtml } from './popup.js';
 import {
-  debouncedAutoRegionUpdate, getRegionsIntersectingBounds, refreshActiveRegions, renderChecklist,
-  selectAll, selectNone, setAutoActiveRegionIds
+  debouncedAutoRegionUpdate, getRegionsIntersectingBounds, refreshActiveRegions, setAutoActiveRegionIds
 } from './regions.js';
 import {
   applyFilters, loadManifest, manifestData, retryFailedDatasets, setCategoryLabelMap, setManifestData
@@ -35,7 +34,8 @@ import {
   togglePoiFavorite, updatePoiHideControlsVisibility, updatePopupFavoriteButtonState
 } from './poi-visibility.js';
 import {
-  setupBadgeToggle, setupClusterThresholdControl, setupHideNoBadgesToggle, setupIncludeMissingToggle,
+  renderCategoryChecklist, selectAllCategories, selectNoCategories, setupBadgeToggle,
+  setupClusterThresholdControl, setupHideNoBadgesToggle, setupIncludeMissingToggle,
   setupMinPoiZoomControl, shouldShowPoisAtCurrentZoom, storedClusterThresholdValue,
   viewportClusterThreshold
 } from './controls.js';
@@ -84,7 +84,7 @@ map.on('popupopen', (e) => {
       else poiVisibilityState.hiddenPoiIds.add(poiId);
       poiVisibilityState.unsavedChanges = true;
       map.closePopup();
-      applyCurrentMapFiltersAndClustering({ reason: 'popup-hide-toggle' });
+      applyCurrentMapFiltersAndClustering();
     });
   }
   const favoriteBtn = popupEl.querySelector('.popup-favorite-toggle');
@@ -97,7 +97,7 @@ map.on('popupopen', (e) => {
       if (!poiId) return;
       const isFavorite = togglePoiFavorite(poiId);
       updatePopupFavoriteButtonState(favoriteBtn, isFavorite);
-      applyCurrentMapFiltersAndClustering({ reason: 'popup-favorite-toggle' });
+      applyCurrentMapFiltersAndClustering();
     });
   }
   const link = /** @type {HTMLAnchorElement | null} */ (popupEl.querySelector('a.open-gmaps'));
@@ -185,7 +185,7 @@ map.on('zoomend', debouncedAutoRegionUpdate);
 map.on('moveend', debouncedUrlUpdate);
 map.on('zoomend', debouncedUrlUpdate);
 map.on('zoomend', () => {
-  refreshGpxKilometerMarkersForZoom({ reason: 'zoomend' });
+  refreshGpxKilometerMarkersForZoom();
 });
 map.on('moveend', debouncedGpxKmMarkerRefresh);
 
@@ -231,7 +231,7 @@ on(qs('#locateButton'), 'click', () => goToUserLocation());
 on(qs('#poiHideToggleBtn'), 'click', () => {
   poiVisibilityState.hideModeActive = !poiVisibilityState.hideModeActive;
   updatePoiHideControlsVisibility();
-  applyCurrentMapFiltersAndClustering({ reason: 'poi-hide-mode-toggle' });
+  applyCurrentMapFiltersAndClustering();
 });
 
 on(qs('#poiHideMenu'), 'click', async (event) => {
@@ -277,7 +277,7 @@ on(qs('#poiHideMenu'), 'click', async (event) => {
       showMapToast('POI visibility saved for this route');
     }
   }
-  applyCurrentMapFiltersAndClustering({ reason: `poi-hide-${action}` });
+  applyCurrentMapFiltersAndClustering();
   updatePoiHideControlsVisibility();
 });
 updatePoiHideControlsVisibility();
@@ -327,14 +327,14 @@ updatePoiHideControlsVisibility();
 
   if (!navigator.onLine) {
     appState.isOfflineMode = true;
-    setManifestData({ regions: [], bundeslaender: [], categories: [] });
+    setManifestData({ regions: [], categories: [] });
   } else {
     try {
       setManifestData(await loadManifest());
     } catch (err) {
       console.warn('Manifest unavailable, continuing with empty data:', err);
       showMapToast('Offline manifest unavailable. Showing app shell only.');
-      setManifestData({ regions: [], bundeslaender: [], categories: [] });
+      setManifestData({ regions: [], categories: [] });
     }
   }
 
@@ -346,7 +346,7 @@ updatePoiHideControlsVisibility();
   applyShareStateFromUrl(manifestData);
   setAutoActiveRegionIds(getRegionsIntersectingBounds(map.getBounds(), manifestData));
 
-  renderChecklist('catList', manifestData.categories, filterState.kategorien, 'cat');
+  renderCategoryChecklist();
 
   const hasShared = hasPendingSharedView();
   if (hasShared) {
@@ -373,8 +373,8 @@ updatePoiHideControlsVisibility();
   await applyFilters();
   await autoLoadSavedRouteWhenOffline();
 
-  on(qs('#catSelectAll'), 'click', () => selectAll(manifestData.categories, filterState.kategorien, 'catList', 'cat'));
-  on(qs('#catSelectNone'), 'click', () => selectNone(filterState.kategorien, 'catList', 'cat', manifestData.categories));
+  on(qs('#catSelectAll'), 'click', selectAllCategories);
+  on(qs('#catSelectNone'), 'click', selectNoCategories);
 
 })().catch(err => {
   console.warn('Loading warning:', err);
