@@ -10,10 +10,11 @@ A changed file is
 - "invalid": it is no longer a valid FeatureCollection,
 - "large loss": it had at least --min-base POIs (50) and lost more than --max-loss (30 %).
 
-With --fail-on-severe the exit code is 1 when a file dropped to 0, was removed or is invalid. The
-fetcher never writes an empty result over a file with POIs (unless --allow-empty-overwrite is given
-on purpose), so these cases point to a bug and must not reach main unseen. A large loss can be real
-(retagging in OpenStreetMap), so it is only listed for the reviewer.
+Files that dropped to 0, were removed or are invalid must not reach main unseen: the fetcher never
+writes an empty result over a file with POIs (unless --allow-empty-overwrite is given on purpose), so
+they point to a bug. With --revert-severe they are reset to the base version (left out of the update,
+listed in the report) and the rest goes ahead; with --fail-on-severe the exit code is 1 instead.
+A large loss can be real (retagging in OpenStreetMap), so it is only listed for the reviewer.
 """
 from __future__ import annotations
 
@@ -79,7 +80,7 @@ def classify_change(
     change = None
     if base and new is not None:
         change = (new - base) / base
-    return {"path": path, "base": base, "new": new, "change": change, "kind": kind}
+    return {"path": path, "base": base, "new": new, "change": change, "kind": kind, "base_exists": base_exists}
 
 
 def compare(
@@ -110,6 +111,7 @@ def compare(
         "new_files": sum(1 for _, base_text, new_text in entries if base_text is None and new_text is not None),
         "suspicious": suspicious,
         "severe": [row for row in suspicious if row["kind"] in SEVERE_KINDS],
+        "reverted": [],
         "min_base": min_base,
         "max_loss": max_loss,
     }
@@ -119,13 +121,15 @@ def format_markdown(report: dict[str, Any], base_ref: str) -> str:
     before = report["pois_before"]
     after = report["pois_after"]
     net = after - before
+    reverted = report.get("reverted") or []
+    severe_action = "left out, kept as in the base" if reverted else "blocks the update"
     lines = [
         "### POI counts compared with " + f"`{base_ref}`",
         "",
         f"- Changed GeoJSON files: **{report['files_changed']}**"
         + (f" (new: {report['new_files']})" if report["new_files"] else ""),
         f"- POIs in these files: {before:,} → {after:,} ({'+' if net >= 0 else ''}{net:,})",
-        f"- Flagged: dropped to 0, removed or invalid (blocks the update); "
+        f"- Flagged: dropped to 0, removed or invalid ({severe_action}); "
         f"at least {report['min_base']} POIs and more than {report['max_loss']:.0%} lost (please check).",
         "",
     ]
@@ -133,10 +137,15 @@ def format_markdown(report: dict[str, Any], base_ref: str) -> str:
     if not suspicious:
         lines.append("No suspicious changes.")
         return "\n".join(lines) + "\n"
+    if reverted:
+        lines += [
+            f"**{len(reverted)} file(s) left out of this update** (reset to `{base_ref}`; the counts above "
+            "are before the reset): " + ", ".join(f"`{row['path'].removeprefix(GEOJSON_DIR + '/')}`" for row in reverted),
+            "",
+        ]
+    blocking = "" if reverted else (f", {len(report['severe'])} blocking" if report["severe"] else "")
     lines += [
-        f"**{len(suspicious)} suspicious change(s)**"
-        + (f", {len(report['severe'])} blocking" if report["severe"] else "")
-        + ":",
+        f"**{len(suspicious)} suspicious change(s)**" + blocking + ":",
         "",
         "| File | Before | After | Change | Finding |",
         "|---|---:|---:|---:|---|",
@@ -176,6 +185,26 @@ def read_new(rel_path: str, root: Path = ROOT) -> str | None:
     return path.read_text(encoding="utf-8") if path.exists() else None
 
 
+def revert_file(rel_path: str, base_ref: str, base_exists: bool, root: Path = ROOT) -> None:
+    """Reset a file to base_ref (index and working tree); a file new since base_ref is removed."""
+    if base_exists:
+        proc = git(["checkout", base_ref, "--", rel_path], root)
+        if proc.returncode != 0:
+            raise SystemExit(f"git checkout {base_ref} -- {rel_path} failed: {proc.stderr.strip()}")
+        return
+    git(["rm", "-q", "--cached", "--ignore-unmatch", "--", rel_path], root)
+    (root / rel_path).unlink(missing_ok=True)
+
+
+def revert_severe(report: dict[str, Any], base_ref: str, root: Path = ROOT) -> list[dict[str, Any]]:
+    """Reset every file with a blocking finding to base_ref; returns the reset rows."""
+    for row in report["severe"]:
+        revert_file(row["path"], base_ref, row["base_exists"], root)
+        print(f"[revert] {row['path']}: {KIND_LABELS[row['kind']]} -> reset to {base_ref}")
+    report["reverted"] = list(report["severe"])
+    return report["reverted"]
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--base-ref", default="HEAD")
@@ -184,12 +213,19 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--markdown-output", help="write the Markdown report here (e.g. for the PR body)")
     p.add_argument("--json-output", help="write the full report as JSON here")
     p.add_argument("--fail-on-severe", action="store_true", help="exit 1 if a file dropped to 0, was removed or is invalid")
+    p.add_argument(
+        "--revert-severe",
+        action="store_true",
+        help="reset such files to --base-ref and go on with the rest (takes precedence over --fail-on-severe)",
+    )
     args = p.parse_args(argv)
 
     entries = [
         (rel_path, read_base(args.base_ref, rel_path), read_new(rel_path)) for rel_path in changed_paths(args.base_ref)
     ]
     report = compare(entries, args.min_base, args.max_loss)
+    if args.revert_severe and report["severe"]:
+        revert_severe(report, args.base_ref)
     markdown = format_markdown(report, args.base_ref)
     print(markdown)
     if args.markdown_output:
@@ -202,7 +238,12 @@ def main(argv: list[str] | None = None) -> int:
     if summary:
         with open(summary, "a", encoding="utf-8") as handle:
             handle.write(markdown + "\n")
-    if args.fail_on_severe and report["severe"]:
+    if report["reverted"]:
+        in_actions = os.environ.get("GITHUB_ACTIONS") == "true"
+        for row in report["reverted"]:
+            message = f"{row['path']}: {KIND_LABELS[row['kind']]} (before {row['base']}, after {row['new']}); left out of the update"
+            print(f"::warning::{message}" if in_actions else f"[warn] {message}")
+    if args.fail_on_severe and report["severe"] and not report["reverted"]:
         in_actions = os.environ.get("GITHUB_ACTIONS") == "true"
         for row in report["severe"]:
             message = f"{row['path']}: {KIND_LABELS[row['kind']]} (before {row['base']}, after {row['new']})"

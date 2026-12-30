@@ -153,6 +153,31 @@ class RequestWithRetryTest(unittest.TestCase):
         self.assertGreater(pool.wait_seconds(A), 100)
         self.assertEqual(pool.ordered(), [B, A])
 
+    def test_429_does_not_demote(self):
+        too_many = FakeResponse(status_code=429, headers={"Retry-After": "1"}, text="busy")
+        post = ScriptedPost({A: [too_many], B: [OK]})
+        pool = fetch_overpass.EndpointPool([A, B])
+        with mock.patch.object(fetch_overpass.requests, "post", post):
+            for _ in range(3):
+                self.run_request(pool)
+        self.assertEqual(pool.demoted, [])
+
+    def test_no_request_starts_without_room_before_the_deadline(self):
+        post = ScriptedPost({A: [OK]})
+        deadline = fetch_overpass.time.monotonic() + 100  # less than one worst-case request (232 s)
+        with mock.patch.object(fetch_overpass.requests, "post", post):
+            with self.assertRaises(fetch_overpass.FetchRequestError) as ctx:
+                quiet(fetch_overpass.request_with_retry, fetch_overpass.EndpointPool([A]), "[out:json];", 180, deadline=deadline)
+        self.assertEqual(ctx.exception.status, "time_budget")
+        self.assertEqual(post.calls, [])
+
+    def test_request_starts_with_enough_room(self):
+        post = ScriptedPost({A: [OK]})
+        deadline = fetch_overpass.time.monotonic() + 600
+        with mock.patch.object(fetch_overpass.requests, "post", post):
+            quiet(fetch_overpass.request_with_retry, fetch_overpass.EndpointPool([A]), "[out:json];", 180, deadline=deadline)
+        self.assertEqual(len(post.calls), 1)
+
     def test_waits_for_retry_after_before_reusing_a_cooling_endpoint(self):
         sleeps = []
         post = ScriptedPost({A: [OK]})
@@ -277,9 +302,26 @@ class RunGuardTest(unittest.TestCase):
 
     def test_time_budget_starts_no_new_task(self):
         with mock.patch.object(fetch_overpass.time, "monotonic", side_effect=[0.0] + [10_000.0] * 10):
-            result = self.fetch([{"type": "node", "id": 5, "lat": 50.0, "lon": 10.0}], time_budget_minutes=1)
+            result = self.fetch([{"type": "node", "id": 5, "lat": 50.0, "lon": 10.0}], time_budget_minutes=60)
         self.assertEqual(result, 0)
         self.assertEqual(fetch_overpass.count_features(self.target), 7)
+
+    def test_budget_smaller_than_one_request_starts_nothing(self):
+        # 1 minute is less than one worst-case request with timeout 60 (20 + 90 + 1.5 s)
+        result = self.fetch([{"type": "node", "id": 5, "lat": 50.0, "lon": 10.0}], time_budget_minutes=1)
+        self.assertEqual(result, 0)
+        self.assertEqual(fetch_overpass.count_features(self.target), 7)
+
+    def test_task_gets_the_deadline(self):
+        seen = {}
+
+        def fake_request(*args, **kwargs):
+            seen["deadline"] = kwargs.get("deadline")
+            return {"elements": [{"type": "node", "id": 5, "lat": 50.0, "lon": 10.0}]}
+
+        with mock.patch.object(fetch_overpass, "request_with_retry", fake_request):
+            quiet(fetch_overpass.run, skip_smoke_test=True, skip_manifest=True, time_budget_minutes=30)
+        self.assertIsNotNone(seen["deadline"])
 
 
 class StaleSelectionTest(unittest.TestCase):
@@ -369,6 +411,32 @@ class CompareCountsTest(unittest.TestCase):
             self.assertEqual(paths, ["resources/geojson/x/a.geojson", "resources/geojson/x/b.geojson"])
             self.assertEqual(compare_geojson_counts.count_from_text(compare_geojson_counts.read_base("HEAD", paths[0], root)), 80)
 
+    def test_revert_severe_keeps_the_rest(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            env = {**os.environ, "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@example.com",
+                   "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@example.com"}
+            data = root / "resources" / "geojson" / "x"
+            data.mkdir(parents=True)
+            (data / "a.geojson").write_text(feature_collection(80), encoding="utf-8")
+            (data / "b.geojson").write_text(feature_collection(10), encoding="utf-8")
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True, env=env)
+            subprocess.run(["git", "add", "."], cwd=root, check=True, env=env)
+            subprocess.run(["git", "commit", "-q", "-m", "data"], cwd=root, check=True, env=env)
+            (data / "a.geojson").write_text(feature_collection(0), encoding="utf-8")   # dropped to 0
+            (data / "b.geojson").write_text(feature_collection(12), encoding="utf-8")  # fine
+            (data / "c.geojson").write_text("{", encoding="utf-8")                     # new and invalid
+            subprocess.run(["git", "add", "."], cwd=root, check=True, env=env)
+            paths = compare_geojson_counts.changed_paths("HEAD", root=root)
+            entries = [(path, compare_geojson_counts.read_base("HEAD", path, root), compare_geojson_counts.read_new(path, root)) for path in paths]
+            report = compare_geojson_counts.compare(entries)
+            reverted = quiet(compare_geojson_counts.revert_severe, report, "HEAD", root)
+            self.assertEqual(sorted(row["path"][-9:] for row in reverted), ["a.geojson", "c.geojson"])
+            self.assertEqual(compare_geojson_counts.changed_paths("HEAD", root=root), ["resources/geojson/x/b.geojson"])
+            self.assertEqual(compare_geojson_counts.count_from_text((data / "a.geojson").read_text(encoding="utf-8")), 80)
+            self.assertFalse((data / "c.geojson").exists())
+            self.assertIn("left out of this update", compare_geojson_counts.format_markdown(report, "HEAD"))
+
 
 class StaleRunnerTest(unittest.TestCase):
     def run_main(self, targets, extra_args=(), outcome=(False, "empty_result_kept_existing")):
@@ -391,10 +459,20 @@ class StaleRunnerTest(unittest.TestCase):
 
     def test_time_budget_leaves_the_rest_for_the_next_run(self):
         targets = [{"country": "x", "region": f"r{i}", "category": "fuel", "path": f"p{i}"} for i in range(3)]
-        with mock.patch.object(fetch_stale_overpass.time, "monotonic", side_effect=[0.0, 0.0, 10_000.0, 10_000.0]):
-            runner, failed = self.run_main(targets, ["--time-budget-minutes", "1"], outcome=(True, ""))
+        # start, target 1 (600 s left), target 2 (100 s left: less than one worst-case request)
+        with mock.patch.object(fetch_stale_overpass.time, "monotonic", side_effect=[0.0, 0.0, 500.0]):
+            runner, failed = self.run_main(targets, ["--time-budget-minutes", "10"], outcome=(True, ""))
         self.assertEqual(runner.call_count, 1)
+        self.assertEqual(runner.call_args.args[6], 10.0)  # the process gets the remaining budget
         self.assertEqual([row["error"] for row in failed], ["not_started_time_budget"] * 2)
+
+    def test_no_retry_without_room_for_it(self):
+        targets = [{"country": "x", "region": f"r{i}", "category": "fuel", "path": f"p{i}"} for i in range(2)]
+        with mock.patch.object(fetch_stale_overpass.time, "monotonic", side_effect=[0.0, 0.0, 500.0]):
+            runner, failed = self.run_main(targets, ["--time-budget-minutes", "10"], outcome=(False, "timeout"))
+        self.assertEqual(runner.call_count, 1)
+        self.assertEqual([(row["region"], row["error"], row["retryable"]) for row in failed],
+                         [("r0", "timeout", True), ("r1", "not_started_time_budget", False)])
 
     def test_subprocess_exit_code_3_means_kept_existing(self):
         done = subprocess.CompletedProcess([], returncode=fetch_stale_overpass.EXIT_EMPTY_RESULT_KEPT, stdout="", stderr="")
@@ -409,6 +487,24 @@ class StaleRunnerTest(unittest.TestCase):
 
 
 class RetryFailedFetchesTest(unittest.TestCase):
+    def test_time_budget_reports_tasks_not_started(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            failures = Path(tmp) / "failures"
+            failures.mkdir()
+            rows = [{"country": "x", "region_key": r, "category": "fuel", "error_type": "timeout"} for r in ("a", "b")]
+            (failures / "f.jsonl").write_text("\n".join(json.dumps(row) for row in rows), encoding="utf-8")
+            done = subprocess.CompletedProcess([], returncode=0)
+            argv = ["retry_failed_fetches.py", "--failures-dir", str(failures), "--pause-seconds", "0", "--time-budget-minutes", "10"]
+            with mock.patch.object(sys, "argv", argv), mock.patch.object(retry_failed_fetches, "ROOT", Path(tmp)), \
+                    mock.patch.object(retry_failed_fetches.subprocess, "run", return_value=done) as run, \
+                    mock.patch.object(retry_failed_fetches.time, "monotonic", side_effect=[0.0, 0.0, 500.0]):
+                exit_code = quiet(retry_failed_fetches.main)
+            after = [json.loads(line) for line in (Path(tmp) / "artifacts" / "fetch-failures-after-retry.jsonl").read_text().splitlines()]
+        self.assertEqual(run.call_count, 1)
+        self.assertIn("--time-budget-minutes", run.call_args.args[0])
+        self.assertEqual([(row["region_key"], row["error_type"]) for row in after], [("b", "not_started_time_budget")])
+        self.assertEqual(exit_code, 1)
+
     def test_kept_existing_files_are_not_retried(self):
         with tempfile.TemporaryDirectory() as tmp:
             rows = [

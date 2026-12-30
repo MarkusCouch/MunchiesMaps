@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parent.parent
 # Failures that a retry cannot fix: the same query gives the same empty answer, and the existing
 # file was kept on purpose (fetch_overpass.py --allow-empty-overwrite replaces it deliberately).
 NON_RETRYABLE_ERROR_TYPES = {"empty_result_guard"}
+# A task needs room for at least one worst-case Overpass request (see fetch_overpass.py).
+MIN_SECONDS_FOR_TASK = 240
 
 
 def load_tasks(failures_dir: Path, skipped: list[dict[str, str]] | None = None) -> list[dict[str, str]]:
@@ -55,7 +57,13 @@ def main() -> int:
         default=str(ROOT / "artifacts" / "endpoint-state.json"),
         help="Endpoint health file shared by all retries (see fetch_overpass.py --endpoint-state)",
     )
+    p.add_argument(
+        "--time-budget-minutes",
+        type=float,
+        help="Finish within this many minutes; tasks left over are reported as not started",
+    )
     args = p.parse_args()
+    deadline = time.monotonic() + args.time_budget_minutes * 60 if args.time_budget_minutes else None
 
     if args.max_workers != 1:
         print("[warn] max_workers>1 currently not implemented; running sequentially.")
@@ -77,6 +85,15 @@ def main() -> int:
     after_retry.write_text("", encoding="utf-8")
 
     for idx, task in enumerate(tasks, start=1):
+        remaining = None if deadline is None else deadline - time.monotonic()
+        if remaining is not None and remaining < MIN_SECONDS_FOR_TASK:
+            rest = tasks[idx - 1:]
+            print(f"[retry] time budget nearly used up; {len(rest)} of {len(tasks)} tasks not started")
+            with after_retry.open("a", encoding="utf-8") as handle:
+                for item in rest:
+                    handle.write(json.dumps({**item, "error_type": "not_started_time_budget",
+                                             "error_message": "time budget of the retry job used up"}) + "\n")
+            break
         print(f"[retry] ({idx}/{len(tasks)}) {task['country']}/{task['region_key']}:{task['category']}")
         cmd = [
             sys.executable,
@@ -94,6 +111,8 @@ def main() -> int:
             # The shared endpoint state replaces a smoke test of every endpoint before each task.
             "--skip-smoke-test",
         ]
+        if remaining is not None:
+            cmd += ["--time-budget-minutes", f"{remaining / 60:.2f}"]
         proc = subprocess.run(cmd, cwd=ROOT)
         if proc.returncode == 0:
             print("[retry] success")

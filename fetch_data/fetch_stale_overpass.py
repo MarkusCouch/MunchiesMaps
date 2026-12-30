@@ -17,6 +17,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 # fetch_overpass.py exit code: only an empty result that was not written over existing data.
 EXIT_EMPTY_RESULT_KEPT = 3
+# A new attempt needs room for at least one worst-case Overpass request (connect 20 s + read 210 s +
+# jitter, see fetch_overpass.worst_case_request_seconds); the process gets the rest of the budget and
+# starts no request that could run past it.
+MIN_SECONDS_FOR_ATTEMPT = 240
 
 
 def parse_args() -> argparse.Namespace:
@@ -35,7 +39,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument(
         '--time-budget-minutes',
         type=float,
-        help='Start no new target after this many minutes; the rest is reported as not started',
+        help='Finish within this many minutes: no attempt starts without room for one worst-case request, '
+        'each process gets the rest of the budget; targets left over are reported as not started',
     )
     return p.parse_args()
 
@@ -56,6 +61,7 @@ def run_target_via_legacy_cli(
     skip_smoke_test: bool,
     skip_manifest: bool,
     endpoint_state: Path | None = None,
+    time_budget_minutes: float | None = None,
 ) -> tuple[bool, str]:
     country = str(target.get('country', '')).strip()
     region = str(target.get('region', '')).strip()
@@ -86,6 +92,8 @@ def run_target_via_legacy_cli(
         cmd.append('--skip-manifest')
     if endpoint_state is not None:
         cmd += ['--endpoint-state', str(endpoint_state)]
+    if time_budget_minutes is not None:
+        cmd += ['--time-budget-minutes', f'{time_budget_minutes:.2f}']
 
     proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
     if proc.stdout:
@@ -139,21 +147,21 @@ def main() -> None:
     total_country_targets = args.total_country_targets or total_targets
     print(f"[run] country={targets[0].get('country') if targets else '-'} | targets={total_targets} | total_country_targets={total_country_targets}")
 
+    def remaining_seconds() -> float | None:
+        return None if deadline is None else deadline - time.monotonic()
+
+    def mark_not_started(rest: list[dict]) -> None:
+        # Not a failure: these files stay stale and are picked up again by the next run.
+        for item in rest:
+            row = dict(item)
+            row['error'] = 'not_started_time_budget'
+            row['retryable'] = False
+            failed.append(row)
+
     for index, target in enumerate(targets, start=1):
-        if deadline is not None and time.monotonic() >= deadline:
-            # Not a failure: these files stay stale and are picked up again by the next run.
-            not_started = total_targets - index + 1
-            print(
-                f"[budget] Time budget of {args.time_budget_minutes} min reached; "
-                f"{not_started} of {total_targets} targets not started"
-            )
-            for rest in targets[index - 1:]:
-                row = dict(rest)
-                row['error'] = 'not_started_time_budget'
-                row['retryable'] = False
-                failed.append(row)
-            break
         ok = False
+        attempted = False
+        out_of_time = False
         last_error = 'unknown'
         country_progress = index if index <= total_country_targets else total_country_targets
         print(
@@ -161,8 +169,19 @@ def main() -> None:
             f"| country={target.get('country')} | region={target.get('region')} | category={target.get('category')}"
         )
         for attempt in range(1, args.retry_attempts + 1):
+            remaining = remaining_seconds()
+            if remaining is not None and remaining < MIN_SECONDS_FOR_ATTEMPT:
+                out_of_time = True
+                break
+            attempted = True
             ok, last_error = run_target_via_legacy_cli(
-                target, out_dir, args.debug, args.skip_smoke_test, args.skip_manifest, endpoint_state
+                target,
+                out_dir,
+                args.debug,
+                args.skip_smoke_test,
+                args.skip_manifest,
+                endpoint_state,
+                None if remaining is None else remaining / 60,
             )
             if ok:
                 successful += 1
@@ -181,11 +200,20 @@ def main() -> None:
             if attempt < args.retry_attempts:
                 time.sleep(args.retry_sleep * attempt)
 
-        if not ok:
+        if not ok and attempted:
             row = dict(target)
             row['error'] = last_error
             row['retryable'] = last_error != 'empty_result_kept_existing'
             failed.append(row)
+        if out_of_time:
+            rest = targets[index:] if attempted else targets[index - 1:]
+            not_started = len(rest)
+            print(
+                f"[budget] Time budget of {args.time_budget_minutes} min nearly used up; "
+                f"{not_started} of {total_targets} targets not started"
+            )
+            mark_not_started(rest)
+            break
 
     failed_path.parent.mkdir(parents=True, exist_ok=True)
     failed_path.write_text(json.dumps(failed, indent=2, ensure_ascii=False), encoding='utf-8')

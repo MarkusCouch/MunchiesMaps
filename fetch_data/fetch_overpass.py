@@ -31,8 +31,9 @@ REQUEST_CONNECT_TIMEOUT = 20
 # so a shorter client timeout abandons queries the server is still working on (and reruns them elsewhere).
 READ_TIMEOUT_MARGIN_SECONDS = 30
 SMOKE_QUERY_TIMEOUT = 25
-# An endpoint that fails this many requests in a row (timeout, connection error, 5xx, 429, non-JSON)
+# An endpoint that fails this many requests in a row (timeout, connection error, 5xx/406, non-JSON)
 # is demoted for the rest of the run: it is no longer used while another endpoint is available.
+# HTTP 429 does not count: the endpoint is only paused for its Retry-After time.
 ENDPOINT_MAX_CONSECUTIVE_FAILURES = 2
 # HTTP 429: wait as long as Retry-After says before using that endpoint again (default / upper bound).
 RETRY_AFTER_DEFAULT_SECONDS = 60
@@ -245,6 +246,16 @@ def overpass_runtime_error(response_json: Any) -> str | None:
 def read_timeout_for(query_timeout: int) -> int:
     """HTTP read timeout for a query with [timeout:query_timeout]."""
     return int(query_timeout) + READ_TIMEOUT_MARGIN_SECONDS
+
+
+def worst_case_request_seconds(query_timeout: int) -> float:
+    """Longest one request can take: connect timeout + read timeout + jitter (232 s for 180 s queries)."""
+    return REQUEST_CONNECT_TIMEOUT + read_timeout_for(query_timeout) + JITTER_MAX_SECONDS
+
+
+def time_left(deadline: float | None) -> float | None:
+    """Seconds until a time.monotonic() deadline; None without a deadline."""
+    return None if deadline is None else deadline - time.monotonic()
 
 
 def count_features(path: Path) -> int | None:
@@ -875,13 +886,15 @@ def request_with_retry(
     timeout: int,
     context: Dict[str, Any] | None = None,
     run_stats: Dict[str, Any] | None = None,
+    deadline: float | None = None,
 ) -> Dict[str, Any]:
     """Send POST request to Overpass API with endpoint failover.
 
     ``endpoints`` is a list or an EndpointPool shared by the run (demotion of failing endpoints,
     Retry-After cooldowns). ``timeout`` is the query's [timeout:N]; the HTTP read timeout is
     N + READ_TIMEOUT_MARGIN_SECONDS. A response whose remark reports a runtime error is a failure:
-    its elements are incomplete.
+    its elements are incomplete. With ``deadline`` (time.monotonic()) no request is started that
+    could still be running at the deadline (status ``time_budget``).
     """
     pool = endpoints if isinstance(endpoints, EndpointPool) else EndpointPool(list(endpoints))
     read_timeout = read_timeout_for(timeout)
@@ -900,6 +913,15 @@ def request_with_retry(
             run_stats["total_attempts"] += 1
         last_endpoint = endpoint
         wait = min(pool.wait_seconds(endpoint), RETRY_AFTER_MAX_SECONDS)
+        remaining = time_left(deadline)
+        if remaining is not None and remaining < wait + worst_case_request_seconds(timeout):
+            last_exc = None
+            last_status = "time_budget"
+            print(
+                f"[req] Time budget: {max(remaining, 0):.0f}s left, a request may take "
+                f"{wait + worst_case_request_seconds(timeout):.0f}s -> not starting it"
+            )
+            break
         if wait > 0:
             print(f"[req] Endpoint={endpoint} | waiting {wait:.0f}s (Retry-After after HTTP 429)")
             time.sleep(wait)
@@ -943,8 +965,8 @@ def request_with_retry(
                 RETRY_AFTER_MAX_SECONDS,
                 retry_after if retry_after is not None else RETRY_AFTER_DEFAULT_SECONDS,
             )
+            # Busy, not broken: pause this endpoint, but do not count it towards demotion.
             pool.set_cooldown(endpoint, cooldown)
-            pool.record_failure(endpoint, "HTTP 429")
             last_exc = requests.HTTPError("Overpass returned status 429 (too many requests).")
             last_status = "http_error"
             print(f"[req] Status=429 | Endpoint={endpoint} | cooldown={cooldown:.0f}s | failover=next")
@@ -1031,6 +1053,13 @@ def request_with_retry(
         print(f"[data] Received elements={len(elements)}")
         return response_json
 
+    if last_status == "time_budget":
+        raise FetchRequestError(
+            "Time budget reached: no time left for another Overpass request.",
+            status="time_budget",
+            endpoint=last_endpoint,
+            attempts=len(ordered_endpoints),
+        )
     if last_exc is None:
         raise FetchRequestError(
             "All Overpass endpoints failed. Last error: unknown.",
@@ -1528,8 +1557,9 @@ def run(
     - ``allow_empty_overwrite``: let an empty result replace a file that has POIs (off by default:
       such a result is reported as ``empty_result_guard`` and the file is kept).
     - ``endpoint_state``: JSON file that keeps endpoint health between processes.
-    - ``time_budget_minutes``: start no new region/category after this time, so a CI job can still
-      write and upload what it fetched before the job limit.
+    - ``time_budget_minutes``: no request is started that could still run after this time (a new
+      region/category needs room for one worst-case request), so a CI job can still write and
+      upload what it fetched before the job limit.
     """
     started_at = time.monotonic()
     deadline = started_at + time_budget_minutes * 60 if time_budget_minutes else None
@@ -1807,7 +1837,8 @@ def run(
         if not region_categories:
             print(f"[cat]   No categories selected for region={region['id']} after filters")
         for category_index, (category, func_name) in enumerate(region_categories, start=1):
-            if deadline is not None and time.monotonic() >= deadline:
+            remaining = time_left(deadline)
+            if remaining is not None and remaining < worst_case_request_seconds(timeout):
                 budget_exhausted = True
                 run_stats["not_started"] = total_tasks - tasks_started
                 print(
@@ -1875,6 +1906,7 @@ def run(
                             "query_attempt": attempt_index,
                         },
                         run_stats=run_stats,
+                        deadline=deadline,
                     )
                     elements = response_json.get("elements", [])
                     print(
@@ -2137,7 +2169,7 @@ def main() -> None:
     parser.add_argument(
         "--time-budget-minutes",
         type=float,
-        help="Start no new region/category after this many minutes (so CI jobs can still upload results).",
+        help="Start no request that could still run after this many minutes (so CI jobs can still upload results).",
     )
     args = parser.parse_args()
     layer_input = args.layers or args.categories
