@@ -125,7 +125,7 @@ function createOfflineGeoJsonFallback(requestUrl) {
   const isManifest = requestUrl.pathname.endsWith('/manifest.json');
   if (isManifest) {
     console.warn('[sw] manifest.json unavailable offline:', requestUrl.toString());
-    return new Response(JSON.stringify({ regions: [], bundeslaender: [], categories: [] }), {
+    return new Response(JSON.stringify({ regions: [], categories: [] }), {
       status: 503,
       statusText: 'Service Unavailable',
       headers: {

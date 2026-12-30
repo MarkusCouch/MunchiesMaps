@@ -9,8 +9,7 @@ import { haversineMeters, isPointInBBox } from './geo.js';
 import { debouncedUrlUpdate, defaultCategoryIds } from './url-state.js';
 import {
   buildCombosForStates, buildRegionGeometryCache, getRegionsIntersectingBounds, getRegionsToLoad,
-  getVisibleStateIds, normalizeRegionId, normalizeTextToken, refreshActiveRegions,
-  renderChecklist, setAutoActiveRegionIds
+  normalizeRegionId, normalizeTextToken, refreshActiveRegions, renderChecklist, setAutoActiveRegionIds
 } from './regions.js';
 import { activePoints, renderPois, updateClusteringForViewport } from './poi-layer.js';
 import { getPoiStableId } from './poi-visibility.js';
@@ -29,7 +28,7 @@ const missingCache = new Set();
 // next applyFilters() tries them again, and retryFailedDatasets() starts one when the browser is
 // back online.
 const failedDatasets = new Set();
-export let manifestData = { regions: [], bundeslaender: [], categories: [] };
+export let manifestData = { regions: [], categories: [] };
 export function setManifestData(value) { manifestData = value; }
 
 let filterRunId = 0;
@@ -145,7 +144,7 @@ export async function loadManifest() {
     .sort(sortRegions);
   const categories = Array.isArray(data.categories) ? data.categories : [];
   buildRegionGeometryCache(regions);
-  return { regions, bundeslaender: regions, categories };
+  return { regions, categories };
 }
 
 function getRegionById(regionId) {
@@ -258,19 +257,13 @@ export async function applyFilters() {
     return;
   }
 
-  const mapBounds = map?.getBounds?.() || null;
-  const visibleStates = getVisibleStateIds(mapBounds, selectedStates, manifestData);
   let regionsToLoad = getRegionsToLoad({
-    mapBounds,
+    mapBounds: map?.getBounds?.() || null,
     selectedStates,
     manifestData,
     gpxActive: gpxState.active || Boolean(appState.gpxLayer),
     gpxLayer: appState.gpxLayer
   });
-
-  if (!regionsToLoad.size && visibleStates.size) {
-    regionsToLoad = visibleStates;
-  }
   if (!regionsToLoad.size) {
     const fallbackState = Array.from(selectedStates)[0];
     if (fallbackState) regionsToLoad = new Set([fallbackState]);

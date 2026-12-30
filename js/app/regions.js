@@ -79,28 +79,12 @@ export function selectNone(set, containerId, setName, items) {
   }
 }
 
-export function getVisibleStateIds(mapBounds, selectedStateIds, data) {
-  const boundsBox = getBoundsBbox(mapBounds);
-  if (!boundsBox) return new Set();
-  const visible = new Set();
-  const items = Array.isArray(data?.regions) ? data.regions : (Array.isArray(data?.bundeslaender) ? data.bundeslaender : []);
-  const byId = new Map(items.map((entry) => [entry.id, entry]));
-  selectedStateIds.forEach((stateId) => {
-    const entry = byId.get(stateId);
-    const bbox = getRegionBBox(entry);
-    if (!bbox) return;
-    if (bboxIntersects(boundsBox, bbox)) {
-      visible.add(stateId);
-    }
-  });
-  return visible;
-}
-
+// Ids of the manifest regions whose bbox intersects the bounds, in manifest order.
 export function getRegionsIntersectingBounds(mapBounds, data) {
   const boundsBox = getBoundsBbox(mapBounds);
   if (!boundsBox) return new Set();
   const visible = new Set();
-  const items = Array.isArray(data?.regions) ? data.regions : (Array.isArray(data?.bundeslaender) ? data.bundeslaender : []);
+  const items = Array.isArray(data?.regions) ? data.regions : [];
   items.forEach((entry) => {
     const bbox = getRegionBBox(entry);
     if (!bbox) return;
@@ -190,8 +174,10 @@ export function getRegionsToLoad({
   gpxLayer = null
 } = {}) {
   const selected = new Set(selectedStates || []);
-  const visibleStates = getVisibleStateIds(mapBounds, selected, manifestData);
-  const items = Array.isArray(manifestData?.regions) ? manifestData.regions : (Array.isArray(manifestData?.bundeslaender) ? manifestData.bundeslaender : []);
+  // The active regions in the view, in the order of the selection.
+  const inView = getRegionsIntersectingBounds(mapBounds, manifestData);
+  const visibleStates = new Set([...selected].filter((stateId) => inView.has(stateId)));
+  const items = Array.isArray(manifestData?.regions) ? manifestData.regions : [];
   const regionsById = new Map(items.map((entry) => [entry.id, entry]));
 
   if (gpxActive && gpxLayer) {
@@ -210,6 +196,8 @@ export function getRegionsToLoad({
     return gpxVisible;
   }
 
+  // The active regions follow the view only after a debounced moveend, so they can lag behind it:
+  // active regions just outside the view, next to a visible one, are loaded too.
   const adjacentStates = new Set();
   const visibleBboxes = [];
   visibleStates.forEach((stateId) => {

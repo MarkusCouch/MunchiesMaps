@@ -327,14 +327,14 @@ updatePoiHideControlsVisibility();
 
   if (!navigator.onLine) {
     appState.isOfflineMode = true;
-    setManifestData({ regions: [], bundeslaender: [], categories: [] });
+    setManifestData({ regions: [], categories: [] });
   } else {
     try {
       setManifestData(await loadManifest());
     } catch (err) {
       console.warn('Manifest unavailable, continuing with empty data:', err);
       showMapToast('Offline manifest unavailable. Showing app shell only.');
-      setManifestData({ regions: [], bundeslaender: [], categories: [] });
+      setManifestData({ regions: [], categories: [] });
     }
   }
 
