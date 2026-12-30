@@ -12,7 +12,8 @@ import { markerLabel } from './icons.js';
 import { categoryLabelMap } from './data.js';
 import { activePoints, clearPoiLayers, markerCache, rebuildGridIndex, setActivePoints } from './poi-layer.js';
 import {
-  getCurrentFavoritePoiIdsArray, restoreFavoritePoiIds, updatePoiHideControlsVisibility
+  getCurrentFavoritePoiIdsArray, getRouteTrimFields, restoreFavoritePoiIds, setRouteTrimKm,
+  syncRouteTrimControls, updatePoiHideControlsVisibility
 } from './poi-visibility.js';
 import {
   applyRouteFitBounds, computeRouteLengthKm, fitMapToGpxTrack, gpxBBoxToLatLngBounds, handleGpxApply,
@@ -125,6 +126,7 @@ async function buildOfflineRoutePackage(rawText, { onProgress } = {}) {
     },
     hiddenPoiIds: Array.from(poiVisibilityState.hiddenPoiIds || []),
     favoritePoiIds: getCurrentFavoritePoiIdsArray(),
+    ...getRouteTrimFields(),
     pois,
     mapTexture,
     offlineSaveMeta: {
@@ -197,7 +199,8 @@ export async function saveCurrentRouteToCache({ onProgress } = {}) {
       hiddenPoiIds: Array.from(poiVisibilityState.hiddenPoiIds || []),
       favoritePoiIds: getCurrentFavoritePoiIdsArray(),
       savedAt: new Date().toISOString(),
-      offlineRouteId: pkg.id || null
+      offlineRouteId: pkg.id || null,
+      ...getRouteTrimFields()
     });
     if (!cachedCopy) {
       // A long track does not fit into localStorage. The package holds the whole route; without the
@@ -212,7 +215,7 @@ export async function saveCurrentRouteToCache({ onProgress } = {}) {
     } catch (err) {
       console.warn('[offline-route] could not delete older saved routes', err);
     }
-    // Everything (route, hidden POIs, favorites) is persisted now.
+    // Everything (route, hidden POIs, favorites, hidden first / last km) is persisted now.
     poiVisibilityState.unsavedChanges = false;
     await listSavedOfflineRoutes();
     setGpxUiMode('cache-found');
@@ -523,6 +526,10 @@ export async function loadSavedRouteFromCache() {
           if (!Array.isArray(pkg.favoritePoiIds) || !pkg.favoritePoiIds.length) {
             pkg.favoritePoiIds = Array.isArray(cached.favoritePoiIds) ? cached.favoritePoiIds : [];
           }
+          if (pkg.hidePoisStartKm === undefined && pkg.hidePoisEndKm === undefined) {
+            pkg.hidePoisStartKm = cached.hidePoisStartKm;
+            pkg.hidePoisEndKm = cached.hidePoisEndKm;
+          }
           return renderOfflineRoutePackage(pkg);
         }
       } catch (err) {
@@ -536,7 +543,9 @@ export async function loadSavedRouteFromCache() {
       uiModeAfterApply: 'cache-found',
       routeSource: 'gpx-cache',
       hiddenPoiIds: Array.isArray(cached.hiddenPoiIds) ? cached.hiddenPoiIds : [],
-      favoritePoiIds: Array.isArray(cached.favoritePoiIds) ? cached.favoritePoiIds : []
+      favoritePoiIds: Array.isArray(cached.favoritePoiIds) ? cached.favoritePoiIds : [],
+      hidePoisStartKm: cached.hidePoisStartKm,
+      hidePoisEndKm: cached.hidePoisEndKm
     });
     return true;
   }
@@ -584,6 +593,32 @@ export async function updateLinkedOfflineRouteFavoritePoiIds(favoriteIds) {
   pkg.favoritePoiIds = Array.isArray(favoriteIds)
     ? favoriteIds.map(String).filter(Boolean)
     : [];
+  if (!(await storeLinkedOfflineRoute(pkg))) return false;
+  await listSavedOfflineRoutes();
+  return true;
+}
+
+/**
+ * Stores "Hide first / last … km" in the saved route package of this route: the fields of
+ * getRouteTrimFields() (only values > 0), removing the ones that are 0. True only if it stored a
+ * change, so an unchanged value cannot turn a failed save of the hidden POIs into "saved".
+ * @param {{ hidePoisStartKm?: number, hidePoisEndKm?: number }} trimFields
+ */
+export async function updateLinkedOfflineRouteTrim(trimFields) {
+  if (!window.offlineRouteStore) return false;
+  const cached = getCachedGpxRoute();
+  const offlineRouteId = activeOfflineRouteId || cached?.offlineRouteId || null;
+  if (!offlineRouteId) return false;
+  const pkg = await window.offlineRouteStore.loadOfflineRoute(offlineRouteId);
+  if (!pkg) return false;
+  const currentRaw = typeof gpxState.rawText === 'string' ? gpxState.rawText.trim() : '';
+  const pkgRaw = typeof pkg?.route?.gpxRaw === 'string' ? pkg.route.gpxRaw.trim() : '';
+  if (currentRaw && pkgRaw && currentRaw !== pkgRaw) return false;
+  const before = [pkg.hidePoisStartKm, pkg.hidePoisEndKm];
+  delete pkg.hidePoisStartKm;
+  delete pkg.hidePoisEndKm;
+  Object.assign(pkg, trimFields);
+  if (pkg.hidePoisStartKm === before[0] && pkg.hidePoisEndKm === before[1]) return false;
   if (!(await storeLinkedOfflineRoute(pkg))) return false;
   await listSavedOfflineRoutes();
   return true;
@@ -653,6 +688,7 @@ function renderOfflineRoutePackage(pkg) {
   poiVisibilityState.hideMultipleActive = false;
   poiVisibilityState.showHiddenActive = false;
   restoreFavoritePoiIds(Array.isArray(pkg.favoritePoiIds) ? pkg.favoritePoiIds : [], { refreshMap: false });
+  setRouteTrimKm(pkg.hidePoisStartKm, pkg.hidePoisEndKm);
   poiVisibilityState.unsavedChanges = false;
   appState.hasImportedGpx = true;
   updatePoiHideControlsVisibility();
@@ -663,6 +699,8 @@ function renderOfflineRoutePackage(pkg) {
   gpxState.points = appState.gpxTrackLatLngs.map((ll) => ({ lat: ll.lat, lon: ll.lng }));
   gpxState.sampledPoints = downsamplePoints(gpxState.points);
   gpxState.bbox = computeExpandedBBox(gpxState.sampledPoints, gpxState.radiusMeters);
+  // The hint for start + end longer than the route needs the track of this package.
+  syncRouteTrimControls();
   map.setMinZoom(0);
   map.setMaxZoom(19);
 

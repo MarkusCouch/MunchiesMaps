@@ -99,6 +99,26 @@ export function updateCachedGpxFavoritePoiIds(favoritePoiIds) {
   });
 }
 
+/**
+ * Stores "Hide first / last … km" in the cached copy of this route: the fields of
+ * getRouteTrimFields() (only values > 0), removing the ones that are 0. True only if it stored a
+ * change; false also if the cached route is another route (the hidden POI update before it already
+ * writes this route there when a route is saved).
+ * @param {{ hidePoisStartKm?: number, hidePoisEndKm?: number }} trimFields
+ */
+export function updateCachedGpxRouteTrim(trimFields) {
+  const rawText = typeof gpxState.rawText === 'string' ? gpxState.rawText.trim() : '';
+  if (!rawText) return false;
+  const cached = getCachedGpxRoute();
+  if (!cached?.gpxRaw || cached.gpxRaw.trim() !== rawText) return false;
+  const next = { ...cached };
+  delete next.hidePoisStartKm;
+  delete next.hidePoisEndKm;
+  Object.assign(next, trimFields);
+  if (next.hidePoisStartKm === cached.hidePoisStartKm && next.hidePoisEndKm === cached.hidePoisEndKm) return false;
+  return setCachedGpxRoute(next);
+}
+
 export async function listSavedOfflineRoutes() {
   if (!window.offlineRouteStore) return [];
   try {

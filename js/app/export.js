@@ -199,7 +199,9 @@ function buildRouteBackupPayload() {
     selectedCategories: Array.from(filterState.kategorien || []),
     selectedRegions: Array.from(filterState.bundeslaender || []),
     favoritePoiIds: getCurrentFavoritePoiIdsArray(),
-    activeRouteSource
+    activeRouteSource,
+    hidePoisStartKm: poiVisibilityState.hidePoisStartKm,
+    hidePoisEndKm: poiVisibilityState.hidePoisEndKm
   });
 }
 
@@ -393,6 +395,8 @@ export function setupGpxExportButton() {
             routeSource: 'backup-import',
             hiddenPoiIds,
             favoritePoiIds: backup.favoritePoiIds,
+            hidePoisStartKm: backup.hidePoisStartKm,
+            hidePoisEndKm: backup.hidePoisEndKm,
             uiModeAfterApply: 'import-open',
             skipFitToTrack: false
           });

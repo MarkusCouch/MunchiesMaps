@@ -27,11 +27,13 @@ import {
   applyFilters, loadManifest, manifestData, retryFailedDatasets, setCategoryLabelMap, setManifestData
 } from './data.js';
 import {
-  activePoints, debouncedViewportUpdate, filterDisplayablePoints, getVisiblePoiCount
+  activePoints, debouncedViewportUpdate, filterDisplayablePoints, getVisiblePoiCount,
+  updateClusteringForViewport
 } from './poi-layer.js';
 import {
-  getCurrentFavoritePoiIdsArray, hasActiveRoute, isPoiFavorite, showRestoreHiddenConfirmation,
-  togglePoiFavorite, updatePoiHideControlsVisibility, updatePopupFavoriteButtonState
+  getCurrentFavoritePoiIdsArray, getRouteTrimFields, hasActiveRoute, isPoiFavorite, setupRouteTrimControls,
+  showRestoreHiddenConfirmation, togglePoiFavorite, updatePoiHideControlsVisibility,
+  updatePopupFavoriteButtonState
 } from './poi-visibility.js';
 import {
   renderCategoryChecklist, selectAllCategories, selectNoCategories, setupBadgeToggle,
@@ -41,16 +43,16 @@ import {
 } from './controls.js';
 import {
   applyCurrentMapFiltersAndClustering, debouncedGpxKmMarkerRefresh, parseGpxText,
-  refreshGpxKilometerMarkersForZoom, setupGpxApplyControls
+  refreshGpxKilometerMarkersForZoom, refreshGpxUiState, setupGpxApplyControls
 } from './route.js';
 import {
   getActiveRouteStorageKind, hasSavedGpxRoute, listSavedOfflineRoutes, updateCachedGpxFavoritePoiIds,
-  updateCachedGpxHiddenPoiIds
+  updateCachedGpxHiddenPoiIds, updateCachedGpxRouteTrim
 } from './route-storage.js';
 import { buildGridTexturePackage, setupOfflineMapDetailControl } from './offline-tiles.js';
 import {
   activeRouteSource, autoLoadSavedRouteWhenOffline, updateLinkedOfflineRouteFavoritePoiIds,
-  updateLinkedOfflineRouteHiddenPoiIds
+  updateLinkedOfflineRouteHiddenPoiIds, updateLinkedOfflineRouteTrim
 } from './offline.js';
 import { setupGpxExportButton } from './export.js';
 import { setupSharePopover } from './share.js';
@@ -251,18 +253,22 @@ on(qs('#poiHideMenu'), 'click', async (event) => {
   }
   if (action === 'hide-multiple') { poiVisibilityState.hideMultipleActive = !poiVisibilityState.hideMultipleActive; if (poiVisibilityState.hideMultipleActive) showMapToast('You can now hide POIs by one single tap on the icon'); }
   if (action === 'save-hidden') {
-    // Save changes keeps the route cache/package synchronized to avoid stale hidden/favorite POI state.
+    // Save changes keeps the route cache/package synchronized to avoid stale hidden/favorite POI state
+    // (also "Hide first / last … km").
     const storageKind = getActiveRouteStorageKind();
     const hiddenIds = Array.from(poiVisibilityState.hiddenPoiIds);
     const favoriteIds = getCurrentFavoritePoiIdsArray();
+    const trimFields = getRouteTrimFields();
     let saved = false;
     const offlineSaved = await updateLinkedOfflineRouteHiddenPoiIds(hiddenIds);
     const offlineFavoritesSaved = await updateLinkedOfflineRouteFavoritePoiIds(favoriteIds);
+    const offlineTrimSaved = await updateLinkedOfflineRouteTrim(trimFields);
     if (gpxState.rawText) {
       saved = updateCachedGpxHiddenPoiIds(hiddenIds) || saved;
       saved = updateCachedGpxFavoritePoiIds(favoriteIds) || saved;
+      saved = updateCachedGpxRouteTrim(trimFields) || saved;
     }
-    saved = offlineSaved || offlineFavoritesSaved || saved;
+    saved = offlineSaved || offlineFavoritesSaved || offlineTrimSaved || saved;
     if (storageKind === 'new-gpx-import') {
       // Unsaved imports should not silently discard hidden-state edits.
       if (!saved && !hasSavedGpxRoute()) {
@@ -297,6 +303,14 @@ updatePoiHideControlsVisibility();
   setupHideNoBadgesToggle();
   setupIncludeMissingToggle();
   setupGpxApplyControls();
+  // "Hide first / last … km" in the hide menu: a display filter, so drawing the markers again is
+  // enough (no new filter run); the Save button of the route tools shows the unsaved change.
+  setupRouteTrimControls({
+    onChange: () => {
+      updateClusteringForViewport();
+      refreshGpxUiState();
+    }
+  });
   if (window.offlineRouteStore?.migrateLegacySavedRoute) {
     await window.offlineRouteStore.migrateLegacySavedRoute(async (rawText) => {
       const parsed = parseGpxText(rawText);

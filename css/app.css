@@ -21,6 +21,9 @@
   --popup-bg: #ffffff;
   --popup-text: #111827;
   --popup-border: rgba(0,0,0,0.12);
+  --input-border: #6b7280;
+  --focus-ring: #0369a1;
+  --error-text: #b91c1c;
 }
 
 .theme-dark {
@@ -45,6 +48,9 @@
   --popup-bg: #0f172a;
   --popup-text: #e5e7eb;
   --popup-border: rgba(255,255,255,0.18);
+  --input-border: #94a3b8;
+  --focus-ring: #38bdf8;
+  --error-text: #fca5a5;
 }
 
 html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text); }
@@ -198,6 +204,45 @@ html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text);
   background: color-mix(in srgb, #38bdf8 16%, var(--action-bg));
   box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.35);
   font-weight: 700;
+}
+/* "Hide first / last … km" of the route, below the buttons of the hide menu. */
+.poi-trim {
+  min-width: 0;
+  margin: 0;
+  padding: 6px 0 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+  color: var(--text);
+  font: 600 13px/1.25 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+.poi-trim__legend { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.poi-trim__fields { display: grid; grid-template-columns: repeat(2, auto); justify-content: space-between; gap: 6px; }
+.poi-trim__field { display: flex; flex-direction: column; gap: 3px; }
+.poi-trim__control { display: flex; align-items: center; gap: 3px; }
+.poi-trim__unit { color: var(--muted); font-size: 12px; font-weight: 600; }
+.poi-trim input {
+  box-sizing: border-box;
+  width: 3em;
+  height: 30px;
+  padding: 2px 5px;
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  /* 16px: iOS Safari zooms into smaller fields. */
+  font: 600 16px/1.2 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+.poi-trim input::-webkit-inner-spin-button,
+.poi-trim input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.poi-trim input:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 1px; }
+.poi-trim input[aria-invalid="true"] { border-color: var(--error-text); }
+/* width 0 + min-width 100%: the hint wraps within the menu instead of widening it. */
+.poi-trim__hint { width: 0; min-width: 100%; margin: 0; color: var(--error-text); font-size: 12px; font-weight: 600; line-height: 1.3; }
+.poi-trim__hint:not(:empty) { margin-top: 6px; }
+@media (pointer: coarse) {
+  .poi-trim input { height: 44px; }
 }
 .mm-marker--hidden {
   filter: grayscale(1) saturate(0.35) contrast(0.85);
