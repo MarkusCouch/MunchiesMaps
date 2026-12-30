@@ -19,7 +19,7 @@ results recorded from that version (see [its fixtures](../../tests/e2e/fixtures/
 | POIs | Popup with name, category, details, links (Google Maps, Mapy.com for shelters), favorite + hide pills | marker click |
 | Filters | Category checklist (all/none); regions follow the viewport (the region menu was removed) | `#catList` |
 | Route | GPX import (radius around route, km markers), POIs near route only | `#gpxBody` |
-| Route | Hide POIs (single / multiple tap), show hidden, restore hidden (confirm dialog), favorites, favorites only, save hidden, hide POIs near the first / last km of the route (favorites stay; dot on `#poiHideToggleBtn` while applied), close button / Esc | `#poiHideMenu` |
+| Route | Hide POIs (single / multiple tap), show hidden, restore hidden (confirm dialog), favorites, favorites only, save hidden, hide POIs near the first / last km of the route ("Hide POIs near start/end" opens a dialog; favorites stay; entry active and a dot on `#poiHideToggleBtn` while applied), Esc closes the menu | `#poiHideMenu` |
 | Route | Save route offline (IndexedDB) incl. tile snapshot (`Offline Map detail`), load / delete saved route | `#gpxSaveBtn` |
 | Route | GPX export of visible POIs, JSON route backup export / import | `#gpxExportBtn`, `#exportRouteBackupBtn`, `#loadRouteBackupBtn` |
 | Sharing | Share popover: copy link, export GPX; compact URL state (see below); shared-view prompt | `#shareMainBtn`, `#sharedViewPrompt` |
