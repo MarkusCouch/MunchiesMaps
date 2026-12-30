@@ -34,11 +34,13 @@ results recorded from that version (see [its fixtures](../../tests/e2e/fixtures/
 
 ## URL parameters (share links, bookmarks)
 
-Full format: [`URL_STATE.md`](../../URL_STATE.md). Writer omits defaults; reader also accepts legacy names.
+Full format and the rules on read (views at or below the min POI zoom are ignored; `t` and `pz` from a link are
+stored in `localStorage`): [`URL_STATE.md`](../../URL_STATE.md). Writer omits defaults; reader also accepts legacy
+names.
 
 | Param | Meaning | Legacy aliases on read |
 |---|---|---|
-| `v` | schema version (`2`; `1` still accepted) | — |
+| `v` | schema version (`2`; `1` or none still accepted, any other: link state ignored) | — |
 | `a`, `o`, `z` | Leaflet center lat / lng (5 decimals) and zoom | `lat`, `lng`, `zoom` |
 | `s` | region selection of older links, **ignored** on read and never written (regions follow the viewport) | `states` |
 | `c` | categories as codes, only when ≠ default (`ff tp dw sh ac fu sm vc bc ki`) | full category ids |
