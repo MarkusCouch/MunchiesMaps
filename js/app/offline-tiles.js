@@ -209,12 +209,6 @@ async function fetchTileDataUrl(url, {
     : { mode: 'cors', cache: 'force-cache' };
 
   const tryImageFallback = async (fetchErr) => {
-    console.log('[offline-tiles] fetch failed, trying image fallback', {
-      url,
-      name: fetchErr?.name,
-      message: fetchErr?.message
-    });
-
     const fallback = await tileUrlToDataUrlViaImage(url, size, Math.max(timeoutMs, 10000));
     if (fallback.ok) {
       return {
@@ -243,11 +237,6 @@ async function fetchTileDataUrl(url, {
   try {
     const res = await fetchWithTimeout(url, fetchOptions, timeoutMs);
     if (!res.ok) {
-      console.log('[offline-tiles] tile fetch HTTP error', {
-        url,
-        status: res.status,
-        statusText: res.statusText || ''
-      });
       throw new Error(`HTTP ${res.status} ${res.statusText || ''}`.trim());
     }
     const blob = await res.blob();
@@ -326,11 +315,6 @@ export async function tryBuildTileSnapshotTexture(routeBBox, {
   const routeCandidates = dedupeTileCoords(getRouteCorridorTileCoords(latlngs, routeZoom, {
     corridorBufferTiles
   }));
-  console.log('[offline-tiles] route corridor', {
-    snapshotZoom: routeZoom,
-    corridorBufferTiles,
-    routeCandidates: routeCandidates.length
-  });
   const effectiveRouteCandidates = routeCandidates.length
     ? routeCandidates
     : buildTileCoordsForBounds(buildBufferedBoundsFromBBox(routeBBox), routeZoom);

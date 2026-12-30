@@ -15,7 +15,7 @@ export function clearFavoritePoiIds({ refreshMap = true } = {}) {
   poiVisibilityState.favoritePoiIds.clear();
   poiVisibilityState.favoritesOnlyActive = false;
   if (refreshMap && (hadFavorites || favoritesOnlyWasActive)) {
-    applyCurrentMapFiltersAndClustering({ reason: 'favorites-cleared' });
+    applyCurrentMapFiltersAndClustering();
   }
   if (favoritesOnlyWasActive) updatePoiHideControlsVisibility();
 }
@@ -28,7 +28,7 @@ export function restoreFavoritePoiIds(favoriteIds = [], { refreshMap = true } = 
   );
   poiVisibilityState.favoritesOnlyActive = false;
   if (refreshMap) {
-    applyCurrentMapFiltersAndClustering({ reason: 'favorites-restored' });
+    applyCurrentMapFiltersAndClustering();
     updatePoiHideControlsVisibility();
   }
 }

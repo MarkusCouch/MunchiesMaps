@@ -20,26 +20,10 @@ export function normalizeTextToken(value) {
     .replace(/[_\s]+/g, '-');
 }
 
-export function normalizeCountryCode(value) {
-  const key = normalizeTextToken(value);
-  if (!key) return '';
-  if (['ro', 'rou', 'romania'].includes(key)) return 'ro';
-  return key;
-}
-
 export function normalizeRegionId(value) {
   return normalizeTextToken(value)
     .replace(/[^\w-]/g, '')
     .replace(/_+/g, '-');
-}
-
-export function isRomaniaRegion(region) {
-  const normalizedCountry = normalizeCountryCode(region?.country);
-  const normalizedCountryLabel = normalizeCountryCode(region?.country_label);
-  const normalizedId = normalizeRegionId(region?.id || region?.region);
-  return normalizedCountry === 'ro'
-    || normalizedCountryLabel === 'ro'
-    || normalizedId.startsWith('ro-');
 }
 
 export function renderChecklist(containerId, items, selectedSet, setName) {
@@ -209,7 +193,6 @@ export function getRegionsToLoad({
   const visibleStates = getVisibleStateIds(mapBounds, selected, manifestData);
   const items = Array.isArray(manifestData?.regions) ? manifestData.regions : (Array.isArray(manifestData?.bundeslaender) ? manifestData.bundeslaender : []);
   const regionsById = new Map(items.map((entry) => [entry.id, entry]));
-  console.debug('[regions] selected=%d visible=%d gpxActive=%s', selected.size, visibleStates.size, Boolean(gpxActive && gpxLayer));
 
   if (gpxActive && gpxLayer) {
     const gpxVisible = new Set();
@@ -222,10 +205,8 @@ export function getRegionsToLoad({
       }
     });
     if (!gpxVisible.size && visibleStates.size) {
-      console.debug('[regions] gpx no intersections in viewport, fallback visible=%d', visibleStates.size);
       return visibleStates;
     }
-    console.debug('[regions] gpx intersections=%d', gpxVisible.size);
     return gpxVisible;
   }
 
@@ -243,7 +224,6 @@ export function getRegionsToLoad({
       adjacentStates.add(stateId);
     }
   });
-  console.debug('[regions] adjacent=%d', adjacentStates.size);
   return new Set([...visibleStates, ...adjacentStates]);
 }
 export const debouncedAutoRegionUpdate = debounce(() => updateAutoActiveRegionsFromViewport(), CLUSTER_DEBOUNCE_MS);

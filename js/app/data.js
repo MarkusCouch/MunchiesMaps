@@ -9,7 +9,7 @@ import { haversineMeters, isPointInBBox } from './geo.js';
 import { debouncedUrlUpdate, defaultCategoryIds } from './url-state.js';
 import {
   buildCombosForStates, buildRegionGeometryCache, getRegionsIntersectingBounds, getRegionsToLoad,
-  getVisibleStateIds, isRomaniaRegion, normalizeRegionId, normalizeTextToken, refreshActiveRegions,
+  getVisibleStateIds, normalizeRegionId, normalizeTextToken, refreshActiveRegions,
   renderChecklist, setAutoActiveRegionIds
 } from './regions.js';
 import { activePoints, renderPois, updateClusteringForViewport } from './poi-layer.js';
@@ -176,24 +176,6 @@ async function ensureDataset(bundeslandId, categoryId) {
   const regionPath = getGeoJsonPath(region);
   const url = `resources/geojson/${regionPath}/${categoryId}.geojson?v=${APP_VERSION}`;
 
-  console.log('[dataset-load]', {
-    regionId: bundeslandId,
-    country: region?.country || region?.country_label || 'unknown',
-    path: regionPath,
-    category: categoryId
-  });
-  if (isRomaniaRegion(region)) {
-    console.log('[dataset-load][ro]', {
-      regionId: bundeslandId,
-      country: region?.country,
-      countryLabel: region?.country_label,
-      manifestRegion: region?.region,
-      manifestPath: region?.path,
-      resolvedPath: regionPath,
-      category: categoryId
-    });
-  }
-
   try {
     const geojson = await loadGeoJSON(url);
     const features = Array.isArray(geojson.features) ? geojson.features : [];
@@ -217,16 +199,6 @@ async function ensureDataset(bundeslandId, categoryId) {
   } catch (err) {
     if (!missingCache.has(key)) {
       console.warn(`GeoJSON missing for ${regionPath}/${categoryId} (region ${bundeslandId}):`, err);
-      if (isRomaniaRegion(region)) {
-        console.warn('[dataset-load-failed][ro]', {
-          regionId: bundeslandId,
-          country: region?.country,
-          countryLabel: region?.country_label,
-          regionIdNormalized: normalizeRegionId(region?.id || region?.region),
-          attemptedPath: regionPath,
-          category: categoryId
-        });
-      }
       if (err?.status === 404) {
         missingCache.add(key);
         failedDatasets.delete(key);
@@ -303,7 +275,6 @@ export async function applyFilters() {
     const fallbackState = Array.from(selectedStates)[0];
     if (fallbackState) regionsToLoad = new Set([fallbackState]);
   }
-  console.log('[filters] visible=%d selected=%d regionsToLoad=%d', visibleStates.size, selectedStates.size, regionsToLoad.size);
 
   const combos = buildCombosForStates(regionsToLoad, selectedCats);
   await loadDatasetsForCombos(combos, runId);

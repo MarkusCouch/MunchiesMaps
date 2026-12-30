@@ -254,7 +254,6 @@ export function setupGpxExportButton() {
             setOfflineSaveProgress(formatted.text);
           }
         });
-        console.log('[offline-route] save result', result);
         if (result?.ok) {
           if (result.tileCount > 0) {
             const sizeMb = (Number(result.totalBytes || 0) / 1024 / 1024).toFixed(1);
@@ -413,7 +412,7 @@ export function setupGpxExportButton() {
           poiVisibilityState.unsavedChanges = false;
           updatePoiHideControlsVisibility();
           refreshGpxUiState();
-          await applyCurrentMapFiltersAndClustering({ reason: 'backup-import', refreshRouteClustering: true });
+          await applyCurrentMapFiltersAndClustering({ refreshRouteClustering: true });
           showMapToast('Route backup loaded');
         } catch (error) {
           console.error('Route backup import failed', error);

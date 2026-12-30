@@ -84,7 +84,7 @@ map.on('popupopen', (e) => {
       else poiVisibilityState.hiddenPoiIds.add(poiId);
       poiVisibilityState.unsavedChanges = true;
       map.closePopup();
-      applyCurrentMapFiltersAndClustering({ reason: 'popup-hide-toggle' });
+      applyCurrentMapFiltersAndClustering();
     });
   }
   const favoriteBtn = popupEl.querySelector('.popup-favorite-toggle');
@@ -97,7 +97,7 @@ map.on('popupopen', (e) => {
       if (!poiId) return;
       const isFavorite = togglePoiFavorite(poiId);
       updatePopupFavoriteButtonState(favoriteBtn, isFavorite);
-      applyCurrentMapFiltersAndClustering({ reason: 'popup-favorite-toggle' });
+      applyCurrentMapFiltersAndClustering();
     });
   }
   const link = /** @type {HTMLAnchorElement | null} */ (popupEl.querySelector('a.open-gmaps'));
@@ -185,7 +185,7 @@ map.on('zoomend', debouncedAutoRegionUpdate);
 map.on('moveend', debouncedUrlUpdate);
 map.on('zoomend', debouncedUrlUpdate);
 map.on('zoomend', () => {
-  refreshGpxKilometerMarkersForZoom({ reason: 'zoomend' });
+  refreshGpxKilometerMarkersForZoom();
 });
 map.on('moveend', debouncedGpxKmMarkerRefresh);
 
@@ -231,7 +231,7 @@ on(qs('#locateButton'), 'click', () => goToUserLocation());
 on(qs('#poiHideToggleBtn'), 'click', () => {
   poiVisibilityState.hideModeActive = !poiVisibilityState.hideModeActive;
   updatePoiHideControlsVisibility();
-  applyCurrentMapFiltersAndClustering({ reason: 'poi-hide-mode-toggle' });
+  applyCurrentMapFiltersAndClustering();
 });
 
 on(qs('#poiHideMenu'), 'click', async (event) => {
@@ -277,7 +277,7 @@ on(qs('#poiHideMenu'), 'click', async (event) => {
       showMapToast('POI visibility saved for this route');
     }
   }
-  applyCurrentMapFiltersAndClustering({ reason: `poi-hide-${action}` });
+  applyCurrentMapFiltersAndClustering();
   updatePoiHideControlsVisibility();
 });
 updatePoiHideControlsVisibility();

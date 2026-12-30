@@ -101,7 +101,7 @@ function markerFromPoint(point) {
       event.originalEvent.stopPropagation();
     }
     marker.closePopup();
-    applyCurrentMapFiltersAndClustering({ reason: 'hide-multiple-tap' });
+    applyCurrentMapFiltersAndClustering();
   });
   marker.bindPopup(() => popupHtml(propsRef, categoryId, lat, lng, id));
   marker.options.poiData = {

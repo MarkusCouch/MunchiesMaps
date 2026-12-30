@@ -16,8 +16,7 @@ import {
   clearFavoritePoiIds, resetPoiVisibilityState, restoreFavoritePoiIds, updatePoiHideControlsVisibility
 } from './poi-visibility.js';
 import {
-  minPoiZoom, setClusterThreshold, syncClusterThresholdInput, syncMinPoiZoomInput,
-  viewportClusterThreshold
+  setClusterThreshold, syncClusterThresholdInput, syncMinPoiZoomInput, viewportClusterThreshold
 } from './controls.js';
 import { getActiveRouteStorageKind, hasSavedGpxRoute } from './route-storage.js';
 import { activeOfflineRouteId, setActiveOfflineRouteId, setActiveRouteSource } from './offline.js';
@@ -204,7 +203,7 @@ function getKmMarkerRenderKey(intervalKm, bounds) {
   return `${intervalKm}:${z}:${rounded}`;
 }
 
-export function refreshGpxKilometerMarkersForZoom({ reason = 'zoom-change' } = {}) {
+export function refreshGpxKilometerMarkersForZoom() {
   if (
     !appState?.hasImportedGpx ||
     !Array.isArray(appState.gpxTrackLatLngs) ||
@@ -225,29 +224,11 @@ export function refreshGpxKilometerMarkersForZoom({ reason = 'zoom-change' } = {
   const intervalKm = getKmMarkerIntervalForZoom(map.getZoom(), visibleRouteLengthKm || routeLengthKm);
   const renderKey = getKmMarkerRenderKey(intervalKm, bounds);
 
-  console.log('[gpx-km-markers] interval selected', {
-    zoom: map.getZoom(),
-    routeLengthKm,
-    visibleRouteLengthKm,
-    intervalKm,
-    renderKey,
-    markerLimit: GPX_MAX_KM_MARKERS
-  });
-
   if (renderKey === currentKmMarkerRenderKey) {
     return;
   }
 
   currentKmMarkerRenderKey = renderKey;
-
-  console.log('[gpx-km-markers] refresh', {
-    reason,
-    zoom: map.getZoom(),
-    routeLengthKm,
-    visibleRouteLengthKm,
-    intervalKm,
-    renderKey
-  });
 
   renderGpxKilometerMarkers(appState.gpxTrackLatLngs, {
     intervalKm,
@@ -289,15 +270,9 @@ export function gpxBBoxToLatLngBounds(bbox) {
   return bounds.isValid() ? bounds : null;
 }
 
-export function applyRouteFitBounds(bounds, { padding = 28, maxZoom = 16, reason = 'route-fit' } = {}) {
+export function applyRouteFitBounds(bounds, { padding = 28, maxZoom = 16 } = {}) {
   if (!map || !bounds || !bounds.isValid?.()) return false;
   map.invalidateSize(false);
-  console.log('[route-view] fit bounds', {
-    reason,
-    bbox: bounds.toBBoxString?.(),
-    padding,
-    maxZoom
-  });
   map.fitBounds(bounds, {
     padding: [padding, padding],
     maxZoom,
@@ -314,12 +289,12 @@ export function fitMapToGpxTrack({ padding = 28, maxZoom = 16 } = {}) {
   if (!map) return false;
   const expandedBounds = gpxBBoxToLatLngBounds(gpxState.bbox);
   if (expandedBounds) {
-    return applyRouteFitBounds(expandedBounds, { padding, maxZoom, reason: 'gpx-expanded-bbox' });
+    return applyRouteFitBounds(expandedBounds, { padding, maxZoom });
   }
   if (!gpxTrackLayer) return false;
   const fallbackBounds = gpxTrackLayer.getBounds?.();
   if (!fallbackBounds || !fallbackBounds.isValid || !fallbackBounds.isValid()) return false;
-  return applyRouteFitBounds(fallbackBounds, { padding, maxZoom, reason: 'gpx-track-fallback' });
+  return applyRouteFitBounds(fallbackBounds, { padding, maxZoom });
 }
 
 function waitForMapStabilizedAfterFit(timeoutMs = 1200) {
@@ -346,30 +321,20 @@ function recomputeAutoClusterThreshold(force = false) {
   setClusterThreshold(visibleCount, { source: 'auto' });
 }
 
-export function syncPoiZoomForRouteView(reason = 'route-view') {
+export function syncPoiZoomForRouteView() {
   if (!map) return;
   const hasRoute = Boolean(gpxState.active || appState.hasImportedGpx);
   if (!hasRoute) return;
-  console.log('[route-view] poi zoom synced', {
-    reason,
-    zoom: map.getZoom(),
-    minPoiZoom
-  });
   syncMinPoiZoomInput();
 }
 
-export function syncRouteClusterThresholdToVisible(reason = 'route-view') {
+export function syncRouteClusterThresholdToVisible() {
   if (!map) return;
   const visibleCount = getVisiblePoiCount(map.getBounds());
   appState.clusterThresholdManual = false;
   appState.clusterThresholdAutoDirty = true;
   setClusterThreshold(Math.max(viewportClusterThreshold, visibleCount), { source: 'auto' });
   appState.clusterThresholdAutoDirty = false;
-  console.log('[route-view] cluster threshold synced', {
-    reason,
-    visibleCount,
-    viewportClusterThreshold
-  });
 }
 
 function refreshClusterUiState() {
@@ -377,17 +342,7 @@ function refreshClusterUiState() {
   syncMinPoiZoomInput();
 }
 
-export function refreshRouteDependentClustering({ reason = 'route-change' } = {}) {
-  console.log('[cluster] recompute', {
-    reason,
-    activePoints: activePoints?.length || 0,
-    hasGpx: Boolean(appState?.hasImportedGpx),
-    gpxPoints: appState?.gpxTrackLatLngs?.length || 0,
-    mapZoom: map?.getZoom?.(),
-    bounds: map?.getBounds?.()?.toBBoxString?.(),
-    autoDirty: appState?.clusterThresholdAutoDirty
-  });
-
+export function refreshRouteDependentClustering() {
   if (Array.isArray(activePoints)) {
     rebuildGridIndex(activePoints);
   }
@@ -403,10 +358,10 @@ export function refreshRouteDependentClustering({ reason = 'route-change' } = {}
   }
 }
 
-export async function applyCurrentMapFiltersAndClustering({ reason = 'manual-apply', refreshRouteClustering = false } = {}) {
+export async function applyCurrentMapFiltersAndClustering({ refreshRouteClustering = false } = {}) {
   await applyFilters();
   if (refreshRouteClustering) {
-    refreshRouteDependentClustering({ reason });
+    refreshRouteDependentClustering();
   } else {
     updateClusteringForViewport();
   }
@@ -536,7 +491,7 @@ function syncGpxRouteActionGroups() {
   });
 }
 export const debouncedGpxKmMarkerRefresh = debounce(
-  () => refreshGpxKilometerMarkersForZoom({ reason: 'moveend' }),
+  () => refreshGpxKilometerMarkersForZoom(),
   CLUSTER_DEBOUNCE_MS
 );
 
@@ -573,7 +528,7 @@ export function resetGpxState() {
   setGpxUiMode(hasSavedGpxRoute() ? 'cache-found' : 'standard');
   refreshGpxUiState();
   updatePoiHideControlsVisibility();
-  refreshRouteDependentClustering({ reason: 'gpx-reset' });
+  refreshRouteDependentClustering();
 }
 
 export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false, uiModeAfterApply = 'import-open', routeSource = 'new-gpx-import', hiddenPoiIds = null, favoritePoiIds = null } = {}) {
@@ -657,12 +612,6 @@ export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false
   appState.clusterThresholdManual = false;
   appState.clusterThresholdAutoDirty = true;
   appState.gpxTrackLatLngs = trackPoints.map((pt) => L.latLng(pt.lat, pt.lon));
-  console.log('[gpx] route loaded, scheduling cluster refresh', {
-    points: appState.gpxTrackLatLngs?.length || 0,
-    bbox: gpxState.bbox
-  });
-
-  console.log('GPX points:', trackPoints.length, 'sampled:', sampled.length, 'radiusMeters:', radiusMeters);
 
   renderGpxTrack(gpxGeoJson);
   let hasFittedToTrack = false;
@@ -671,34 +620,31 @@ export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false
   }
   if (hasFittedToTrack) {
     await waitForMapStabilizedAfterFit();
-    syncPoiZoomForRouteView('gpx-import-after-fit');
+    syncPoiZoomForRouteView();
     gpxState.routeLengthKm = computeRouteLengthKm(appState.gpxTrackLatLngs);
     currentKmMarkerRenderKey = null;
-    refreshGpxKilometerMarkersForZoom({ reason: 'gpx-import-after-fit' });
+    refreshGpxKilometerMarkersForZoom();
   } else {
-    syncPoiZoomForRouteView('gpx-import-no-fit');
+    syncPoiZoomForRouteView();
     gpxState.routeLengthKm = computeRouteLengthKm(appState.gpxTrackLatLngs);
     currentKmMarkerRenderKey = null;
-    refreshGpxKilometerMarkersForZoom({ reason: 'gpx-import-no-fit' });
+    refreshGpxKilometerMarkersForZoom();
   }
   setGpxUiMode(uiModeAfterApply);
   refreshGpxUiState();
   updatePoiHideControlsVisibility();
 
-  await applyCurrentMapFiltersAndClustering({
-    reason: hasFittedToTrack ? 'gpx-import-after-fit' : 'gpx-import-no-fit',
-    refreshRouteClustering: true
-  });
-  syncRouteClusterThresholdToVisible(hasFittedToTrack ? 'gpx-import-after-fit' : 'gpx-import-no-fit');
+  await applyCurrentMapFiltersAndClustering({ refreshRouteClustering: true });
+  syncRouteClusterThresholdToVisible();
   updateClusteringForViewport();
   if (hasFittedToTrack) {
     requestAnimationFrame(() => {
       map.invalidateSize(false);
-      syncRouteClusterThresholdToVisible('gpx-import-after-fit-raf');
-      refreshRouteDependentClustering({ reason: 'gpx-import-after-fit-raf' });
+      syncRouteClusterThresholdToVisible();
+      refreshRouteDependentClustering();
       setTimeout(() => {
-        syncRouteClusterThresholdToVisible('gpx-import-after-fit-timeout');
-        refreshRouteDependentClustering({ reason: 'gpx-import-after-fit-timeout' });
+        syncRouteClusterThresholdToVisible();
+        refreshRouteDependentClustering();
       }, 100);
     });
   }

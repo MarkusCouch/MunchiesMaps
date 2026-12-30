@@ -159,17 +159,14 @@ async function safePrecache(cache, urlLike) {
 }
 
 self.addEventListener('install', (event) => {
-  console.log('[sw] install start');
   event.waitUntil((async () => {
     const cache = await caches.open(STATIC_CACHE);
     await Promise.all(APP_SHELL_CANDIDATES.map((asset) => safePrecache(cache, asset)));
-    console.log('[sw] install done');
     self.skipWaiting();
   })());
 });
 
 self.addEventListener('activate', (event) => {
-  console.log('[sw] activate');
   event.waitUntil((async () => {
     const cacheNames = await caches.keys();
     const KEEP_CACHES = new Set([
@@ -192,7 +189,6 @@ self.addEventListener('activate', (event) => {
 });
 
 async function handleNavigationRequest(event) {
-  console.log('[sw] navigation intercepted', event.request.url);
   const staticCache = await caches.open(STATIC_CACHE);
 
   try {
@@ -211,7 +207,6 @@ async function handleNavigationRequest(event) {
       (await caches.match(APP_ROOT_URL));
 
     if (cachedShell) {
-      console.log('[sw] offline app shell fallback used');
       return cachedShell;
     }
 
