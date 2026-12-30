@@ -135,7 +135,8 @@ one region; the inventory said "append-only". The test `region bit order` now ca
 format would be a separate decision. *Resolved later by removing the region menu, see below.*
 
 **Possible next steps** (not part of the plan):
-- Stricter type check: `strictNullChecks` reports about 110 places, `noImplicitAny` about 575.
+- Stricter type check: `strictNullChecks` reports about 94 places, `noImplicitAny` about 470 (measured
+  2026-12-30 with `npx tsc -p tsconfig.json --noEmit --strictNullChecks` or `--noImplicitAny`).
 - ~~`npm audit`: moderate advisory in i18next 20.6.1~~: done, see below.
 
 ## After phase 3: i18next update

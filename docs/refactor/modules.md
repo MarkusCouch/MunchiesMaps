@@ -49,7 +49,7 @@ The only additions are `import`/`export` lines and a few setter functions (see [
 | `route-storage.js` | Cached GPX route and the list of saved offline routes |
 | `offline-tiles.js` | Offline map tiles: tile selection along the route, download, snapshot textures |
 | `offline.js` | Offline route packages: save, load, delete, render a saved route |
-| `export.js` | GPX export with POIs, route backups |
+| `export.js` | GPX export with POIs, route backups; `setupGpxExportButton` also wires saving, loading and deleting the offline route |
 | `share.js` | Share popover: copy link, export, GPX import shortcut |
 | `feedback.js` | Quick feedback form |
 | `rain.js` | Rain radar mode (RainViewer frames, wind motion) |
@@ -68,14 +68,18 @@ These stay classic scripts with globals (loaded before `main.js`):
 
 1. **Modules only declare.** Event wiring and the startup sequence are in `main.js`, in the original
    order. Only a few modules run code when they are imported:
+   - `config.js`: `GPX_MAX_KM_MARKERS` from `window.MunchiesGpx` (`js/gpx-utils.js`).
    - `map.js`: library check, map instance.
    - `theme.js`: tile layers.
    - `poi-layer.js`: cluster group and markercluster guards.
    - `state.js`: `appState` object.
-   - `controls.js`: stored cluster threshold.
+   - `controls.js`: stored cluster threshold and minimum POI zoom (`localStorage`).
+   - `route.js`: GPX helpers from `window.MunchiesGpx` (`js/gpx-utils.js`).
+   - `location.js`: watch timeout (tests lower it with `window.__mmLocationWatchTimeoutMs`).
    - The `debounced…` handlers.
 
-   None of them depends on another module's startup code.
+   None of them depends on another module's startup code; `config.js` and `route.js` need the classic script
+   `js/gpx-utils.js`, which `index.html` loads before `main.js`.
 2. **No module imports `main.js`.** That keeps `main.js` the last module to run, after all others are
    ready.
 3. **Exported `let` variables are read-only for importers.** ES modules forbid assigning an imported

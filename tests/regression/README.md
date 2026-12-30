@@ -17,7 +17,7 @@ versions and data updates cannot make them stale.
 
 ## What is compared
 
-Each scenario (39, desktop and iPhone-sized) records some of:
+Each scenario (41, desktop and iPhone-sized) records some of:
 
 | Snapshot | Content |
 |---|---|

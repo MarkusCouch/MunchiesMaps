@@ -76,8 +76,8 @@ the ISO 3166-1 code. No region names or admin levels have to be looked up or ver
 ```
 
 Then add the country's bounding box (see below), add the key to `COUNTRY_META` in
-`scripts/generate-seo-pages.mjs` and to `REGION_ORDER` / `COUNTRY_URL_ALIASES` in `index.html`, and start the fetch
-workflow with `countries: kg`. Large countries whose Overpass response would be too big need ISO 3166-2 regions
+`scripts/generate-seo-pages.mjs` and start the fetch workflow with `countries: kg`. The app needs no change: it
+reads the regions from the manifest. Large countries whose Overpass response would be too big need ISO 3166-2 regions
 (`region_identifier_strategy: iso3166-2`).
 
 ## Plausibility check

@@ -10,7 +10,7 @@
     "allowJs": true,
     "checkJs": true,
     "noEmit": true,
-    // Not strict yet: strictNullChecks alone reports about 110 places (state of Phase 3).
+    // Not strict yet: strictNullChecks alone reports about 94 places (2026-12-30).
     "strict": false,
     // Leaflet (L) is a global from vendor/, not an import.
     "allowUmdGlobalAccess": true,
