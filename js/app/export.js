@@ -403,6 +403,8 @@ export function setupGpxExportButton() {
             if (radiusInput) radiusInput.value = radiusKm.toFixed(1);
           }
           if (backup.selectedCategories) filterState.kategorien = new Set(backup.selectedCategories);
+          // Backups still carry the active regions (format compatibility). Restoring them is harmless:
+          // the regions follow the viewport again at the next map move (debouncedAutoRegionUpdate).
           if (backup.selectedRegions) filterState.bundeslaender = new Set(backup.selectedRegions);
           poiVisibilityState.hiddenPoiIds = new Set(hiddenPoiIds);
           poiVisibilityState.hideModeActive = false;
