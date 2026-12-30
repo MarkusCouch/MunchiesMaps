@@ -25,6 +25,7 @@ jobs:
   detect-missing:
     name: Detect missing countries for matrix
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     outputs:
       matrix: ${{ steps.build-matrix.outputs.matrix }}
       has_missing: ${{ steps.build-matrix.outputs.has_missing }}
@@ -145,11 +146,13 @@ jobs:
     needs: detect-missing
     if: needs.detect-missing.outputs.has_missing == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 340
-    # Each country job opens its own pull request, so this matrix job needs write access.
+    # The fetch starts no request that could run past 270 minutes (--time-budget-minutes).
+    timeout-minutes: 330
+    # Each country job opens its own pull request (and starts CI on it), so this matrix job needs write access.
     permissions:
       contents: write
       pull-requests: write
+      actions: write
 
     strategy:
       fail-fast: false
@@ -185,7 +188,7 @@ jobs:
         run: |
           set -euo pipefail
           echo "Processing country: ${{ matrix.country }}"
-          python fetch_data/fetch_missing_overpass.py --countries "${{ matrix.country }}"
+          python fetch_data/fetch_missing_overpass.py --countries "${{ matrix.country }}" --time-budget-minutes 270
 
       - name: Detect GeoJSON changes for country
         id: country_changes
@@ -209,13 +212,20 @@ jobs:
         run: python scripts/check_geojson_plausibility.py --countries "${{ matrix.country }}"
 
       - name: Compare POI counts with main
+        id: counts
         if: steps.country_changes.outputs.changed == 'true'
         env:
           COUNTRY: ${{ matrix.country }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           set -euo pipefail
-          python scripts/compare_geojson_counts.py --fail-on-severe --markdown-output "$RUNNER_TEMP/counts.md"
+          # Files that dropped to 0, vanished or broke are reset to main and listed; the rest goes ahead.
+          python scripts/compare_geojson_counts.py --revert-severe --markdown-output "$RUNNER_TEMP/counts.md"
+          if [ -n "$(git status --porcelain -- resources/geojson)" ]; then
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          fi
           {
             echo "Automated update for missing GeoJSON files."
             echo
@@ -229,7 +239,8 @@ jobs:
           } > "$RUNNER_TEMP/pr-body.md"
 
       - name: Create pull request per country
-        if: steps.country_changes.outputs.changed == 'true'
+        id: cpr
+        if: steps.counts.outputs.has_changes == 'true'
         uses: peter-evans/create-pull-request@c5a7806660adbe173f04e3e038b0ccdcd758773c # v6.1.0
         with:
           commit-message: "Fetch missing GeoJSON for ${{ matrix.country }}"
@@ -240,9 +251,17 @@ jobs:
           add-paths: |
             resources/geojson
 
+      - name: Run CI on the pull request branch
+        # Pull requests opened with GITHUB_TOKEN start no workflows; workflow_dispatch is the exception.
+        if: steps.cpr.outputs.pull-request-operation == 'created' || steps.cpr.outputs.pull-request-operation == 'updated'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_BRANCH: ${{ steps.cpr.outputs.pull-request-branch }}
+        run: gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref "$PR_BRANCH"
+
       - name: Log PR decision
         run: |
-          if [ "${{ steps.country_changes.outputs.changed }}" = "true" ]; then
+          if [ "${{ steps.counts.outputs.has_changes }}" = "true" ]; then
             echo "Created/updated PR for ${{ matrix.country }}."
           else
             echo "No PR needed for ${{ matrix.country }} (no changes)."
