@@ -2,10 +2,34 @@
 
 Automation for keeping GeoJSON data up to date.
 
-- `fetch_overpass.yml` installs the fetch scripts, runs the Overpass queries, and writes regenerated data from `resources/geojson/`.
-- `fetch_matrix.yml` runs the same fetch script as a country-level matrix job (`fail-fast: false`) and uploads per-country failure/result artifacts.
-- The workflow can be started manually via **Actions → Fetch Overpass Data → Run workflow**.
-- The existing scheduled run remains active on `0 1 1 * *` and uses defaults (no manual inputs required).
+- **`fetch_stale_matrix.yml` is the regular refresh**: every Monday 02:17 UTC it fetches a quarter of the files
+  again and opens one pull request ([below](#stale-matrix-workflow-fetch_stale_matrixyml)).
+- `fetch_overpass.yml` runs the fetch script in one job for selected countries, regions or categories (manual only;
+  its former monthly schedule never finished within the 6-hour job limit and was removed).
+- `fetch_matrix.yml` runs the same fetch script as a country-level matrix job (`fail-fast: false`, at most 3 countries
+  at a time) and uploads per-country failure/result artifacts.
+- Manual runs: **Actions → (workflow) → Run workflow**.
+
+All fetch workflows set `PYTHONUNBUFFERED=1` (log lines carry their real time), have `timeout-minutes` on their
+jobs, and only the job that opens the pull request (or commits) gets `contents: write` / `pull-requests: write`.
+`peter-evans/create-pull-request` is pinned by commit SHA (v6.1.0).
+
+## What a data pull request shows
+
+Before every data PR or commit, `scripts/compare_geojson_counts.py` compares the POI count of each changed file with
+`main` (`HEAD` of the checkout). The PR body contains the run parameters and this report:
+
+- number of changed files and POIs before → after,
+- a table of suspicious files: **dropped to 0**, **removed**, **invalid** (these block the PR or commit: the
+  fetcher never writes an empty result over a file with POIs, so they mean a bug), and **at least 50 POIs with more
+  than 30 % lost** (listed for the reviewer, not blocking: retagging in OpenStreetMap can be real).
+
+The same report goes to the job summary. In `fetch_matrix.yml` a country with a blocking finding is left out of the
+combined PR, like a country that fails the plausibility check.
+
+After a data PR is merged, `seo-pages.yml` regenerates `map/` and `sitemap.xml` (push to `main` touching
+`resources/geojson/**`). A `direct_commit` from `fetch_overpass.yml` is pushed with `GITHUB_TOKEN` and therefore does
+not start other workflows: run **Regenerate SEO landing pages** by hand afterwards.
 
 ## Manual run inputs
 
@@ -87,29 +111,66 @@ Example manual run for only `fast_food` in `gb,pl,tr`:
 
 ## Stale matrix workflow (`fetch_stale_matrix.yml`)
 
-This workflow is manual-only and refreshes stale GeoJSON files based on **last git commit date per file** (`git log -1 --format=%cI -- <path>`), not `check_date`.
+Refreshes stale GeoJSON files based on the **last git commit date per file** (one `git log` over
+`resources/geojson`, full history: the `prepare` job checks out with `fetch-depth: 0`, and
+`scripts/check_stale_json.py` refuses a shallow clone), not `check_date`.
 
-Inputs:
+### Weekly rolling refresh (schedule)
+
+Every Monday at 02:17 UTC, with these values:
+
+| Setting | Value | Why |
+|---|---|---|
+| rotation | 4 groups, this week's group only | Each file belongs to one of 4 fixed groups (hash of its path); week n takes group n mod 4. Every file comes up once every 4 weeks. Without it, files whose content did not change keep their old commit date and would be the "oldest" again every week. |
+| `days` | 21 | Skips files refreshed in the last 3 weeks (e.g. by a manual run). Not 28: a file refreshed four weeks ago is only 27.x days old at the next turn of its group and would be skipped. |
+| `max_targets` | 1400 | A group has about 1,250 files (1,219–1,296 with today's 5,010 files); the cap leaves room for missing or broken files, which always come first. |
+| `exclude_empty` | true | The ~258 valid empty files are refreshed by age like the others (once every 4 weeks), not on every run with 2–4 fallback queries each. |
+| `retry_attempts` / `recovery_rounds` | 2 / 1 | Endpoint failover already happens inside each attempt. |
+| `max-parallel` | 3 | At most three countries query Overpass at the same time. |
+| time budget | 240 min per country job (`timeout-minutes: 300`), recovery 110 min (150) | The script starts no new file after the budget; the rest stays stale for next week, and what was fetched is still uploaded. |
+
+Estimate behind the numbers: 30–60 s per file with working endpoints (Kyrgyzstan, 10 country-wide files: at most
+29 s each in the manual `fetch_matrix.yml` run of 19 November 2026, after a 16-minute smoke test; December's
+scheduled run: about 57 s per successful request once the time lost on the dead first endpoint is taken out).
+The biggest weekly share is Turkey with about 210 files: 1.8–3.5 h, under the 4-hour budget. All countries
+together: about 1,250 files × 45 s ≈ 16 h of fetching, about 5–6 h with three countries in parallel. That is
+roughly 1,300–1,500 Overpass requests per week, at most three at a time.
+
+Runs never overlap (`concurrency: fetch-stale-matrix`, a second run waits). Weekly runs reuse the branch
+`data/stale-refresh`: if last week's PR is still open, it is updated rather than a second one opened (its files
+are simply fetched again). The `create-pr` job also regenerates `manifest.json` (region bounding boxes follow the
+refreshed POIs), runs the integrity and plausibility checks and the POI count comparison.
+
+### Manual run
+
+**Actions → Fetch Stale GeoJSON (Matrix) → Run workflow.** Inputs:
 - `country` (optional)
 - `category` (optional)
-- `days` (`-1` for full refresh, otherwise positive integer)
+- `days` (`-1` for full refresh, otherwise positive integer; default 21)
 - `retry_attempts` (per-target retries)
 - `recovery_rounds` (`0` disables recovery)
-- `max_targets` (optional test limiter)
+- `max_targets` (optional limit; problem files first, then the oldest files)
+- `rotation_slots` (`4` = the weekly selection of the current week, `0` = off, default)
+- `exclude_empty` (default off: valid empty files are refetched on every run, as before)
 
 Behavior:
-- Build stale targets with `scripts/check_stale_json.py`.
+- Build stale targets with `scripts/check_stale_json.py` (selection printed in the job summary).
 - Split targets into country matrix with `scripts/split_stale_targets.py`.
-- Fetch runs in parallel per country via `fetch_data/fetch_stale_overpass.py` and uploads artifacts only.
-- Optional sequential recovery rounds re-fetch only still-failed targets.
+- Fetch runs in parallel per country (at most 3) via `fetch_data/fetch_stale_overpass.py` and uploads artifacts only.
+  The per-file processes share one endpoint state file, so a dead endpoint is skipped after 2 failures for the
+  whole job.
+- Optional sequential recovery rounds re-fetch only still-failed targets (not the empty results that kept their
+  file, and not targets left over by the time budget).
 - Final `create-pr` job merges all fetched artifacts and creates **one single PR** (or no PR if nothing changed).
 
 Examples:
+- Same selection as this week's scheduled run: `days=21`, `max_targets=1400`, `rotation_slots=4`, `exclude_empty=true`
 - Refresh files older than 30 days: `days=30`
 - Full refresh all expected files: `days=-1`
 - Only Germany: `country=germany`
 - Only fast food: `category=fast_food`
 - Two recovery rounds: `recovery_rounds=2`
+- Test run: `max_targets=20`
 
 ## Regression vs. base (`regression.yml`)
 

@@ -4,7 +4,10 @@ Automation scripts for pulling OpenStreetMap data and exporting it as GeoJSON fo
 
 - `fetch_overpass.py` runs the Overpass queries defined in `overpass_templates.py` and writes results into `../resources/geojson/` following `config.yml`.
 - Install dependencies with `pip install -r requirements.txt` and execute `python fetch_overpass.py` when regenerating data.
-- Workflow configuration lives in `.github/workflows/fetch_overpass.yml`; it can be triggered manually or via its scheduled cron job.
+- The data is refreshed by the weekly rolling refresh in `.github/workflows/fetch_stale_matrix.yml`; `fetch_overpass.yml`
+  and `fetch_matrix.yml` fetch selected countries, regions or categories on demand (see
+  [.github/workflows/README.md](../.github/workflows/README.md)).
+- Unit tests (no network): `python -m unittest discover -s fetch_data/tests -v` (also run in CI).
 - The scripts are for preprocessing only and are not part of the client-side application.
 
 ## Regions config (minimal multi-country step)
@@ -38,6 +41,10 @@ You can optionally limit a run:
 - `--countries` comma-separated country IDs
 - `--dry-run` execute fetches without writing GeoJSON/manifest files
 - `--verbose-query` prints the full Overpass query before each request
+- `--allow-empty-overwrite` let an empty result replace a file that has POIs (see "No silent data loss" below)
+- `--endpoint-state <file>` keep endpoint health in a JSON file shared by several processes (default
+  `$OVERPASS_ENDPOINT_STATE`; used by `fetch_stale_overpass.py` and `scripts/retry_failed_fetches.py`)
+- `--time-budget-minutes <n>` start no new region/category after n minutes; the rest is reported as not started
 
 Examples:
 
@@ -57,6 +64,43 @@ The script writes run artifacts to `artifacts/`:
 - `fetch_failures.json` / `fetch_failures.csv`: structured non-updated region/layer entries
 - `fetch_results.json`: successful updates with feature counts and output files
 - `fetch_summary.md`: compact summary for GitHub Actions job summaries
+
+Exit codes: `0` at least one file fetched (failures are listed, best effort), `1` nothing fetched, `3` the only
+failures were empty results that kept the existing file.
+
+## Endpoints and timeouts
+
+`config.yml` lists several Overpass endpoints; each request tries them in order until one answers.
+
+- **Read timeout** = the query's `[timeout:N]` (`overpass.timeout`, 180 s) + 30 s, so the client does not give up
+  on a query the server is still running (and start it again on the next server). The smoke test uses
+  `[timeout:25]` and 55 s.
+- **Demotion:** an endpoint that fails 2 requests in a row (timeout, connection error, HTTP 5xx/406/429, non-JSON
+  answer) is not used again for the rest of the run while another endpoint is available. If all endpoints are
+  demoted, all get a fresh start. A 400 (query error) does not count against the endpoint. With
+  `--endpoint-state` the demotions carry over between the per-file processes of the stale refresh.
+- **HTTP 429:** the endpoint cools down for `Retry-After` seconds (default 60, at most 300). Other endpoints are
+  tried first; the cooling one is only used again once its wait is over.
+- **Runtime errors:** Overpass can answer HTTP 200 with a `remark` like `runtime error: Query timed out` or
+  `... out of memory` and incomplete elements. Such an answer is a failure (status `runtime_error`), never written,
+  and the query is tried on at most 2 endpoints (it is usually too big, not the server's fault). Other remarks are
+  only logged.
+
+Before this, a dead first endpoint cost 90 s per request: in the scheduled run of December 2026 that were
+145 read timeouts, about 3.6 of the 6 hours.
+
+## No silent data loss
+
+- An empty result (no POIs after all query attempts) only replaces a file that is missing, invalid or already
+  empty. A file with POIs is kept; the task is reported as failed with status `empty_result_guard`, it is not
+  retried (`fetch_stale_overpass.py`, `scripts/retry_failed_fetches.py`), and it does not fail the retry step. If
+  a region really lost all POIs of a category, refresh it on purpose:
+  `python fetch_data/fetch_overpass.py --regions <id> --layers <category> --allow-empty-overwrite`.
+- `scripts/compare_geojson_counts.py` compares the POI count of every changed file with `HEAD` before a data PR or
+  commit (see `.github/workflows/README.md`): a file that **dropped to 0**, was **removed** or is **invalid**
+  blocks the write-back (`--fail-on-severe`); a file with **at least 50 POIs that lost more than 30 %** is listed in
+  the PR body for the reviewer but does not block (retagging in OpenStreetMap can be real). Thresholds:
+  `--min-base` and `--max-loss`.
 
 ## Adding a country without regions
 
@@ -130,7 +174,7 @@ missing at that scale); `--fetch-missing-bboxes` adds new countries from the OSM
 
 Notes:
 - Empty `0-byte` or whitespace-only files are treated as invalid and flagged by the audit/check scripts.
-- A successful Overpass response with no elements still writes a valid empty GeoJSON FeatureCollection (`{"type":"FeatureCollection","features":[]}`).
+- A successful Overpass response with no elements writes a valid empty GeoJSON FeatureCollection (`{"type":"FeatureCollection","features":[]}`) only if the existing file is missing, invalid or empty too (see "No silent data loss").
 - Overpass/request/parse failures do **not** write output and therefore do not overwrite an existing valid file.
 
 ## Missing vs. Empty vs. Valid Empty GeoJSON
