@@ -52,7 +52,7 @@ const menu = {
   classList: { toggle() {} },
   querySelector: (selector) => selector === '[data-action="favorites-only"]' ? favoritesOnlyButton : null
 };
-const toggleButton = { hidden: false, classList: { toggle() {} } };
+const toggleButton = { hidden: false, classList: { toggle() {} }, setAttribute() {} };
 const qs = (selector) => selector === '#poiHideMenu' ? menu : toggleButton;
 const hasActiveRoute = () => true;
 
@@ -66,22 +66,34 @@ const resetPoiVisibilityState = new Function(
 )(poiVisibilityState);
 const updatePoiHideControlsVisibility = new Function(
   'qs', 'hasActiveRoute', 'poiVisibilityState', 'resetPoiVisibilityState', 'syncPoiHideMenuState',
+  'syncRouteTrimControls',
   `${extractFunction('updatePoiHideControlsVisibility')}; return updatePoiHideControlsVisibility;`
-)(qs, hasActiveRoute, poiVisibilityState, resetPoiVisibilityState, syncPoiHideMenuState);
+)(qs, hasActiveRoute, poiVisibilityState, resetPoiVisibilityState, syncPoiHideMenuState, () => {});
 
-const activePoints = [{ id: 'favorite-poi' }, { id: 'regular-poi' }];
+const activePoints = [{ id: 'favorite-poi' }, { id: 'regular-poi' }, { id: 'trimmed-poi' }, { id: 'trimmed-favorite' }];
+// "Hide first / last … km": these two lie only near the hidden start or end of the route.
+const trimmedIds = new Set(['trimmed-poi', 'trimmed-favorite']);
 const getVisiblePoints = new Function(
-  'getVisiblePointIndices', 'activePoints', 'poiVisibilityState', 'isPoiFavorite', 'appState',
+  'getVisiblePointIndices', 'activePoints', 'poiVisibilityState', 'isPoiFavorite', 'isPoiTrimmed', 'appState',
   `${extractFunction('filterDisplayablePoints')}; ${extractFunction('getVisiblePoints')}; return getVisiblePoints;`
 )(
-  () => [0, 1],
+  () => [0, 1, 2, 3],
   activePoints,
   poiVisibilityState,
   (id) => poiVisibilityState.favoritePoiIds.has(id),
+  (point) => trimmedIds.has(point.id),
   { showBadges: false, hideNoBadges: false }
 );
 
 assert.deepEqual(getVisiblePoints(null).map(({ id }) => id), ['favorite-poi']);
+poiVisibilityState.favoritePoiIds.add('trimmed-favorite');
+assert.deepEqual(getVisiblePoints(null).map(({ id }) => id), ['favorite-poi', 'trimmed-favorite'],
+  'favorites stay visible near the hidden start / end of the route');
+poiVisibilityState.favoritesOnlyActive = false;
+assert.deepEqual(getVisiblePoints(null).map(({ id }) => id), ['favorite-poi', 'regular-poi', 'trimmed-favorite'],
+  'POIs near the hidden start / end of the route are left out');
+poiVisibilityState.favoritePoiIds.delete('trimmed-favorite');
+poiVisibilityState.favoritesOnlyActive = true;
 
 poiVisibilityState.hideModeActive = false;
 updatePoiHideControlsVisibility();

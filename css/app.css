@@ -21,6 +21,10 @@
   --popup-bg: #ffffff;
   --popup-text: #111827;
   --popup-border: rgba(0,0,0,0.12);
+  --input-border: #6b7280;
+  --focus-ring: #0369a1;
+  --error-text: #b91c1c;
+  --indicator: #0369a1;
 }
 
 .theme-dark {
@@ -45,6 +49,10 @@
   --popup-bg: #0f172a;
   --popup-text: #e5e7eb;
   --popup-border: rgba(255,255,255,0.18);
+  --input-border: #94a3b8;
+  --focus-ring: #38bdf8;
+  --error-text: #fca5a5;
+  --indicator: #38bdf8;
 }
 
 html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text); }
@@ -187,8 +195,15 @@ html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text);
 #poiHideToggleBtn.is-visible { display: inline-flex; }
 #poiHideToggleBtn:not(.is-visible) { display: none !important; }
 #poiHideToggleBtn.is-active { outline: 2px solid #38bdf8; }
+/* Dot while "Hide first / last … km" leaves POIs out (also when the menu is closed). A background
+   image, not a positioned ::after: positioning the button would change how the button shadows
+   overlap. */
+#poiHideToggleBtn.has-route-trim {
+  background-image: radial-gradient(circle at calc(100% - 9px) 9px, var(--indicator) 4.5px, transparent 5px);
+}
+/* max-height: scrolls when the screen is low (phone landscape, zoomed desktop). */
 #poiHideMenu,
-.poi-hide-menu { position: fixed; top: 14px; right: 14px; z-index: 1065; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--btn-shadow); padding: 8px; display: none; gap: 6px; }
+.poi-hide-menu { position: fixed; top: 14px; right: 14px; z-index: 1065; box-sizing: border-box; max-height: calc(100vh - 28px); max-height: calc(100dvh - 28px); overflow-y: auto; overscroll-behavior: contain; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--btn-shadow); padding: 8px; display: none; gap: 6px; }
 #poiHideMenu.is-visible { display: grid; }
 #poiHideMenu:not(.is-visible),
 .poi-hide-menu:not(.is-visible) { display: none !important; }
@@ -198,6 +213,48 @@ html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text);
   background: color-mix(in srgb, #38bdf8 16%, var(--action-bg));
   box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.35);
   font-weight: 700;
+}
+/* "Hide POIs near start/end": width 0 + min-width 100%, so the longer label wraps within the menu
+   instead of widening it. */
+.poi-hide-menu button[data-action="route-trim"] { width: 0; min-width: 100%; }
+/* Low screens (phone landscape, zoomed desktop): tighter buttons, so that the menu with its extra
+   entry covers no more of the map buttons below it than it did before. */
+@media (max-height: 420px) {
+  #poiHideMenu.is-visible { gap: 4px; }
+  .poi-hide-menu button { padding-top: 4px; padding-bottom: 4px; }
+}
+/* Its dialog (built like the restore confirmation, js/app/poi-visibility.js showRouteTrimDialog). */
+.intro-modal.route-trim-dialog { width: min(92vw, 360px); }
+.route-trim-dialog__fields { display: flex; flex-wrap: wrap; gap: 12px; }
+.route-trim-dialog__field { display: flex; flex-direction: column; gap: 4px; }
+.route-trim-dialog__field label { color: var(--text); font-weight: 650; }
+.route-trim-dialog input {
+  box-sizing: border-box;
+  width: 120px;
+  height: 40px;
+  padding: 4px 10px;
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  /* 16px: iOS Safari zooms into smaller fields. */
+  font: 600 16px/1.2 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+.route-trim-dialog input:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 1px; }
+.route-trim-dialog input[aria-invalid="true"] { border-color: var(--error-text); }
+.route-trim-dialog .poi-trim__hint { margin: 10px 0 0; color: var(--error-text); font-size: 13px; font-weight: 600; line-height: 1.35; }
+.route-trim-dialog .intro-actions { justify-content: flex-end; }
+.route-trim-dialog .intro-actions button { min-height: 44px; background: var(--action-bg); color: var(--text); }
+.route-trim-dialog .intro-actions button:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+@media (pointer: coarse) {
+  .route-trim-dialog input { height: 44px; }
+}
+/* Low screens (phone landscape): use the height and tighten the title and button rows. */
+@media (max-height: 420px) {
+  .intro-modal.route-trim-dialog { max-height: calc(100vh - 40px); max-height: calc(100dvh - 40px); }
+  .route-trim-dialog h2 { padding: 12px 20px 4px; font-size: 18px; }
+  .route-trim-dialog .intro-body p { margin-bottom: 8px; }
+  .route-trim-dialog .intro-actions { padding: 10px 20px 12px; }
 }
 .mm-marker--hidden {
   filter: grayscale(1) saturate(0.35) contrast(0.85);

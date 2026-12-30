@@ -27,11 +27,13 @@ import {
   applyFilters, loadManifest, manifestData, retryFailedDatasets, setCategoryLabelMap, setManifestData
 } from './data.js';
 import {
-  activePoints, debouncedViewportUpdate, filterDisplayablePoints, getVisiblePoiCount
+  activePoints, debouncedViewportUpdate, filterDisplayablePoints, getVisiblePoiCount,
+  updateClusteringForViewport
 } from './poi-layer.js';
 import {
-  getCurrentFavoritePoiIdsArray, hasActiveRoute, isPoiFavorite, showRestoreHiddenConfirmation,
-  togglePoiFavorite, updatePoiHideControlsVisibility, updatePopupFavoriteButtonState
+  closePoiHideMenu, countTrimmedPois, focusPoiHideMenu, getCurrentFavoritePoiIdsArray, getRouteTrimFields,
+  hasActiveRoute, isPoiFavorite, showRestoreHiddenConfirmation, showRouteTrimDialog, togglePoiFavorite,
+  updatePoiHideControlsVisibility, updatePopupFavoriteButtonState
 } from './poi-visibility.js';
 import {
   renderCategoryChecklist, selectAllCategories, selectNoCategories, setupBadgeToggle,
@@ -41,16 +43,16 @@ import {
 } from './controls.js';
 import {
   applyCurrentMapFiltersAndClustering, debouncedGpxKmMarkerRefresh, parseGpxText,
-  refreshGpxKilometerMarkersForZoom, setupGpxApplyControls
+  refreshGpxKilometerMarkersForZoom, refreshGpxUiState, setupGpxApplyControls
 } from './route.js';
 import {
   getActiveRouteStorageKind, hasSavedGpxRoute, listSavedOfflineRoutes, updateCachedGpxFavoritePoiIds,
-  updateCachedGpxHiddenPoiIds
+  updateCachedGpxHiddenPoiIds, updateCachedGpxRouteTrim
 } from './route-storage.js';
 import { buildGridTexturePackage, setupOfflineMapDetailControl } from './offline-tiles.js';
 import {
   activeRouteSource, autoLoadSavedRouteWhenOffline, updateLinkedOfflineRouteFavoritePoiIds,
-  updateLinkedOfflineRouteHiddenPoiIds
+  updateLinkedOfflineRouteHiddenPoiIds, updateLinkedOfflineRouteTrim
 } from './offline.js';
 import { setupGpxExportButton } from './export.js';
 import { setupSharePopover } from './share.js';
@@ -232,11 +234,36 @@ on(qs('#poiHideToggleBtn'), 'click', () => {
   poiVisibilityState.hideModeActive = !poiVisibilityState.hideModeActive;
   updatePoiHideControlsVisibility();
   applyCurrentMapFiltersAndClustering();
+  if (poiVisibilityState.hideModeActive) focusPoiHideMenu();
+});
+// Esc closes the hide menu while the focus is in it (or on the eye button); not while a dialog
+// above it (restore confirmation, "Hide POIs near start/end") handles Esc itself.
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || event.defaultPrevented) return;
+  const menu = qs('#poiHideMenu');
+  if (!menu || menu.hidden) return;
+  const active = document.activeElement;
+  if (!menu.contains(active) && active !== qs('#poiHideToggleBtn')) return;
+  event.preventDefault();
+  closePoiHideMenu();
 });
 
 on(qs('#poiHideMenu'), 'click', async (event) => {
   const action = event?.target?.getAttribute?.('data-action');
   if (!action) return;
+  if (action === 'route-trim') {
+    // "Hide POIs near start/end": a display filter, so drawing the markers again is enough (no new
+    // filter run); the Save button of the route tools shows the unsaved change.
+    showRouteTrimDialog({
+      returnFocusTo: event.target,
+      onChange: () => {
+        updateClusteringForViewport();
+        refreshGpxUiState();
+      },
+      countTrimmed: () => countTrimmedPois(Array.isArray(activePoints) ? activePoints : [])
+    });
+    return;
+  }
   if (action === 'show-hidden') poiVisibilityState.showHiddenActive = !poiVisibilityState.showHiddenActive;
   if (action === 'favorites-only') {
     if (!hasActiveRoute()) return;
@@ -251,18 +278,22 @@ on(qs('#poiHideMenu'), 'click', async (event) => {
   }
   if (action === 'hide-multiple') { poiVisibilityState.hideMultipleActive = !poiVisibilityState.hideMultipleActive; if (poiVisibilityState.hideMultipleActive) showMapToast('You can now hide POIs by one single tap on the icon'); }
   if (action === 'save-hidden') {
-    // Save changes keeps the route cache/package synchronized to avoid stale hidden/favorite POI state.
+    // Save changes keeps the route cache/package synchronized to avoid stale hidden/favorite POI state
+    // (also "Hide first / last … km").
     const storageKind = getActiveRouteStorageKind();
     const hiddenIds = Array.from(poiVisibilityState.hiddenPoiIds);
     const favoriteIds = getCurrentFavoritePoiIdsArray();
+    const trimFields = getRouteTrimFields();
     let saved = false;
     const offlineSaved = await updateLinkedOfflineRouteHiddenPoiIds(hiddenIds);
     const offlineFavoritesSaved = await updateLinkedOfflineRouteFavoritePoiIds(favoriteIds);
+    const offlineTrimSaved = await updateLinkedOfflineRouteTrim(trimFields);
     if (gpxState.rawText) {
       saved = updateCachedGpxHiddenPoiIds(hiddenIds) || saved;
       saved = updateCachedGpxFavoritePoiIds(favoriteIds) || saved;
+      saved = updateCachedGpxRouteTrim(trimFields) || saved;
     }
-    saved = offlineSaved || offlineFavoritesSaved || saved;
+    saved = offlineSaved || offlineFavoritesSaved || offlineTrimSaved || saved;
     if (storageKind === 'new-gpx-import') {
       // Unsaved imports should not silently discard hidden-state edits.
       if (!saved && !hasSavedGpxRoute()) {

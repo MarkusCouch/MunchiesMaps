@@ -13,7 +13,8 @@ import {
   activePoints, getVisiblePoiCount, rebuildGridIndex, updateClusteringForViewport
 } from './poi-layer.js';
 import {
-  clearFavoritePoiIds, resetPoiVisibilityState, restoreFavoritePoiIds, updatePoiHideControlsVisibility
+  clearFavoritePoiIds, resetPoiVisibilityState, restoreFavoritePoiIds, setRouteTrimKm,
+  updatePoiHideControlsVisibility
 } from './poi-visibility.js';
 import {
   setClusterThreshold, syncClusterThresholdInput, syncMinPoiZoomInput, viewportClusterThreshold
@@ -500,6 +501,7 @@ export function resetGpxState() {
   poiVisibilityState.showHiddenActive = false;
   clearFavoritePoiIds({ refreshMap: false });
   poiVisibilityState.hiddenPoiIds.clear();
+  setRouteTrimKm(0, 0);
   poiVisibilityState.unsavedChanges = false;
   poiVisibilityState.routeHash = null;
   setActiveRouteSource(null);
@@ -529,7 +531,12 @@ export function resetGpxState() {
   refreshRouteDependentClustering();
 }
 
-export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false, uiModeAfterApply = 'import-open', routeSource = 'new-gpx-import', hiddenPoiIds = null, favoritePoiIds = null } = {}) {
+/**
+ * Imports or re-applies the route. `hiddenPoiIds`, `favoritePoiIds`, `hidePoisStartKm` and
+ * `hidePoisEndKm` restore a saved route's POI visibility. Without the last two, "Hide first / last
+ * … km" stays as it is for the same route ("Apply" with a new radius) and is 0 for another route.
+ */
+export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false, uiModeAfterApply = 'import-open', routeSource = 'new-gpx-import', hiddenPoiIds = null, favoritePoiIds = null, hidePoisStartKm = null, hidePoisEndKm = null } = {}) {
   const errorEl = document.getElementById('gpxError');
   const radiusInput = /** @type {HTMLInputElement} */ (document.getElementById('gpxRadiusKm'));
   const fileInput = /** @type {HTMLInputElement} */ (document.getElementById('gpxFileInput'));
@@ -585,6 +592,13 @@ export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false
 
   const shouldRestoreSavedHiddenPois = Array.isArray(hiddenPoiIds);
   const shouldRestoreSavedFavoritePois = Array.isArray(favoritePoiIds);
+  // "Hide first / last … km": a saved route or backup brings its values; "Apply" on the route that
+  // is on the map keeps them (and their unsaved mark); another route starts at 0.
+  const restoreRouteTrim = hidePoisStartKm != null || hidePoisEndKm != null;
+  const previousRawText = gpxState.active && typeof gpxState.rawText === 'string' ? gpxState.rawText.trim() : '';
+  const isSameRoute = Boolean(previousRawText) && String(gpxRawText || '').trim() === previousRawText;
+  const keptRouteTrim = [poiVisibilityState.hidePoisStartKm, poiVisibilityState.hidePoisEndKm];
+  const routeTrimWasUnsaved = poiVisibilityState.unsavedChanges && keptRouteTrim.some((km) => km > 0);
   // New manual GPX imports intentionally clear previously hidden POIs.
   // GPX cache / offline package loads pass hiddenPoiIds so they are restored after reset.
   resetPoiVisibilityState({ clearHidden: routeSource === 'new-gpx-import' });
@@ -604,6 +618,14 @@ export async function handleGpxApply({ rawGpxText = null, skipFitToTrack = false
   }
   if (shouldRestoreSavedFavoritePois) {
     restoreFavoritePoiIds(favoritePoiIds, { refreshMap: false });
+  }
+  if (restoreRouteTrim) {
+    setRouteTrimKm(hidePoisStartKm, hidePoisEndKm);
+  } else if (isSameRoute) {
+    setRouteTrimKm(keptRouteTrim[0], keptRouteTrim[1]);
+    if (routeTrimWasUnsaved) poiVisibilityState.unsavedChanges = true;
+  } else {
+    setRouteTrimKm(0, 0);
   }
   updatePoiHideControlsVisibility();
   appState.hasImportedGpx = true;

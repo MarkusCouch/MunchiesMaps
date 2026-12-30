@@ -56,6 +56,9 @@ export const appState = window.appState = window.appState || {};
  * @property {Set<string>} favoritePoiIds POI ids (see PoiPoint).
  * @property {boolean} unsavedChanges
  * @property {string | null} routeHash
+ * @property {number} hidePoisStartKm Hide POIs near the first km of the route (0 = off, see
+ *   js/app/poi-visibility.js `isPoiTrimmed`); stored with the route only when > 0.
+ * @property {number} hidePoisEndKm Hide POIs near the last km of the route (0 = off).
  */
 
 /** @type {PoiVisibilityState} */
@@ -67,7 +70,9 @@ export const poiVisibilityState = {
   hiddenPoiIds: new Set(),
   favoritePoiIds: new Set(),
   unsavedChanges: false,
-  routeHash: null
+  routeHash: null,
+  hidePoisStartKm: 0,
+  hidePoisEndKm: 0
 };
 
 /**

@@ -32,7 +32,7 @@ The only additions are `import`/`export` lines and a few setter functions (see [
 | `util.js` | Small generic helpers (DOM shortcuts `qs`/`qsa`/`on`, escaping, debounce, scheduling) |
 | `map.js` | The Leaflet map instance; stops with a fallback message if the map libraries are missing |
 | `state.js` | Shared mutable state objects: `filterState`, `appState`, `poiVisibilityState`, `gpxState`, … |
-| `geo.js` | Geometry helpers: bounding boxes, distances, tile coordinates |
+| `geo.js` | Geometry helpers: bounding boxes, distances (also along a track), tile coordinates |
 | `theme.js` | Light/dark theme and the matching base tile layers |
 | `ui.js` | Generic UI: toast, clipboard, drawer, accordions, app version |
 | `url-state.js` | Share URL format: reading and writing the URL (view, categories, settings), shared-view prompt |
@@ -43,7 +43,7 @@ The only additions are `import`/`export` lines and a few setter functions (see [
 | `regions.js` | Active regions (the ones in the viewport), regions to load for the view or a route |
 | `data.js` | Manifest and GeoJSON loading, dataset cache, filter pipeline (`applyFilters`) |
 | `poi-layer.js` | POI markers on the map: marker cache, grid index, plain vs. cluster rendering |
-| `poi-visibility.js` | Favorite and hidden POIs on a route, hide menu |
+| `poi-visibility.js` | Favorite and hidden POIs on a route, hide menu, hidden first / last km of the route |
 | `controls.js` | Drawer controls: category checklist, cluster threshold, minimum POI zoom, badge toggles |
 | `route.js` | GPX route: import, track and kilometre markers, route-dependent clustering, route UI |
 | `route-storage.js` | Cached GPX route and the list of saved offline routes |

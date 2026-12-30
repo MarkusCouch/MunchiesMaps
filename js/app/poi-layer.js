@@ -7,7 +7,7 @@ import { showMapToast } from './ui.js';
 import { createClusterIcon, getLayerMarkerIcon } from './icons.js';
 import { getBadgeType, normalizeOpeningHours } from './badges.js';
 import { popupHtml } from './popup.js';
-import { hasActiveRoute, isPoiFavorite } from './poi-visibility.js';
+import { hasActiveRoute, isPoiFavorite, isPoiTrimmed } from './poi-visibility.js';
 import { shouldShowPoisAtCurrentZoom, viewportClusterThreshold } from './controls.js';
 import { applyCurrentMapFiltersAndClustering } from './route.js';
 
@@ -205,12 +205,14 @@ export function getVisiblePoints(bounds, paddingPx = 0) {
   return filterDisplayablePoints(points);
 }
 
-// Hidden/favourite/badge filters shared by the 2D markers and the 3D view.
+// Hidden/favourite/route-ends/badge filters shared by the 2D markers and the 3D view.
 export function filterDisplayablePoints(points) {
   const visibilityFiltered = points.filter((point) => {
     const isHidden = poiVisibilityState.hiddenPoiIds.has(point.id);
     if (isHidden && !poiVisibilityState.showHiddenActive) return false;
     if (poiVisibilityState.favoritesOnlyActive && !isPoiFavorite(point.id)) return false;
+    // "Hide first / last … km" of the route; favorites stay.
+    if (isPoiTrimmed(point) && !isPoiFavorite(point.id)) return false;
     return true;
   });
   if (!appState.showBadges || !appState.hideNoBadges) {
