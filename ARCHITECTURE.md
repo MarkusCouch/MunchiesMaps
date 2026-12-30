@@ -50,8 +50,9 @@ sets the map view (shared view, geolocation or fallback), opens the 3D view if t
    map, `appState.isOfflineMode` stays true once the connection dropped, also after it returns
    (`main.js` `online` handler; only `resetGpxState()` in `route.js` clears it). Until the route is
    cleared, `applyFilters()` then only redraws the current POIs and fetches nothing.
-3. `poi-layer.js` decides which points are shown (hidden POIs, favorites only, badge filters; badges from
-   `badges.js`, cached per `opening_hours` string and day) and puts those in view on the map: single
+3. `poi-layer.js` decides which points are shown (hidden POIs, favorites only, the hidden first / last km
+   of a route, badge filters; badges from `badges.js`, cached per `opening_hours` string and day) and puts
+   those in view on the map: single
    markers, or clusters above the cluster threshold. A pan or zoom only adds and removes the markers that
    enter or leave the view.
 4. `popup.js` builds the popup of a marker; `poi-visibility.js` handles favorite and hide.
@@ -62,7 +63,15 @@ sets the map view (shared view, geolocation or fallback), opens the 3D view if t
 (`buildShareUrl`); the URL format is a public contract.
 
 **Route.** `route.js` imports a GPX file (`js/gpx-utils.js`), draws the track and kilometre markers and
-shows only POIs near the track. `offline.js` saves a route package to IndexedDB
+shows only POIs near the track. The hide menu can also leave out the POIs near the first and the last
+kilometres of the route ("Hide first / last … km", `poi-visibility.js` `isPoiTrimmed`): only the track
+between the two cuts counts, measured along the full track, so a POI near the start stays on a loop or an
+out-and-back route that passes it again; favorites stay, and start + end as long as the route are not
+applied (the menu says so). Like hidden POIs it is a display filter: `activePoints`, saved packages and
+backups keep every POI near the route. The two values are stored with the route like the hidden POIs
+(cached route, route package, backup; changes are unsaved until "Save changes" or "Save route"), but only
+when > 0, so files written with both at 0 are unchanged. A new import and removing the route reset them
+to 0. `offline.js` saves a route package to IndexedDB
 (`js/offline-route-store.js`) with map tiles from `offline-tiles.js`; the previously saved package is
 deleted only once the new one is stored (the localStorage fallback without IndexedDB swaps it in one
 write). `export.js` writes GPX exports and JSON route backups

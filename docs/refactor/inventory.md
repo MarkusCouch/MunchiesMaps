@@ -19,7 +19,7 @@ results recorded from that version (see [its fixtures](../../tests/e2e/fixtures/
 | POIs | Popup with name, category, details, links (Google Maps, Mapy.com for shelters), favorite + hide pills | marker click |
 | Filters | Category checklist (all/none); regions follow the viewport (the region menu was removed) | `#catList` |
 | Route | GPX import (radius around route, km markers), POIs near route only | `#gpxBody` |
-| Route | Hide POIs (single / multiple tap), show hidden, restore hidden (confirm dialog), favorites, favorites only, save hidden | `#poiHideMenu` |
+| Route | Hide POIs (single / multiple tap), show hidden, restore hidden (confirm dialog), favorites, favorites only, save hidden, hide POIs near the first / last km of the route (favorites stay) | `#poiHideMenu` |
 | Route | Save route offline (IndexedDB) incl. tile snapshot (`Offline Map detail`), load / delete saved route | `#gpxSaveBtn` |
 | Route | GPX export of visible POIs, JSON route backup export / import | `#gpxExportBtn`, `#exportRouteBackupBtn`, `#loadRouteBackupBtn` |
 | Sharing | Share popover: copy link, export GPX; compact URL state (see below); shared-view prompt | `#shareMainBtn`, `#sharedViewPrompt` |
@@ -64,7 +64,7 @@ reordered regions in the manifest cannot break a link.
 | `munchiesMapsHideIntro` | `true` | intro popup |
 | `offlineMapDetail` | offline tile detail preset (default `standard`) | `#offlineMapDetailSelect` |
 | `quickFeedbackLastSubmit` | timestamp (rate limit) | feedback form |
-| `munchiesmaps_cached_gpx_route_v2` | last imported GPX route incl. hidden / favorite ids (removed when saving a route whose GPX does not fit into localStorage; the saved package then holds it, format unchanged) | route tools |
+| `munchiesmaps_cached_gpx_route_v2` | last imported GPX route incl. hidden / favorite ids and, only when > 0, `hidePoisStartKm` / `hidePoisEndKm` (removed when saving a route whose GPX does not fit into localStorage; the saved package then holds it, format unchanged) | route tools |
 | `munchiesmaps.lastKnownLocation` | `{lat,lng,accuracy,timestamp}` | geolocation |
 | `munchiesmaps.offlineRoutes` | offline routes, fallback when IndexedDB is unavailable (saving a route replaces the stored map in one write) | `js/offline-route-store.js` |
 | `munchiesmaps.savedGpxRoute` | legacy saved route, migrated to IndexedDB on start | migration only |
@@ -73,7 +73,10 @@ reordered regions in the manifest cannot break a link.
 ### IndexedDB
 
 - Database `munchiesmaps-offline`, version `2`, object store `routes` (keyPath `id`).
-- Offline route package `version: '1.2.0'`: `{ id, createdAt, version, route: { gpxRaw, latlngs, bbox, radius }, view, filters, pois, mapTexture, … }`.
+- Offline route package `version: '1.2.0'`: `{ id, createdAt, version, route: { gpxRaw, latlngs, bbox, radius }, view, filters, hiddenPoiIds, favoritePoiIds, pois, mapTexture, … }`.
+  Optional since 2026-12: `hidePoisStartKm`, `hidePoisEndKm` ("Hide first / last … km", numbers in km,
+  0.1 km steps), written only when > 0; a package without them means 0. `pois` still holds every POI near
+  the route, the values are applied when the route is shown.
 
 ### Cache Storage (service worker)
 
@@ -91,7 +94,11 @@ reordered regions in the manifest cannot break a link.
   saved favorite and hidden POI.
 - **Route backup** (`*.json` download): `type: 'munchies-route-backup'`, `schemaVersion: 1`, fields
   `gpxRaw, radiusMeters, hiddenPoiIds, hiddenPoiSnapshots, selectedCategories, selectedRegions,
-  favoritePoiIds, activeRouteSource, routeHash, createdAt` (`js/route-state.js`).
+  favoritePoiIds, activeRouteSource, routeHash, createdAt` (`js/route-state.js`). Optional since 2026-12,
+  after the other fields: `hidePoisStartKm`, `hidePoisEndKm` (km, written only when > 0, so a backup with
+  both at 0 is byte-identical to before; missing or invalid = 0). Covered by `tests/e2e/route-ends.spec.mjs`
+  and `scripts/test_route_modules.mjs`; the compat fixtures (written before the fields existed) keep
+  passing unchanged.
 - **GPX export**: GPX 1.1 with the track and one `wpt` per visible POI (`cmt` keyword per category).
 - **Data files**: `resources/geojson/manifest.json` (`regions[] {id,label,path,country,region,country_label,bbox}`,
   `categories[] {id,label}`) and `resources/geojson/<path>/<category>.geojson` (FeatureCollection of Points,

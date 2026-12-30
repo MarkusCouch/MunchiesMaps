@@ -17,9 +17,10 @@ Live: <https://nightrides.cc/munchiesmaps/>
 - Filters for categories and night availability; the regions in view load automatically
 - Option to include POIs with missing or unknown opening hours
 - **Route tools:** GPX import (POIs near the route), GPX export of visible POIs
-- Hide POIs and mark favorites along a route (`Restore hidden`, `Show favorites only`)
+- Hide POIs and mark favorites along a route (`Restore hidden`, `Show favorites only`), hide the POIs near
+  the first / last km of the route (`Hide first … km`, `Hide last … km`)
 - Save routes locally (IndexedDB) incl. an offline map tile snapshot (`Offline Map detail`)
-- JSON session backup (route, radius, filters, hidden POIs, favorites) – export and re-import
+- JSON session backup (route, radius, filters, hidden POIs, favorites, hidden first / last km) – export and re-import
 - Shareable URLs with compact filter state (see [`URL_STATE.md`](URL_STATE.md))
 - Rain mode (cloud button): radar overlay in Rainy's five intensity classes, POIs hidden, Rainy's direction arrow
   with +1 h … +4 h points (rain movement from radar; otherwise wind at ≈3 km or 10 m, so the arrow also shows
