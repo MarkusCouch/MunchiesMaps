@@ -32,6 +32,51 @@
         "osm_type": "node",
         "vending": "drinks"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8378823,
+          46.0580542
+        ]
+      },
+      "properties": {
+        "id": 13991971498,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.83787,
+          46.0580716
+        ]
+      },
+      "properties": {
+        "id": 13991971499,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8378604,
+          46.0580902
+        ]
+      },
+      "properties": {
+        "id": 13991971500,
+        "osm_type": "node",
+        "vending": "food"
+      }
     }
   ]
 }

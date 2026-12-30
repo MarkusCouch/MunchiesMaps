@@ -418,6 +418,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.892534,
+          46.713205
+        ]
+      },
+      "properties": {
+        "id": 14163399646,
+        "osm_type": "node",
+        "access": "customers"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.2991732,
           46.6202024
         ]
@@ -446,8 +461,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.2230052,
-          46.6789069
+          16.22301,
+          46.6788882
         ]
       },
       "properties": {

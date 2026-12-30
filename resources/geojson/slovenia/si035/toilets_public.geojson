@@ -91,12 +91,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8342729,
-          46.0587579
+          14.8342727,
+          46.0587654
         ]
       },
       "properties": {
         "id": 13094260762,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8327907,
+          46.0587056
+        ]
+      },
+      "properties": {
+        "id": 13975318304,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0213706,
+          46.1772837
+        ]
+      },
+      "properties": {
+        "id": 14081798502,
         "osm_type": "node"
       }
     },

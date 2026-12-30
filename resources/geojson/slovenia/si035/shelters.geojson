@@ -1,4 +1,20 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8645453,
+          46.1359573
+        ]
+      },
+      "properties": {
+        "id": 1535810021,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    }
+  ]
 }

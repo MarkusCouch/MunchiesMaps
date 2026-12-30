@@ -23,8 +23,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8341573,
-          46.0586892
+          14.834157,
+          46.0586948
         ]
       },
       "properties": {
@@ -47,9 +47,10 @@
       "properties": {
         "id": 192944857,
         "osm_type": "way",
-        "name": "Petrol - Litija - Ljubljanska",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Fr 06:00-17:00; Sa 07:00-13:00"
+        "opening_hours": "Mo-Fr 06:00-17:00; Sa 07:00-13:00",
+        "check_date": "2026-12-13"
       }
     },
     {
@@ -142,8 +143,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8328496,
-          46.0587293
+          14.8328505,
+          46.0587353
         ]
       },
       "properties": {
@@ -166,9 +167,10 @@
       "properties": {
         "id": 196776664,
         "osm_type": "way",
-        "name": "MOL - Litija",
+        "name": "MOL",
         "brand": "MOL",
-        "opening_hours": "Mo-Sa 05:00-23:00; Su 08:00-20:00"
+        "opening_hours": "Mo-Sa 05:00-23:00; Su 08:00-20:00",
+        "check_date": "2026-12-13"
       }
     },
     {

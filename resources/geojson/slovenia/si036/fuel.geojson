@@ -23,21 +23,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.3720607,
-          45.9078223
-        ]
-      },
-      "properties": {
-        "id": 2857594298,
-        "osm_type": "node",
-        "opening_hours": "24/7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.6930043,
           46.0142744
         ]
@@ -225,8 +210,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.4000388,
-          45.908176
+          15.3999699,
+          45.9081714
         ]
       },
       "properties": {
@@ -242,8 +227,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.4003656,
-          45.9096221
+          15.4003249,
+          45.9096289
         ]
       },
       "properties": {
@@ -317,8 +302,8 @@
       "properties": {
         "id": 196412482,
         "osm_type": "way",
-        "name": "OMV - Jesenice na dolenjskem",
-        "brand": "OMV",
+        "name": "INA - Jesenice na dolenjskem",
+        "brand": "INA",
         "opening_hours": "24/7"
       }
     },
@@ -334,9 +319,10 @@
       "properties": {
         "id": 196412485,
         "osm_type": "way",
-        "name": "MOL- Krško",
+        "name": "MOL",
         "brand": "MOL",
-        "opening_hours": "24/7"
+        "opening_hours": "06:00-22:00",
+        "check_date": "2026-12-07"
       }
     },
     {
@@ -344,16 +330,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.3711459,
-          45.9077211
+          15.3710952,
+          45.9077226
         ]
       },
       "properties": {
         "id": 196412490,
         "osm_type": "way",
-        "name": "OMV - Raka",
-        "brand": "OMV",
-        "opening_hours": "Oct-May: Mo-Su 06:00-22:00; Jun-Sep: Mo-Su 06:00-24:00"
+        "name": "MOL",
+        "brand": "MOL",
+        "opening_hours": "Oct-May: Mo-Su 06:00-22:00; Jun-Sep: Mo-Su 06:00-24:00",
+        "check_date": "2026-12-06"
       }
     },
     {
@@ -368,9 +355,10 @@
       "properties": {
         "id": 196412491,
         "osm_type": "way",
-        "name": "OMV - Senovo",
-        "brand": "OMV",
-        "opening_hours": "Mo-Sa 06:00-22:00; Su 07:00-21:00; PH 07:00-21:00"
+        "name": "MOL",
+        "brand": "MOL",
+        "opening_hours": "Mo-Fr 06:00-21:00; Sa 07:00-20:00; Su 08:00-20:00",
+        "check_date": "2026-12-07"
       }
     },
     {
@@ -378,16 +366,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.5954407,
-          45.9136045
+          15.5954423,
+          45.9136056
         ]
       },
       "properties": {
         "id": 281775638,
         "osm_type": "way",
-        "name": "MOL - Brežice",
+        "name": "MOL",
         "brand": "MOL",
-        "opening_hours": "Mo-Su 06:00-22:00"
+        "opening_hours": "Mo-Su 06:00-22:00",
+        "check_date": "2026-12-07"
       }
     },
     {
