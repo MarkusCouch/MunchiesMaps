@@ -44,7 +44,8 @@ You can optionally limit a run:
 - `--allow-empty-overwrite` let an empty result replace a file that has POIs (see "No silent data loss" below)
 - `--endpoint-state <file>` keep endpoint health in a JSON file shared by several processes (default
   `$OVERPASS_ENDPOINT_STATE`; used by `fetch_stale_overpass.py` and `scripts/retry_failed_fetches.py`)
-- `--time-budget-minutes <n>` start no new region/category after n minutes; the rest is reported as not started
+- `--time-budget-minutes <n>` finish within n minutes: no request starts that could still run after that (one
+  request can take up to connect 20 s + read timeout 210 s + jitter, 232 s); tasks left over are reported as not started
 
 Examples:
 
@@ -75,12 +76,13 @@ failures were empty results that kept the existing file.
 - **Read timeout** = the query's `[timeout:N]` (`overpass.timeout`, 180 s) + 30 s, so the client does not give up
   on a query the server is still running (and start it again on the next server). The smoke test uses
   `[timeout:25]` and 55 s.
-- **Demotion:** an endpoint that fails 2 requests in a row (timeout, connection error, HTTP 5xx/406/429, non-JSON
+- **Demotion:** an endpoint that fails 2 requests in a row (timeout, connection error, HTTP 5xx/406, non-JSON
   answer) is not used again for the rest of the run while another endpoint is available. If all endpoints are
   demoted, all get a fresh start. A 400 (query error) does not count against the endpoint. With
   `--endpoint-state` the demotions carry over between the per-file processes of the stale refresh.
-- **HTTP 429:** the endpoint cools down for `Retry-After` seconds (default 60, at most 300). Other endpoints are
-  tried first; the cooling one is only used again once its wait is over.
+- **HTTP 429:** the endpoint is busy, not broken: it only pauses for `Retry-After` seconds (default 60, at most
+  300) and does not count towards demotion. Other endpoints are tried first; the paused one is only used again
+  once its wait is over.
 - **Runtime errors:** Overpass can answer HTTP 200 with a `remark` like `runtime error: Query timed out` or
   `... out of memory` and incomplete elements. Such an answer is a failure (status `runtime_error`), never written,
   and the query is tried on at most 2 endpoints (it is usually too big, not the server's fault). Other remarks are
@@ -97,10 +99,11 @@ Before this, a dead first endpoint cost 90 s per request: in the scheduled run o
   a region really lost all POIs of a category, refresh it on purpose:
   `python fetch_data/fetch_overpass.py --regions <id> --layers <category> --allow-empty-overwrite`.
 - `scripts/compare_geojson_counts.py` compares the POI count of every changed file with `HEAD` before a data PR or
-  commit (see `.github/workflows/README.md`): a file that **dropped to 0**, was **removed** or is **invalid**
-  blocks the write-back (`--fail-on-severe`); a file with **at least 50 POIs that lost more than 30 %** is listed in
-  the PR body for the reviewer but does not block (retagging in OpenStreetMap can be real). Thresholds:
-  `--min-base` and `--max-loss`.
+  commit (see `.github/workflows/README.md`). A file that **dropped to 0**, was **removed** or is **invalid** is
+  reset to `HEAD` and listed, and the other files go ahead (`--revert-severe`, used by the PR jobs);
+  `--fail-on-severe` fails instead (used per country in `fetch_matrix.yml`, which then leaves that country out).
+  A file with **at least 50 POIs that lost more than 30 %** is listed in the PR body for the reviewer but stays in
+  (retagging in OpenStreetMap can be real). Thresholds: `--min-base` and `--max-loss`.
 
 ## Adding a country without regions
 

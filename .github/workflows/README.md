@@ -11,8 +11,13 @@ Automation for keeping GeoJSON data up to date.
 - Manual runs: **Actions → (workflow) → Run workflow**.
 
 All fetch workflows set `PYTHONUNBUFFERED=1` (log lines carry their real time), have `timeout-minutes` on their
-jobs, and only the job that opens the pull request (or commits) gets `contents: write` / `pull-requests: write`.
-`peter-evans/create-pull-request` is pinned by commit SHA (v6.1.0).
+jobs, and only the job that opens the pull request (or commits) gets `contents: write` / `pull-requests: write`
+(plus `actions: write` to start CI, see below). `peter-evans/create-pull-request` is pinned by commit SHA (v6.1.0).
+
+Time budgets: the fetch scripts get `--time-budget-minutes` well below the job's `timeout-minutes` and start no
+Overpass request that could still run after the budget (one request can take up to 232 s), so a job ends with
+its results uploaded instead of being killed: `fetch_overpass.yml` and `fetch_matrix.yml` 270 of 330 minutes,
+`fetch_matrix.yml` retries 150 of 180, `fetch_missing_matrix.yml` 270 of 330, the stale refresh below.
 
 ## What a data pull request shows
 
@@ -20,12 +25,20 @@ Before every data PR or commit, `scripts/compare_geojson_counts.py` compares the
 `main` (`HEAD` of the checkout). The PR body contains the run parameters and this report:
 
 - number of changed files and POIs before → after,
-- a table of suspicious files: **dropped to 0**, **removed**, **invalid** (these block the PR or commit: the
-  fetcher never writes an empty result over a file with POIs, so they mean a bug), and **at least 50 POIs with more
-  than 30 % lost** (listed for the reviewer, not blocking: retagging in OpenStreetMap can be real).
+- a table of suspicious files: **dropped to 0**, **removed**, **invalid** (the fetcher never writes an empty result
+  over a file with POIs, so they mean a bug: such files are reset to `main` and listed as "left out of this update",
+  the other files go ahead), and **at least 50 POIs with more than 30 % lost** (listed for the reviewer, but kept:
+  retagging in OpenStreetMap can be real).
 
-The same report goes to the job summary. In `fetch_matrix.yml` a country with a blocking finding is left out of the
-combined PR, like a country that fails the plausibility check.
+The same report goes to the job summary, with a warning per left-out file. In `fetch_matrix.yml` each country job
+also checks its own files first: a country with such a file is left out of the combined PR, like a country that
+fails the plausibility check. The combined PR is opened even if the retry job failed or ran out of time (with the
+files fetched so far; the PR body names the retry result).
+
+**CI on data PRs:** a pull request opened with `GITHUB_TOKEN` does not start any workflow. The PR jobs therefore
+start `ci.yml` on the PR branch with `gh workflow run ci.yml --ref <branch>` (a `workflow_dispatch`, which
+`GITHUB_TOKEN` may trigger) whenever create-pull-request created or updated the PR; its checks show on the PR's
+commit. If that step fails, start it by hand: **Actions → CI → Run workflow**, branch = the PR branch.
 
 After a data PR is merged, `seo-pages.yml` regenerates `map/` and `sitemap.xml` (push to `main` touching
 `resources/geojson/**`). A `direct_commit` from `fetch_overpass.yml` is pushed with `GITHUB_TOKEN` and therefore does
@@ -127,7 +140,7 @@ Every Monday at 02:17 UTC, with these values:
 | `exclude_empty` | true | The ~258 valid empty files are refreshed by age like the others (once every 4 weeks), not on every run with 2–4 fallback queries each. |
 | `retry_attempts` / `recovery_rounds` | 2 / 1 | Endpoint failover already happens inside each attempt. |
 | `max-parallel` | 3 | At most three countries query Overpass at the same time. |
-| time budget | 240 min per country job (`timeout-minutes: 300`), recovery 110 min (150) | The script starts no new file after the budget; the rest stays stale for next week, and what was fetched is still uploaded. |
+| time budget | 240 min per country job (`timeout-minutes: 300`), recovery 85 min (150) | No attempt starts without room for one worst-case request, and each per-file process gets the rest of the budget; files left over stay stale for next week, and what was fetched is still uploaded. |
 
 Estimate behind the numbers: 30–60 s per file with working endpoints (Kyrgyzstan, 10 country-wide files: at most
 29 s each in the manual `fetch_matrix.yml` run of 19 November 2026, after a 16-minute smoke test; December's
@@ -136,10 +149,13 @@ The biggest weekly share is Turkey with about 210 files: 1.8–3.5 h, under the 
 together: about 1,250 files × 45 s ≈ 16 h of fetching, about 5–6 h with three countries in parallel. That is
 roughly 1,300–1,500 Overpass requests per week, at most three at a time.
 
-Runs never overlap (`concurrency: fetch-stale-matrix`, a second run waits). Weekly runs reuse the branch
-`data/stale-refresh`: if last week's PR is still open, it is updated rather than a second one opened (its files
-are simply fetched again). The `create-pr` job also regenerates `manifest.json` (region bounding boxes follow the
-refreshed POIs), runs the integrity and plausibility checks and the POI count comparison.
+Runs never overlap (`concurrency: fetch-stale-matrix`, a second run waits). Weekly runs write to the branch
+`data/stale-refresh`. create-pull-request rebuilds that branch from `main`, so a new run would replace an
+unmerged week: **while a PR from `data/stale-refresh` is open, the weekly run is skipped** (notice in the job
+summary). Merge the weekly PR within the week; a skipped week's group comes again four weeks later, or run it by
+hand. The `create-pr` job resets files with a blocking count finding to `main`, then regenerates `manifest.json`
+(region bounding boxes follow the refreshed POIs), runs the integrity and plausibility checks, opens the PR and
+starts CI on it.
 
 ### Manual run
 
@@ -152,6 +168,8 @@ refreshed POIs), runs the integrity and plausibility checks and the POI count co
 - `max_targets` (optional limit; problem files first, then the oldest files)
 - `rotation_slots` (`4` = the weekly selection of the current week, `0` = off, default)
 - `exclude_empty` (default off: valid empty files are refetched on every run, as before)
+- `replace_open_pr` (default off: the run opens its own PR on `data/stale-refresh-<run>`; on: it writes to
+  `data/stale-refresh` and replaces an open weekly PR)
 
 Behavior:
 - Build stale targets with `scripts/check_stale_json.py` (selection printed in the job summary).
@@ -165,6 +183,7 @@ Behavior:
 
 Examples:
 - Same selection as this week's scheduled run: `days=21`, `max_targets=1400`, `rotation_slots=4`, `exclude_empty=true`
+  (add `replace_open_pr=true` to put it into the weekly PR instead of a separate one)
 - Refresh files older than 30 days: `days=30`
 - Full refresh all expected files: `days=-1`
 - Only Germany: `country=germany`
