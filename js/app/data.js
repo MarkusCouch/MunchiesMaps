@@ -298,7 +298,5 @@ export function resetAllFilters() {
   setMinPoiZoom(DEFAULT_MIN_POI_ZOOM);
   updateClusteringForViewport();
   triggerApplyFilters();
-  if (typeof debouncedUrlUpdate === 'function') {
-    debouncedUrlUpdate();
-  }
+  debouncedUrlUpdate();
 }

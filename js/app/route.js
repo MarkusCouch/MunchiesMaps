@@ -365,9 +365,7 @@ export async function applyCurrentMapFiltersAndClustering({ refreshRouteClusteri
   } else {
     updateClusteringForViewport();
   }
-  if (typeof debouncedUrlUpdate === 'function') {
-    debouncedUrlUpdate();
-  }
+  debouncedUrlUpdate();
 }
 
 export function setGpxUiMode(mode) {

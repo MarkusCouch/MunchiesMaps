@@ -55,9 +55,7 @@ export function setupThemeToggle() {
     const isDark = toggle.checked;
     applyTheme(isDark);
     localStorage.setItem(THEME_KEY, isDark ? 'dark' : 'light');
-    if (typeof debouncedUrlUpdate === 'function') {
-      debouncedUrlUpdate();
-    }
+    debouncedUrlUpdate();
   });
 }
 

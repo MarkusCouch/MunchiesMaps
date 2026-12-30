@@ -44,9 +44,7 @@ export function renderChecklist(containerId, items, selectedSet, setName) {
         selectedSet.delete(item.id);
       }
       triggerApplyFilters();
-      if (typeof debouncedUrlUpdate === 'function') {
-        debouncedUrlUpdate();
-      }
+      debouncedUrlUpdate();
     });
     let dot = null;
     if (setName === 'cat') {
@@ -65,18 +63,14 @@ export function selectAll(items, set, containerId, setName) {
   items.forEach(v => set.add(v.id));
   renderChecklist(containerId, items, set, setName);
   triggerApplyFilters();
-  if (typeof debouncedUrlUpdate === 'function') {
-    debouncedUrlUpdate();
-  }
+  debouncedUrlUpdate();
 }
 
 export function selectNone(set, containerId, setName, items) {
   set.clear();
   renderChecklist(containerId, items, set, setName);
   triggerApplyFilters();
-  if (typeof debouncedUrlUpdate === 'function') {
-    debouncedUrlUpdate();
-  }
+  debouncedUrlUpdate();
 }
 
 // Ids of the manifest regions whose bbox intersects the bounds, in manifest order.

@@ -89,7 +89,7 @@ export function setupMinPoiZoomControl() {
   const applyMinPoiZoom = () => {
     setMinPoiZoom(input.value);
     updateClusteringForViewport();
-    if (typeof debouncedUrlUpdate === 'function') debouncedUrlUpdate();
+    debouncedUrlUpdate();
   };
 
   input.value = String(minPoiZoom);
@@ -121,9 +121,7 @@ export function setupBadgeToggle() {
     appState.showBadges = toggle.checked;
     updateBadgeDependentToggles(toggle.checked, true);
     updateClusteringForViewport();
-    if (typeof debouncedUrlUpdate === 'function') {
-      debouncedUrlUpdate();
-    }
+    debouncedUrlUpdate();
   });
   updateBadgeDependentToggles(toggle.checked, false);
 }
@@ -135,9 +133,7 @@ export function setupHideNoBadgesToggle() {
   toggle.addEventListener('change', () => {
     appState.hideNoBadges = toggle.checked;
     updateClusteringForViewport();
-    if (typeof debouncedUrlUpdate === 'function') {
-      debouncedUrlUpdate();
-    }
+    debouncedUrlUpdate();
   });
 }
 
@@ -148,9 +144,7 @@ export function setupIncludeMissingToggle() {
   toggle.addEventListener('change', () => {
     appState.includeMissingData = toggle.checked;
     updateClusteringForViewport();
-    if (typeof debouncedUrlUpdate === 'function') {
-      debouncedUrlUpdate();
-    }
+    debouncedUrlUpdate();
   });
 }
 
