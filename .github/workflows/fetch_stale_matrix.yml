@@ -1,6 +1,12 @@
 name: Fetch Stale GeoJSON (Matrix)
 
+# Rolling refresh of the POI data (see .github/workflows/README.md).
+# Every Monday: the files of this week's rotation group (one quarter of all files) that are older than
+# 21 days, oldest first, at most 1400, are fetched again and proposed in one pull request. Every file
+# comes up once every four weeks. Manual runs keep the old behaviour unless the inputs say otherwise.
 on:
+  schedule:
+    - cron: "17 2 * * 1"
   workflow_dispatch:
     inputs:
       country:
@@ -14,7 +20,7 @@ on:
       days:
         description: "Refresh files older than this number of days. Use -1 to refresh all files."
         required: true
-        default: "30"
+        default: "21"
         type: string
       retry_attempts:
         description: "Retry attempts per target within each fetch run"
@@ -27,23 +33,52 @@ on:
         default: "2"
         type: string
       max_targets:
-        description: "Optional max targets for test runs"
+        description: "Optional max targets (problem files first, then the oldest)"
         required: false
         type: string
+      rotation_slots:
+        description: "Take only this week's group of N files (4 = like the weekly run, 0 = off)"
+        required: false
+        default: "0"
+        type: string
+      exclude_empty:
+        description: "Treat valid empty files by age instead of refetching them every time"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
+
+# Two refreshes never run at the same time (a second one waits until the first is done).
+concurrency:
+  group: fetch-stale-matrix
+  cancel-in-progress: false
+
+env:
+  PYTHONUNBUFFERED: "1"
+  # Values of the weekly run; a manual run takes its inputs.
+  REFRESH_DAYS: ${{ github.event_name == 'schedule' && '21' || inputs.days }}
+  REFRESH_MAX_TARGETS: ${{ github.event_name == 'schedule' && '1400' || inputs.max_targets }}
+  REFRESH_ROTATION_SLOTS: ${{ github.event_name == 'schedule' && '4' || inputs.rotation_slots }}
+  REFRESH_EXCLUDE_EMPTY: ${{ github.event_name == 'schedule' && 'true' || inputs.exclude_empty }}
+  REFRESH_RETRY_ATTEMPTS: ${{ github.event_name == 'schedule' && '2' || inputs.retry_attempts }}
+  REFRESH_RECOVERY_ROUNDS: ${{ github.event_name == 'schedule' && '1' || inputs.recovery_rounds }}
+  # Per country job: start no new file after 240 minutes, so results are uploaded before the job limit.
+  FETCH_TIME_BUDGET_MINUTES: "240"
+  RECOVERY_TIME_BUDGET_MINUTES: "110"
 
 jobs:
   prepare:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     outputs:
       matrix: ${{ steps.matrix.outputs.matrix }}
       has_targets: ${{ steps.matrix.outputs.has_targets }}
     steps:
       - uses: actions/checkout@v4
         with:
+          # File ages come from the last commit per file: this needs the full history.
           fetch-depth: 0
 
       - uses: actions/setup-python@v5
@@ -54,39 +89,42 @@ jobs:
 
       - name: Validate inputs
         env:
-          DAYS: "${{ inputs.days }}"
-          RETRY: "${{ inputs.retry_attempts }}"
-          RECOVERY: "${{ inputs.recovery_rounds }}"
           COUNTRY: "${{ inputs.country }}"
         run: |
           python - <<'PY'
           import os
 
-          def intv(k):
-              return int(os.environ[k])
+          def intv(k, default=None):
+              value = os.environ.get(k, "").strip()
+              if not value and default is not None:
+                  return default
+              return int(value)
 
-          d = intv("DAYS")
-          r = intv("RETRY")
-          rr = intv("RECOVERY")
+          d = intv("REFRESH_DAYS")
+          r = intv("REFRESH_RETRY_ATTEMPTS")
+          rr = intv("REFRESH_RECOVERY_ROUNDS")
+          slots = intv("REFRESH_ROTATION_SLOTS", 0)
+          if os.environ.get("REFRESH_MAX_TARGETS", "").strip():
+              assert intv("REFRESH_MAX_TARGETS") > 0, "max_targets must be >0"
           assert (d == -1 or d > 0), "days must be -1 or >0"
           assert r > 0, "retry_attempts must be >0"
           assert rr >= 0, "recovery_rounds must be >=0"
+          assert slots >= 0, "rotation_slots must be >=0"
           if d == -1 and not os.environ.get("COUNTRY", "").strip():
               print("[warning] Full stale refresh for all countries requested with days=-1. This may create a very large workflow run.")
           PY
 
       - name: Build stale matrix inputs
         env:
-          DAYS: "${{ inputs.days }}"
           COUNTRY: "${{ inputs.country }}"
           CATEGORY: "${{ inputs.category }}"
-          MAX_TARGETS: "${{ inputs.max_targets }}"
         run: |
+          set -euo pipefail
           PREPARE_DIR="$RUNNER_TEMP/stale-prepare"
           mkdir -p "$PREPARE_DIR/stale-targets-by-country"
           args=(
             --config fetch_data/config.yml
-            --days "$DAYS"
+            --days "$REFRESH_DAYS"
             --output "$PREPARE_DIR/stale_targets.json"
           )
 
@@ -98,23 +136,25 @@ jobs:
             args+=(--category "$CATEGORY")
           fi
 
-          python scripts/check_stale_json.py "${args[@]}"
-
-          if [ -n "$MAX_TARGETS" ]; then
-            python - <<'PY'
-          import json
-          import os
-
-          p = os.path.join(os.environ["RUNNER_TEMP"], "stale-prepare", "stale_targets.json")
-          m = int(os.environ["MAX_TARGETS"])
-
-          with open(p, "r", encoding="utf-8") as f:
-              data = json.load(f)
-
-          with open(p, "w", encoding="utf-8") as f:
-              json.dump(data[:m], f, indent=2)
-          PY
+          if [ -n "$REFRESH_MAX_TARGETS" ]; then
+            args+=(--max-targets "$REFRESH_MAX_TARGETS")
           fi
+
+          if [ -n "$REFRESH_ROTATION_SLOTS" ] && [ "$REFRESH_ROTATION_SLOTS" != "0" ]; then
+            args+=(--rotation-slots "$REFRESH_ROTATION_SLOTS")
+          fi
+
+          if [ "$REFRESH_EXCLUDE_EMPTY" = "true" ]; then
+            args+=(--exclude-empty)
+          fi
+
+          python scripts/check_stale_json.py "${args[@]}" | tee "$PREPARE_DIR/selection.txt"
+          {
+            echo "### Stale target selection"
+            echo '```'
+            cat "$PREPARE_DIR/selection.txt"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
 
           python scripts/split_stale_targets.py \
             --input "$PREPARE_DIR/stale_targets.json" \
@@ -145,8 +185,11 @@ jobs:
     if: needs.prepare.outputs.has_targets == 'true'
     strategy:
       fail-fast: false
+      # At most three countries query Overpass at the same time.
+      max-parallel: 3
       matrix: ${{ fromJson(needs.prepare.outputs.matrix) }}
     runs-on: ubuntu-latest
+    timeout-minutes: 300
     name: Fetch stale data (${{ matrix.country }})
     steps:
       - uses: actions/checkout@v4
@@ -166,7 +209,6 @@ jobs:
           # Pass expressions via env instead of interpolating them into the script.
           MATRIX_TARGETS_FILE: ${{ matrix.targets_file }}
           MATRIX_COUNTRY: ${{ matrix.country }}
-          RETRY_ATTEMPTS: ${{ inputs.retry_attempts }}
         run: |
           TARGETS_FILE="$RUNNER_TEMP/stale-prepare/$MATRIX_TARGETS_FILE"
           export TARGETS_FILE
@@ -193,7 +235,10 @@ jobs:
           print(sum(1 for i in all_t if i.get("country") == country))
           PY
           )
-          python fetch_data/fetch_stale_overpass.py --config fetch_data/config.yml --targets "$TARGETS_FILE" --retry-attempts "$RETRY_ATTEMPTS" --retry-sleep 30 --output-dir "$FETCHED_DIR" --failed-output "$FAILED_FILE" --total-country-targets "$COUNTRY_TOTAL" --skip-smoke-test --skip-manifest --debug
+          python fetch_data/fetch_stale_overpass.py --config fetch_data/config.yml --targets "$TARGETS_FILE" \
+            --retry-attempts "$REFRESH_RETRY_ATTEMPTS" --retry-sleep 30 --output-dir "$FETCHED_DIR" \
+            --failed-output "$FAILED_FILE" --total-country-targets "$COUNTRY_TOTAL" --skip-smoke-test --skip-manifest \
+            --endpoint-state "$RUNNER_TEMP/endpoint-state.json" --time-budget-minutes "$FETCH_TIME_BUDGET_MINUTES" --debug
           export FETCHED_DIR
           python - <<'PY'
           import os
@@ -219,19 +264,22 @@ jobs:
           PY
 
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: fetched-initial-${{ matrix.country }}
           path: ${{ runner.temp }}/fetched/${{ matrix.country }}
 
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: failed-initial-${{ matrix.country }}
           path: ${{ runner.temp }}/failed/${{ matrix.country }}.json
 
   recovery:
     needs: [prepare, fetch]
-    if: ${{ always() && needs.prepare.outputs.has_targets == 'true' && fromJson(inputs.recovery_rounds) > 0 }}
+    if: ${{ always() && needs.prepare.outputs.has_targets == 'true' && fromJson(github.event_name == 'schedule' && '1' || inputs.recovery_rounds) > 0 }}
     runs-on: ubuntu-latest
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
 
@@ -246,9 +294,6 @@ jobs:
           path: ${{ runner.temp }}/artifacts-download
 
       - name: Recovery rounds (sequential)
-        env:
-          RECOVERY_ROUNDS: "${{ inputs.recovery_rounds }}"
-          RETRY_ATTEMPTS: "${{ inputs.retry_attempts }}"
         run: |
           mkdir -p "$RUNNER_TEMP/recovery-current"
           python - <<'PY'
@@ -258,10 +303,16 @@ jobs:
 
           items = []
           seen = set()
+          skipped = 0
           for path in glob.glob(os.path.join(os.environ["RUNNER_TEMP"], "artifacts-download", "failed-initial-*", "*.json")):
               with open(path, "r", encoding="utf-8") as f:
                   data = json.load(f)
               for item in data:
+                  # Not retried: empty results that kept the existing file, and targets not started
+                  # because of the time budget (they stay stale and come again next week).
+                  if item.get("retryable") is False:
+                      skipped += 1
+                      continue
                   key = (item.get("country"), item.get("region"), item.get("category"), item.get("path"))
                   if key in seen:
                       continue
@@ -271,7 +322,7 @@ jobs:
           out = os.path.join(os.environ["RUNNER_TEMP"], "recovery-current", "targets.json")
           with open(out, "w", encoding="utf-8") as f:
               json.dump(items, f, indent=2)
-          print(f"Recovery targets: {len(items)}")
+          print(f"Recovery targets: {len(items)} (not retried: {skipped})")
           PY
 
           count=$(python - <<'PY'
@@ -295,9 +346,23 @@ jobs:
             exit 0
           fi
 
-          for round in $(seq 1 "$RECOVERY_ROUNDS"); do
-            python fetch_data/fetch_stale_overpass.py --config fetch_data/config.yml --targets "$RUNNER_TEMP/recovery-current/targets.json" --retry-attempts "$RETRY_ATTEMPTS" --retry-sleep 30 --output-dir "$RUNNER_TEMP/recovery-round-${round}/fetched" --failed-output "$RUNNER_TEMP/recovery-round-${round}/failed/failed.json"
-            cp "$RUNNER_TEMP/recovery-round-${round}/failed/failed.json" "$RUNNER_TEMP/recovery-current/targets.json"
+          round_budget=$(( RECOVERY_TIME_BUDGET_MINUTES / REFRESH_RECOVERY_ROUNDS ))
+          for round in $(seq 1 "$REFRESH_RECOVERY_ROUNDS"); do
+            python fetch_data/fetch_stale_overpass.py --config fetch_data/config.yml --targets "$RUNNER_TEMP/recovery-current/targets.json" \
+              --retry-attempts "$REFRESH_RETRY_ATTEMPTS" --retry-sleep 30 --output-dir "$RUNNER_TEMP/recovery-round-${round}/fetched" \
+              --failed-output "$RUNNER_TEMP/recovery-round-${round}/failed/failed.json" --skip-smoke-test --skip-manifest \
+              --endpoint-state "$RUNNER_TEMP/endpoint-state.json" --time-budget-minutes "$round_budget"
+            python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          temp = Path(os.environ["RUNNER_TEMP"])
+          rounds = sorted(temp.glob("recovery-round-*/failed/failed.json"), key=lambda p: int(p.parts[-3].rsplit("-", 1)[1]))
+          failed = json.loads(rounds[-1].read_text(encoding="utf-8"))
+          retry = [item for item in failed if item.get("retryable") is not False]
+          (temp / "recovery-current" / "targets.json").write_text(json.dumps(retry, indent=2), encoding="utf-8")
+          PY
             count=$(python -c 'import json, os, pathlib; p = pathlib.Path(os.environ["RUNNER_TEMP"]) / "recovery-current" / "targets.json"; print(len(json.loads(p.read_text(encoding="utf-8"))))')
             if [ "$count" = "0" ]; then
               echo "No targets left after recovery round $round"
@@ -306,6 +371,7 @@ jobs:
           done
 
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: recovery-artifacts
           path: ${{ runner.temp }}/recovery-round-*
@@ -314,6 +380,11 @@ jobs:
     needs: [prepare, fetch, recovery]
     if: ${{ always() && needs.prepare.result == 'success' && needs.prepare.outputs.has_targets == 'true' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # The only job that writes: it commits the refreshed files and opens the pull request.
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v4
 
@@ -374,25 +445,51 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: GeoJSON plausibility check
+      - name: Regenerate manifest and check plausibility
         if: steps.changes.outputs.has_changes == 'true'
         run: |
+          set -euo pipefail
           pip install -r fetch_data/requirements.txt
+          # Region bounding boxes in the manifest follow the refreshed POIs.
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, "fetch_data")
+          import fetch_overpass as f
+          config = f.load_config()
+          f.save_manifest(f.normalize_regions(config), config.get("categories") or {})
+          PY
+          python scripts/check_geojson_integrity.py
           python scripts/check_geojson_plausibility.py
 
-      - uses: peter-evans/create-pull-request@v6
+      - name: Compare POI counts with main
+        if: steps.changes.outputs.has_changes == 'true'
+        env:
+          COUNTRY: ${{ inputs.country }}
+          CATEGORY: ${{ inputs.category }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          python scripts/compare_geojson_counts.py --fail-on-severe --markdown-output "$RUNNER_TEMP/counts.md"
+          {
+            echo "Automated refresh of stale GeoJSON files (\`fetch_stale_matrix.yml\`, trigger: \`$EVENT\`)."
+            echo
+            echo "- days: \`$REFRESH_DAYS\` | max_targets: \`${REFRESH_MAX_TARGETS:-none}\` | rotation_slots: \`${REFRESH_ROTATION_SLOTS:-0}\` | exclude_empty: \`$REFRESH_EXCLUDE_EMPTY\`"
+            echo "- country filter: \`${COUNTRY:-all}\` | category filter: \`${CATEGORY:-all}\`"
+            echo "- retry_attempts: \`$REFRESH_RETRY_ATTEMPTS\` | recovery_rounds: \`$REFRESH_RECOVERY_ROUNDS\`"
+            echo "- Workflow run: $RUN_URL"
+            echo "- File age = last commit date per file (\`git log\`, full history)."
+            echo
+            cat "$RUNNER_TEMP/counts.md"
+          } > "$RUNNER_TEMP/pr-body.md"
+
+      - uses: peter-evans/create-pull-request@c5a7806660adbe173f04e3e038b0ccdcd758773c # v6.1.0
         if: steps.changes.outputs.has_changes == 'true'
         with:
-          branch: data/stale-refresh-${{ github.run_id }}-${{ github.run_attempt }}
+          # Weekly runs reuse one branch: an unmerged refresh PR is updated instead of a second one opening.
+          branch: ${{ github.event_name == 'schedule' && 'data/stale-refresh' || format('data/stale-refresh-{0}-{1}', github.run_id, github.run_attempt) }}
           title: Refresh stale GeoJSON data
           commit-message: Refresh stale GeoJSON data
           add-paths: |
             resources/geojson
-          body: |
-            Automated stale GeoJSON refresh.
-            - days: `${{ inputs.days }}`
-            - country filter: `${{ inputs.country || 'all' }}`
-            - category filter: `${{ inputs.category || 'all' }}`
-            - retry_attempts: `${{ inputs.retry_attempts }}`
-            - recovery_rounds: `${{ inputs.recovery_rounds }}`
-            Age calculation uses `git log -1 --format=%cI -- <path>`.
+          body-path: ${{ runner.temp }}/pr-body.md

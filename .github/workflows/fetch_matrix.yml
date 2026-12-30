@@ -25,8 +25,10 @@ on:
         type: boolean
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
+
+env:
+  PYTHONUNBUFFERED: "1"
 
 concurrency:
   group: fetch-matrix-${{ github.ref }}
@@ -36,6 +38,7 @@ jobs:
   prepare-matrix:
     name: Prepare country matrix
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     outputs:
       matrix: ${{ steps.build.outputs.matrix }}
       has_countries: ${{ steps.build.outputs.has_countries }}
@@ -120,8 +123,13 @@ jobs:
     needs: prepare-matrix
     if: needs.prepare-matrix.outputs.has_countries == 'true'
     runs-on: ubuntu-latest
+    # The fetch starts no new region/category after 300 minutes (--time-budget-minutes), so the
+    # results are uploaded before this limit.
+    timeout-minutes: 330
     strategy:
       fail-fast: false
+      # At most three countries query Overpass at the same time.
+      max-parallel: 3
       matrix: ${{ fromJson(needs.prepare-matrix.outputs.matrix) }}
 
     steps:
@@ -147,7 +155,8 @@ jobs:
             fetch_data/fetch_overpass.py \
             fetch_data/fetch_missing_overpass.py \
             scripts/check_geojson_integrity.py \
-            scripts/check_geojson_plausibility.py
+            scripts/check_geojson_plausibility.py \
+            scripts/compare_geojson_counts.py
 
       - name: Run filtered fetch for matrix country
         id: run_fetch
@@ -161,7 +170,7 @@ jobs:
           mkdir -p artifacts/fetch-failures
           failure_file="artifacts/fetch-failures/fetch-failures-${{ matrix.country }}.jsonl"
           : > "${failure_file}"
-          cmd=(python fetch_data/fetch_overpass.py --countries "${{ matrix.country }}" --failure-log-jsonl "${failure_file}")
+          cmd=(python fetch_data/fetch_overpass.py --countries "${{ matrix.country }}" --failure-log-jsonl "${failure_file}" --time-budget-minutes 300)
 
           if [ -n "${INPUT_LAYERS}" ]; then
             cmd+=(--layers "${INPUT_LAYERS}")
@@ -194,7 +203,15 @@ jobs:
         run: |
           set +e
           python scripts/check_geojson_plausibility.py --countries "${{ matrix.country }}"
-          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+          plausibility_exit=$?
+          # Backstop: a file that dropped to 0 POIs, vanished or broke keeps this country out of the PR.
+          python scripts/compare_geojson_counts.py --fail-on-severe
+          counts_exit=$?
+          if [ "$plausibility_exit" -ne 0 ] || [ "$counts_exit" -ne 0 ]; then
+            echo "exit_code=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "exit_code=0" >> "$GITHUB_OUTPUT"
+          fi
           exit 0
 
       - name: Append compact job summary
@@ -255,7 +272,7 @@ jobs:
       - name: Fail when plausibility check failed
         if: steps.plausibility.outputs.exit_code != '' && steps.plausibility.outputs.exit_code != '0'
         run: |
-          echo "::error::Plausibility check failed for ${{ matrix.country }}; its GeoJSON changes were left out of the combined PR. See the errors above."
+          echo "::error::Plausibility or POI count check failed for ${{ matrix.country }}; its GeoJSON changes were left out of the combined PR. See the errors above."
           exit 1
 
   retry_failed_fetches:
@@ -263,6 +280,7 @@ jobs:
     needs: [prepare-matrix, fetch-by-country]
     if: always() && needs.prepare-matrix.outputs.has_countries == 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 180
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -358,6 +376,11 @@ jobs:
     needs: [prepare-matrix, fetch-by-country, retry_failed_fetches]
     if: always() && needs.prepare-matrix.outputs.has_countries == 'true' && github.event.inputs.dry_run != 'true' && needs.retry_failed_fetches.result == 'success'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # The only job that writes: it commits the combined files and opens the pull request.
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -417,21 +440,36 @@ jobs:
           fi
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
+      - name: Compare POI counts with main
+        if: steps.combined_changes.outputs.changed == 'true'
+        env:
+          INPUT_COUNTRIES: ${{ github.event.inputs.countries || '' }}
+          INPUT_LAYERS: ${{ github.event.inputs.layers || '' }}
+          INPUT_REGIONS: ${{ github.event.inputs.regions || '' }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          python scripts/compare_geojson_counts.py --fail-on-severe --markdown-output "$RUNNER_TEMP/counts.md"
+          {
+            echo "Automated GeoJSON update from matrix fetch jobs."
+            echo
+            echo "- Countries input: \`${INPUT_COUNTRIES}\`"
+            echo "- Layers input: \`${INPUT_LAYERS}\`"
+            echo "- Regions input: \`${INPUT_REGIONS}\`"
+            echo "- Workflow run: $RUN_URL"
+            echo
+            echo "Matrix country jobs executed independently and their resulting GeoJSON updates were combined into this single pull request."
+            echo
+            cat "$RUNNER_TEMP/counts.md"
+          } > "$RUNNER_TEMP/pr-body.md"
+
       - name: Create combined pull request
         if: steps.combined_changes.outputs.changed == 'true'
-        uses: peter-evans/create-pull-request@v6
+        uses: peter-evans/create-pull-request@c5a7806660adbe173f04e3e038b0ccdcd758773c # v6.1.0
         with:
           commit-message: "Update GeoJSON data from matrix fetch"
           title: "Update GeoJSON data from matrix fetch"
-          body: |
-            Automated GeoJSON update from matrix fetch jobs.
-
-            - Countries input: `${{ github.event.inputs.countries || '' }}`
-            - Layers input: `${{ github.event.inputs.layers || '' }}`
-            - Regions input: `${{ github.event.inputs.regions || '' }}`
-            - Workflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-
-            Matrix country jobs executed independently and their resulting GeoJSON updates were combined into this single pull request.
+          body-path: ${{ runner.temp }}/pr-body.md
           branch: data/fetch-matrix-combined-${{ github.run_id }}-${{ github.run_attempt }}
           base: main
           add-paths: |

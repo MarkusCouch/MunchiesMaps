@@ -12,8 +12,10 @@ on:
   #   - cron: "0 2 * * 1"
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
+
+env:
+  PYTHONUNBUFFERED: "1"
 
 concurrency:
   group: fetch-missing-matrix-${{ github.ref }}
@@ -143,6 +145,11 @@ jobs:
     needs: detect-missing
     if: needs.detect-missing.outputs.has_missing == 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 340
+    # Each country job opens its own pull request, so this matrix job needs write access.
+    permissions:
+      contents: write
+      pull-requests: write
 
     strategy:
       fail-fast: false
@@ -171,7 +178,8 @@ jobs:
             fetch_data/fetch_overpass.py \
             fetch_data/fetch_missing_overpass.py \
             scripts/check_geojson_integrity.py \
-            scripts/check_zero_byte_geojson.py
+            scripts/check_zero_byte_geojson.py \
+            scripts/compare_geojson_counts.py
 
       - name: Fetch only missing data for matrix country
         run: |
@@ -200,20 +208,33 @@ jobs:
         if: steps.country_changes.outputs.changed == 'true'
         run: python scripts/check_geojson_plausibility.py --countries "${{ matrix.country }}"
 
+      - name: Compare POI counts with main
+        if: steps.country_changes.outputs.changed == 'true'
+        env:
+          COUNTRY: ${{ matrix.country }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          python scripts/compare_geojson_counts.py --fail-on-severe --markdown-output "$RUNNER_TEMP/counts.md"
+          {
+            echo "Automated update for missing GeoJSON files."
+            echo
+            echo "- Workflow run: $RUN_URL"
+            echo "- Country: \`$COUNTRY\`"
+            echo "- Source workflow: \`fetch_missing_matrix.yml\`"
+            echo
+            echo "This PR was generated per-country to avoid branch collisions in matrix jobs."
+            echo
+            cat "$RUNNER_TEMP/counts.md"
+          } > "$RUNNER_TEMP/pr-body.md"
+
       - name: Create pull request per country
         if: steps.country_changes.outputs.changed == 'true'
-        uses: peter-evans/create-pull-request@v6
+        uses: peter-evans/create-pull-request@c5a7806660adbe173f04e3e038b0ccdcd758773c # v6.1.0
         with:
           commit-message: "Fetch missing GeoJSON for ${{ matrix.country }}"
           title: "Fetch missing GeoJSON for ${{ matrix.country }}"
-          body: |
-            Automated update for missing GeoJSON files.
-
-            - Workflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-            - Country: `${{ matrix.country }}`
-            - Source workflow: `fetch_missing_matrix.yml`
-
-            This PR was generated per-country to avoid branch collisions in matrix jobs.
+          body-path: ${{ runner.temp }}/pr-body.md
           branch: data/missing-${{ matrix.country }}-${{ github.run_id }}-${{ github.run_attempt }}
           base: main
           add-paths: |
