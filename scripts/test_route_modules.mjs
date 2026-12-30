@@ -55,6 +55,26 @@ assert.equal(legacy.ok, true);
 assert.equal(legacy.backup.selectedCategories, null);
 assert.deepEqual(legacy.backup.favoritePoiIds, []);
 
+// "Hide first / last … km": written only when > 0, so a backup with both off is the same as before.
+assert.equal('hidePoisStartKm' in backup || 'hidePoisEndKm' in backup, false);
+assert.equal(parsed.backup.hidePoisStartKm, 0);
+assert.equal(parsed.backup.hidePoisEndKm, 0);
+assert.equal(legacy.backup.hidePoisStartKm, 0);
+const trimmedBackup = RouteState.createRouteBackup({ gpxRaw: gpx, hidePoisStartKm: 10, hidePoisEndKm: '2.54' });
+assert.deepEqual(Object.keys(trimmedBackup).slice(-2), ['hidePoisStartKm', 'hidePoisEndKm']);
+assert.equal(trimmedBackup.hidePoisEndKm, 2.5);
+const trimmedParsed = RouteState.parseRouteBackup(JSON.stringify(trimmedBackup));
+assert.equal(trimmedParsed.backup.hidePoisStartKm, 10);
+assert.equal(trimmedParsed.backup.hidePoisEndKm, 2.5);
+assert.deepEqual(RouteState.createRouteBackup({ gpxRaw: gpx, hidePoisStartKm: 0, hidePoisEndKm: 15 }).hidePoisEndKm, 15);
+assert.equal('hidePoisStartKm' in RouteState.createRouteBackup({ gpxRaw: gpx, hidePoisEndKm: 15 }), false);
+for (const bad of [-1, 'abc', null, undefined, true, {}, [], Infinity, NaN, 0.04]) {
+  assert.equal(RouteState.sanitizeHidePoisKm(bad), 0, `sanitizeHidePoisKm(${String(bad)})`);
+}
+assert.equal(RouteState.sanitizeHidePoisKm(' 7.25 '), 7.3);
+assert.deepEqual(RouteState.hidePoisKmFields(0, 0), {});
+assert.deepEqual(RouteState.hidePoisKmFields(1.5, 'x'), { hidePoisStartKm: 1.5 });
+
 // Invalid inputs.
 assert.deepEqual(RouteState.parseRouteBackup('{not json'), { ok: false, error: 'invalid-json' });
 assert.deepEqual(RouteState.parseRouteBackup('[]'), { ok: false, error: 'invalid-backup' });
@@ -83,6 +103,42 @@ longTrack[199_999] = [52.6, 13.5]; // easternmost
 assert.deepEqual(Geo.computeLatLngBBox(longTrack), [52.39, 13.2, 52.7, 13.5]);
 assert.deepEqual(Geo.computeLatLngBBox([[52.5, 13.4]]), [52.5, 13.4, 52.5, 13.4]);
 assert.deepEqual(Geo.computeLatLngBBox([[-33.9, 151.2], [-34.1, 150.9]]), [-34.1, 150.9, -33.9, 151.2]);
+
+// --- "Hide first / last … km": distances along the full track (js/app/geo.js) --------------------
+{
+  // A straight track to the east along the equator: 1 km = 1/111.195 degrees, one point every 50 m.
+  const KM = 1 / 111.19492664455873;
+  const track = Array.from({ length: 201 }, (_, i) => ({ lat: 0, lon: i * 0.05 * KM })); // 10 km
+  const along = Geo.cumulativeTrackMeters(track);
+  assert.ok(Math.abs(along[200] - 10_000) < 0.5, `length ${along[200]}`);
+  const cut = Geo.pointAtTrackMeters(track, along, 2_525);
+  assert.ok(Math.abs(cut.lon - 2.525 * KM) < 1e-9);
+  assert.deepEqual(Geo.pointAtTrackMeters(track, along, -5), { lat: 0, lon: 0 });
+  assert.deepEqual(Geo.pointAtTrackMeters(track, along, 20_000), { lat: 0, lon: track[200].lon });
+
+  // Sampled like downsamplePoints: every 7th point (350 m apart) and the last one.
+  const sampled = Geo.downsamplePoints(track, 29);
+  const { kept, trimmed } = Geo.splitSampledTrack(track, along, sampled, 2_000, 10_000 - 1_500);
+  // The cuts lie exactly at 2 km and 8.5 km, whatever the sampling.
+  assert.ok(Math.abs(kept[0].lon - 2 * KM) < 1e-9 && Math.abs(kept[1].lon - 8.5 * KM) < 1e-9);
+  assert.equal(kept.length + trimmed.length, sampled.length + 2);
+  assert.ok(trimmed.every((p) => p.lon < 2 * KM || p.lon > 8.5 * KM));
+  assert.ok(kept.slice(2).every((p) => p.lon >= 2 * KM && p.lon <= 8.5 * KM));
+  // Copies of the sampled points (same coordinates, other objects) are found as well.
+  const copies = Geo.splitSampledTrack(track, along, sampled.map((p) => ({ ...p })), 2_000, 8_500);
+  assert.equal(copies.trimmed.length, trimmed.length);
+  // A point that is not on the track never hides anything.
+  assert.equal(Geo.splitSampledTrack(track, along, [{ lat: 5, lon: 5 }], 2_000, 8_500).kept.length, 3);
+
+  // Out and back: the start is passed again at the end, so only the first km is trimmed there.
+  const outAndBack = track.concat(track.slice(0, -1).reverse());
+  const alongOut = Geo.cumulativeTrackMeters(outAndBack);
+  const split = Geo.splitSampledTrack(outAndBack, alongOut, outAndBack, 1_000, alongOut[outAndBack.length - 1]);
+  const nearStart = { lat: 0.001, lon: 0.2 * KM }; // ~111 m north of km 0.2
+  assert.equal(Geo.isWithinMetersOfAny(nearStart.lat, nearStart.lon, split.trimmed, 300), true);
+  assert.equal(Geo.isWithinMetersOfAny(nearStart.lat, nearStart.lon, split.kept, 300), true);
+  assert.equal(Geo.isWithinMetersOfAny(nearStart.lat, nearStart.lon, split.kept, 100), false);
+}
 
 console.log('route module tests passed');
 

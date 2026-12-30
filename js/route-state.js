@@ -53,6 +53,30 @@
     return out;
   }
 
+  /**
+   * Kilometres of "Hide POIs in the first / last … km" (hidePoisStartKm / hidePoisEndKm): a number
+   * >= 0 rounded to 0.1 km; anything else (missing, negative, not a number) is 0 = off.
+   */
+  function sanitizeHidePoisKm(value) {
+    if (typeof value !== 'number' && typeof value !== 'string') return 0;
+    var km = Number(value);
+    if (!Number.isFinite(km) || km <= 0) return 0;
+    return Math.round(km * 10) / 10;
+  }
+
+  /**
+   * The stored fields of the two values: only those > 0, so files written with both off stay as they
+   * were before the feature (backup, saved route package, cached route).
+   */
+  function hidePoisKmFields(startKm, endKm) {
+    var fields = {};
+    var start = sanitizeHidePoisKm(startKm);
+    var end = sanitizeHidePoisKm(endKm);
+    if (start > 0) fields.hidePoisStartKm = start;
+    if (end > 0) fields.hidePoisEndKm = end;
+    return fields;
+  }
+
   /** Minimal record of a hidden POI so "Show hidden" can still render it after a restore. */
   function buildHiddenPoiSnapshot(point) {
     if (!point || !Number.isFinite(point.lat) || !Number.isFinite(point.lng)) return null;
@@ -74,7 +98,7 @@
     var data = input || {};
     var gpxRaw = typeof data.gpxRaw === 'string' ? data.gpxRaw.trim() : '';
     if (!gpxRaw) return null;
-    return {
+    var backup = {
       schemaVersion: BACKUP_SCHEMA_VERSION,
       app: 'Munchies Maps',
       type: BACKUP_TYPE,
@@ -89,6 +113,9 @@
       favoritePoiIds: sanitizeIdList(data.favoritePoiIds),
       activeRouteSource: data.activeRouteSource || null
     };
+    var hidePois = hidePoisKmFields(data.hidePoisStartKm, data.hidePoisEndKm);
+    Object.keys(hidePois).forEach(function (key) { backup[key] = hidePois[key]; });
+    return backup;
   }
 
   /**
@@ -115,7 +142,9 @@
         hiddenPoiIds: sanitizeIdList(raw.hiddenPoiIds),
         favoritePoiIds: sanitizeIdList(raw.favoritePoiIds),
         selectedCategories: Array.isArray(raw.selectedCategories) ? sanitizeIdList(raw.selectedCategories) : null,
-        selectedRegions: Array.isArray(raw.selectedRegions) ? sanitizeIdList(raw.selectedRegions) : null
+        selectedRegions: Array.isArray(raw.selectedRegions) ? sanitizeIdList(raw.selectedRegions) : null,
+        hidePoisStartKm: sanitizeHidePoisKm(raw.hidePoisStartKm),
+        hidePoisEndKm: sanitizeHidePoisKm(raw.hidePoisEndKm)
       }
     };
   }
@@ -125,6 +154,8 @@
     BACKUP_SCHEMA_VERSION: BACKUP_SCHEMA_VERSION,
     getPoiStableId: getPoiStableId,
     sanitizeIdList: sanitizeIdList,
+    sanitizeHidePoisKm: sanitizeHidePoisKm,
+    hidePoisKmFields: hidePoisKmFields,
     buildHiddenPoiSnapshot: buildHiddenPoiSnapshot,
     createRouteBackup: createRouteBackup,
     parseRouteBackup: parseRouteBackup

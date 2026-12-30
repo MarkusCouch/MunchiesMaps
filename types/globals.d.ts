@@ -15,6 +15,9 @@ interface OfflineRoutePackage {
   filters?: { categories: string[]; regions: string[] };
   hiddenPoiIds?: string[];
   favoritePoiIds?: string[];
+  /** Only stored when > 0 (see MunchiesRouteStateApi.hidePoisKmFields). */
+  hidePoisStartKm?: number;
+  hidePoisEndKm?: number;
   pois?: any[];
   mapTexture?: any;
   [key: string]: any;
@@ -37,6 +40,10 @@ interface MunchiesRouteStateApi {
   BACKUP_SCHEMA_VERSION: number;
   getPoiStableId(feature: any, datasetKey: string): string | null;
   sanitizeIdList(list: unknown): string[];
+  /** "Hide POIs in the first / last … km": a number >= 0 rounded to 0.1 km, anything else 0. */
+  sanitizeHidePoisKm(value: unknown): number;
+  /** The stored fields `hidePoisStartKm` / `hidePoisEndKm`, only those > 0. */
+  hidePoisKmFields(startKm: unknown, endKm: unknown): { hidePoisStartKm?: number; hidePoisEndKm?: number };
   buildHiddenPoiSnapshot(point: any): any;
   createRouteBackup(input: any): any;
   parseRouteBackup(input: unknown): { ok: boolean; backup?: any; error?: string };
