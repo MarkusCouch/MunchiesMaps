@@ -80,8 +80,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.2084605,
-          46.0569752
+          15.208451,
+          46.0569746
         ]
       },
       "properties": {
@@ -102,7 +102,8 @@
         "id": 7398498116,
         "osm_type": "node",
         "access": "yes",
-        "fee": "no"
+        "fee": "no",
+        "check_date": "2026-05-01"
       }
     },
     {
@@ -189,7 +190,8 @@
       },
       "properties": {
         "id": 7933916138,
-        "osm_type": "node"
+        "osm_type": "node",
+        "check_date": "2026-06-04"
       }
     },
     {
@@ -203,7 +205,8 @@
       },
       "properties": {
         "id": 7933916139,
-        "osm_type": "node"
+        "osm_type": "node",
+        "check_date": "2026-06-04"
       }
     },
     {
@@ -267,8 +270,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6021443,
-          45.8907535
+          15.6020726,
+          45.8907838
         ]
       },
       "properties": {
@@ -461,20 +464,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6020565,
-          45.890811
-        ]
-      },
-      "properties": {
-        "id": 11175303224,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.3813263,
           45.9915713
         ]
@@ -546,6 +535,20 @@
         "id": 12791955502,
         "osm_type": "node",
         "name": "Pitna voda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1854447,
+          46.0666473
+        ]
+      },
+      "properties": {
+        "id": 13991993388,
+        "osm_type": "node"
       }
     }
   ]

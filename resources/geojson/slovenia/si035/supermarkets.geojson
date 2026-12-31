@@ -78,7 +78,8 @@
         "id": 3472129613,
         "osm_type": "node",
         "name": "Mercator",
-        "brand": "Mercator"
+        "brand": "Mercator",
+        "check_date": "2026-10-31"
       }
     },
     {
@@ -136,6 +137,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.8313053,
+          46.0574166
+        ]
+      },
+      "properties": {
+        "id": 6705358509,
+        "osm_type": "node",
+        "name": "Mercator",
+        "brand": "Mercator",
+        "opening_hours": "Mo-Fr 07:00-19:30, Sa 07:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.0376439,
           46.1438298
         ]
@@ -162,6 +180,23 @@
         "osm_type": "node",
         "name": "Mercator",
         "brand": "Mercator"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8374646,
+          46.1193576
+        ]
+      },
+      "properties": {
+        "id": 11687453362,
+        "osm_type": "node",
+        "name": "Mercator",
+        "brand": "Mercator",
+        "opening_hours": "Mo-Fr 07:30-19:00; Sa 07:30-13:00"
       }
     },
     {
@@ -250,8 +285,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.084475,
-          46.1423409
+          15.0844951,
+          46.1423678
         ]
       },
       "properties": {
@@ -282,8 +317,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8331999,
-          46.0581992
+          14.833158,
+          46.0582114
         ]
       },
       "properties": {
@@ -320,7 +355,8 @@
       "properties": {
         "id": 369762533,
         "osm_type": "way",
-        "name": "Tuš - Litija"
+        "name": "Tuš",
+        "check_date": "2026-12-13"
       }
     },
     {
@@ -352,9 +388,10 @@
       "properties": {
         "id": 1481434505,
         "osm_type": "way",
-        "name": "Lidl - Litija",
+        "name": "Lidl",
         "brand": "Lidl",
-        "opening_hours": "Mo-Sa 08:00-20:00; Su 08:00-13:00"
+        "opening_hours": "Mo-Sa 08:00-20:00; Su off",
+        "check_date": "2026-10-31"
       }
     }
   ]

@@ -36,21 +36,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.363147,
-          46.3618892
-        ]
-      },
-      "properties": {
-        "id": 917435605,
-        "osm_type": "node",
-        "opening_hours": "Mo-Fr 07:30-19:00; Sa 07:30-12:00; Su 08:00-12:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.9505351,
           46.3194899
         ]
@@ -347,7 +332,7 @@
       "properties": {
         "id": 5793599853,
         "osm_type": "node",
-        "name": "Norma"
+        "name": "Natura"
       }
     },
     {
@@ -566,8 +551,57 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.398672,
-          46.2142151
+          15.046518,
+          46.3774439
+        ]
+      },
+      "properties": {
+        "id": 14533720872,
+        "osm_type": "node",
+        "name": "Mercator"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4874619,
+          46.3473555
+        ]
+      },
+      "properties": {
+        "id": 194164708,
+        "osm_type": "way",
+        "name": "Petrol - Tepanje Ac - Vzhod",
+        "brand": "Petrol",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4872185,
+          46.3488625
+        ]
+      },
+      "properties": {
+        "id": 194164712,
+        "osm_type": "way",
+        "name": "Petrol - Tepanje Ac - Zahod",
+        "brand": "Petrol",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3986652,
+          46.2141849
         ]
       },
       "properties": {
@@ -659,8 +693,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.5302474,
-          46.2642611
+          15.5302543,
+          46.2642395
         ]
       },
       "properties": {
@@ -734,8 +768,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.263443,
-          46.2417846
+          15.2634584,
+          46.2417963
         ]
       },
       "properties": {
@@ -918,8 +952,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1884134,
-          46.2469667
+          15.1884176,
+          46.2469767
         ]
       },
       "properties": {
