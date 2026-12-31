@@ -495,6 +495,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          39.2554905,
+          37.6855459
+        ]
+      },
+      "properties": {
+        "id": 13968782402,
+        "osm_type": "node",
+        "name": "Dondurma Market",
+        "check_date": "2026-06-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.3401586,
+          37.2250041
+        ]
+      },
+      "properties": {
+        "id": 13971691701,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.3134022,
+          37.2257768
+        ]
+      },
+      "properties": {
+        "id": 13971691703,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           38.7312463,
           37.1342266
         ]

@@ -157,7 +157,7 @@
       "properties": {
         "id": 443883959,
         "osm_type": "node",
-        "name": "Kagerjev dom",
+        "name": "Dominikov dom",
         "tourism": "guest_house"
       }
     },
@@ -350,8 +350,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6427579,
-          46.6756682
+          15.6426292,
+          46.675648
         ]
       },
       "properties": {
@@ -652,7 +652,7 @@
         "name": "Hotel Betnava",
         "tourism": "hotel",
         "phone": "+386 59 344 100",
-        "website": "http://www.betnava.si/"
+        "website": "https://www.betnava.si/"
       }
     },
     {
@@ -709,8 +709,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.653154,
-          46.5646549
+          15.653359,
+          46.5646061
         ]
       },
       "properties": {
@@ -809,24 +809,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6474225,
-          46.5600282
-        ]
-      },
-      "properties": {
-        "id": 5760703775,
-        "osm_type": "node",
-        "name": "Hotel Orel",
-        "tourism": "hotel",
-        "phone": "+386 2 250 67 00",
-        "website": "https://hotel-orel.si"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.6443019,
           46.5578321
         ]
@@ -904,7 +886,7 @@
         "osm_type": "node",
         "name": "Sobe Mekina",
         "tourism": "guest_house",
-        "website": "www.mekina.si"
+        "website": "https://www.mekina.si"
       }
     },
     {
@@ -1027,8 +1009,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6415321,
-          46.5568362
+          15.6414724,
+          46.5568228
         ]
       },
       "properties": {
@@ -1067,8 +1049,10 @@
       "properties": {
         "id": 8828019229,
         "osm_type": "node",
-        "name": "Green Lake",
-        "tourism": "caravan_site"
+        "name": "Green Lake Kidričevo",
+        "tourism": "camp_site",
+        "website": "https://green-lake.si/en/kamp/",
+        "check_date": "2026-10-21"
       }
     },
     {
@@ -1099,10 +1083,11 @@
       "properties": {
         "id": 10816824259,
         "osm_type": "node",
-        "name": "HOSTEL SONCE",
+        "name": "Hostel Sonce",
         "tourism": "hostel",
         "phone": "+386 31 361 982",
-        "website": "https://hostel-sonce.com/"
+        "website": "https://hostel-sonce.com/",
+        "check_date": "2026-07-31"
       }
     },
     {
@@ -1156,7 +1141,7 @@
         "name": "Hotel Pomaranča",
         "tourism": "hotel",
         "phone": "+386 2 2927 600",
-        "website": "http://www.hotel-pomaranca.si/index.php/sl/"
+        "website": "https://www.hotel-pomaranca.si/index.php/sl/"
       }
     },
     {
@@ -1173,7 +1158,8 @@
         "osm_type": "node",
         "name": "Bee Happy",
         "tourism": "camp_site",
-        "tents": "no"
+        "tents": "no",
+        "check_date": "2026-09-22"
       }
     },
     {
@@ -1372,23 +1358,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6471005,
-          46.5599254
-        ]
-      },
-      "properties": {
-        "id": 12732611801,
-        "osm_type": "node",
-        "name": "B&B HOTEL Maribor UNI Hostel",
-        "tourism": "hostel",
-        "phone": "+39 02 4875 1745"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.868744,
           46.3599159
         ]
@@ -1453,6 +1422,94 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.6478089,
+          46.5580936
+        ]
+      },
+      "properties": {
+        "id": 13973106880,
+        "osm_type": "node",
+        "name": "V8 Studio Apartma",
+        "tourism": "guest_house",
+        "phone": "+386 31 518 453",
+        "check_date": "2026-06-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6744072,
+          46.5448875
+        ]
+      },
+      "properties": {
+        "id": 14040287602,
+        "osm_type": "node",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6414594,
+          46.5478639
+        ]
+      },
+      "properties": {
+        "id": 14122399201,
+        "osm_type": "node",
+        "name": "Villa Magdalena apartments & rooms",
+        "tourism": "guest_house",
+        "phone": "+386 31 796 634",
+        "website": "https://www.villa-magdalena.si",
+        "check_date": "2026-08-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6760474,
+          46.3587192
+        ]
+      },
+      "properties": {
+        "id": 14213678247,
+        "osm_type": "node",
+        "name": "PZA Sestrško jezero",
+        "tourism": "caravan_site",
+        "check_date": "2026-10-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5130082,
+          46.5383339
+        ]
+      },
+      "properties": {
+        "id": 14300041518,
+        "osm_type": "node",
+        "name": "PZA Ruše",
+        "tourism": "caravan_site",
+        "opening_hours": "24/7",
+        "tents": "no",
+        "check_date": "2026-10-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.6371373,
           46.5501244
         ]
@@ -1481,7 +1538,7 @@
         "tourism": "hotel",
         "opening_hours": "Mo-Fr 09:00-18:00",
         "phone": "+386 (0)2 607 51 00",
-        "website": "https://ghbellevue.com/?utm_source=openStreetMaps&utm_medium=organic&utm_campaign=OSMGrandhotelBellevue"
+        "website": "https://ghbellevue.com/"
       }
     },
     {
@@ -1529,7 +1586,10 @@
         "id": 108247365,
         "osm_type": "way",
         "name": "Mariborska koča",
-        "tourism": "alpine_hut"
+        "tourism": "alpine_hut",
+        "opening_hours": "Tu-Th 09:00-19:00; Fr,Sa 08:00-20:00; Su 08:00-18:00",
+        "phone": "+386 (0)40 708 597",
+        "website": "https://pd-mbmatica.si/postojanke/mariborska-koca-na-pohorju-1068m/"
       }
     },
     {
@@ -1537,16 +1597,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6493328,
-          46.4998629
+          15.647483,
+          46.5600636
         ]
       },
       "properties": {
-        "id": 121154256,
+        "id": 155584084,
         "osm_type": "way",
-        "name": "Motel Divjak",
-        "tourism": "motel",
-        "check_date": "2025-08-08"
+        "name": "B&B HOTEL",
+        "tourism": "hostel",
+        "phone": "+38622506700",
+        "website": "https://www.hotel-bb.com/en/hotel/maribor-uni-hostel"
       }
     },
     {
@@ -1623,8 +1684,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6951474,
-          46.5315696
+          15.6951278,
+          46.5315667
         ]
       },
       "properties": {
@@ -1701,7 +1762,7 @@
         "name": "Turistična kmetija Dreisiebner",
         "tourism": "guest_house",
         "phone": "+386 2 656 0777",
-        "website": "http://www.dreisiebner.si"
+        "website": "https://www.dreisiebner.si/"
       }
     },
     {
@@ -1720,7 +1781,7 @@
         "tourism": "guest_house",
         "opening_hours": "Mo-Su 10:00-22:00",
         "phone": "+386 2 656 0777",
-        "website": "http://www.dreisiebner.si"
+        "website": "https://www.dreisiebner.si/"
       }
     },
     {
@@ -1746,6 +1807,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.6049033,
+          46.5357157
+        ]
+      },
+      "properties": {
+        "id": 193086493,
+        "osm_type": "way",
+        "name": "Camping Center Kekec",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "contact:phone": "+386 40 665732",
+        "contact:website": "http://www.cck.si/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.6864441,
           46.5385891
         ]
@@ -1758,22 +1838,6 @@
         "opening_hours": "Tu-Sa 11:00-22:00; Su 11:00-17:00",
         "contact:phone": "+386 2 47 12 322",
         "website": "https://www.prilesniku.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.6129571,
-          46.5726588
-        ]
-      },
-      "properties": {
-        "id": 205499006,
-        "osm_type": "way",
-        "name": "Hotel 365",
-        "tourism": "hotel"
       }
     },
     {
@@ -1839,8 +1903,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.4190961,
-          46.4491862
+          15.4190752,
+          46.449096
         ]
       },
       "properties": {
@@ -1864,7 +1928,9 @@
         "osm_type": "way",
         "name": "Ruška koča",
         "tourism": "alpine_hut",
-        "phone": "+386 41 666552"
+        "phone": "+386 41 666552",
+        "website": "https://www.ruskakoca.si/",
+        "check_date": "2026-11-08"
       }
     },
     {
@@ -1872,8 +1938,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.649281,
-          46.5004234
+          15.649277,
+          46.5004096
         ]
       },
       "properties": {
@@ -2053,8 +2119,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.4443531,
-          46.484819
+          15.4443837,
+          46.4848166
         ]
       },
       "properties": {
@@ -2099,21 +2165,6 @@
         "tourism": "guest_house",
         "phone": "+386 31 855814",
         "website": "https://www.firbas.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.6581968,
-          46.5632426
-        ]
-      },
-      "properties": {
-        "id": 397829890,
-        "osm_type": "way",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -2447,7 +2498,7 @@
         "name": "Hotel Piramida",
         "tourism": "hotel",
         "phone": "+386 2 234 44 00",
-        "website": "https://www.terme-maribor.si/sl/hoteli/hotel-piramida?utm_source=mybusiness&utm_medium=mybusiness&utm_campaign=piramida"
+        "website": "https://www.terme-maribor.si/sl/hoteli/hotel-piramida"
       }
     },
     {
@@ -2521,8 +2572,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.3719776,
-          46.455638
+          15.3719867,
+          46.4556441
         ]
       },
       "properties": {
@@ -2595,7 +2646,9 @@
         "osm_type": "way",
         "name": "Hotel Leonardo",
         "tourism": "hotel",
-        "website": "http://h-leonardo.com/en/"
+        "opening_hours": "Mo-Sa 07:00-22:00; Su,PH 07:00-18:00",
+        "website": "https://h-leonardo.com/en/",
+        "check_date": "2026-08-01"
       }
     },
     {
@@ -3006,7 +3059,7 @@
         "osm_type": "way",
         "name": "Zasebne sobe Stijakovič",
         "tourism": "guest_house",
-        "website": "http://zimmer-stijakovic.si/"
+        "website": "https://zimmer-stijakovic.si/"
       }
     },
     {
@@ -3150,8 +3203,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6455783,
-          46.5567742
+          15.6976504,
+          46.5678791
+        ]
+      },
+      "properties": {
+        "id": 1543192705,
+        "osm_type": "way",
+        "name": "PZA Valentan",
+        "tourism": "caravan_site",
+        "tents": "no",
+        "check_date": "2026-10-22"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6455764,
+          46.5567723
         ]
       },
       "properties": {
@@ -3166,17 +3237,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6049033,
-          46.5357157
+          15.6491672,
+          46.5001319
         ]
       },
       "properties": {
-        "id": 9708138,
+        "id": 20726815,
         "osm_type": "relation",
-        "name": "Camping Center Kekec",
-        "tourism": "camp_site",
-        "contact:phone": "+386 40 665732",
-        "contact:website": "http://www.cck.si/"
+        "name": "Motel Divjak",
+        "tourism": "motel",
+        "website": "https://www.booking.com/hotel/si/motel-divjak.sl.html"
       }
     }
   ]

@@ -50,6 +50,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          42.2789787,
+          40.2439975
+        ]
+      },
+      "properties": {
+        "id": 14230550002,
+        "osm_type": "node",
+        "name": "Demir ticaret",
+        "check_date": "2026-09-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.2788686,
+          40.2438347
+        ]
+      },
+      "properties": {
+        "id": 14230560101,
+        "osm_type": "node",
+        "name": "Seç",
+        "check_date": "2026-09-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           43.1032807,
           40.6154692
         ]

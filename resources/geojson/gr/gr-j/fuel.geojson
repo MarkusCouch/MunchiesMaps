@@ -134,21 +134,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.5454312,
-          36.7301526
-        ]
-      },
-      "properties": {
-        "id": 471041798,
-        "osm_type": "node",
-        "name": "Kmoil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           23.1441395,
           37.3289308
         ]
@@ -781,8 +766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.3679433,
-          37.5996726
+          22.3678897,
+          37.599669
         ]
       },
       "properties": {
@@ -1227,22 +1212,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.0308098,
-          38.0531875
-        ]
-      },
-      "properties": {
-        "id": 2295883059,
-        "osm_type": "node",
-        "name": "Revoil",
-        "brand": "Revoil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.8585086,
           36.7347526
         ]
@@ -1535,37 +1504,6 @@
         "osm_type": "node",
         "name": "Menelaos 72",
         "brand": "ΑΠ"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.6750046,
-          37.2524327
-        ]
-      },
-      "properties": {
-        "id": 3017222193,
-        "osm_type": "node",
-        "name": "REVOIL",
-        "brand": "Revoil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.6767924,
-          37.2529614
-        ]
-      },
-      "properties": {
-        "id": 3017222194,
-        "osm_type": "node",
-        "brand": "JetOil"
       }
     },
     {
@@ -2050,8 +1988,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.1704892,
-          37.4312968
+          23.1704751,
+          37.4313064
         ]
       },
       "properties": {
@@ -2571,8 +2509,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.9648183,
-          37.5210997
+          22.9647539,
+          37.5210992
         ]
       },
       "properties": {
@@ -2728,20 +2666,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.1690334,
-          37.4316345
-        ]
-      },
-      "properties": {
-        "id": 4294671377,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.6766433,
           37.8102882
         ]
@@ -2757,8 +2681,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.1560859,
-          36.9949275
+          22.1560686,
+          36.9949392
         ]
       },
       "properties": {
@@ -2845,7 +2769,7 @@
       "properties": {
         "id": 4385203818,
         "osm_type": "node",
-        "name": "ΕΤΕΚΑ",
+        "name": "AEGEAN",
         "brand": "ΕΤΕΚΑ",
         "opening_hours": "Mo-Su 07:00-22:00"
       }
@@ -2896,6 +2820,21 @@
         "osm_type": "node",
         "name": "SHELL",
         "brand": "Shell"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.4513553,
+          37.0088214
+        ]
+      },
+      "properties": {
+        "id": 4500069432,
+        "osm_type": "node",
+        "name": "Kakouros"
       }
     },
     {
@@ -3204,8 +3143,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6703571,
-          37.2509914
+          21.6703155,
+          37.2510121
         ]
       },
       "properties": {
@@ -3220,8 +3159,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6698647,
-          37.2508379
+          21.6698478,
+          37.250825
         ]
       },
       "properties": {
@@ -3978,22 +3917,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.5208489,
-          36.7304604
-        ]
-      },
-      "properties": {
-        "id": 7780813276,
-        "osm_type": "node",
-        "name": "Aegean",
-        "brand": "Aegean"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.1925611,
           36.9453993
         ]
@@ -4443,22 +4366,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.563286,
-          36.7360148
-        ]
-      },
-      "properties": {
-        "id": 9131469169,
-        "osm_type": "node",
-        "name": "AEGEAN",
-        "brand": "Aegean"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.5606056,
           36.8838664
         ]
@@ -4779,8 +4686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.1304485,
-          37.0334377
+          22.1304065,
+          37.0334386
         ]
       },
       "properties": {
@@ -5131,8 +5038,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.585512,
-          37.1567164
+          21.585563,
+          37.15671
         ]
       },
       "properties": {
@@ -5348,22 +5255,6 @@
         "osm_type": "node",
         "name": "BP",
         "brand": "BP"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.8965544,
-          37.93124
-        ]
-      },
-      "properties": {
-        "id": 9143356059,
-        "osm_type": "node",
-        "name": "ΕΤΕΚΑ",
-        "brand": "ΕΤΕΚΑ"
       }
     },
     {
@@ -5852,22 +5743,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.725885,
-          37.6585593
-        ]
-      },
-      "properties": {
-        "id": 9151145122,
-        "osm_type": "node",
-        "name": "AVIN",
-        "brand": "Avin"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.728089,
           37.6519659
         ]
@@ -5877,22 +5752,6 @@
         "osm_type": "node",
         "name": "AEGEAN",
         "brand": "Aegean"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.7295335,
-          37.6485761
-        ]
-      },
-      "properties": {
-        "id": 9151145143,
-        "osm_type": "node",
-        "name": "AVIN",
-        "brand": "Avin"
       }
     },
     {
@@ -8094,7 +7953,8 @@
       "properties": {
         "id": 13495949601,
         "osm_type": "node",
-        "name": "Ελίν Λογγίνος"
+        "name": "Ελίν Λογγίνος",
+        "brand": "ΕΛΙΝΟΙΛ"
       }
     },
     {
@@ -8127,6 +7987,20 @@
         "osm_type": "node",
         "name": "ελίν",
         "brand": "ελίν"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.0089754,
+          37.0552804
+        ]
+      },
+      "properties": {
+        "id": 13925784193,
+        "osm_type": "node"
       }
     },
     {
@@ -8352,8 +8226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6984488,
-          37.6607566
+          22.6984279,
+          37.6607649
         ]
       },
       "properties": {
@@ -8361,6 +8235,144 @@
         "osm_type": "way",
         "name": "REVOIL",
         "brand": "Revoil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6748708,
+          37.2525203
+        ]
+      },
+      "properties": {
+        "id": 1507656445,
+        "osm_type": "way",
+        "name": "Avin",
+        "brand": "Avin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6615094,
+          37.686636
+        ]
+      },
+      "properties": {
+        "id": 1524548743,
+        "osm_type": "way",
+        "name": "Avin",
+        "brand": "Avin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7279947,
+          37.6519902
+        ]
+      },
+      "properties": {
+        "id": 1524747961,
+        "osm_type": "way",
+        "name": "AEGEAN",
+        "brand": "Aegean"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7297438,
+          37.6485591
+        ]
+      },
+      "properties": {
+        "id": 1524747979,
+        "osm_type": "way",
+        "name": "Avin",
+        "brand": "Avin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7256571,
+          37.6585825
+        ]
+      },
+      "properties": {
+        "id": 1524748012,
+        "osm_type": "way",
+        "name": "AVIN",
+        "brand": "Avin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7194332,
+          37.6837857
+        ]
+      },
+      "properties": {
+        "id": 1549364810,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7272939,
+          37.6573438
+        ]
+      },
+      "properties": {
+        "id": 1549422868,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7155806,
+          37.6754133
+        ]
+      },
+      "properties": {
+        "id": 1549422934,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6748708,
+          37.2525203
+        ]
+      },
+      "properties": {
+        "id": 20748838,
+        "osm_type": "relation",
+        "name": "Avin",
+        "brand": "Avin"
       }
     }
   ]

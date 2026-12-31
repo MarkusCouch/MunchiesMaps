@@ -46,6 +46,54 @@
         "osm_type": "node",
         "vending": "drinks;sweets;coffee"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6646451,
+          46.5662261
+        ]
+      },
+      "properties": {
+        "id": 13953683413,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-06-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6646339,
+          46.5662178
+        ]
+      },
+      "properties": {
+        "id": 13953683414,
+        "osm_type": "node",
+        "vending": "drinks;sweets",
+        "check_date": "2026-06-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2718371,
+          46.6423705
+        ]
+      },
+      "properties": {
+        "id": 14039774556,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-07-22"
+      }
     }
   ]
 }

@@ -203,7 +203,11 @@
         "id": 1821365048,
         "osm_type": "node",
         "name": "Europa",
-        "tourism": "motel"
+        "tourism": "hotel",
+        "opening_hours": "24/7",
+        "phone": "+385 1 3887 177; +385 91 386 7177",
+        "website": "https://www.hotel-europa.hr",
+        "check_date": "2026-10-25"
       }
     },
     {
@@ -359,7 +363,7 @@
         "osm_type": "node",
         "name": "Hotel Delminivm",
         "tourism": "hotel",
-        "phone": "+385 1/3734-860",
+        "phone": "+385 1 3734 860",
         "website": "http://www.hotel-delminivm.hr"
       }
     },
@@ -413,7 +417,7 @@
         "name": "Palmers Lodge",
         "tourism": "hostel",
         "phone": "+385 1 8892 868",
-        "website": "http://palmerslodge.com.hr/"
+        "website": "https://palmerslodge.com.hr/"
       }
     },
     {
@@ -643,8 +647,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.9825677,
-          45.8063529
+          15.9826039,
+          45.8063572
         ]
       },
       "properties": {
@@ -768,7 +772,7 @@
         "osm_type": "node",
         "name": "Art Hotel Like",
         "tourism": "hotel",
-        "website": "http://www.arthotellike.hr",
+        "website": "https://www.arthotellike.hr/",
         "check_date": "2026-04-01"
       }
     },
@@ -837,7 +841,7 @@
         "osm_type": "node",
         "name": "Hostel54",
         "tourism": "hostel",
-        "website": "http://hostel54.com/"
+        "website": "https://hostel54.com/"
       }
     },
     {
@@ -1022,8 +1026,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.9828126,
-          45.8130422
+          15.9827972,
+          45.8129916
         ]
       },
       "properties": {
@@ -1489,22 +1493,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.9362063,
-          45.792589
-        ]
-      },
-      "properties": {
-        "id": 6200643062,
-        "osm_type": "node",
-        "name": "No Limit Apartments",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.9322927,
           45.789165
         ]
@@ -1563,7 +1551,7 @@
         "osm_type": "node",
         "name": "Hilton Garden Inn Zagreb - Radnicka",
         "tourism": "hotel",
-        "phone": "+385-1-6042730",
+        "phone": "+385 1 6042 730",
         "website": "https://www.hilton.com/en/hotels/zagpagi-hilton-garden-inn-zagreb-radnicka"
       }
     },
@@ -1630,7 +1618,7 @@
         "name": "Apartman Bok!",
         "tourism": "apartment",
         "phone": "+385 958289134",
-        "website": "http://www.apartman-bok.com/hr/"
+        "website": "https://www.apartman-bok.com/hr/"
       }
     },
     {
@@ -1978,7 +1966,7 @@
         "tourism": "hostel",
         "phone": "+385 98 314 980",
         "website": "https://www.booking.com/hotel/hr/leptir.hr.html",
-        "check_date": "2024-05-16"
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -2749,6 +2737,7 @@
         "name": "Val-Travel",
         "tourism": "caravan_site",
         "opening_hours": "Apr-Oct",
+        "tents": "yes",
         "website": "https://www.val-travel.com/camphr.htm"
       }
     },
@@ -2971,6 +2960,188 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.9363528,
+          45.8093816
+        ]
+      },
+      "properties": {
+        "id": 13890976926,
+        "osm_type": "node",
+        "name": "Apartments BOX 47",
+        "tourism": "apartment",
+        "website": "https://selfcheckins.com/en/231-ivanecka-47-231-42495?dates=&adults=&children="
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9763279,
+          45.8161713
+        ]
+      },
+      "properties": {
+        "id": 13892266326,
+        "osm_type": "node",
+        "name": "Candy Ballerina",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9585717,
+          45.8127679
+        ]
+      },
+      "properties": {
+        "id": 13970008031,
+        "osm_type": "node",
+        "name": "City walk hostel",
+        "tourism": "hostel",
+        "phone": "+385 91 611 2086",
+        "website": "https://citywalkhostel.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9546456,
+          45.7973929
+        ]
+      },
+      "properties": {
+        "id": 13970314247,
+        "osm_type": "node",
+        "name": "Hostel Flok",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9735149,
+          45.8132488
+        ]
+      },
+      "properties": {
+        "id": 14099299602,
+        "osm_type": "node",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9835304,
+          45.8142532
+        ]
+      },
+      "properties": {
+        "id": 14122399001,
+        "osm_type": "node",
+        "name": "B&B Schlosser",
+        "tourism": "guest_house",
+        "check_date": "2026-08-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9752464,
+          45.8111199
+        ]
+      },
+      "properties": {
+        "id": 14177915701,
+        "osm_type": "node",
+        "name": "Tesla Boutique Apartments",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9881227,
+          45.80661
+        ]
+      },
+      "properties": {
+        "id": 14424320524,
+        "osm_type": "node",
+        "name": "Allegria",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9531076,
+          45.7734884
+        ]
+      },
+      "properties": {
+        "id": 14457368201,
+        "osm_type": "node",
+        "name": "Sundial Boutique Hotel",
+        "tourism": "hotel",
+        "website": "https://hotel-sundial.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9527542,
+          45.7730508
+        ]
+      },
+      "properties": {
+        "id": 14457372901,
+        "osm_type": "node",
+        "name": "Diamond Hotel",
+        "tourism": "hotel",
+        "website": "https://diamond-hoteli.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9529216,
+          45.7732398
+        ]
+      },
+      "properties": {
+        "id": 14457382201,
+        "osm_type": "node",
+        "name": "Diamond2",
+        "tourism": "hotel",
+        "website": "https://diamond-hoteli.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.9759465,
           45.8052351
         ]
@@ -2989,8 +3160,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.9660086,
-          45.8065704
+          15.9660723,
+          45.8066399
         ]
       },
       "properties": {
@@ -3000,7 +3171,7 @@
         "tourism": "hotel",
         "phone": "+385 1 4892 000",
         "website": "http://www.hotelwestinzagreb.com/",
-        "check_date": "2025-09-01"
+        "check_date": "2026-08-05"
       }
     },
     {
@@ -3134,10 +3305,10 @@
       "properties": {
         "id": 105309376,
         "osm_type": "way",
-        "name": "Grad Mladih",
+        "name": "Hostel Grad mladih",
         "tourism": "hostel",
-        "phone": "+385 (0)1 6421 973",
-        "website": "https://www.nazor.hr/default.aspx?id=301"
+        "phone": "+385 1 6421 973",
+        "website": "https://www.nazor.hr/hr/hostel-grad-mladih/3150"
       }
     },
     {
@@ -3154,8 +3325,9 @@
         "osm_type": "way",
         "name": "Runolist",
         "tourism": "alpine_hut",
-        "opening_hours": "Mo-Su 08:00-20:00",
-        "phone": "+385 1 4557 519"
+        "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su,PH 08:00-20:00",
+        "phone": "+385 1 4557 519",
+        "check_date": "2026-05-02"
       }
     },
     {
@@ -3247,8 +3419,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.984552,
-          45.8072464
+          15.9845378,
+          45.8072427
         ]
       },
       "properties": {
@@ -3256,7 +3428,7 @@
         "osm_type": "way",
         "name": "Sheraton Zagreb",
         "tourism": "hotel",
-        "phone": "+385 1/4553-535",
+        "phone": "+385 1 4553 535",
         "website": "http://www.hotel-sheratonzagreb.com/",
         "check_date": "2025-11-10"
       }
@@ -3346,8 +3518,8 @@
         "osm_type": "way",
         "name": "Stella",
         "tourism": "hotel",
-        "phone": "+385 1-539-36-00",
-        "website": "http://www.hotel-stella.hr"
+        "phone": "+385 1 5393 600",
+        "website": "https://www.hotel-stella.hr/"
       }
     },
     {
@@ -3402,7 +3574,7 @@
         "osm_type": "way",
         "name": "Hotel Fala",
         "tourism": "hotel",
-        "phone": "+385 01 6111 062"
+        "phone": "+385 1 6111 062"
       }
     },
     {
@@ -3523,7 +3695,7 @@
         "osm_type": "way",
         "name": "Angela Classic",
         "tourism": "apartment",
-        "phone": "+385 (0)91/565 4849",
+        "phone": "+385 91 565 4849",
         "website": "https://www.classic-rooms.com/"
       }
     },
@@ -3574,7 +3746,7 @@
         "osm_type": "way",
         "name": "Hotel Laguna",
         "tourism": "hotel",
-        "phone": "+385 1/3047-000",
+        "phone": "+385 1 3047 000",
         "website": "https://hotel-laguna.hr/"
       }
     },
@@ -3632,6 +3804,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.936227,
+          45.7925874
+        ]
+      },
+      "properties": {
+        "id": 384414288,
+        "osm_type": "way",
+        "name": "No Limit Apartments",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.0106437,
           45.8275531
         ]
@@ -3666,8 +3854,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.9968411,
-          45.8014275
+          15.9968288,
+          45.8014008
         ]
       },
       "properties": {
@@ -3729,7 +3917,7 @@
         "osm_type": "way",
         "name": "Luxury Boutique Hotel 9",
         "tourism": "hotel",
-        "contact:phone": "+385 1 562 5040",
+        "contact:phone": "+385 1 5625 040",
         "website": "https://www.hotel9.hr/",
         "check_date": "2026-03-30"
       }
@@ -3764,7 +3952,7 @@
         "osm_type": "way",
         "name": "Hotel Vienna",
         "tourism": "hotel",
-        "phone": "+385 1/3862-777",
+        "phone": "+385 1 3862 777",
         "website": "https://www.hotelvienna.hr/"
       }
     },
@@ -3944,7 +4132,7 @@
         "osm_type": "way",
         "name": "Hotel Dubrovnik",
         "tourism": "hotel",
-        "phone": "+385 1/4863-555",
+        "phone": "+385 1 4863 555",
         "website": "https://www.hotel-dubrovnik.hr/",
         "check_date": "2024-08-28"
       }
@@ -3964,7 +4152,8 @@
         "name": "Tomislavov dom",
         "tourism": "hotel",
         "phone": "+385 1 4560 400",
-        "website": "https://www.sljeme.hr/hoteli/hotel-tomislavov-dom-21/21"
+        "website": "https://www.sljeme.hr/hoteli/hotel-tomislavov-dom-21/21",
+        "check_date": "2026-10-24"
       }
     },
     {
@@ -4087,6 +4276,24 @@
         "name": "Moving",
         "tourism": "hostel",
         "website": "http://www.hostelmoving.hr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0841686,
+          45.8041066
+        ]
+      },
+      "properties": {
+        "id": 1456967778,
+        "osm_type": "way",
+        "name": "Novotel Zagreb",
+        "tourism": "hotel",
+        "contact:phone": "+38512373800",
+        "contact:website": "https://all.accor.com/booking/en/accor/hotel/B4G1"
       }
     },
     {

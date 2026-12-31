@@ -217,7 +217,9 @@
       },
       "properties": {
         "id": 4836979460,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Lukoil",
+        "brand": "Lukoil"
       }
     },
     {
@@ -240,8 +242,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          42.2997361,
-          38.4841872
+          42.2998541,
+          38.4842355
         ]
       },
       "properties": {
@@ -346,8 +348,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          42.5407607,
-          38.4580505
+          42.5410814,
+          38.4582297
         ]
       },
       "properties": {
@@ -424,7 +426,8 @@
       "properties": {
         "id": 5860677143,
         "osm_type": "node",
-        "name": "Kadoil"
+        "name": "Kadoil",
+        "brand": "Kadoil"
       }
     },
     {
@@ -438,7 +441,8 @@
       },
       "properties": {
         "id": 6166134287,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "energy"
       }
     },
     {
@@ -709,7 +713,9 @@
       },
       "properties": {
         "id": 10814289623,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Sunpet",
+        "brand": "Sunpet"
       }
     },
     {
@@ -724,6 +730,94 @@
       "properties": {
         "id": 12121704420,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.332975,
+          38.8192556
+        ]
+      },
+      "properties": {
+        "id": 14008616756,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.4006588,
+          38.6154174
+        ]
+      },
+      "properties": {
+        "id": 14008677701,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.4278376,
+          38.6839708
+        ]
+      },
+      "properties": {
+        "id": 14008677801,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.4990921,
+          38.7539877
+        ]
+      },
+      "properties": {
+        "id": 14024009766,
+        "osm_type": "node",
+        "name": "Sunpet",
+        "brand": "Sunpet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.0945337,
+          38.3694328
+        ]
+      },
+      "properties": {
+        "id": 14125028170,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.1183546,
+          38.3877389
+        ]
+      },
+      "properties": {
+        "id": 14125028177,
+        "osm_type": "node",
+        "name": "Total",
+        "brand": "TotalEnergies"
       }
     }
   ]

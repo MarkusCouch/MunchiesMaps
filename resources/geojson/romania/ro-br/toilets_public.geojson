@@ -90,6 +90,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.9559385,
+          45.2812881
+        ]
+      },
+      "properties": {
+        "id": 13955515089,
+        "osm_type": "node",
+        "access": "yes",
+        "check_date": "2026-06-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9574133,
+          45.2840893
+        ]
+      },
+      "properties": {
+        "id": 13955515093,
+        "osm_type": "node",
+        "check_date": "2026-06-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.2739277,
           45.0822875
         ]

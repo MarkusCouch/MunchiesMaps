@@ -56,22 +56,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.5438492,
-          38.6513592
-        ]
-      },
-      "properties": {
-        "id": 3017588578,
-        "osm_type": "node",
-        "name": "Minipreço",
-        "brand": "Minipreço"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.5855462,
           38.8501034
         ]
@@ -82,97 +66,6 @@
         "name": "Lidl",
         "brand": "Lidl",
         "opening_hours": "Mo-Su 08:00-21:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.1640501,
-          38.9456873
-        ]
-      },
-      "properties": {
-        "id": 4349448589,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.9019804,
-          38.5658452
-        ]
-      },
-      "properties": {
-        "id": 4431024047,
-        "osm_type": "node",
-        "name": "Mercearia D'el Rei - Amanhecer",
-        "brand": "Amanhecer",
-        "opening_hours": "07:30-20:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.340936,
-          38.382229
-        ]
-      },
-      "properties": {
-        "id": 4795770024,
-        "osm_type": "node",
-        "name": "Tons do Campo"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.7162823,
-          38.7649931
-        ]
-      },
-      "properties": {
-        "id": 4795791921,
-        "osm_type": "node",
-        "name": "Kika"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.8663717,
-          38.3188673
-        ]
-      },
-      "properties": {
-        "id": 4912566422,
-        "osm_type": "node",
-        "name": "Minimercado Cafetaria"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.3748106,
-          38.3438094
-        ]
-      },
-      "properties": {
-        "id": 5259918621,
-        "osm_type": "node",
-        "name": "Minimercado de Rosa Farias"
       }
     },
     {
@@ -210,23 +103,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.8997072,
-          38.5741267
-        ]
-      },
-      "properties": {
-        "id": 5339518842,
-        "osm_type": "node",
-        "name": "Pingo Doce",
-        "brand": "Pingo Doce",
-        "opening_hours": "Mo-Su 08:30-22:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.9051425,
           38.5499499
         ]
@@ -237,38 +113,6 @@
         "name": "Auchan",
         "brand": "Auchan",
         "opening_hours": "Mo-Su 08:30-22:00;easter, Dec 25, Jan 01 off"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.9066197,
-          38.5899203
-        ]
-      },
-      "properties": {
-        "id": 5366221040,
-        "osm_type": "node",
-        "name": "Mini Mercado das Curunheiras",
-        "opening_hours": "Mo-Sa 08:00-18:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.9124332,
-          38.5681389
-        ]
-      },
-      "properties": {
-        "id": 5366368695,
-        "osm_type": "node",
-        "name": "Alembio - Mercearia e Cafetaria",
-        "opening_hours": "Mo-Fr 09:00-20:00"
       }
     },
     {
@@ -293,22 +137,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.2161856,
-          38.6483704
-        ]
-      },
-      "properties": {
-        "id": 5502221595,
-        "osm_type": "node",
-        "name": "My Auchan",
-        "brand": "My Auchan"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.7057645,
           38.3047176
         ]
@@ -319,70 +147,6 @@
         "name": "Intermarché",
         "brand": "Intermarché Contact",
         "opening_hours": "Mo-Sa 09:00-13:00,15:00-20:00; Su 09:00-13:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.9108952,
-          38.5709187
-        ]
-      },
-      "properties": {
-        "id": 6137227779,
-        "osm_type": "node",
-        "name": "Amanhecer - Mercearia Mimos & Iguarias",
-        "brand": "Amanhecer",
-        "opening_hours": "Mo-Fr 09:00-20:00;Sa 09:00-18:00;Su,PH off"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.9140051,
-          38.5703621
-        ]
-      },
-      "properties": {
-        "id": 6138804635,
-        "osm_type": "node",
-        "name": "João Paulo Peças Vialho - Minimercado",
-        "opening_hours": "08:00-13:00,16:00-19:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.7047985,
-          38.3088108
-        ]
-      },
-      "properties": {
-        "id": 8449366627,
-        "osm_type": "node",
-        "name": "Os Borralhos"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.7026634,
-          38.3074121
-        ]
-      },
-      "properties": {
-        "id": 8532642044,
-        "osm_type": "node",
-        "name": "Mercado O Arco-Íris",
-        "opening_hours": "Mo-Fr 08:00-13:00, 15:00-19:00; Sa 08:00-13:00"
       }
     },
     {
@@ -438,36 +202,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.6480729,
-          38.5950701
-        ]
-      },
-      "properties": {
-        "id": 9820635201,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.9101726,
-          38.5716047
-        ]
-      },
-      "properties": {
-        "id": 11054743958,
-        "osm_type": "node",
-        "name": "Pão de Sal",
-        "opening_hours": "Mo-Fr 08:00-19:30; Sa 07:30-13:00; Su off"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.9901409,
           38.7245272
         ]
@@ -484,48 +218,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.1689249,
-          38.5414898
+          -8.1561835,
+          38.3938912
         ]
       },
       "properties": {
-        "id": 12146024941,
+        "id": 14121506443,
         "osm_type": "node",
-        "name": "Rosa"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.9136001,
-          38.5617788
-        ]
-      },
-      "properties": {
-        "id": 13367451630,
-        "osm_type": "node",
-        "name": "Lidl",
-        "brand": "Lidl",
-        "opening_hours": "Mo-Su 08:00-21:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.9103299,
-          38.5539648
-        ]
-      },
-      "properties": {
-        "id": 13375758428,
-        "osm_type": "node",
-        "name": "Aldi",
-        "brand": "Aldi",
-        "opening_hours": "Mo-Su 08:00-21:00"
+        "name": "Meu Super",
+        "brand": "Meu Super"
       }
     },
     {
@@ -632,22 +333,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4611297,
-          38.6806263
-        ]
-      },
-      "properties": {
-        "id": 159816797,
-        "osm_type": "way",
-        "name": "Hiper China",
-        "opening_hours": "Mo-Su 10:00-19:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.5813492,
           38.8551725
         ]
@@ -699,7 +384,7 @@
         "type": "Point",
         "coordinates": [
           -7.5793877,
-          38.839049
+          38.8390504
         ]
       },
       "properties": {
@@ -850,20 +535,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.4234804,
-          38.7859166
-        ]
-      },
-      "properties": {
-        "id": 405780142,
-        "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.4249471,
           38.7871688
         ]
@@ -880,22 +551,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.4249282,
-          38.7873307
-        ]
-      },
-      "properties": {
-        "id": 405782122,
-        "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.4242548,
-          38.7763013
+          -7.4243005,
+          38.7763383
         ]
       },
       "properties": {
@@ -979,6 +636,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -7.8997083,
+          38.5740355
+        ]
+      },
+      "properties": {
+        "id": 613060929,
+        "osm_type": "way",
+        "name": "Pingo Doce",
+        "brand": "Pingo Doce",
+        "opening_hours": "Mo-Su 08:30-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -8.4488684,
           38.6750557
         ]
@@ -1039,6 +713,40 @@
         "name": "Mercadona",
         "brand": "Mercadona",
         "opening_hours": "Mo-Su 09:00-21:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9137163,
+          38.5619781
+        ]
+      },
+      "properties": {
+        "id": 1529941341,
+        "osm_type": "way",
+        "name": "Lidl",
+        "brand": "Lidl",
+        "opening_hours": "Mo-Su 08:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9098908,
+          38.5539747
+        ]
+      },
+      "properties": {
+        "id": 1554560399,
+        "osm_type": "way",
+        "name": "Aldi",
+        "brand": "Aldi",
+        "opening_hours": "Mo-Su 08:00-21:00"
       }
     }
   ]

@@ -797,14 +797,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.2133119,
+          27.2133107,
           39.8127631
         ]
       },
       "properties": {
         "id": 11217615540,
         "osm_type": "node",
-        "name": "Çanlı Market"
+        "name": "Gökhan Market"
       }
     },
     {
@@ -818,7 +818,8 @@
       },
       "properties": {
         "id": 11217615542,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Özbodur Market"
       }
     },
     {
@@ -1240,6 +1241,35 @@
         "osm_type": "node",
         "name": "Migros Jet",
         "brand": "Migros Jet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3014523,
+          40.4048959
+        ]
+      },
+      "properties": {
+        "id": 14156731278,
+        "osm_type": "node",
+        "opening_hours": "07:30- 22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3014715,
+          40.404929
+        ]
+      },
+      "properties": {
+        "id": 14156830993,
+        "osm_type": "node"
       }
     },
     {

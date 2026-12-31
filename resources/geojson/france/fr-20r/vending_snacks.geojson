@@ -28,7 +28,8 @@
       "properties": {
         "id": 9085564717,
         "osm_type": "node",
-        "vending": "drinks"
+        "vending": "drinks",
+        "check_date": "2026-08-16"
       }
     },
     {
@@ -43,6 +44,7 @@
       "properties": {
         "id": 13452899380,
         "osm_type": "node",
+        "opening_hours": "24/7",
         "vending": "pizza",
         "operator": "A Bona Pizza"
       }
@@ -75,6 +77,21 @@
         "id": 13704016701,
         "osm_type": "node",
         "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4401009,
+          42.6564436
+        ]
+      },
+      "properties": {
+        "id": 13914105601,
+        "osm_type": "node",
+        "vending": "drinks"
       }
     }
   ]

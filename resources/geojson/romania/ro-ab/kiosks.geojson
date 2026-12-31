@@ -298,8 +298,7 @@
       },
       "properties": {
         "id": 2276501807,
-        "osm_type": "node",
-        "name": "Magazin Elix"
+        "osm_type": "node"
       }
     },
     {
@@ -1577,6 +1576,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.9644462,
+          46.4474882
+        ]
+      },
+      "properties": {
+        "id": 5928656445,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.9006815,
           46.1754644
         ]
@@ -1773,8 +1788,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.5155575,
-          46.3031142
+          23.5155385,
+          46.3030916
         ]
       },
       "properties": {
@@ -1970,7 +1985,23 @@
       "properties": {
         "id": 10945677489,
         "osm_type": "node",
-        "name": "La Gudzan"
+        "name": "La Guțan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3527054,
+          45.8843843
+        ]
+      },
+      "properties": {
+        "id": 11151649670,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
       }
     },
     {
@@ -2139,6 +2170,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.8710198,
+          46.4134129
+        ]
+      },
+      "properties": {
+        "id": 14152524382,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.872272,
+          46.4133859
+        ]
+      },
+      "properties": {
+        "id": 14152524383,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5572732,
+          46.0686235
+        ]
+      },
+      "properties": {
+        "id": 14286349129,
+        "osm_type": "node",
+        "name": "Profi Go",
+        "brand": "Profi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.6387089,
           46.2223134
         ]
@@ -2234,20 +2309,6 @@
       },
       "properties": {
         "id": 396115293,
-        "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.8325896,
-          46.5358036
-        ]
-      },
-      "properties": {
-        "id": 439885961,
         "osm_type": "way"
       }
     },

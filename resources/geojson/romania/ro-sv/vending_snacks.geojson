@@ -1,4 +1,20 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2941339,
+          47.6248943
+        ]
+      },
+      "properties": {
+        "id": 14380101704,
+        "osm_type": "node",
+        "vending": "milk"
+      }
+    }
+  ]
 }

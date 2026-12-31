@@ -148,6 +148,132 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          41.2095288,
+          38.1663433
+        ]
+      },
+      "properties": {
+        "id": 13764362915,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.4111869,
+          37.709849
+        ]
+      },
+      "properties": {
+        "id": 13784650601,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.4106846,
+          37.7121164
+        ]
+      },
+      "properties": {
+        "id": 13785128503,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.3983465,
+          38.2717476
+        ]
+      },
+      "properties": {
+        "id": 13897223882,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.116718,
+          37.8757549
+        ]
+      },
+      "properties": {
+        "id": 13973992901,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.206022,
+          38.1543885
+        ]
+      },
+      "properties": {
+        "id": 14040019477,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.1443936,
+          37.9048781
+        ]
+      },
+      "properties": {
+        "id": 14049608302,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.1467154,
+          37.9074723
+        ]
+      },
+      "properties": {
+        "id": 14092853301,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.138573,
+          37.9196811
+        ]
+      },
+      "properties": {
+        "id": 14140629401,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           41.1244619,
           37.8928562
         ]
@@ -270,6 +396,20 @@
         "id": 1239810567,
         "osm_type": "way",
         "name": "WC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.1251283,
+          37.9010919
+        ]
+      },
+      "properties": {
+        "id": 1548266871,
+        "osm_type": "way"
       }
     }
   ]

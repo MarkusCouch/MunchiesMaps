@@ -230,6 +230,34 @@
         "osm_type": "node",
         "name": "Fintana din Tausoare"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.5415557,
+          47.5691614
+        ]
+      },
+      "properties": {
+        "id": 14324816403,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.5723283,
+          47.5169
+        ]
+      },
+      "properties": {
+        "id": 14324827501,
+        "osm_type": "node"
+      }
     }
   ]
 }

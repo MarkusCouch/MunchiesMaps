@@ -228,6 +228,95 @@
         "fee": "no",
         "seasonal": "summer"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7607948,
+          61.4952914
+        ]
+      },
+      "properties": {
+        "id": 13893983034,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "yes",
+        "operator": "Tampereen Vesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7607984,
+          61.4983344
+        ]
+      },
+      "properties": {
+        "id": 13893983035,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "yes",
+        "operator": "Tampereen Vesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7788287,
+          61.501684
+        ]
+      },
+      "properties": {
+        "id": 13947951059,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "yes",
+        "operator": "Tampereen Vesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7666769,
+          61.5074881
+        ]
+      },
+      "properties": {
+        "id": 13947973203,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7314155,
+          61.4913427
+        ]
+      },
+      "properties": {
+        "id": 13951001200,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "yes",
+        "operator": "Tampereen Vesi"
+      }
     }
   ]
 }

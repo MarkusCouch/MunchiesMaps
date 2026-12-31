@@ -404,6 +404,22 @@
       },
       "properties": {
         "id": 7560109600,
+        "osm_type": "node",
+        "name": "Shell",
+        "brand": "Shell"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.2565374,
+          37.2024212
+        ]
+      },
+      "properties": {
+        "id": 7704424390,
         "osm_type": "node"
       }
     },
@@ -448,7 +464,9 @@
       },
       "properties": {
         "id": 9277477031,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Opet",
+        "brand": "Opet"
       }
     },
     {
@@ -533,8 +551,52 @@
       "properties": {
         "id": 250302382,
         "osm_type": "way",
-        "name": "termo",
+        "name": "Termo",
         "brand": "termo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.2509896,
+          37.1930675
+        ]
+      },
+      "properties": {
+        "id": 314544113,
+        "osm_type": "way",
+        "name": "Shell",
+        "brand": "Shell"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.2662701,
+          37.2070659
+        ]
+      },
+      "properties": {
+        "id": 314544117,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.2565477,
+          37.202418
+        ]
+      },
+      "properties": {
+        "id": 386057327,
+        "osm_type": "way"
       }
     },
     {

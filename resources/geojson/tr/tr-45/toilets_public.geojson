@@ -6,20 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.1303227,
-          38.4832619
-        ]
-      },
-      "properties": {
-        "id": 5744647452,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           28.2142369,
           38.4746033
         ]
@@ -68,6 +54,21 @@
       },
       "properties": {
         "id": 13444231121,
+        "osm_type": "node",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6763598,
+          39.1064976
+        ]
+      },
+      "properties": {
+        "id": 14361477970,
         "osm_type": "node",
         "access": "yes"
       }

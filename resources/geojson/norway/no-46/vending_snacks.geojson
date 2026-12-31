@@ -138,6 +138,21 @@
         "brand": "Coca-Cola",
         "operator": "Coca Cola"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5689601,
+          61.077095
+        ]
+      },
+      "properties": {
+        "id": 13988444888,
+        "osm_type": "node",
+        "vending": "food"
+      }
     }
   ]
 }

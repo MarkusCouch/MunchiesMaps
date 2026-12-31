@@ -215,20 +215,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.9692148,
-          48.0204505
-        ]
-      },
-      "properties": {
-        "id": 3699688527,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.1355634,
           47.7569675
         ]
@@ -257,24 +243,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.8757929,
-          48.1513592
-        ]
-      },
-      "properties": {
-        "id": 4057911226,
-        "osm_type": "node",
-        "access": "yes",
-        "operator": "Mesto Šaľa"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.8594829,
-          48.1705492
+          17.8594557,
+          48.1705383
         ]
       },
       "properties": {
@@ -296,10 +266,9 @@
       "properties": {
         "id": 4523709631,
         "osm_type": "node",
-        "name": "artézska studňa",
         "access": "yes",
         "fee": "no",
-        "operator": "Kralova nad Vahom"
+        "operator": "Kráľová nad Váhom"
       }
     },
     {
@@ -364,8 +333,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.8699972,
-          48.1574128
+          17.870118,
+          48.157445
         ]
       },
       "properties": {
@@ -381,8 +350,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.8783335,
-          48.1547718
+          17.8782934,
+          48.1546768
         ]
       },
       "properties": {
@@ -546,8 +515,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.9037883,
-          48.2235335
+          17.9035362,
+          48.223628
         ]
       },
       "properties": {
@@ -1109,6 +1078,55 @@
         "id": 13115901081,
         "osm_type": "node",
         "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0882119,
+          48.3180292
+        ]
+      },
+      "properties": {
+        "id": 13988580393,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.8281276,
+          47.8306614
+        ]
+      },
+      "properties": {
+        "id": 14101737693,
+        "osm_type": "node",
+        "seasonal": "yes",
+        "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0892148,
+          48.3135638
+        ]
+      },
+      "properties": {
+        "id": 14206196096,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
       }
     }
   ]

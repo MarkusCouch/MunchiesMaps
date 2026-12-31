@@ -111,7 +111,8 @@
         "id": 440847177,
         "osm_type": "node",
         "name": "Neste Kaustinen",
-        "brand": "Neste"
+        "brand": "Neste",
+        "opening_hours": "Mo-Fr 07:00-21:30; Sa 08:00-21:30; Su 10:00-21:30"
       }
     },
     {
@@ -151,8 +152,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.6890487,
-          63.5497757
+          23.6879533,
+          63.5506441
         ]
       },
       "properties": {
@@ -252,7 +253,7 @@
         "id": 1274111542,
         "osm_type": "node",
         "name": "SEO Veteli",
-        "brand": "Seo"
+        "brand": "SEO"
       }
     },
     {
@@ -424,7 +425,8 @@
       "properties": {
         "id": 4590597536,
         "osm_type": "node",
-        "name": "SEO Ullava"
+        "name": "SEO Ullava",
+        "brand": "SEO"
       }
     },
     {

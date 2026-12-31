@@ -28,7 +28,8 @@
       "properties": {
         "id": 2876195851,
         "osm_type": "node",
-        "shelter_type": "lean_to"
+        "shelter_type": "lean_to",
+        "check_date": "2026-07-19"
       }
     },
     {
@@ -36,8 +37,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.7137894,
-          42.71459
+          24.713671,
+          42.7145818
         ]
       },
       "properties": {
@@ -75,7 +76,7 @@
       "properties": {
         "id": 4390849285,
         "osm_type": "node",
-        "shelter_type": "picnic_shelter,_weather_shelter"
+        "shelter_type": "weather_shelter"
       }
     },
     {
@@ -115,36 +116,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.7476696,
-          42.1420629
-        ]
-      },
-      "properties": {
-        "id": 488389004,
-        "osm_type": "way",
-        "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.7476726,
-          42.1419948
-        ]
-      },
-      "properties": {
-        "id": 488389005,
-        "osm_type": "way",
-        "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.6997805,
           42.1409707
         ]
@@ -160,8 +131,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.5704735,
-          41.9624657
+          24.5703499,
+          41.9624607
         ]
       },
       "properties": {
@@ -175,8 +146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.570993,
-          41.9609065
+          24.5708485,
+          41.9608729
         ]
       },
       "properties": {
@@ -190,8 +161,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.5707132,
-          41.9603095
+          24.5706011,
+          41.9603019
         ]
       },
       "properties": {
@@ -205,13 +176,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.5698303,
-          41.9620594
+          24.5697136,
+          41.9620533
         ]
       },
       "properties": {
         "id": 1308962435,
         "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7303629,
+          42.1212437
+        ]
+      },
+      "properties": {
+        "id": 1546996849,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
       }
     }
   ]

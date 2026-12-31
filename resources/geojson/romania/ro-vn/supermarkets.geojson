@@ -146,16 +146,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.0879947,
-          45.9083981
+          27.0880264,
+          45.9083153
         ]
       },
       "properties": {
         "id": 7450070775,
         "osm_type": "node",
-        "name": "Profi",
-        "brand": "Profi",
+        "name": "Annabella",
+        "brand": "Annabella",
         "opening_hours": "Mo-Su 00:00-24:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0902263,
+          45.905837
+        ]
+      },
+      "properties": {
+        "id": 7450070776,
+        "osm_type": "node",
+        "name": "Mega Image",
+        "brand": "Mega Image"
       }
     },
     {
@@ -216,21 +232,6 @@
         "osm_type": "node",
         "name": "Carrefour",
         "brand": "Carrefour"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.2684795,
-          46.0779065
-        ]
-      },
-      "properties": {
-        "id": 7944448117,
-        "osm_type": "node",
-        "name": "Magazin Mixt"
       }
     },
     {
@@ -337,8 +338,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.109891,
-          46.032216
+          27.1098257,
+          46.03216
         ]
       },
       "properties": {
@@ -395,9 +396,9 @@
       "properties": {
         "id": 8727848771,
         "osm_type": "node",
-        "name": "Profi",
-        "brand": "Profi",
-        "opening_hours": "Mo-Sa 07:00-22:00; Su 08:00-22:00"
+        "name": "Annabella",
+        "brand": "Annabella",
+        "check_date": "2026-06-19"
       }
     },
     {
@@ -558,36 +559,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.0887531,
-          45.9072948
-        ]
-      },
-      "properties": {
-        "id": 10551597967,
-        "osm_type": "node",
-        "name": "Lexana Market"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.0874961,
-          45.9083466
-        ]
-      },
-      "properties": {
-        "id": 10551597969,
-        "osm_type": "node",
-        "name": "Victor Market"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.1769394,
           45.7054574
         ]
@@ -721,7 +692,7 @@
       "properties": {
         "id": 414755110,
         "osm_type": "way",
-        "name": "PENNY",
+        "name": "Penny",
         "brand": "Penny",
         "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-19:00"
       }
@@ -810,13 +781,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.2707338,
-          46.0702743
+          27.2709421,
+          46.0703146
         ]
       },
       "properties": {
         "id": 850133263,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "La Doi Pași"
       }
     },
     {
@@ -872,8 +844,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.1882024,
-          45.7079671
+          27.1881924,
+          45.7079538
         ]
       },
       "properties": {
@@ -913,7 +885,7 @@
         "id": 1131712015,
         "osm_type": "way",
         "name": "PENNY",
-        "brand": "PENNY",
+        "brand": "Penny",
         "opening_hours": "Mo-Su 08:00-22:00"
       }
     },
@@ -931,7 +903,7 @@
         "osm_type": "way",
         "name": "Lidl",
         "brand": "Lidl",
-        "opening_hours": "Mo-Sa 7:30-21:00, Su 08:00-19:00"
+        "opening_hours": "Mo-Sa 07:30-21:00, Su 08:00-19:00"
       }
     },
     {

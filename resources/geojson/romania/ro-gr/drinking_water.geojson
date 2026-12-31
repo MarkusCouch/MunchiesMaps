@@ -41,7 +41,7 @@
       "properties": {
         "id": 4273751790,
         "osm_type": "node",
-        "name": "izvor"
+        "name": "Izvor Plopșoru"
       }
     },
     {
@@ -86,6 +86,23 @@
         "id": 12806753801,
         "osm_type": "node",
         "name": "Piață"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7036453,
+          44.3324578
+        ]
+      },
+      "properties": {
+        "id": 13970318526,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no"
       }
     }
   ]

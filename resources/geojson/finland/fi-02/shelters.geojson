@@ -6,14 +6,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.7102114,
-          61.2582912
+          27.709316,
+          61.2579782
         ]
       },
       "properties": {
         "id": 461608709,
         "osm_type": "node",
-        "name": "laavu",
+        "name": "Lotjasataman laavu",
         "shelter_type": "lean_to"
       }
     },
@@ -51,22 +51,6 @@
         "osm_type": "node",
         "shelter_type": "lean_to",
         "url": "http://palvelut.ekarjala.fi/index.php?option=com_nature&task=view_item&&id=201"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.9784135,
-          61.1556105
-        ]
-      },
-      "properties": {
-        "id": 506132378,
-        "osm_type": "node",
-        "shelter_type": "lean_to",
-        "url": "http://palvelut.ekarjala.fi/index.php?option=com_nature&task=view_item&id=783"
       }
     },
     {
@@ -122,8 +106,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.5761291,
-          61.131076
+          28.5765153,
+          61.1311174
         ]
       },
       "properties": {
@@ -653,22 +637,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.5253785,
-          60.9731777
-        ]
-      },
-      "properties": {
-        "id": 659607831,
-        "osm_type": "node",
-        "name": "Huopaisenvirran laavu",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           28.4564259,
           61.4277894
         ]
@@ -1089,21 +1057,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.262165,
-          61.3635143
-        ]
-      },
-      "properties": {
-        "id": 1953024715,
-        "osm_type": "node",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.8326599,
           61.1296367
         ]
@@ -1501,22 +1454,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.6549628,
-          60.9414008
-        ]
-      },
-      "properties": {
-        "id": 6724514771,
-        "osm_type": "node",
-        "name": "Pärsäniemi laavu",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.4136987,
           61.1579189
         ]
@@ -1572,7 +1509,7 @@
       "properties": {
         "id": 8425712760,
         "osm_type": "node",
-        "name": "Parkinpaska laavu",
+        "name": "Parkinpaskan laavu",
         "shelter_type": "lean_to",
         "bench": "yes",
         "operator": "Etelä-Karjalan virkistysaluesäätiö"
@@ -1816,21 +1753,7 @@
       "properties": {
         "id": 13177869380,
         "osm_type": "node",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.5765271,
-          61.1310214
-        ]
-      },
-      "properties": {
-        "id": 13448598380,
-        "osm_type": "node",
+        "name": "Rutolan laavu",
         "shelter_type": "lean_to"
       }
     },
@@ -1854,6 +1777,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.7914052,
+          60.9849515
+        ]
+      },
+      "properties": {
+        "id": 14192025666,
+        "osm_type": "node",
+        "name": "Surmansaaren laavi",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4267103,
+          60.9658557
+        ]
+      },
+      "properties": {
+        "id": 14192025697,
+        "osm_type": "node",
+        "name": "Riilahden laavu",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           28.8622785,
           61.2761977
         ]
@@ -1863,6 +1818,22 @@
         "osm_type": "way",
         "shelter_type": "weather_shelter",
         "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9011428,
+          61.0030526
+        ]
+      },
+      "properties": {
+        "id": 308913105,
+        "osm_type": "way",
+        "name": "Leinniemen taukopaikka",
+        "shelter_type": "lean_to"
       }
     },
     {
@@ -1937,6 +1908,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.5253522,
+          60.9731893
+        ]
+      },
+      "properties": {
+        "id": 427449752,
+        "osm_type": "way",
+        "name": "Huopaisenvirran laavu",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.3349964,
           61.0163886
         ]
@@ -1945,6 +1932,7 @@
         "id": 427455597,
         "osm_type": "way",
         "name": "Haukkasaari laavu",
+        "access": "yes",
         "shelter_type": "lean_to",
         "capacity": "8"
       }
@@ -2050,6 +2038,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.9791823,
+          61.1556235
+        ]
+      },
+      "properties": {
+        "id": 1015795023,
+        "osm_type": "way",
+        "name": "Riutan laavu",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           28.1873202,
           61.1700167
         ]
@@ -2090,6 +2094,22 @@
         "id": 1015803449,
         "osm_type": "way",
         "name": "Kiekan laavu",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6549281,
+          60.9414082
+        ]
+      },
+      "properties": {
+        "id": 1015808631,
+        "osm_type": "way",
+        "name": "Pärsäniemen laavu",
         "shelter_type": "lean_to"
       }
     },

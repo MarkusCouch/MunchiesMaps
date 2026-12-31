@@ -403,6 +403,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.3151869,
+          50.3750838
+        ]
+      },
+      "properties": {
+        "id": 9468168555,
+        "osm_type": "node",
+        "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.90443,
           50.2931658
         ]
@@ -504,6 +519,67 @@
         "access": "customers",
         "fee": "yes",
         "operator": "Coucoo Cabanes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.4119516,
+          50.1242056
+        ]
+      },
+      "properties": {
+        "id": 13923041452,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3976796,
+          50.129385
+        ]
+      },
+      "properties": {
+        "id": 13924242683,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3984719,
+          50.1298647
+        ]
+      },
+      "properties": {
+        "id": 13924242684,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1931224,
+          50.6532469
+        ]
+      },
+      "properties": {
+        "id": 69985409,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
       }
     },
     {
@@ -617,8 +693,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.2177355,
-          50.710955
+          3.2177276,
+          50.7109703
         ]
       },
       "properties": {
@@ -841,6 +917,70 @@
         "id": 1446657705,
         "osm_type": "way",
         "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1280013,
+          50.6500573
+        ]
+      },
+      "properties": {
+        "id": 1517562195,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.222264,
+          50.153819
+        ]
+      },
+      "properties": {
+        "id": 1550410171,
+        "osm_type": "way",
+        "access": "customers",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.4302785,
+          50.4411637
+        ]
+      },
+      "properties": {
+        "id": 1550562290,
+        "osm_type": "way",
+        "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2983879,
+          49.8761616
+        ]
+      },
+      "properties": {
+        "id": 1554536368,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
       }
     }
   ]

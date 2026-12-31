@@ -1,4 +1,19 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.0129127,
+          39.8404266
+        ]
+      },
+      "properties": {
+        "id": 1534974725,
+        "osm_type": "way"
+      }
+    }
+  ]
 }

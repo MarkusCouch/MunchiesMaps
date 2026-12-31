@@ -63,8 +63,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.1513209,
-          44.4667034
+          22.1513146,
+          44.4667244
         ]
       },
       "properties": {
@@ -78,14 +78,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.105109,
-          44.0596275
+          22.1050525,
+          44.0595525
         ]
       },
       "properties": {
         "id": 13570827099,
         "osm_type": "node",
         "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2849993,
+          44.6105197
+        ]
+      },
+      "properties": {
+        "id": 14219215675,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "access": "yes",
+        "check_date": "2026-09-26"
       }
     },
     {

@@ -222,6 +222,23 @@
         "name": "Скаричка",
         "chain": "unknown"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6903802,
+          42.2793718
+        ]
+      },
+      "properties": {
+        "id": 14181508985,
+        "osm_type": "node",
+        "cuisine": "kebab",
+        "check_date": "2024-01-01",
+        "chain": "unknown"
+      }
     }
   ]
 }

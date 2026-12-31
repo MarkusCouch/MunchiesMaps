@@ -274,21 +274,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.616559,
-          56.6232555
-        ]
-      },
-      "properties": {
-        "id": 4359267293,
-        "osm_type": "node",
-        "fee": "no"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.7198752,
           56.5063169
         ]
@@ -541,6 +526,52 @@
       },
       "properties": {
         "id": 13096704901,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7740102,
+          56.5735126
+        ]
+      },
+      "properties": {
+        "id": 14110696771,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8405132,
+          56.887714
+        ]
+      },
+      "properties": {
+        "id": 14118678781,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no",
+        "operator": "VAIS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.783239,
+          56.5841933
+        ]
+      },
+      "properties": {
+        "id": 14212271317,
         "osm_type": "node"
       }
     }

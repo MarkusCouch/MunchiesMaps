@@ -6,8 +6,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.616048,
-          40.7670201
+          21.6160008,
+          40.766979
         ]
       },
       "properties": {
@@ -1273,6 +1273,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          21.3752941,
+          40.5041354
+        ]
+      },
+      "properties": {
+        "id": 13993367002,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2662188,
+          40.5198718
+        ]
+      },
+      "properties": {
+        "id": 14028469132,
+        "osm_type": "node",
+        "name": "angel's kiosk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7363214,
+          40.291663
+        ]
+      },
+      "properties": {
+        "id": 14434169230,
+        "osm_type": "node",
+        "name": "Η γωνιά"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.3954446,
           40.0255924
         ]
@@ -1364,6 +1408,20 @@
       },
       "properties": {
         "id": 1413278365,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7898549,
+          40.3314872
+        ]
+      },
+      "properties": {
+        "id": 1569256033,
         "osm_type": "way"
       }
     }

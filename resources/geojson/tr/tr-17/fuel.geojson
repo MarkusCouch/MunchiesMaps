@@ -13,8 +13,8 @@
       "properties": {
         "id": 418030173,
         "osm_type": "node",
-        "name": "Total Energies Ahmetçe",
-        "brand": "Total"
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -341,8 +341,8 @@
       "properties": {
         "id": 4475146403,
         "osm_type": "node",
-        "name": "Total",
-        "brand": "Total"
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -357,7 +357,7 @@
       "properties": {
         "id": 4699018460,
         "osm_type": "node",
-        "name": "Opet Ezine Camikebir",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -373,7 +373,7 @@
       "properties": {
         "id": 4699019362,
         "osm_type": "node",
-        "name": "Opet Gelibolu",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -389,7 +389,7 @@
       "properties": {
         "id": 4699019897,
         "osm_type": "node",
-        "name": "Opet Lapseki",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -421,7 +421,7 @@
       "properties": {
         "id": 4699019900,
         "osm_type": "node",
-        "name": "Opet Biga",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -722,8 +722,8 @@
       "properties": {
         "id": 6690899412,
         "osm_type": "node",
-        "name": "Total Energies",
-        "brand": "Petrol Ofisi"
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -738,7 +738,7 @@
       "properties": {
         "id": 6690899413,
         "osm_type": "node",
-        "name": "Petrol Ofisi Temiz Petrol",
+        "name": "Petrol Ofisi",
         "brand": "Petrol Ofisi"
       }
     },
@@ -754,7 +754,7 @@
       "properties": {
         "id": 6690899442,
         "osm_type": "node",
-        "name": "Opet Çanakkale Merkez Truva Petrol",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -1107,7 +1107,8 @@
       "properties": {
         "id": 9198913348,
         "osm_type": "node",
-        "name": "Çanakkale Bayarlar Petrol Opet istasyonu"
+        "name": "Opet",
+        "brand": "Opet"
       }
     },
     {
@@ -1122,7 +1123,7 @@
       "properties": {
         "id": 9198913349,
         "osm_type": "node",
-        "name": "Opet Çanakkale Merkez",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -1252,7 +1253,7 @@
       "properties": {
         "id": 9295271774,
         "osm_type": "node",
-        "name": "Opet Ayvacık",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -1282,7 +1283,7 @@
       "properties": {
         "id": 9295271776,
         "osm_type": "node",
-        "name": "Petrol Ofisi Ezine Cumhuriyet",
+        "name": "Petrol Ofisi",
         "brand": "Petrol Ofisi"
       }
     },
@@ -1298,7 +1299,7 @@
       "properties": {
         "id": 9295271777,
         "osm_type": "node",
-        "name": "Opet Ezine",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -1314,7 +1315,7 @@
       "properties": {
         "id": 9295271778,
         "osm_type": "node",
-        "name": "Petrol Ofisi Ezine Gazi",
+        "name": "Petrol Ofisi",
         "brand": "Petrol Ofisi"
       }
     },
@@ -1345,7 +1346,7 @@
       "properties": {
         "id": 9295271780,
         "osm_type": "node",
-        "name": "Shell Ezine",
+        "name": "Shell",
         "brand": "Shell"
       }
     },
@@ -1407,7 +1408,9 @@
       },
       "properties": {
         "id": 9298406505,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -1529,7 +1532,9 @@
       },
       "properties": {
         "id": 10061047617,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Aytemiz",
+        "brand": "Aytemiz"
       }
     },
     {
@@ -1661,8 +1666,8 @@
       "properties": {
         "id": 11594861638,
         "osm_type": "node",
-        "name": "Total",
-        "brand": "Total"
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -1904,6 +1909,20 @@
         "name": "BP",
         "brand": "BP",
         "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2275263,
+          40.2421336
+        ]
+      },
+      "properties": {
+        "id": 1582839990,
+        "osm_type": "way"
       }
     }
   ]

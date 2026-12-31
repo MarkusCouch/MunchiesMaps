@@ -166,7 +166,8 @@
       },
       "properties": {
         "id": 6564652284,
-        "osm_type": "node"
+        "osm_type": "node",
+        "check_date": "2026-08-25"
       }
     },
     {
@@ -428,20 +429,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.7965808,
-          58.0671384
-        ]
-      },
-      "properties": {
-        "id": 7719891399,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.7967914,
           58.067059
         ]
@@ -660,7 +647,8 @@
       },
       "properties": {
         "id": 12064440846,
-        "osm_type": "node"
+        "osm_type": "node",
+        "seasonal": "yes"
       }
     },
     {
@@ -699,8 +687,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.937399,
-          59.0121748
+          6.9373322,
+          59.0122999
         ]
       },
       "properties": {
@@ -720,6 +708,21 @@
       "properties": {
         "id": 13081668001,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.528772,
+          59.0965062
+        ]
+      },
+      "properties": {
+        "id": 14068440501,
+        "osm_type": "node",
+        "operator": "Free"
       }
     }
   ]

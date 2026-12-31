@@ -92,8 +92,8 @@
       "properties": {
         "id": 283570979,
         "osm_type": "node",
-        "name": "Best Halsa (automat)",
-        "brand": "Best"
+        "name": "YX Halsa",
+        "brand": "YX"
       }
     },
     {
@@ -227,7 +227,8 @@
         "id": 488337838,
         "osm_type": "node",
         "name": "Coop Marked Meløy Drivstoffpumpe",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-10-23"
       }
     },
     {
@@ -242,7 +243,7 @@
       "properties": {
         "id": 503196205,
         "osm_type": "node",
-        "name": "YX Hattfjelldal (automat)",
+        "name": "YX Hattfjelldal",
         "brand": "YX"
       }
     },
@@ -322,7 +323,7 @@
         "id": 745839354,
         "osm_type": "node",
         "name": "LPG Sortland Hålogaland Varmeservice",
-        "opening_hours": "Mo-Fr 8:30-15:30"
+        "opening_hours": "Mo-Fr 08:30-15:30"
       }
     },
     {
@@ -355,22 +356,6 @@
         "id": 745899870,
         "osm_type": "node",
         "opening_hours": "24/7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.40816,
-          65.532783
-        ]
-      },
-      "properties": {
-        "id": 748027404,
-        "osm_type": "node",
-        "name": "Esso Express Trofors",
-        "brand": "Esso"
       }
     },
     {
@@ -770,7 +755,7 @@
         "osm_type": "node",
         "name": "Circle K Fauske",
         "brand": "Circle K",
-        "opening_hours": "Mo-Fr 06:00-23:00, Sa-Su 08:00-23:00"
+        "opening_hours": "Mo-Fr 06:00-24:00, Sa-Su 07:00-24:00"
       }
     },
     {
@@ -804,7 +789,8 @@
         "osm_type": "node",
         "name": "YX Myre",
         "brand": "YX",
-        "opening_hours": "Mo-Fr 07:00-22:00, Sa 08:00-22:00, Su 10:00-22:00"
+        "opening_hours": "Mo-Fr 07:00-22:00, Sa 08:00-22:00, Su 10:00-22:00",
+        "check_date": "2026-08-05"
       }
     },
     {
@@ -975,7 +961,7 @@
       "properties": {
         "id": 2166052432,
         "osm_type": "node",
-        "name": "YX Vega (automat)",
+        "name": "YX Vega",
         "brand": "YX"
       }
     },
@@ -1033,9 +1019,8 @@
       "properties": {
         "id": 2635434884,
         "osm_type": "node",
-        "name": "Best Saltstraumen (automat)",
-        "brand": "Best",
-        "opening_hours": "24/7"
+        "name": "YX Saltstraumen",
+        "brand": "YX"
       }
     },
     {
@@ -1050,8 +1035,9 @@
       "properties": {
         "id": 2914377507,
         "osm_type": "node",
-        "name": "YX Engavågen (automat)",
-        "brand": "YX"
+        "name": "YX Engavågen",
+        "brand": "YX",
+        "opening_hours": "Mo-Sa 09:00-20:00"
       }
     },
     {
@@ -1059,8 +1045,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.201212,
-          65.841772
+          13.2010637,
+          65.8418305
         ]
       },
       "properties": {
@@ -1115,7 +1101,7 @@
         "osm_type": "node",
         "name": "St1 Melbu",
         "brand": "St1",
-        "opening_hours": "Mo-Fr 07:30-23:00, Sa 09:00-23:00, Su 10:00-23:00"
+        "opening_hours": "Mo-Fr 07:30-22:00, Sa 09:00-22:00, Su 10:00-22:00"
       }
     },
     {
@@ -1195,8 +1181,8 @@
       "properties": {
         "id": 3659277749,
         "osm_type": "node",
-        "name": "Best Straumen (automat)",
-        "brand": "Best"
+        "name": "YX Straumen",
+        "brand": "YX"
       }
     },
     {
@@ -1261,8 +1247,8 @@
       "properties": {
         "id": 4185523454,
         "osm_type": "node",
-        "name": "Best Drag",
-        "brand": "Best",
+        "name": "YX Drag",
+        "brand": "YX",
         "opening_hours": "Mo-Fr 09:00-16:30, Sa 10:00-16:30"
       }
     },
@@ -1581,7 +1567,7 @@
       "properties": {
         "id": 6066895893,
         "osm_type": "node",
-        "name": "Best Ulvsvåg (automat)",
+        "name": "Best Ulvsvåg",
         "brand": "Best"
       }
     },
@@ -1597,8 +1583,8 @@
       "properties": {
         "id": 6066895895,
         "osm_type": "node",
-        "name": "Best Tollå (automat)",
-        "brand": "Best"
+        "name": "YX Tollå",
+        "brand": "YX"
       }
     },
     {
@@ -1630,7 +1616,7 @@
       "properties": {
         "id": 6066895897,
         "osm_type": "node",
-        "name": "Best Glomfjord (automat)",
+        "name": "Best Glomfjord",
         "brand": "Best"
       }
     },
@@ -1646,8 +1632,8 @@
       "properties": {
         "id": 6066895899,
         "osm_type": "node",
-        "name": "Best Hemnes (automat)",
-        "brand": "Best"
+        "name": "YX Hemnes",
+        "brand": "YX"
       }
     },
     {
@@ -1679,9 +1665,9 @@
       "properties": {
         "id": 6082845021,
         "osm_type": "node",
-        "name": "St1 Hamarøy",
+        "name": "St1 Presteid",
         "brand": "St1",
-        "opening_hours": "Mo-Fr 08:00-18:00"
+        "opening_hours": "Mo-Fr 08:00-18:00, Sa 10:00-16:00, Su 12:00-18:00"
       }
     },
     {
@@ -1712,9 +1698,9 @@
       "properties": {
         "id": 6082847150,
         "osm_type": "node",
-        "name": "St1 Ballangen",
-        "brand": "St1",
-        "opening_hours": "Mo-Fr 07:00-22:00, Sa 08:00-22:00, Su 09:00-22:00"
+        "name": "YX Ballangen",
+        "brand": "YX",
+        "opening_hours": "Mo-Fr 07:00-23:00, Sa 08:00-23:00, Su 09:00-23:00"
       }
     },
     {
@@ -1815,7 +1801,7 @@
         "osm_type": "node",
         "name": "YX Nygårdsjøen",
         "brand": "YX",
-        "opening_hours": "Mo-Fr 08:00-19:00, Sa-Su 11:00-18:00"
+        "opening_hours": "Mo-Fr 09:00-18:00, Sa-Su 11:00-18:00"
       }
     },
     {
@@ -1823,15 +1809,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.147397,
-          66.322821
+          14.1473396,
+          66.3228188
         ]
       },
       "properties": {
         "id": 6117260858,
         "osm_type": "node",
-        "name": "YX Truck Mo i Rana",
-        "brand": "YX Truck"
+        "name": "Uno-X Truck Mo i Rana",
+        "brand": "Uno-X"
       }
     },
     {
@@ -1846,7 +1832,7 @@
       "properties": {
         "id": 6117260863,
         "osm_type": "node",
-        "name": "YX Gravdal (automat)",
+        "name": "YX Gravdal",
         "brand": "YX"
       }
     },
@@ -1895,8 +1881,8 @@
       "properties": {
         "id": 6120296508,
         "osm_type": "node",
-        "name": "Best Storjord (automat)",
-        "brand": "Best"
+        "name": "YX Storjord",
+        "brand": "YX"
       }
     },
     {
@@ -2028,15 +2014,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.399376,
-          67.272799
+          15.4000047,
+          67.2728547
         ]
       },
       "properties": {
         "id": 8878199111,
         "osm_type": "node",
-        "name": "YX Truck Fauske",
-        "brand": "YX Truck"
+        "name": "Uno-X Truck Fauske",
+        "brand": "Uno-X"
       }
     },
     {
@@ -2044,8 +2030,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.383624,
-          67.258785
+          15.3834091,
+          67.2587589
         ]
       },
       "properties": {
@@ -2122,15 +2108,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.5778509,
-          68.5410488
+          17.5778626,
+          68.5410585
         ]
       },
       "properties": {
         "id": 10651022600,
         "osm_type": "node",
-        "name": "YX Truck Bjerkvik",
-        "brand": "YX Truck"
+        "name": "Uno-X Truck Bjerkvik",
+        "brand": "Uno-X"
       }
     },
     {
@@ -2269,8 +2255,114 @@
       "properties": {
         "id": 13603685456,
         "osm_type": "node",
-        "name": "Best Vevelstad (automat)",
-        "brand": "Best"
+        "name": "YX Vevelstad",
+        "brand": "YX"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5499885,
+          66.2964725
+        ]
+      },
+      "properties": {
+        "id": 14030991201,
+        "osm_type": "node",
+        "name": "Olje Partner",
+        "opening_hours": "24/7",
+        "check_date": "2026-07-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3897739,
+          65.5256198
+        ]
+      },
+      "properties": {
+        "id": 14040857166,
+        "osm_type": "node",
+        "name": "Esso Express Trofors",
+        "brand": "Esso"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4661105,
+          68.7766285
+        ]
+      },
+      "properties": {
+        "id": 14065989615,
+        "osm_type": "node",
+        "check_date": "2026-08-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8151773,
+          68.4962553
+        ]
+      },
+      "properties": {
+        "id": 14078658826,
+        "osm_type": "node",
+        "check_date": "2026-08-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3594393,
+          67.2720924
+        ]
+      },
+      "properties": {
+        "id": 14116170483,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.986992,
+          68.3131111
+        ]
+      },
+      "properties": {
+        "id": 14134352339,
+        "osm_type": "node",
+        "check_date": "2026-08-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9164233,
+          65.7134406
+        ]
+      },
+      "properties": {
+        "id": 14170677002,
+        "osm_type": "node"
       }
     },
     {
@@ -2362,20 +2454,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.640317,
-          66.0167716
-        ]
-      },
-      "properties": {
-        "id": 189277892,
-        "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.6382475,
           66.9088685
         ]
@@ -2413,7 +2491,7 @@
       "properties": {
         "id": 365571266,
         "osm_type": "way",
-        "name": "BunkerOil"
+        "name": "Værøy Bunker"
       }
     },
     {
@@ -2446,7 +2524,7 @@
         "osm_type": "way",
         "name": "YX Saltdal",
         "brand": "YX",
-        "opening_hours": "Mo-Su 09:00-20:00"
+        "opening_hours": "Mo-Fr 09:00-21:00, Sa-Su 09:00-20:00"
       }
     },
     {
@@ -2560,8 +2638,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.3147915,
-          66.9814215
+          15.3148071,
+          66.9814071
         ]
       },
       "properties": {

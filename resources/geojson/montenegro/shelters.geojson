@@ -187,8 +187,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.6373538,
-          42.6686196
+          19.6373683,
+          42.668631
         ]
       },
       "properties": {
@@ -334,6 +334,22 @@
       },
       "properties": {
         "id": 1302093897,
+        "osm_type": "way",
+        "shelter_type": "lean_to",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2150029,
+          42.8043725
+        ]
+      },
+      "properties": {
+        "id": 1513667866,
         "osm_type": "way",
         "shelter_type": "lean_to",
         "bench": "yes"

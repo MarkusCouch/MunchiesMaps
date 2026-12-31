@@ -14,7 +14,8 @@
         "id": 306909813,
         "osm_type": "node",
         "name": "Petrom",
-        "brand": "Petrom"
+        "brand": "Petrom",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -46,7 +47,8 @@
         "id": 486208578,
         "osm_type": "node",
         "name": "OMV",
-        "brand": "OMV"
+        "brand": "OMV",
+        "opening_hours": "Mo-Su 23:59-24:00"
       }
     },
     {
@@ -354,6 +356,22 @@
         "id": 12093713879,
         "osm_type": "node",
         "name": "Statie Auto GPL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7228357,
+          46.6378941
+        ]
+      },
+      "properties": {
+        "id": 14502427573,
+        "osm_type": "node",
+        "name": "MOL",
+        "brand": "MOL"
       }
     },
     {

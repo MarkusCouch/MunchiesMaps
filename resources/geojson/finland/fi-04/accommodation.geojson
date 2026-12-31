@@ -67,7 +67,8 @@
         "osm_type": "node",
         "name": "Sokos Hotel Vaakuna",
         "tourism": "hotel",
-        "website": "https://www.sokoshotels.fi/fi/mikkeli/sokos-hotel-vaakuna"
+        "contact:phone": "+358 10 764 2100",
+        "contact:website": "https://www.sokoshotels.fi/hotellit/mikkeli/original-sokos-hotel-vaakuna"
       }
     },
     {
@@ -84,7 +85,7 @@
         "osm_type": "node",
         "name": "Satulinna",
         "tourism": "hotel",
-        "opening_hours": "Open for larger reservations",
+        "opening_hours": "\"Open for larger reservations\"",
         "phone": "+358 20 743 4670",
         "website": "https://www.nexthotels.fi/kartanomme/satulinna/"
       }
@@ -154,7 +155,7 @@
         "name": "Gasthaus Mikkeli",
         "tourism": "guest_house",
         "phone": "+358 15 225380",
-        "website": "http://www.gasthausmikkeli.fi/"
+        "website": "https://www.gasthausmikkeli.fi/"
       }
     },
     {
@@ -220,8 +221,8 @@
         "name": "Linkkumylly",
         "tourism": "guest_house",
         "opening_hours": "12:00-17:00",
-        "phone": "040 5222293",
-        "website": "https://www.linkkumylly.fi/"
+        "phone": "+358 40 5222293",
+        "website": "https://www.linkkumylly.fi"
       }
     },
     {
@@ -394,7 +395,7 @@
         "name": "Sammakkoniemi leirintäalue",
         "tourism": "camp_site",
         "tents": "yes",
-        "website": "http://oravivillage.com/fi/Linnansaari/Leirintaalue,-satama-ja-sauna"
+        "website": "https://www.oravivillage.com/fi/Linnansaari/Leirintaalue,-satama-ja-sauna"
       }
     },
     {
@@ -875,7 +876,7 @@
         "osm_type": "node",
         "name": "Kruunupuisto",
         "tourism": "hotel",
-        "phone": "+358 (0)20 763 9130",
+        "phone": "+358 20 7639130",
         "website": "https://www.kruunupuisto.fi/"
       }
     },
@@ -938,8 +939,7 @@
         "id": 2104746886,
         "osm_type": "node",
         "tourism": "hotel",
-        "phone": "+358 015 5820000",
-        "contact:phone": "+358 015 5820000",
+        "phone": "+358 15 5820000",
         "website": "http://www.tanhuvaara.fi",
         "contact:website": "http://www.tanhuvaara.fi"
       }
@@ -966,7 +966,7 @@
         "type": "Point",
         "coordinates": [
           26.9345808,
-          61.3628381
+          61.3628375
         ]
       },
       "properties": {
@@ -974,6 +974,24 @@
         "osm_type": "node",
         "name": "Tainan laavu",
         "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6014098,
+          61.5753371
+        ]
+      },
+      "properties": {
+        "id": 2595061567,
+        "osm_type": "node",
+        "name": "Saimaanranta Resort by Anttolanhovi",
+        "tourism": "hotel",
+        "phone": "+358 44 4301100",
+        "website": "https://fi-fi.facebook.com/anttolanhovi/"
       }
     },
     {
@@ -1094,7 +1112,7 @@
         "osm_type": "node",
         "name": "Lappalaisen lomamökit",
         "tourism": "chalet",
-        "phone": "050 3671595, 0500 519219",
+        "phone": "+358 50 3671595; +358 50 0519219",
         "website": "https://lappalaisenlomamokit.net/"
       }
     },
@@ -1176,21 +1194,6 @@
         "id": 4398405694,
         "osm_type": "node",
         "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.7120701,
-          61.6432295
-        ]
-      },
-      "properties": {
-        "id": 4452252289,
-        "osm_type": "node",
-        "tourism": "camp_site"
       }
     },
     {
@@ -1318,8 +1321,7 @@
       "properties": {
         "id": 5365898294,
         "osm_type": "node",
-        "tourism": "hotel",
-        "website": "www.kyyhkylä.fi"
+        "tourism": "hotel"
       }
     },
     {
@@ -1352,7 +1354,7 @@
         "osm_type": "node",
         "name": "Caravan & Camping Tanhuvaara",
         "tourism": "caravan_site",
-        "website": "http://www.visittanhuvaara.fi/fi/camping/"
+        "website": "https://www.visittanhuvaara.fi/fi/camping/"
       }
     },
     {
@@ -1548,14 +1550,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.8955866,
-          61.6083033
+          27.895456,
+          61.6082034
         ]
       },
       "properties": {
         "id": 6737812685,
         "osm_type": "node",
-        "tourism": "camp_site"
+        "name": "Karihiekka",
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -1665,7 +1669,7 @@
         "osm_type": "node",
         "name": "Linnansaaren Ekohostelli",
         "tourism": "hostel",
-        "website": "http://oravivillage.com/fi/Linnansaari/Ekohostelli"
+        "website": "https://www.oravivillage.com/fi/Linnansaari/Ekohostelli"
       }
     },
     {
@@ -2125,22 +2129,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.6583413,
-          62.0012239
-        ]
-      },
-      "properties": {
-        "id": 11664468891,
-        "osm_type": "node",
-        "name": "Camping Kiviniemi",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           28.904277,
           62.2082394
         ]
@@ -2165,7 +2153,7 @@
         "osm_type": "node",
         "name": "Nestorinranta",
         "tourism": "guest_house",
-        "phone": "+ 358 40 510 6208",
+        "phone": "+358 40 5106208",
         "website": "https://nestorinranta.fi/"
       }
     },
@@ -2288,7 +2276,7 @@
         "osm_type": "node",
         "name": "Villilä",
         "tourism": "apartment",
-        "phone": "040 592 7777",
+        "phone": "+358 40 5927777",
         "website": "https://villila.net/villiranta/"
       }
     },
@@ -2356,9 +2344,9 @@
       "properties": {
         "id": 83645812,
         "osm_type": "way",
-        "name": "Lossiranta Lodge",
+        "name": "Boutique hotel SAVOIR",
         "tourism": "hotel",
-        "website": "https://www.lossiranta.net/lodge-etusivu"
+        "website": "https://hotelsavoir.fi"
       }
     },
     {
@@ -2398,24 +2386,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.8877569,
-          61.8710589
-        ]
-      },
-      "properties": {
-        "id": 83719700,
-        "osm_type": "way",
-        "name": "Kylpylähotelli Kasino",
-        "tourism": "hotel",
-        "phone": "+358293200540",
-        "website": "https://www.spahotelcasino.fi/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           28.3117611,
           62.1210674
         ]
@@ -2425,7 +2395,7 @@
         "osm_type": "way",
         "name": "Järvisydän",
         "tourism": "hotel",
-        "phone": "+358-57-440175",
+        "phone": "+358 5 7440175",
         "website": "https://www.jarvisydan.com/"
       }
     },
@@ -2484,8 +2454,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.6012835,
-          61.5754125
+          27.601287,
+          61.5753752
         ]
       },
       "properties": {
@@ -2528,7 +2498,7 @@
         "osm_type": "way",
         "name": "Kukkapää Holiday Village",
         "tourism": "hotel",
-        "phone": "+358-20-7920230",
+        "phone": "+358 20 7920230",
         "website": "https://kukkapaa.com/"
       }
     },
@@ -2555,7 +2525,7 @@
         "type": "Point",
         "coordinates": [
           28.1478132,
-          61.5740517
+          61.5741068
         ]
       },
       "properties": {
@@ -2600,24 +2570,8 @@
         "osm_type": "way",
         "name": "Hotelli Punkaharju",
         "tourism": "hotel",
-        "phone": "+ 358 15 511 311",
+        "phone": "+358 15 511311",
         "website": "https://www.hotellipunkaharju.fi/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.3767942,
-          61.6127363
-        ]
-      },
-      "properties": {
-        "id": 446987459,
-        "osm_type": "way",
-        "name": "Sulkava-Seuran Varvirannan yöpymispaika",
-        "tourism": "chalet"
       }
     },
     {
@@ -2675,6 +2629,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          28.314222,
+          62.1201421
+        ]
+      },
+      "properties": {
+        "id": 522554286,
+        "osm_type": "way",
+        "name": "Eerika",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           28.3087932,
           62.1217257
         ]
@@ -2682,6 +2652,7 @@
       "properties": {
         "id": 522554287,
         "osm_type": "way",
+        "name": "Jarikka",
         "tourism": "chalet"
       }
     },
@@ -2697,6 +2668,7 @@
       "properties": {
         "id": 522554288,
         "osm_type": "way",
+        "name": "Raijatar",
         "tourism": "chalet"
       }
     },
@@ -2712,6 +2684,7 @@
       "properties": {
         "id": 522554289,
         "osm_type": "way",
+        "name": "Vilppu-Tapio",
         "tourism": "chalet"
       }
     },
@@ -2727,6 +2700,7 @@
       "properties": {
         "id": 522554290,
         "osm_type": "way",
+        "name": "Eilatar",
         "tourism": "chalet"
       }
     },
@@ -2742,6 +2716,7 @@
       "properties": {
         "id": 522554291,
         "osm_type": "way",
+        "name": "Kala-Iekko",
         "tourism": "chalet"
       }
     },
@@ -2757,6 +2732,7 @@
       "properties": {
         "id": 522554292,
         "osm_type": "way",
+        "name": "Ainotar",
         "tourism": "chalet"
       }
     },
@@ -2772,6 +2748,7 @@
       "properties": {
         "id": 522554293,
         "osm_type": "way",
+        "name": "Ukko-Albin",
         "tourism": "chalet"
       }
     },
@@ -3940,6 +3917,7 @@
       "properties": {
         "id": 555512730,
         "osm_type": "way",
+        "name": "Kuusi",
         "tourism": "chalet"
       }
     },
@@ -3955,6 +3933,7 @@
       "properties": {
         "id": 555512731,
         "osm_type": "way",
+        "name": "Koivu",
         "tourism": "chalet"
       }
     },
@@ -3970,6 +3949,7 @@
       "properties": {
         "id": 555512732,
         "osm_type": "way",
+        "name": "Lähde",
         "tourism": "chalet"
       }
     },
@@ -4133,6 +4113,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          29.073294,
+          61.8110582
+        ]
+      },
+      "properties": {
+        "id": 602208010,
+        "osm_type": "way",
+        "name": "Caravan Tanhuvaara",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.6466053,
           61.6011436
         ]
@@ -4145,6 +4141,22 @@
         "tents": "yes",
         "phone": "+358 50 5266025",
         "website": "https://www.lakeistenranta.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3906086,
+          61.4917916
+        ]
+      },
+      "properties": {
+        "id": 658770644,
+        "osm_type": "way",
+        "name": "Ristina",
+        "tourism": "guest_house"
       }
     },
     {
@@ -4303,7 +4315,7 @@
         "name": "Tommolansalmen leirintäalue",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+ 358 400 754 835",
+        "phone": "+358 40 0754835",
         "website": "https://www.tommolansalmi.fi/"
       }
     },
@@ -4319,6 +4331,7 @@
       "properties": {
         "id": 772681909,
         "osm_type": "way",
+        "name": "Lehmus",
         "tourism": "chalet"
       }
     },
@@ -4349,6 +4362,7 @@
       "properties": {
         "id": 772681912,
         "osm_type": "way",
+        "name": "Tammi",
         "tourism": "chalet"
       }
     },
@@ -4364,6 +4378,7 @@
       "properties": {
         "id": 772720681,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4379,6 +4394,7 @@
       "properties": {
         "id": 772720693,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4394,6 +4410,7 @@
       "properties": {
         "id": 772720699,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4402,17 +4419,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.0457747,
-          62.2757001
+          27.0459326,
+          62.2759683
         ]
       },
       "properties": {
         "id": 928647656,
         "osm_type": "way",
-        "name": "Lomatrio Camping",
-        "tourism": "caravan_site",
+        "name": "Camping Lomatrio",
+        "tourism": "camp_site",
         "tents": "yes",
-        "website": "https://lomatrio.fi/camping/"
+        "website": "https://campinglomatrio.fi/"
       }
     },
     {
@@ -4448,6 +4465,38 @@
         "osm_type": "way",
         "name": "Vuorilinna 1",
         "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9771166,
+          61.9654917
+        ]
+      },
+      "properties": {
+        "id": 1015473863,
+        "osm_type": "way",
+        "name": "Harmaja",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5856914,
+          61.5513497
+        ]
+      },
+      "properties": {
+        "id": 1015564233,
+        "osm_type": "way",
+        "name": "Kalaranta",
+        "tourism": "chalet"
       }
     },
     {
@@ -4506,6 +4555,294 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          28.3003202,
+          62.1218905
+        ]
+      },
+      "properties": {
+        "id": 1252513005,
+        "osm_type": "way",
+        "name": "Neva",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3005388,
+          62.121753
+        ]
+      },
+      "properties": {
+        "id": 1252513006,
+        "osm_type": "way",
+        "name": "Kajo",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2997272,
+          62.1229118
+        ]
+      },
+      "properties": {
+        "id": 1252513009,
+        "osm_type": "way",
+        "name": "Kuura",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2996968,
+          62.122801
+        ]
+      },
+      "properties": {
+        "id": 1252513010,
+        "osm_type": "way",
+        "name": "Usva",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2999941,
+          62.1229788
+        ]
+      },
+      "properties": {
+        "id": 1252513011,
+        "osm_type": "way",
+        "name": "Jäkälä",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3003068,
+          62.1230323
+        ]
+      },
+      "properties": {
+        "id": 1252513012,
+        "osm_type": "way",
+        "name": "Havu",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3006277,
+          62.1230633
+        ]
+      },
+      "properties": {
+        "id": 1252513013,
+        "osm_type": "way",
+        "name": "Pihka",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3002875,
+          62.1228039
+        ]
+      },
+      "properties": {
+        "id": 1252513014,
+        "osm_type": "way",
+        "name": "Kataja",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3006847,
+          62.1227454
+        ]
+      },
+      "properties": {
+        "id": 1252513015,
+        "osm_type": "way",
+        "name": "Halla",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3000585,
+          62.1223343
+        ]
+      },
+      "properties": {
+        "id": 1252513016,
+        "osm_type": "way",
+        "name": "Nila",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3002022,
+          62.1222189
+        ]
+      },
+      "properties": {
+        "id": 1252513017,
+        "osm_type": "way",
+        "name": "Kelo",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3004543,
+          62.1221036
+        ]
+      },
+      "properties": {
+        "id": 1252513018,
+        "osm_type": "way",
+        "name": "Korpi",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2999324,
+          62.1221223
+        ]
+      },
+      "properties": {
+        "id": 1252513020,
+        "osm_type": "way",
+        "name": "Kaarna",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2997516,
+          62.1222998
+        ]
+      },
+      "properties": {
+        "id": 1252513021,
+        "osm_type": "way",
+        "name": "Honka",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2992051,
+          62.1222902
+        ]
+      },
+      "properties": {
+        "id": 1252513022,
+        "osm_type": "way",
+        "name": "Nietos",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.299396,
+          62.1221757
+        ]
+      },
+      "properties": {
+        "id": 1252513023,
+        "osm_type": "way",
+        "name": "Kerkkä",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2995931,
+          62.1220503
+        ]
+      },
+      "properties": {
+        "id": 1252513024,
+        "osm_type": "way",
+        "name": "Tervas",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2997659,
+          62.1218881
+        ]
+      },
+      "properties": {
+        "id": 1252513025,
+        "osm_type": "way",
+        "name": "Kaski",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           28.1586069,
           61.5405156
         ]
@@ -4551,6 +4888,7 @@
       "properties": {
         "id": 1498228564,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4566,6 +4904,7 @@
       "properties": {
         "id": 1498228565,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4581,6 +4920,7 @@
       "properties": {
         "id": 1498228566,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4596,6 +4936,7 @@
       "properties": {
         "id": 1498228567,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4611,6 +4952,7 @@
       "properties": {
         "id": 1498228568,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4626,6 +4968,7 @@
       "properties": {
         "id": 1498228569,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4641,6 +4984,7 @@
       "properties": {
         "id": 1498228570,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4656,6 +5000,7 @@
       "properties": {
         "id": 1498228571,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4671,6 +5016,7 @@
       "properties": {
         "id": 1498228572,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4686,6 +5032,7 @@
       "properties": {
         "id": 1498228573,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4701,6 +5048,7 @@
       "properties": {
         "id": 1498228574,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4716,6 +5064,7 @@
       "properties": {
         "id": 1498228575,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4731,6 +5080,7 @@
       "properties": {
         "id": 1498228576,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4746,6 +5096,7 @@
       "properties": {
         "id": 1498228577,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4761,6 +5112,7 @@
       "properties": {
         "id": 1498228578,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4776,6 +5128,7 @@
       "properties": {
         "id": 1498228579,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4791,6 +5144,7 @@
       "properties": {
         "id": 1498228580,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4806,6 +5160,7 @@
       "properties": {
         "id": 1498228581,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4821,6 +5176,7 @@
       "properties": {
         "id": 1498228582,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4836,6 +5192,7 @@
       "properties": {
         "id": 1498228583,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4851,6 +5208,7 @@
       "properties": {
         "id": 1498228584,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4866,6 +5224,7 @@
       "properties": {
         "id": 1498228585,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4881,6 +5240,7 @@
       "properties": {
         "id": 1498228586,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4896,6 +5256,7 @@
       "properties": {
         "id": 1498228587,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4911,6 +5272,7 @@
       "properties": {
         "id": 1498228588,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4926,6 +5288,7 @@
       "properties": {
         "id": 1498228589,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4941,6 +5304,7 @@
       "properties": {
         "id": 1498228590,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4956,6 +5320,7 @@
       "properties": {
         "id": 1498228591,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4971,6 +5336,7 @@
       "properties": {
         "id": 1498228592,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -4986,6 +5352,7 @@
       "properties": {
         "id": 1498228593,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5001,6 +5368,7 @@
       "properties": {
         "id": 1498228603,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5016,6 +5384,7 @@
       "properties": {
         "id": 1498228604,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5031,6 +5400,7 @@
       "properties": {
         "id": 1498228605,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5046,6 +5416,7 @@
       "properties": {
         "id": 1498228606,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5061,6 +5432,7 @@
       "properties": {
         "id": 1498228607,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5076,6 +5448,7 @@
       "properties": {
         "id": 1498228608,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5091,6 +5464,7 @@
       "properties": {
         "id": 1498228609,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5106,6 +5480,7 @@
       "properties": {
         "id": 1498228610,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5121,6 +5496,7 @@
       "properties": {
         "id": 1498228611,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5136,6 +5512,7 @@
       "properties": {
         "id": 1498228612,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5151,6 +5528,7 @@
       "properties": {
         "id": 1498228613,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5166,6 +5544,7 @@
       "properties": {
         "id": 1498228614,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5181,6 +5560,7 @@
       "properties": {
         "id": 1498228615,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5196,6 +5576,7 @@
       "properties": {
         "id": 1498228616,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5211,6 +5592,7 @@
       "properties": {
         "id": 1498228617,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5226,6 +5608,7 @@
       "properties": {
         "id": 1498228618,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5241,6 +5624,7 @@
       "properties": {
         "id": 1498228619,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5256,6 +5640,7 @@
       "properties": {
         "id": 1498228620,
         "osm_type": "way",
+        "name": "Maisemasviitti",
         "tourism": "chalet"
       }
     },
@@ -5271,6 +5656,758 @@
       "properties": {
         "id": 1498228621,
         "osm_type": "way",
+        "name": "Maisemasviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1994803,
+          61.9814524
+        ]
+      },
+      "properties": {
+        "id": 1511930438,
+        "osm_type": "way",
+        "name": "Päivin tori",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1984026,
+          61.9819002
+        ]
+      },
+      "properties": {
+        "id": 1511930439,
+        "osm_type": "way",
+        "name": "SFC Alue",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1992833,
+          61.9819616
+        ]
+      },
+      "properties": {
+        "id": 1511930441,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1985059,
+          61.9816644
+        ]
+      },
+      "properties": {
+        "id": 1511930442,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1983762,
+          61.9819186
+        ]
+      },
+      "properties": {
+        "id": 1511930443,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2001744,
+          61.9812787
+        ]
+      },
+      "properties": {
+        "id": 1511982458,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0517926,
+          61.502403
+        ]
+      },
+      "properties": {
+        "id": 1546985879,
+        "osm_type": "way",
+        "name": "Staff Camping",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0608406,
+          61.5027015
+        ]
+      },
+      "properties": {
+        "id": 1546985880,
+        "osm_type": "way",
+        "name": "Camping 1",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0636193,
+          61.5032045
+        ]
+      },
+      "properties": {
+        "id": 1546985881,
+        "osm_type": "way",
+        "name": "Camping 2",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.310481,
+          62.1237178
+        ]
+      },
+      "properties": {
+        "id": 1555612002,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3102985,
+          62.1236896
+        ]
+      },
+      "properties": {
+        "id": 1555612005,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3101296,
+          62.1236476
+        ]
+      },
+      "properties": {
+        "id": 1555612008,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3099131,
+          62.1235933
+        ]
+      },
+      "properties": {
+        "id": 1555612014,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3104916,
+          62.1235615
+        ]
+      },
+      "properties": {
+        "id": 1555612018,
+        "osm_type": "way",
+        "name": "Panorama superior -sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3097535,
+          62.1235368
+        ]
+      },
+      "properties": {
+        "id": 1555612026,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3103307,
+          62.1235278
+        ]
+      },
+      "properties": {
+        "id": 1555612029,
+        "osm_type": "way",
+        "name": "Panorama superior -sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3095863,
+          62.123519
+        ]
+      },
+      "properties": {
+        "id": 1555612037,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3093519,
+          62.1234951
+        ]
+      },
+      "properties": {
+        "id": 1555612041,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3101708,
+          62.1234764
+        ]
+      },
+      "properties": {
+        "id": 1555612043,
+        "osm_type": "way",
+        "name": "Panorama superior -sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3091959,
+          62.1234637
+        ]
+      },
+      "properties": {
+        "id": 1555612047,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3090331,
+          62.1234364
+        ]
+      },
+      "properties": {
+        "id": 1555612052,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3084511,
+          62.1234284
+        ]
+      },
+      "properties": {
+        "id": 1555612054,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3100237,
+          62.1234049
+        ]
+      },
+      "properties": {
+        "id": 1555612055,
+        "osm_type": "way",
+        "name": "Panorama superior -sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3088726,
+          62.1234107
+        ]
+      },
+      "properties": {
+        "id": 1555612058,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3086955,
+          62.1233948
+        ]
+      },
+      "properties": {
+        "id": 1555612060,
+        "osm_type": "way",
+        "name": "Metsäsviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3098617,
+          62.1233446
+        ]
+      },
+      "properties": {
+        "id": 1555612066,
+        "osm_type": "way",
+        "name": "Panorama superior -sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3097063,
+          62.1232782
+        ]
+      },
+      "properties": {
+        "id": 1555612072,
+        "osm_type": "way",
+        "name": "Panorama superior -sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3101003,
+          62.1232383
+        ]
+      },
+      "properties": {
+        "id": 1555612079,
+        "osm_type": "way",
+        "name": "Panorama-sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3095409,
+          62.1232156
+        ]
+      },
+      "properties": {
+        "id": 1555612083,
+        "osm_type": "way",
+        "name": "Panorama superior -sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3099495,
+          62.1231636
+        ]
+      },
+      "properties": {
+        "id": 1555612088,
+        "osm_type": "way",
+        "name": "Panorama-sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3093883,
+          62.1231402
+        ]
+      },
+      "properties": {
+        "id": 1555612094,
+        "osm_type": "way",
+        "name": "Panorama superior -sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3097904,
+          62.1230882
+        ]
+      },
+      "properties": {
+        "id": 1555612102,
+        "osm_type": "way",
+        "name": "Panorama-sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3092245,
+          62.1230777
+        ]
+      },
+      "properties": {
+        "id": 1555612106,
+        "osm_type": "way",
+        "name": "Panorama superior -sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3101193,
+          62.123052
+        ]
+      },
+      "properties": {
+        "id": 1555612111,
+        "osm_type": "way",
+        "name": "Panorama-sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3096159,
+          62.1230168
+        ]
+      },
+      "properties": {
+        "id": 1555612116,
+        "osm_type": "way",
+        "name": "Panorama-sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.309446,
+          62.122972
+        ]
+      },
+      "properties": {
+        "id": 1555612124,
+        "osm_type": "way",
+        "name": "Panorama-sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3099593,
+          62.1229589
+        ]
+      },
+      "properties": {
+        "id": 1555612126,
+        "osm_type": "way",
+        "name": "Panorama-sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3097975,
+          62.1229036
+        ]
+      },
+      "properties": {
+        "id": 1555612133,
+        "osm_type": "way",
+        "name": "Panorama-sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3096473,
+          62.12284
+        ]
+      },
+      "properties": {
+        "id": 1555612145,
+        "osm_type": "way",
+        "name": "Panorama-sviitti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3106677,
+          62.1200261
+        ]
+      },
+      "properties": {
+        "id": 1555612466,
+        "osm_type": "way",
+        "name": "Sääksenpesä",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3106187,
+          62.1198919
+        ]
+      },
+      "properties": {
+        "id": 1555612482,
+        "osm_type": "way",
+        "name": "Sääksenpesä",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3106779,
+          62.1196935
+        ]
+      },
+      "properties": {
+        "id": 1555612506,
+        "osm_type": "way",
+        "name": "Sääksenpesä",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2999204,
+          62.1224682
+        ]
+      },
+      "properties": {
+        "id": 1555918450,
+        "osm_type": "way",
+        "name": "Kanerva",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3111732,
+          62.1191605
+        ]
+      },
+      "properties": {
+        "id": 1567359041,
+        "osm_type": "way",
+        "name": "HouseBoat",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3111166,
+          62.119048
+        ]
+      },
+      "properties": {
+        "id": 1567359042,
+        "osm_type": "way",
+        "name": "HouseBoat",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3110723,
+          62.1189007
+        ]
+      },
+      "properties": {
+        "id": 1567359043,
+        "osm_type": "way",
+        "name": "HouseBoat",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3008538,
+          62.1230351
+        ]
+      },
+      "properties": {
+        "id": 1567371451,
+        "osm_type": "way",
+        "name": "Naava",
         "tourism": "chalet"
       }
     }

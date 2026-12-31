@@ -252,8 +252,10 @@
       "properties": {
         "id": 6579518085,
         "osm_type": "node",
-        "name": "Pizza LUCA",
-        "cuisine": "pizza",
+        "name": "Luca",
+        "brand": "Luca",
+        "brand:wikidata": "Q114647790",
+        "cuisine": "pizza;hot_dog",
         "chain": "unknown"
       }
     },
@@ -327,10 +329,12 @@
         "id": 7077122564,
         "osm_type": "node",
         "name": "Spartan",
+        "brand": "Spartan",
         "opening_hours": "Mo-Su 10:00-22:00",
         "phone": "+40 746 710 672",
         "website": "https://spartan.ro",
-        "cuisine": "regional",
+        "brand:wikidata": "Q25467338",
+        "cuisine": "greek",
         "chain": "unknown"
       }
     },
@@ -409,14 +413,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.2981902,
-          47.620231
+          26.2982237,
+          47.6201726
         ]
       },
       "properties": {
         "id": 10964784333,
         "osm_type": "node",
-        "name": "La Tacos",
+        "name": "Ia Tacos",
         "cuisine": "mexican;kebab",
         "chain": "unknown"
       }
@@ -503,22 +507,6 @@
         "osm_type": "node",
         "name": "BurgerTime",
         "cuisine": "burger",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.3008894,
-          47.6603675
-        ]
-      },
-      "properties": {
-        "id": 13096694679,
-        "osm_type": "node",
-        "name": "AZZA",
         "chain": "unknown"
       }
     },
@@ -675,7 +663,117 @@
         "id": 13660798523,
         "osm_type": "node",
         "name": "Fryday",
+        "brand": "Fryday",
+        "opening_hours": "Mo-Su 10:00-03:00",
+        "website": "https://fryday.ro/",
+        "brand:wikidata": "Q141807354",
         "cuisine": "burger",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2666959,
+          47.6589306
+        ]
+      },
+      "properties": {
+        "id": 13941834466,
+        "osm_type": "node",
+        "name": "Popeyes",
+        "brand": "Popeyes",
+        "brand:wikidata": "Q1330910",
+        "cuisine": "chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9152712,
+          47.8447792
+        ]
+      },
+      "properties": {
+        "id": 13957402264,
+        "osm_type": "node",
+        "name": "Mesopotamia",
+        "brand": "Mesopotamia",
+        "opening_hours": "Mo-Su 10:00-00:00",
+        "website": "https://www.mesopotamia.ro/",
+        "brand:wikidata": "Q130717694",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8902557,
+          47.5553115
+        ]
+      },
+      "properties": {
+        "id": 13960982144,
+        "osm_type": "node",
+        "name": "Luca",
+        "brand": "Luca",
+        "brand:wikidata": "Q114647790",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.259407,
+          47.6441286
+        ]
+      },
+      "properties": {
+        "id": 14082131801,
+        "osm_type": "node",
+        "name": "Tyranozaur",
+        "cuisine": "burger;chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2970576,
+          47.4640968
+        ]
+      },
+      "properties": {
+        "id": 14172859303,
+        "osm_type": "node",
+        "name": "Thales",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5430439,
+          47.4529499
+        ]
+      },
+      "properties": {
+        "id": 14339609118,
+        "osm_type": "node",
         "chain": "unknown"
       }
     },
@@ -693,6 +791,9 @@
         "osm_type": "way",
         "name": "McDonald's",
         "brand": "McDonald's",
+        "opening_hours": "Mo-Su 07:00-00:00",
+        "phone": "+40371445869",
+        "website": "https://mcdonalds.ro/",
         "brand:wikidata": "Q38076",
         "cuisine": "burger",
         "chain": "mcdonalds"

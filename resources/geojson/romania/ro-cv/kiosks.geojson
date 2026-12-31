@@ -67,21 +67,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.8080365,
-          45.8624221
-        ]
-      },
-      "properties": {
-        "id": 1566919914,
-        "osm_type": "node",
-        "name": "Bertis"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.8097681,
           45.8637324
         ]
@@ -90,22 +75,6 @@
         "id": 1566919917,
         "osm_type": "node",
         "name": "Bertis"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.8079947,
-          45.86221
-        ]
-      },
-      "properties": {
-        "id": 1566919923,
-        "osm_type": "node",
-        "name": "Spar Express",
-        "brand": "Spar"
       }
     },
     {
@@ -765,6 +734,35 @@
         "id": 13536094637,
         "osm_type": "node",
         "name": "IMPEX A.M.K."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.856216,
+          46.1063012
+        ]
+      },
+      "properties": {
+        "id": 14339609142,
+        "osm_type": "node",
+        "name": "Magazin Mixt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8676851,
+          46.1001584
+        ]
+      },
+      "properties": {
+        "id": 14339609143,
+        "osm_type": "node"
       }
     },
     {

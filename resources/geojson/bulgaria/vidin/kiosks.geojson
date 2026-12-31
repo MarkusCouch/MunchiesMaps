@@ -105,8 +105,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6864102,
-          43.6259134
+          22.6863462,
+          43.6258941
         ]
       },
       "properties": {
@@ -278,12 +278,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.8751988,
-          43.9841147
+          22.7796963,
+          43.5072401
         ]
       },
       "properties": {
-        "id": 12817373104,
+        "id": 13333318601,
         "osm_type": "node"
       }
     },
@@ -292,12 +292,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.7796963,
-          43.5072401
+          22.8822429,
+          43.9975139
         ]
       },
       "properties": {
-        "id": 13333318601,
+        "id": 14101647097,
+        "osm_type": "node",
+        "name": "Магнит"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8804517,
+          44.038552
+        ]
+      },
+      "properties": {
+        "id": 14521204226,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.709793,
+          43.7082198
+        ]
+      },
+      "properties": {
+        "id": 14521658963,
         "osm_type": "node"
       }
     },
@@ -328,6 +357,76 @@
         "id": 1308496531,
         "osm_type": "way",
         "name": "Калина"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9032307,
+          44.0324701
+        ]
+      },
+      "properties": {
+        "id": 1546989041,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9028382,
+          44.0322058
+        ]
+      },
+      "properties": {
+        "id": 1546996976,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9004997,
+          44.0323295
+        ]
+      },
+      "properties": {
+        "id": 1547013684,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9709369,
+          44.0923683
+        ]
+      },
+      "properties": {
+        "id": 1585862396,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8769984,
+          44.036152
+        ]
+      },
+      "properties": {
+        "id": 1596736828,
+        "osm_type": "way"
       }
     }
   ]

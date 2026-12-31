@@ -48,9 +48,9 @@
       "properties": {
         "id": 270647678,
         "osm_type": "node",
-        "name": "Hyland's Burren Hotel",
+        "name": "Hylands Burren Hotel",
         "tourism": "hotel",
-        "website": "http://www.hylandsburren.com/hotel.php",
+        "website": "https://www.hylandsburren.com/",
         "check_date": "2025-07-29"
       }
     },
@@ -83,7 +83,7 @@
         "osm_type": "node",
         "name": "Maldron Hotel Limerick",
         "tourism": "hotel",
-        "phone": "+353 (0)61 436 100",
+        "phone": "+353 61 436 100",
         "website": "https://www.maldronhotellimerick.com/",
         "check_date": "2024-04-17"
       }
@@ -168,22 +168,6 @@
         "name": "Park Inn",
         "tourism": "hotel",
         "website": "http://parkinn.ie/aiporthotel-shannon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.9098631,
-          52.2209441
-        ]
-      },
-      "properties": {
-        "id": 281825617,
-        "osm_type": "node",
-        "name": "Finglas House",
-        "tourism": "guest_house"
       }
     },
     {
@@ -297,8 +281,9 @@
       "properties": {
         "id": 295218917,
         "osm_type": "node",
-        "name": "Ashleigh Park Guest House",
-        "tourism": "guest_house"
+        "name": "Ashley Park House",
+        "tourism": "guest_house",
+        "website": "https://ashleypark.com/"
       }
     },
     {
@@ -378,7 +363,8 @@
         "id": 313686180,
         "osm_type": "node",
         "name": "Railway Hostel",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-07-28"
       }
     },
     {
@@ -666,8 +652,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.8456911,
-          52.2842213
+          -7.8458038,
+          52.2841343
         ]
       },
       "properties": {
@@ -858,38 +844,8 @@
         "id": 417628095,
         "osm_type": "node",
         "name": "Atlantic Hotel",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.3459506,
-          52.9317622
-        ]
-      },
-      "properties": {
-        "id": 417676775,
-        "osm_type": "node",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.3458494,
-          52.9322359
-        ]
-      },
-      "properties": {
-        "id": 417676778,
-        "osm_type": "node",
-        "name": "The Shamrock Inn Hotel",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-08-07"
       }
     },
     {
@@ -922,7 +878,7 @@
         "osm_type": "node",
         "name": "Riverglebe House B&B",
         "tourism": "guest_house",
-        "phone": "+353-67-26351",
+        "phone": "+353 67 26351",
         "website": "http://homepage.eircom.net/~riverglebehouse/Riverglebe_home.htm"
       }
     },
@@ -1024,25 +980,6 @@
         "tourism": "hotel",
         "phone": "+353 61 603500",
         "website": "https://www.travelodge.co.uk/hotels/406/Limerick-Castletroy-hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.9809221,
-          52.8312281
-        ]
-      },
-      "properties": {
-        "id": 450182101,
-        "osm_type": "node",
-        "name": "Treacy West County Hotel",
-        "tourism": "hotel",
-        "phone": "+353 65 6869600",
-        "website": "https://www.treacyswestcounty.com/",
-        "check_date": "2024-06-25"
       }
     },
     {
@@ -1211,6 +1148,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -9.7708208,
+          51.7654927
+        ]
+      },
+      "properties": {
+        "id": 473100276,
+        "osm_type": "node",
+        "name": "An Síbín",
+        "tourism": "guest_house",
+        "phone": "+353 64 668 3004"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.5815152,
           51.8789849
         ]
@@ -1273,7 +1227,7 @@
         "tourism": "hotel",
         "phone": "+35361448700",
         "website": "https://www.thesavoycollection.com/the-savoy/",
-        "check_date": "2023-12-12"
+        "check_date": "2026-09-15"
       }
     },
     {
@@ -1393,7 +1347,7 @@
         "osm_type": "node",
         "name": "Sea View Guesthouse",
         "tourism": "guest_house",
-        "phone": "+353-27-73004",
+        "phone": "+353 27 73004",
         "website": "http://allihiesseaview.com/",
         "check_date": "2025-07-24"
       }
@@ -1551,22 +1505,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.2961929,
-          51.8497794
-        ]
-      },
-      "properties": {
-        "id": 654046232,
-        "osm_type": "node",
-        "name": "Commodore",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -8.4318237,
           52.813297
         ]
@@ -1700,8 +1638,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.0261546,
-          52.3463607
+          -8.0260802,
+          52.3463386
         ]
       },
       "properties": {
@@ -1798,8 +1736,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.8932146,
-          51.6226121
+          -8.8935271,
+          51.6222399
         ]
       },
       "properties": {
@@ -2262,22 +2200,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.877656,
-          52.5923727
-        ]
-      },
-      "properties": {
-        "id": 1070129382,
-        "osm_type": "node",
-        "name": "Curraghchase caravan and camping",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.7987993,
           52.9539048
         ]
@@ -2486,7 +2408,8 @@
         "id": 1335815378,
         "osm_type": "node",
         "name": "Dingle Gate Hostel",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-07-23"
       }
     },
     {
@@ -2551,7 +2474,7 @@
         "osm_type": "node",
         "name": "Peacock Farm Hostel",
         "tourism": "hostel",
-        "phone": "+353 (0)64 663 3557"
+        "phone": "+353 64 663 3557"
       }
     },
     {
@@ -2623,7 +2546,7 @@
         "osm_type": "node",
         "name": "La Cita B&B",
         "tourism": "guest_house",
-        "website": "http://lacitabb.com"
+        "website": "https://lacitabb.com/"
       }
     },
     {
@@ -2663,8 +2586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.20713,
-          52.7107682
+          -9.2068685,
+          52.7109916
         ]
       },
       "properties": {
@@ -2688,7 +2611,8 @@
         "osm_type": "node",
         "name": "Poenix Restaurant B&B",
         "tourism": "guest_house",
-        "website": "http://www.thephoenixrestaurant.ie/"
+        "website": "http://www.thephoenixrestaurant.ie/",
+        "check_date": "2026-10-08"
       }
     },
     {
@@ -2810,8 +2734,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.4642703,
-          52.2305854
+          -9.4640302,
+          52.2306667
         ]
       },
       "properties": {
@@ -2819,7 +2743,7 @@
         "osm_type": "node",
         "name": "River Island Hotel",
         "tourism": "hotel",
-        "phone": "066 714 2555",
+        "phone": "+353 66 714 2555",
         "website": "https://riverislandhotel.com/"
       }
     },
@@ -2851,6 +2775,7 @@
       "properties": {
         "id": 1423985048,
         "osm_type": "node",
+        "name": "Prendiville's Townhouse",
         "tourism": "guest_house"
       }
     },
@@ -2915,7 +2840,7 @@
         "osm_type": "node",
         "name": "Sheilas Hostel",
         "tourism": "hostel",
-        "contact:phone": "+353-21-4505-562",
+        "contact:phone": "+353 21 450 5562",
         "website": "https://sheilashostel.ie/"
       }
     },
@@ -2988,8 +2913,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.5743546,
-          52.6665323
+          -8.5741015,
+          52.6665248
         ]
       },
       "properties": {
@@ -3020,8 +2945,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.698043,
-          52.2658125
+          -9.6978487,
+          52.2657668
         ]
       },
       "properties": {
@@ -3037,8 +2962,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.6980744,
-          52.2660431
+          -9.697844,
+          52.2659816
         ]
       },
       "properties": {
@@ -3063,7 +2988,7 @@
         "osm_type": "node",
         "name": "Crystal Springs",
         "tourism": "guest_house",
-        "phone": "+353 064 66 33272",
+        "phone": "+353 64 663 3272",
         "website": "http://www.crystalspringsbb.com/"
       }
     },
@@ -3365,22 +3290,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -10.2692458,
-          52.1401512
-        ]
-      },
-      "properties": {
-        "id": 1551448263,
-        "osm_type": "node",
-        "name": "Hideout Hostel",
-        "tourism": "hostel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -10.2700614,
           52.1394346
         ]
@@ -3481,22 +3390,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.7978827,
-          52.9552226
-        ]
-      },
-      "properties": {
-        "id": 1587578428,
-        "osm_type": "node",
-        "name": "Dame Court Hotel",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -10.0564602,
           52.1508314
         ]
@@ -3541,7 +3434,7 @@
         "osm_type": "node",
         "name": "Hillcrest farmhouse B&B",
         "tourism": "guest_house",
-        "website": "http://www.hillcrestfarmhouse.com"
+        "website": "https://www.hillcrestfarmhouse.com/"
       }
     },
     {
@@ -3642,7 +3535,7 @@
         "osm_type": "node",
         "name": "Auburn B&B",
         "tourism": "guest_house",
-        "phone": "+353-21-2010020",
+        "phone": "+353 21 201 0020",
         "website": "http://www.auburnguesthouse.com/",
         "check_date": "2024-02-10"
       }
@@ -3768,8 +3661,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5053319,
-          51.4375491
+          -9.505489,
+          51.4377647
         ]
       },
       "properties": {
@@ -3828,7 +3721,7 @@
         "osm_type": "node",
         "name": "Clifford‘s Ocean View B&B",
         "tourism": "guest_house",
-        "phone": "00353669474283",
+        "phone": "+353 66 947 4283",
         "check_date": "2025-07-25"
       }
     },
@@ -4029,7 +3922,8 @@
         "id": 1875059895,
         "osm_type": "node",
         "name": "Anam Cara B&B",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-11-12"
       }
     },
     {
@@ -4044,22 +3938,6 @@
       "properties": {
         "id": 1885755208,
         "osm_type": "node",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.5071061,
-          52.0741122
-        ]
-      },
-      "properties": {
-        "id": 1923334026,
-        "osm_type": "node",
-        "name": "Glennfia Country House",
         "tourism": "guest_house"
       }
     },
@@ -4113,7 +3991,8 @@
         "name": "Belvedere Lodge",
         "tourism": "guest_house",
         "phone": "+353 21 450 1682",
-        "website": "http://www.belvederelodge.com"
+        "website": "http://www.belvederelodge.com",
+        "check_date": "2026-09-24"
       }
     },
     {
@@ -4167,7 +4046,8 @@
         "name": "Issac's",
         "tourism": "hotel",
         "phone": "+353 21 450 0011",
-        "website": "https://hotelisaacscork.com"
+        "website": "https://hotelisaacscork.com",
+        "check_date": "2026-07-07"
       }
     },
     {
@@ -4175,8 +4055,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.7057124,
-          52.2682872
+          -9.705681,
+          52.2681531
         ]
       },
       "properties": {
@@ -4275,22 +4155,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5063202,
-          52.0633967
-        ]
-      },
-      "properties": {
-        "id": 2334677665,
-        "osm_type": "node",
-        "name": "The Roisin House",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -9.5056411,
           52.0635802
         ]
@@ -4382,7 +4246,7 @@
         "osm_type": "node",
         "name": "The Anvil Pub",
         "tourism": "guest_house",
-        "phone": "+353 (66) 976 7137",
+        "phone": "+353 66 976 7137",
         "website": "https://www.anvilbar.com"
       }
     },
@@ -4511,32 +4375,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.7909963,
-          52.1059846
-        ]
-      },
-      "properties": {
-        "id": 2407107661,
-        "osm_type": "node",
-        "name": "Manor Inn",
-        "tourism": "hotel",
-        "check_date": "2026-03-04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.5134093,
-          52.0587233
+          -9.5134633,
+          52.0587039
         ]
       },
       "properties": {
         "id": 2409497556,
         "osm_type": "node",
-        "name": "Paddy's Palace",
-        "tourism": "hostel"
+        "name": "Kingdom Lodge",
+        "tourism": "hostel",
+        "phone": "+353 87 470 4426",
+        "website": "https://www.kingdomlodge.ie"
       }
     },
     {
@@ -4648,8 +4497,10 @@
       "properties": {
         "id": 2472098985,
         "osm_type": "node",
+        "name": "Airt",
         "tourism": "guest_house",
-        "website": "http://www.oldpier.com/"
+        "website": "https://www.airt.ie/",
+        "check_date": "2026-08-21"
       }
     },
     {
@@ -4703,7 +4554,8 @@
         "name": "Inch Beach Guesthouse",
         "tourism": "guest_house",
         "phone": "+353 66 9158118",
-        "website": "https://www.inchbeach.com/guest_house/inch_beach_guest_house.htm"
+        "website": "https://www.inchbeach.com/guest_house/inch_beach_guest_house.htm",
+        "check_date": "2026-07-27"
       }
     },
     {
@@ -4720,7 +4572,7 @@
         "osm_type": "node",
         "name": "An Bothar Pub & Guesthouse",
         "tourism": "guest_house",
-        "phone": "00353669155342",
+        "phone": "+353 66 915 5342",
         "website": "https://www.botharpub.com/"
       }
     },
@@ -4729,8 +4581,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4710327,
-          51.9019251
+          -8.4709366,
+          51.9018923
         ]
       },
       "properties": {
@@ -4818,24 +4670,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.8899729,
-          52.5158104
-        ]
-      },
-      "properties": {
-        "id": 2834528641,
-        "osm_type": "node",
-        "name": "Bailey's Hotel",
-        "tourism": "hotel",
-        "website": "https://www.baileyshotelcashel.com/dining/",
-        "check_date": "2025-11-13"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -9.6583843,
           51.5848348
         ]
@@ -4899,7 +4733,7 @@
         "name": "Decies B&B",
         "tourism": "guest_house",
         "phone": "+353 21 4632645",
-        "website": "http://www.deciesbb.com/"
+        "website": "https://www.deciesbb.com/"
       }
     },
     {
@@ -4994,8 +4828,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.585011,
-          51.8807547
+          -9.584968,
+          51.8807386
         ]
       },
       "properties": {
@@ -5030,8 +4864,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5071011,
-          52.0587114
+          -9.5071639,
+          52.0586906
         ]
       },
       "properties": {
@@ -5039,7 +4873,7 @@
         "osm_type": "node",
         "name": "Killarney Towers",
         "tourism": "hotel",
-        "phone": "+353-64-662-1111",
+        "phone": "+353 64 662 1111",
         "website": "https://www.killarneytowers.com/"
       }
     },
@@ -5073,7 +4907,7 @@
         "osm_type": "node",
         "name": "Sugan Hostel",
         "tourism": "hostel",
-        "phone": "+353-87-718-8237",
+        "phone": "+353 87 718 8237",
         "website": "http://www.suganhostelkillarney.com/"
       }
     },
@@ -5110,7 +4944,7 @@
         "osm_type": "node",
         "name": "The Pier Hotel",
         "tourism": "hotel",
-        "phone": "0035361371179",
+        "phone": "+353 61 371 179",
         "website": "https://www.thepierhotellimerick.com/"
       }
     },
@@ -5126,9 +4960,9 @@
       "properties": {
         "id": 2993082838,
         "osm_type": "node",
-        "name": "DOOLIN COURT S/C Cottages",
+        "name": "Doolin Court S/C Cottages",
         "tourism": "guest_house",
-        "website": "https://rentacottage.ie/holiday-homes/cottages/clare/doolin.htm"
+        "website": "https://www.doolinholidayrentals.com/"
       }
     },
     {
@@ -5396,7 +5230,7 @@
         "tourism": "hotel",
         "phone": "+353 66 9151231",
         "website": "https://www.dinglebayhotel.com/",
-        "check_date": "2024-05-08"
+        "check_date": "2026-08-18"
       }
     },
     {
@@ -5412,7 +5246,8 @@
         "id": 3381380094,
         "osm_type": "node",
         "name": "An Capall Dubh",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-07-30"
       }
     },
     {
@@ -5469,7 +5304,7 @@
         "type": "Point",
         "coordinates": [
           -8.0884607,
-          51.8693702
+          51.8692471
         ]
       },
       "properties": {
@@ -5630,7 +5465,7 @@
         "osm_type": "node",
         "name": "The Anchorage",
         "tourism": "guest_house",
-        "phone": "+353-51-854-302",
+        "phone": "+353 51 854 302",
         "website": "http://www.anchorage.ie/"
       }
     },
@@ -5648,7 +5483,7 @@
         "osm_type": "node",
         "name": "Kinlay House",
         "tourism": "hostel",
-        "check_date": "2024-08-26"
+        "check_date": "2026-10-20"
       }
     },
     {
@@ -5667,6 +5502,22 @@
         "tourism": "camp_site",
         "tents": "yes",
         "website": "https://motofeirme.com/camping-at-motofeirme/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.4854719,
+          51.896381
+        ]
+      },
+      "properties": {
+        "id": 3791348075,
+        "osm_type": "node",
+        "name": "B&B Hotel",
+        "tourism": "hotel"
       }
     },
     {
@@ -5767,23 +5618,8 @@
         "name": "Castle Lodge",
         "tourism": "hotel",
         "phone": "+353646631545",
-        "website": "http://castlelodgekillarney.ie/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.4314664,
-          52.8579411
-        ]
-      },
-      "properties": {
-        "id": 4250452320,
-        "osm_type": "node",
-        "name": "ewka",
-        "tourism": "chalet"
+        "website": "http://castlelodgekillarney.ie/",
+        "check_date": "2026-08-06"
       }
     },
     {
@@ -5816,23 +5652,7 @@
         "osm_type": "node",
         "name": "de Mordha",
         "tourism": "guest_house",
-        "phone": "+353 (0)66 9156276"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -10.2713168,
-          52.137451
-        ]
-      },
-      "properties": {
-        "id": 4273748289,
-        "osm_type": "node",
-        "name": "Cooleen",
-        "tourism": "guest_house"
+        "phone": "+353 66 915 6276"
       }
     },
     {
@@ -5849,7 +5669,7 @@
         "osm_type": "node",
         "name": "Pax Guest House",
         "tourism": "hotel",
-        "phone": "+353 (0)87 280 4901",
+        "phone": "+353 87 280 4901",
         "website": "https://www.pax-house.com/"
       }
     },
@@ -5883,7 +5703,7 @@
         "osm_type": "node",
         "name": "Brú Bar & Hostel",
         "tourism": "hostel",
-        "phone": "+353-21-4559667",
+        "phone": "+353 21 455 9667",
         "website": "https://www.bruhostel.com/"
       }
     },
@@ -6149,8 +5969,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -10.0542387,
-          52.1515401
+          -10.0542755,
+          52.1514654
         ]
       },
       "properties": {
@@ -6158,7 +5978,8 @@
         "osm_type": "node",
         "name": "The Old Anchor B&B",
         "tourism": "guest_house",
-        "website": "http://www.oldanchorinn.ie/"
+        "website": "http://www.oldanchorinn.ie/",
+        "check_date": "2026-07-22"
       }
     },
     {
@@ -6255,22 +6076,6 @@
         "id": 4419603990,
         "osm_type": "node",
         "name": "Sheridan's",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.4767014,
-          51.8967079
-        ]
-      },
-      "properties": {
-        "id": 4428326390,
-        "osm_type": "node",
-        "name": "Tuckey St.",
         "tourism": "guest_house"
       }
     },
@@ -6434,7 +6239,7 @@
         "osm_type": "node",
         "name": "The Columbian",
         "tourism": "guest_house",
-        "phone": "+353-85-1318085",
+        "phone": "+353 85 131 8085",
         "website": "http://airbnb.gaeilge.com/"
       }
     },
@@ -6509,8 +6314,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5074046,
-          52.0579668
+          -9.5074328,
+          52.0580115
         ]
       },
       "properties": {
@@ -6534,7 +6339,7 @@
         "osm_type": "node",
         "name": "Arbutus Hotel",
         "tourism": "hotel",
-        "phone": "+353-64-663-1037",
+        "phone": "+353 64 663 1037",
         "website": "https://arbutuskillarney.com/",
         "check_date": "2026-04-08"
       }
@@ -6560,23 +6365,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.4830061,
-          52.0599902
-        ]
-      },
-      "properties": {
-        "id": 4962612065,
-        "osm_type": "node",
-        "name": "3 Lakes Hostel",
-        "tourism": "hostel",
-        "phone": "+353 64 662 6200"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -10.0491429,
           51.6309031
         ]
@@ -6586,24 +6374,6 @@
         "osm_type": "node",
         "name": "Seahaven B&B",
         "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.5064639,
-          52.0622745
-        ]
-      },
-      "properties": {
-        "id": 4997949622,
-        "osm_type": "node",
-        "name": "Larkinley Lodge",
-        "tourism": "guest_house",
-        "phone": "00353646635142",
-        "website": "https://www.larkinley.ie/"
       }
     },
     {
@@ -6637,7 +6407,8 @@
         "name": "The Grapevine Hostel",
         "tourism": "hostel",
         "phone": "+353 66 915 1434",
-        "website": "http://www.grapevinedingle.com"
+        "website": "http://www.grapevinedingle.com",
+        "check_date": "2026-07-30"
       }
     },
     {
@@ -6672,7 +6443,7 @@
         "osm_type": "node",
         "name": "Forest Rest Park",
         "tourism": "caravan_site",
-        "phone": "+353-87-8122056"
+        "phone": "+353 87 812 2056"
       }
     },
     {
@@ -6705,7 +6476,7 @@
         "osm_type": "node",
         "name": "Pery's Best Western",
         "tourism": "hotel",
-        "phone": "+353 (0) 61 413822",
+        "phone": "+353 61 413 822",
         "website": "https://www.perys.ie/"
       }
     },
@@ -6748,23 +6519,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.494704,
-          52.1885766
-        ]
-      },
-      "properties": {
-        "id": 5061704029,
-        "osm_type": "node",
-        "name": "Glenbrook House",
-        "tourism": "guest_house",
-        "phone": "00353669764488"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -9.4813728,
           52.0563482
         ]
@@ -6775,7 +6529,7 @@
         "name": "Shraheen House",
         "tourism": "guest_house",
         "phone": "+353 64 663 1286",
-        "website": "http://www.shraheenhouse.com/"
+        "website": "https://www.shraheenhouse.com/"
       }
     },
     {
@@ -6875,7 +6629,7 @@
         "osm_type": "node",
         "name": "Grove Wellness Centre B&B",
         "tourism": "guest_house",
-        "phone": "003532225518",
+        "phone": "+353 22 25518",
         "website": "https://www.grovewellnesscentre.com/"
       }
     },
@@ -6893,7 +6647,7 @@
         "osm_type": "node",
         "name": "Creedon’s",
         "tourism": "guest_house",
-        "phone": "+353 087 660 7768",
+        "phone": "+353 87 660 7768",
         "website": "http://creedonsbnb.com/"
       }
     },
@@ -6926,41 +6680,6 @@
         "id": 5186570345,
         "osm_type": "node",
         "tourism": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.7024203,
-          52.2688999
-        ]
-      },
-      "properties": {
-        "id": 5286594249,
-        "osm_type": "node",
-        "name": "Benners Hotel",
-        "tourism": "hotel",
-        "website": "https://www.bennershoteltralee.ie/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.5352832,
-          51.7753882
-        ]
-      },
-      "properties": {
-        "id": 5287415892,
-        "osm_type": "node",
-        "name": "Copper Beech Farm Holiday Cottages",
-        "tourism": "chalet",
-        "phone": "+353 21 477 1594",
-        "website": "http://copperbeechfarm.net"
       }
     },
     {
@@ -7034,7 +6753,8 @@
         "name": "Salmon Leap Farm",
         "tourism": "guest_house",
         "phone": "+353 64 775 3005",
-        "website": "https://www.salmonleapfarm.com"
+        "website": "https://www.salmonleapfarm.com",
+        "check_date": "2026-10-08"
       }
     },
     {
@@ -7051,7 +6771,7 @@
         "osm_type": "node",
         "name": "House 2, The Oak, Reeks Gateway",
         "tourism": "apartment",
-        "phone": "00353863499480"
+        "phone": "+353 86 349 9480"
       }
     },
     {
@@ -7074,8 +6794,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.0867128,
-          52.8978129
+          -9.0867477,
+          52.8978053
         ]
       },
       "properties": {
@@ -7108,22 +6828,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.7035003,
-          51.5807496
-        ]
-      },
-      "properties": {
-        "id": 5555169874,
-        "osm_type": "node",
-        "name": "Bay View Inn",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -9.7025048,
           51.5818518
         ]
@@ -7134,7 +6838,7 @@
         "name": "Bridge View House",
         "tourism": "guest_house",
         "phone": "+353 27 67086",
-        "website": "http://www.bridgeviewhouse.com/"
+        "website": "https://www.bridgeviewhouse.com/"
       }
     },
     {
@@ -7468,25 +7172,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.9739329,
-          51.9064182
-        ]
-      },
-      "properties": {
-        "id": 5816301094,
-        "osm_type": "node",
-        "name": "Richaldine House",
-        "tourism": "guest_house",
-        "phone": "+353 26 41966"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.7972875,
-          52.9551828
+          -7.7972701,
+          52.9552135
         ]
       },
       "properties": {
@@ -7870,7 +7557,7 @@
         "tourism": "guest_house",
         "phone": "+353 66 9151068",
         "website": "http://www.quaysideguesthouse.com/",
-        "check_date": "2024-05-08"
+        "check_date": "2026-07-30"
       }
     },
     {
@@ -7954,7 +7641,7 @@
         "name": "The Bedford Café and Townhouse",
         "tourism": "hotel",
         "website": "https://thebedford.ie",
-        "check_date": "2025-03-01"
+        "check_date": "2026-10-26"
       }
     },
     {
@@ -8064,8 +7751,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5078036,
-          52.0578664
+          -9.5076402,
+          52.0579305
         ]
       },
       "properties": {
@@ -8141,7 +7828,7 @@
       "properties": {
         "id": 6502223528,
         "osm_type": "node",
-        "name": "Mountain Lodge",
+        "name": "Glengarra Mountain Lodge",
         "tourism": "hostel"
       }
     },
@@ -8361,8 +8048,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5498266,
-          51.7500884
+          -9.5499906,
+          51.7500662
         ]
       },
       "properties": {
@@ -8414,8 +8101,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4621593,
-          51.9028143
+          -8.4621432,
+          51.9028242
         ]
       },
       "properties": {
@@ -8432,8 +8119,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.8161115,
-          52.595445
+          -9.8161381,
+          52.5957983
         ]
       },
       "properties": {
@@ -8520,7 +8207,7 @@
         "osm_type": "node",
         "name": "Glenomra House B&B",
         "tourism": "guest_house",
-        "check_date": "2024-06-25"
+        "check_date": "2026-09-18"
       }
     },
     {
@@ -8544,38 +8231,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5087384,
-          52.0622012
-        ]
-      },
-      "properties": {
-        "id": 6719406428,
-        "osm_type": "node",
-        "name": "The Orchard B&B",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.5070969,
-          52.0634182
-        ]
-      },
-      "properties": {
-        "id": 6719656206,
-        "osm_type": "node",
-        "name": "Acara",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -9.505709,
           52.0647777
         ]
@@ -8583,22 +8238,6 @@
       "properties": {
         "id": 6719726540,
         "osm_type": "node",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.5063996,
-          52.0621966
-        ]
-      },
-      "properties": {
-        "id": 6721801858,
-        "osm_type": "node",
-        "name": "Kingdom House B&B",
         "tourism": "guest_house"
       }
     },
@@ -8633,7 +8272,7 @@
         "name": "Travara Lodge",
         "tourism": "guest_house",
         "phone": "+353 23 884 6493",
-        "website": "http://travaralodge.ie"
+        "website": "https://travaralodge.ie/"
       }
     },
     {
@@ -8707,8 +8346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.4796584,
-          51.6358705
+          -9.4796399,
+          51.635838
         ]
       },
       "properties": {
@@ -8989,24 +8628,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.6010581,
-          51.8887996
-        ]
-      },
-      "properties": {
-        "id": 7041649440,
-        "osm_type": "node",
-        "name": "The Orchard B&B",
-        "tourism": "guest_house",
-        "phone": "+353 21 487 0028",
-        "website": "https://orchardbnb.com"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -8.6802998,
           51.6589971
         ]
@@ -9017,7 +8638,7 @@
         "name": "Bridgeview Farmhouse B&B",
         "tourism": "guest_house",
         "phone": "+353 23 884 9723",
-        "website": "http://www.bridgeviewfarmhouse.com"
+        "website": "https://www.bridgeviewfarmhouse.com/"
       }
     },
     {
@@ -9186,7 +8807,8 @@
         "name": "Sea Shore Farm Guesthouse",
         "tourism": "guest_house",
         "phone": "+353 64 664 1270",
-        "website": "https://www.seashorekenmare.com"
+        "website": "https://www.seashorekenmare.com",
+        "check_date": "2026-08-18"
       }
     },
     {
@@ -9289,7 +8911,8 @@
         "osm_type": "node",
         "name": "Bijoux by the Lee",
         "tourism": "guest_house",
-        "phone": "+353 86 881 5322"
+        "phone": "+353 86 881 5322",
+        "check_date": "2026-10-19"
       }
     },
     {
@@ -9399,15 +9022,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.2741707,
-          53.127575
+          -9.2741023,
+          53.1277593
         ]
       },
       "properties": {
         "id": 7944498527,
         "osm_type": "node",
         "name": "Fanore Cottages",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "phone": "+353 65 707 616 4",
+        "website": "https://fanorecottages.com/"
       }
     },
     {
@@ -9458,7 +9083,7 @@
         "osm_type": "node",
         "name": "Ventry House Bed & Breakfast",
         "tourism": "guest_house",
-        "phone": "00353669159967",
+        "phone": "+353 66 915 9967",
         "website": "http://ventryhouse.ie"
       }
     },
@@ -9618,22 +9243,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.8176055,
-          52.7232866
-        ]
-      },
-      "properties": {
-        "id": 8766156141,
-        "osm_type": "node",
-        "name": "The Carriage Houses, Beechpark House",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -9.9328731,
           52.0582858
         ]
@@ -9776,7 +9385,7 @@
         "name": "Amanda B&B",
         "tourism": "guest_house",
         "phone": "+353 21 463 1135",
-        "website": "http://amandaguesthouse.net"
+        "website": "https://amandaguesthouse.net/"
       }
     },
     {
@@ -9860,7 +9469,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+353 86 8570186",
-        "website": "http://www.goatspathpods.ie/"
+        "website": "https://www.goatspathpods.ie/"
       }
     },
     {
@@ -9962,7 +9571,7 @@
         "osm_type": "node",
         "name": "The Old Quarter",
         "tourism": "hotel",
-        "phone": "+353 061 315 320",
+        "phone": "+353 61 315 320",
         "website": "https://theoldquarter.ie/",
         "check_date": "2025-07-06"
       }
@@ -10001,21 +9610,6 @@
         "tourism": "guest_house",
         "phone": "+353 21 4646 192",
         "website": "https://www.theschooner.ie/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.6212003,
-          52.0848759
-        ]
-      },
-      "properties": {
-        "id": 9772787998,
-        "osm_type": "node",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -10108,8 +9702,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.886277,
-          52.5865102
+          -8.8864862,
+          52.586586
         ]
       },
       "properties": {
@@ -10196,6 +9790,7 @@
         "osm_type": "node",
         "name": "Bellevue B&B",
         "tourism": "guest_house",
+        "phone": "+353 21 483 1640",
         "contact:website": "http://www.bellevuebb.com/bellevuebb.com/English.html"
       }
     },
@@ -10213,22 +9808,6 @@
         "osm_type": "node",
         "name": "5th/22nd Killaloe Scout Group",
         "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.7253063,
-          52.2830925
-        ]
-      },
-      "properties": {
-        "id": 10539801803,
-        "osm_type": "node",
-        "name": "O'Donnell's",
-        "tourism": "hotel"
       }
     },
     {
@@ -10354,21 +9933,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.6757352,
-          52.2645108
-        ]
-      },
-      "properties": {
-        "id": 10972035258,
-        "osm_type": "node",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -10.2643175,
           52.1385056
         ]
@@ -10401,6 +9965,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.169557,
+          51.9111708
+        ]
+      },
+      "properties": {
+        "id": 11008044905,
+        "osm_type": "node",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.4095196,
           52.9511739
         ]
@@ -10425,7 +10004,8 @@
         "id": 11076110136,
         "osm_type": "node",
         "name": "Slievebloom Manor",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-08-06"
       }
     },
     {
@@ -10492,25 +10072,7 @@
         "id": 11240064837,
         "osm_type": "node",
         "name": "Granny's B&B",
-        "tourism": "guest_house",
-        "phone": "+083 110 8484",
-        "website": "https://www.grannysbnb.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.9495837,
-          51.7377213
-        ]
-      },
-      "properties": {
-        "id": 11248428738,
-        "osm_type": "node",
-        "name": "Pigeon House",
-        "tourism": "chalet"
+        "tourism": "guest_house"
       }
     },
     {
@@ -10542,7 +10104,8 @@
         "id": 11278844058,
         "osm_type": "node",
         "name": "Douglasha House",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-28"
       }
     },
     {
@@ -10731,8 +10294,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.6861572,
-          52.3526515
+          -7.6844012,
+          52.3529562
         ]
       },
       "properties": {
@@ -10741,7 +10304,7 @@
         "name": "Hotel Minella",
         "tourism": "hotel",
         "phone": "+353 52 612 2388",
-        "website": "https://www.mespilhotel.com/"
+        "website": "https://www.hotelminella.com/"
       }
     },
     {
@@ -11035,23 +10598,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.7089619,
-          52.2691048
-        ]
-      },
-      "properties": {
-        "id": 12913977801,
-        "osm_type": "node",
-        "name": "Tralee Townhouse",
-        "tourism": "hotel",
-        "website": "http://www.traleetownhouse.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.8366876,
           52.7956412
         ]
@@ -11094,7 +10640,7 @@
         "osm_type": "node",
         "name": "Crottys Lake Wild Camping",
         "tourism": "camp_site",
-        "phone": "00353851491114"
+        "phone": "+353 85 149 1114"
       }
     },
     {
@@ -11153,8 +10699,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5105066,
-          52.0589665
+          -9.5106452,
+          52.0589043
         ]
       },
       "properties": {
@@ -11194,24 +10740,6 @@
         "id": 13279709652,
         "osm_type": "node",
         "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.7635692,
-          51.968877
-        ]
-      },
-      "properties": {
-        "id": 13592641247,
-        "osm_type": "node",
-        "name": "Ardmore Glamping",
-        "tourism": "chalet",
-        "phone": "+353 24 87600",
-        "website": "https://ardmoreglampingpods.ie/"
       }
     },
     {
@@ -11260,7 +10788,7 @@
         "osm_type": "node",
         "name": "Harbour View Bed & Breakfast",
         "tourism": "guest_house",
-        "phone": "353858585921",
+        "phone": "+353 85 858 5921",
         "website": "https://www.harbourviewbnb.ie",
         "check_date": "2026-03-27"
       }
@@ -11270,18 +10798,316 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5828272,
-          51.879688
+          -10.2863895,
+          52.1427827
         ]
       },
       "properties": {
-        "id": 13715668997,
+        "id": 13844697697,
         "osm_type": "node",
-        "name": "House 15",
+        "name": "Tower View Bed & Breakfast",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.5909603,
+          51.9306375
+        ]
+      },
+      "properties": {
+        "id": 13901524876,
+        "osm_type": "node",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.2268937,
+          51.9458737
+        ]
+      },
+      "properties": {
+        "id": 13906619157,
+        "osm_type": "node",
+        "name": "Quinlan & Cooke Boutique Town House",
+        "tourism": "hotel",
+        "website": "https://qc.ie"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5594253,
+          52.076846
+        ]
+      },
+      "properties": {
+        "id": 13972947842,
+        "osm_type": "node",
+        "name": "Arbutus Lodge Apartments",
+        "tourism": "apartment",
+        "phone": "+353 87 968 1550",
+        "website": "http://arbutuslodge.ie/",
+        "check_date": "2026-07-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1402739,
+          53.1120565
+        ]
+      },
+      "properties": {
+        "id": 13972955506,
+        "osm_type": "node",
+        "name": "Barrymor Twin, Family and Double Room",
         "tourism": "guest_house",
-        "phone": "+353 64 665 3077",
-        "website": "https://www.house15kenmare.com/",
-        "check_date": "2026-04-07"
+        "phone": "+353 87 623 0053"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.4937209,
+          52.0567328
+        ]
+      },
+      "properties": {
+        "id": 14051249201,
+        "osm_type": "node",
+        "name": "Rookery Mews Apartments",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.3945476,
+          52.8518786
+        ]
+      },
+      "properties": {
+        "id": 14055713501,
+        "osm_type": "node",
+        "name": "Skye Atlantic Retreat - 4 Bedroom House",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5102626,
+          52.0589547
+        ]
+      },
+      "properties": {
+        "id": 14071383614,
+        "osm_type": "node",
+        "name": "Charlie Foley's Lounge Bar",
+        "tourism": "guest_house",
+        "website": "https://charliefoleys.ie"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6479335,
+          52.6552738
+        ]
+      },
+      "properties": {
+        "id": 14080184201,
+        "osm_type": "node",
+        "name": "Courtbrack Accommodation - Off Campus Accommodation",
+        "tourism": "hotel",
+        "website": "https://courtbrack-accommodation.ireland-hotels.net/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.466065,
+          52.0463959
+        ]
+      },
+      "properties": {
+        "id": 14138001642,
+        "osm_type": "node",
+        "name": "Lios Na Manach Eco B&B",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.2736639,
+          53.1272049
+        ]
+      },
+      "properties": {
+        "id": 14155857501,
+        "osm_type": "node",
+        "name": "Fanore Cottages",
+        "tourism": "guest_house",
+        "phone": "+353 65 707 616 4",
+        "website": "https://fanorecottages.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.2736545,
+          53.1277151
+        ]
+      },
+      "properties": {
+        "id": 14155857502,
+        "osm_type": "node",
+        "name": "Fanore Cottages",
+        "tourism": "guest_house",
+        "phone": "+353 65 707 616 4",
+        "website": "https://fanorecottages.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5067047,
+          52.0590772
+        ]
+      },
+      "properties": {
+        "id": 14178185431,
+        "osm_type": "node",
+        "name": "McSorleys",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5068681,
+          52.0589311
+        ]
+      },
+      "properties": {
+        "id": 14178185433,
+        "osm_type": "node",
+        "name": "Dan Linehan's Bed and Breakfast Lounge Bar",
+        "tourism": "guest_house",
+        "website": "https://danlinehans.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.9127477,
+          52.2248758
+        ]
+      },
+      "properties": {
+        "id": 14223718377,
+        "osm_type": "node",
+        "name": "The Old Post Cottage",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.7875284,
+          52.1070384
+        ]
+      },
+      "properties": {
+        "id": 14255592352,
+        "osm_type": "node",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2314767,
+          51.8269756
+        ]
+      },
+      "properties": {
+        "id": 14256303665,
+        "osm_type": "node",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5066017,
+          52.0750774
+        ]
+      },
+      "properties": {
+        "id": 14344882859,
+        "osm_type": "node",
+        "name": "Glenn Fia Country House",
+        "tourism": "guest_house",
+        "phone": "+353 64 663 5035",
+        "website": "https://gleannfia.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.5227052,
+          51.7072184
+        ]
+      },
+      "properties": {
+        "id": 14368756427,
+        "osm_type": "node",
+        "name": "The Glen Quarter",
+        "tourism": "guest_house",
+        "phone": "+353 85 849 0449",
+        "website": "https://www.theglenquarterkinsale.com/"
       }
     },
     {
@@ -11432,7 +11258,7 @@
         "osm_type": "way",
         "name": "Lakeside Holiday Park",
         "tourism": "camp_site",
-        "phone": "+353-61-927-225"
+        "phone": "+353 61 927 225"
       }
     },
     {
@@ -11449,7 +11275,7 @@
         "osm_type": "way",
         "name": "Clayton Hotel Silversprings",
         "tourism": "hotel",
-        "phone": "+353-21-4507533",
+        "phone": "+353 21 450 7533",
         "website": "https://www.claytonhotelsilversprings.com/"
       }
     },
@@ -11763,7 +11589,7 @@
         "osm_type": "way",
         "name": "Kings Yard",
         "tourism": "camp_site",
-        "phone": "+353-25-84903",
+        "phone": "+353 25 84903",
         "website": "https://kingsyard.wordpress.com/"
       }
     },
@@ -11831,7 +11657,7 @@
         "osm_type": "way",
         "name": "Absolute Hotel",
         "tourism": "hotel",
-        "phone": "0035361463600",
+        "phone": "+353 61 463 600",
         "website": "http://www.absolutehotel.com/en/"
       }
     },
@@ -11874,8 +11700,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.6357015,
-          52.255558
+          -9.6353797,
+          52.2555045
         ]
       },
       "properties": {
@@ -11954,7 +11780,7 @@
         "osm_type": "way",
         "name": "Radisson Blu Hotel & Spa",
         "tourism": "hotel",
-        "phone": "+353-21-4297000",
+        "phone": "+353 21 429 7000",
         "website": "https://www.radissonhotels.com"
       }
     },
@@ -12006,7 +11832,7 @@
         "osm_type": "way",
         "name": "Hayfield Manor",
         "tourism": "hotel",
-        "phone": "00353214845900",
+        "phone": "+353 21 484 5900",
         "website": "https://www.hayfieldmanor.ie"
       }
     },
@@ -12090,7 +11916,7 @@
         "osm_type": "way",
         "name": "Derrynane Hotel",
         "tourism": "hotel",
-        "phone": "+353  669 475 136",
+        "phone": "+353 66 947 5136",
         "website": "https://thederrynanehotel.com"
       }
     },
@@ -12109,7 +11935,7 @@
         "name": "Clayton Hotel",
         "tourism": "hotel",
         "opening_hours": "24/7",
-        "phone": "+353 021 422 4900",
+        "phone": "+353 21 422 4900",
         "website": "https://www.claytonhotelcorkcity.com"
       }
     },
@@ -12127,7 +11953,7 @@
         "osm_type": "way",
         "name": "Trident Hotel",
         "tourism": "hotel",
-        "phone": "+353  21 4779 300",
+        "phone": "+353 21 477 9300",
         "website": "https://www.tridenthotel.com"
       }
     },
@@ -12163,7 +11989,7 @@
         "osm_type": "way",
         "name": "Copper Coast Holiday Park",
         "tourism": "chalet",
-        "phone": "+353-87-2453955"
+        "phone": "+353 87 245 3955"
       }
     },
     {
@@ -12215,7 +12041,8 @@
         "name": "Midleton Park Hotel",
         "tourism": "hotel",
         "phone": "+353 21 4635 100",
-        "website": "https://www.midletonpark.com"
+        "website": "https://www.midletonpark.com",
+        "check_date": "2026-11-26"
       }
     },
     {
@@ -12233,7 +12060,7 @@
         "name": "Leonardo Hotels",
         "tourism": "hotel",
         "opening_hours": "24/7",
-        "phone": "+353 021 4943 000",
+        "phone": "+353 21 494 3000",
         "website": "https://www.leonardo-hotels.com/cork/leonardo-hotel-cork"
       }
     },
@@ -12251,7 +12078,7 @@
         "osm_type": "way",
         "name": "Portree House",
         "tourism": "guest_house",
-        "phone": "+353-51-874574",
+        "phone": "+353 51 874 574",
         "website": "http://www.portreehostel.ie/"
       }
     },
@@ -12380,7 +12207,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.6011858,
+          -8.6011915,
           51.8881607
         ]
       },
@@ -12557,7 +12384,7 @@
         "name": "The Metropole Hotel",
         "tourism": "hotel",
         "website": "http://www.metropolecorkhotel.com/",
-        "check_date": "2024-05-05"
+        "check_date": "2026-10-19"
       }
     },
     {
@@ -12607,7 +12434,7 @@
         "osm_type": "way",
         "name": "Fanore Caravan Park",
         "tourism": "caravan_site",
-        "phone": "+353-86-809-6426"
+        "phone": "+353 86 809 6426"
       }
     },
     {
@@ -12631,8 +12458,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.2952645,
-          51.8011291
+          -8.2952348,
+          51.8011328
         ]
       },
       "properties": {
@@ -12696,7 +12523,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.7779133,
+          -8.7779559,
           52.5642536
         ]
       },
@@ -12714,8 +12541,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.9990706,
-          51.860207
+          -7.9990648,
+          51.8602232
         ]
       },
       "properties": {
@@ -12910,22 +12737,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.4993012,
-          51.4347986
-        ]
-      },
-      "properties": {
-        "id": 189252923,
-        "osm_type": "way",
-        "name": "Cape Clear Hostel",
-        "tourism": "hostel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -8.656162,
           52.1380695
         ]
@@ -13089,7 +12900,7 @@
         "osm_type": "way",
         "name": "Charleville Park Hotel & Leisure Club",
         "tourism": "hotel",
-        "phone": "+353-63-33700",
+        "phone": "+353 63 33700",
         "website": "https://www.charlevilleparkhotel.com"
       }
     },
@@ -13155,7 +12966,7 @@
         "osm_type": "way",
         "name": "Derrynane Hotel Oceanfront Cottages",
         "tourism": "apartment",
-        "phone": "+353  669 475 136",
+        "phone": "+353 66 947 5136",
         "website": "https://thederrynanehotel.com"
       }
     },
@@ -13236,7 +13047,7 @@
         "osm_type": "way",
         "name": "Garvey's Farmhouse",
         "tourism": "guest_house",
-        "phone": "+353-66-9159914",
+        "phone": "+353 66 915 9914",
         "website": "http://www.garveysfarmhouse.com/"
       }
     },
@@ -13273,7 +13084,7 @@
         "osm_type": "way",
         "name": "Punch’s Courtyard",
         "tourism": "hotel",
-        "website": "http://punchscourtyard.ie"
+        "website": "https://punchscourtyard.ie/"
       }
     },
     {
@@ -13475,6 +13286,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -9.5830186,
+          51.8779503
+        ]
+      },
+      "properties": {
+        "id": 208114498,
+        "osm_type": "way",
+        "name": "Hawthorn Lodges",
+        "tourism": "guest_house",
+        "phone": "+353 64 664 1035",
+        "website": "http://www.hawthornhousekenmare.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.4382268,
           52.8511494
         ]
@@ -13614,7 +13443,7 @@
         "name": "Adare Camping and Caravan Site",
         "tourism": "camp_site",
         "tents": "yes",
-        "contact:phone": "+353-61-395376",
+        "contact:phone": "+353 61 395 376",
         "website": "https://www.adarecamping.com/"
       }
     },
@@ -13638,8 +13467,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.6765104,
-          52.2640651
+          -9.6764527,
+          52.2640616
         ]
       },
       "properties": {
@@ -13875,6 +13704,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -9.3772554,
+          53.0164479
+        ]
+      },
+      "properties": {
+        "id": 213532801,
+        "osm_type": "way",
+        "name": "Cullinan's Restaurant & Guesthouse",
+        "tourism": "guest_house",
+        "website": "https://www.cullinansdoolin.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.3794984,
           53.0163598
         ]
@@ -13956,7 +13802,7 @@
         "osm_type": "way",
         "name": "Doolin Inn",
         "tourism": "hostel",
-        "website": "http://www.doolinhostel.com/"
+        "website": "https://www.doolininn.ie/"
       }
     },
     {
@@ -14225,7 +14071,7 @@
         "osm_type": "way",
         "name": "Flesk Camping",
         "tourism": "camp_site",
-        "contact:phone": "+353 (0)64 6631704",
+        "contact:phone": "+353 64 663 1704",
         "contact:website": "https://www.killarneyfleskcamping.com/"
       }
     },
@@ -14326,6 +14172,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -10.2696371,
+          52.1380698
+        ]
+      },
+      "properties": {
+        "id": 221490311,
+        "osm_type": "way",
+        "name": "Fáilte Isteach B&B",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -10.2689959,
           52.1375384
         ]
@@ -14336,7 +14198,7 @@
         "name": "The Alpine Guesthouse",
         "tourism": "guest_house",
         "website": "http://www.alpineguesthouse.com/",
-        "check_date": "2025-06-27"
+        "check_date": "2026-09-07"
       }
     },
     {
@@ -14394,6 +14256,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.981262,
+          52.831312
+        ]
+      },
+      "properties": {
+        "id": 223868101,
+        "osm_type": "way",
+        "name": "Treacys West County Hotel",
+        "tourism": "hotel",
+        "phone": "+353 65 6869600",
+        "website": "https://www.treacyswestcounty.com/",
+        "check_date": "2026-09-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.5044861,
           51.4349112
         ]
@@ -14444,8 +14325,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.3948499,
-          53.0142359
+          -9.3948495,
+          53.0142364
         ]
       },
       "properties": {
@@ -14535,7 +14416,7 @@
       "properties": {
         "id": 227401797,
         "osm_type": "way",
-        "name": "Doolin Hostel",
+        "name": "Country House",
         "tourism": "hostel"
       }
     },
@@ -14610,8 +14491,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.7048908,
-          52.2707262
+          -9.704892,
+          52.2707425
         ]
       },
       "properties": {
@@ -14619,7 +14500,7 @@
         "osm_type": "way",
         "name": "The Ashe Hotel",
         "tourism": "hotel",
-        "phone": "00353667129888"
+        "phone": "+353 66 712 9888"
       }
     },
     {
@@ -14717,7 +14598,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5058587,
+          -9.5058734,
           52.0589651
         ]
       },
@@ -14726,7 +14607,7 @@
         "osm_type": "way",
         "name": "Scott's Hotel",
         "tourism": "hotel",
-        "phone": "+353-64-663-1060",
+        "phone": "+353 64 663 1060",
         "website": "https://www.scottshotelkillarney.com/"
       }
     },
@@ -14768,15 +14649,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.509115,
-          52.0575836
+          -9.5091694,
+          52.0575722
         ]
       },
       "properties": {
         "id": 232576564,
         "osm_type": "way",
         "name": "Killarney Plaza Hotel",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "phone": "+353 64 662 1100",
+        "website": "https://www.killarneyplaza.com/"
       }
     },
     {
@@ -14785,7 +14668,7 @@
         "type": "Point",
         "coordinates": [
           -9.4013525,
-          53.017034
+          53.0170371
         ]
       },
       "properties": {
@@ -14879,6 +14762,7 @@
         "osm_type": "way",
         "name": "Brandon Hotel",
         "tourism": "hotel",
+        "phone": "+353 66 712 3333",
         "website": "https://www.brandonhotel.ie/"
       }
     },
@@ -14999,7 +14883,7 @@
         "osm_type": "way",
         "name": "Anchor Caravan Park",
         "tourism": "caravan_site",
-        "phone": "+353-66-7139157",
+        "phone": "+353 66 713 9157",
         "website": "https://www.anchorcaravanpark.com/"
       }
     },
@@ -15076,8 +14960,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.7236218,
-          52.6037727
+          -9.7236133,
+          52.6033299
         ]
       },
       "properties": {
@@ -15100,7 +14984,7 @@
         "osm_type": "way",
         "name": "Ostán Ceann Sibéal",
         "tourism": "hotel",
-        "phone": "+353 (0)66 9156 433",
+        "phone": "+353 66 915 6433",
         "website": "https://ceannsibealhotel.com/"
       }
     },
@@ -15232,7 +15116,8 @@
         "id": 255568403,
         "osm_type": "way",
         "name": "Camp Junction House Bed & Breakfast",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-07-28"
       }
     },
     {
@@ -15248,6 +15133,22 @@
         "id": 255949472,
         "osm_type": "way",
         "name": "Oak View B&B",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5063902,
+          52.0633864
+        ]
+      },
+      "properties": {
+        "id": 256105129,
+        "osm_type": "way",
+        "name": "Roisin House B&B",
         "tourism": "guest_house"
       }
     },
@@ -15282,7 +15183,8 @@
         "id": 256298075,
         "osm_type": "way",
         "name": "Camellia House B&B",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-09-10"
       }
     },
     {
@@ -15334,7 +15236,7 @@
         "name": "Sextons Caravan and Camping Park",
         "tourism": "camp_site",
         "phone": "+353 23 884 6347",
-        "website": "http://www.sextonscamping.com"
+        "website": "https://www.sextonscamping.com/"
       }
     },
     {
@@ -15352,7 +15254,7 @@
         "name": "The Round Tower Hotel",
         "tourism": "hotel",
         "phone": "+353 24 94494",
-        "website": "http://www.roundtowerhotel.ie"
+        "website": "https://www.roundtowerhotel.ie/"
       }
     },
     {
@@ -15500,7 +15402,7 @@
         "osm_type": "way",
         "name": "Peggy O'Neills B&B",
         "tourism": "guest_house",
-        "phone": "+353 (0)62 62531",
+        "phone": "+353 62 62531",
         "website": "http://peggyoneillsbandb.ie/"
       }
     },
@@ -15729,8 +15631,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.0748056,
-          51.865188
+          -8.0747941,
+          51.8652211
         ]
       },
       "properties": {
@@ -16153,7 +16055,7 @@
         "osm_type": "way",
         "name": "Streamstown Caravan and Camping Park",
         "tourism": "caravan_site",
-        "phone": "+353-505-21519",
+        "phone": "+353 505 21519",
         "website": "http://www.tipperarycaravanpark.com/"
       }
     },
@@ -16312,7 +16214,7 @@
         "osm_type": "way",
         "name": "Ashgrove House Bed & Breakfast",
         "tourism": "guest_house",
-        "phone": "+353-61-369332",
+        "phone": "+353 61 369 332",
         "website": "https://www.ashgrovehouse.com/"
       }
     },
@@ -16346,7 +16248,7 @@
         "osm_type": "way",
         "name": "Sika Lodge",
         "tourism": "guest_house",
-        "phone": "+353-87-6878846",
+        "phone": "+353 87 687 8846",
         "website": "https://sikalodgekillarney.com/"
       }
     },
@@ -16415,7 +16317,8 @@
         "name": "19th Green B&B",
         "tourism": "guest_house",
         "phone": "+353 64 663 2868",
-        "website": "https://www.19thgreen-bb.com/"
+        "website": "https://www.19thgreen-bb.com/",
+        "check_date": "2026-07-28"
       }
     },
     {
@@ -16532,7 +16435,7 @@
         "osm_type": "way",
         "name": "McSweeney Arms Hotel",
         "tourism": "hotel",
-        "phone": "+353-64-663-1211",
+        "phone": "+353 64 663 1211",
         "website": "https://www.mcsweeneyarms.ie/",
         "check_date": "2026-04-08"
       }
@@ -16551,7 +16454,7 @@
         "osm_type": "way",
         "name": "Murphy's",
         "tourism": "guest_house",
-        "phone": "+353-64-663-1294",
+        "phone": "+353 64 663 1294",
         "website": "https://www.murphysofkillarney.com/"
       }
     },
@@ -16606,7 +16509,8 @@
         "name": "Wayside B&B",
         "tourism": "guest_house",
         "phone": "+353 64 664 4284",
-        "website": "https://www.waysidebnb.com"
+        "website": "https://www.waysidebnb.com",
+        "check_date": "2026-08-03"
       }
     },
     {
@@ -16621,10 +16525,8 @@
       "properties": {
         "id": 294260857,
         "osm_type": "way",
-        "name": "Innisfallen Hotel",
         "tourism": "hotel",
-        "phone": "+353 64 662 3600",
-        "website": "https://www.innisfallenhotel.ie"
+        "phone": "+353 64 662 3600"
       }
     },
     {
@@ -16691,6 +16593,7 @@
         "osm_type": "way",
         "name": "Lane Lodge",
         "tourism": "guest_house",
+        "phone": "+353 87 997 0872",
         "website": "http://www.lanelodge.com/"
       }
     },
@@ -17115,6 +17018,7 @@
         "osm_type": "way",
         "name": "Ballyvara House",
         "tourism": "guest_house",
+        "website": "https://doolinvillagelodges.com/about/lodges/ballyvara-house/",
         "check_date": "2025-07-28"
       }
     },
@@ -17173,8 +17077,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.7248917,
-          52.2805542
+          -9.7248868,
+          52.2805623
         ]
       },
       "properties": {
@@ -17182,7 +17086,7 @@
         "osm_type": "way",
         "name": "Glenfort House",
         "tourism": "guest_house",
-        "phone": "00353667122058"
+        "phone": "+353 66 712 2058"
       }
     },
     {
@@ -17217,7 +17121,7 @@
         "osm_type": "way",
         "name": "Firgrove Hotel",
         "tourism": "hotel",
-        "phone": "+353-25-24111",
+        "phone": "+353 25 24111",
         "website": "http://www.firgrovehotel.com/"
       }
     },
@@ -17268,7 +17172,7 @@
         "osm_type": "way",
         "name": "Muckross Park Hotel",
         "tourism": "hotel",
-        "phone": "+353-64-6623400",
+        "phone": "+353 64 662 3400",
         "website": "https://www.muckrosspark.com"
       }
     },
@@ -17304,7 +17208,7 @@
         "osm_type": "way",
         "name": "Muckross Church Youth Venture Centre",
         "tourism": "hostel",
-        "website": "http://www.buildingsofireland.ie/niah/search.jsp?type=record&county=KE&regno=21306601"
+        "website": "https://www.buildingsofireland.ie/niah/search.jsp?type=record&county=KE&regno=21306601"
       }
     },
     {
@@ -17422,7 +17326,7 @@
         "osm_type": "way",
         "name": "Earls Court House",
         "tourism": "hotel",
-        "phone": "+353 (0) 64 663 4009",
+        "phone": "+353 64 663 4009",
         "website": "https://www.killarney-earlscourt.ie/"
       }
     },
@@ -17441,7 +17345,8 @@
         "name": "Herbert House",
         "tourism": "guest_house",
         "phone": "+353646633743",
-        "website": "https://fuchsiahouse.com/"
+        "website": "https://fuchsiahouse.com/",
+        "check_date": "2026-08-06"
       }
     },
     {
@@ -17458,7 +17363,7 @@
         "osm_type": "way",
         "name": "Harmony Inn",
         "tourism": "guest_house",
-        "phone": "00353646637933",
+        "phone": "+353 64 663 7933",
         "website": "http://www.harmonyinn.ie"
       }
     },
@@ -17492,7 +17397,8 @@
         "osm_type": "way",
         "name": "Old Weir Lodge",
         "tourism": "guest_house",
-        "website": "https://www.oldweirlodge.com"
+        "website": "https://www.oldweirlodge.com",
+        "check_date": "2026-08-06"
       }
     },
     {
@@ -17508,7 +17414,8 @@
         "id": 315446222,
         "osm_type": "way",
         "name": "Forrest Hills",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-08-06"
       }
     },
     {
@@ -17525,7 +17432,7 @@
         "osm_type": "way",
         "name": "Killarney Manor House",
         "tourism": "apartment",
-        "phone": "+353 (0)86 871 7587",
+        "phone": "+353 86 871 7587",
         "website": "http://killarneymanorhouse.com"
       }
     },
@@ -17561,7 +17468,7 @@
         "osm_type": "way",
         "name": "The Whitegates",
         "tourism": "hotel",
-        "phone": "+353 (0) 64 6694120",
+        "phone": "+353 64 669 4120",
         "website": "https://whitegateskillarney.com"
       }
     },
@@ -17630,7 +17537,7 @@
         "osm_type": "way",
         "name": "Applecroft House",
         "tourism": "guest_house",
-        "phone": "+353 (0)646632782",
+        "phone": "+353 64 663 2782",
         "website": "http://www.applecrofthouse.com"
       }
     },
@@ -17895,7 +17802,8 @@
         "id": 361685956,
         "osm_type": "way",
         "name": "Killaran House",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-10-08"
       }
     },
     {
@@ -17931,7 +17839,8 @@
         "name": "Sunny Bank B&B",
         "tourism": "guest_house",
         "phone": "+353 64 663 4109",
-        "website": "https://www.sunnybankbb.com/"
+        "website": "https://www.sunnybankbb.com/",
+        "check_date": "2026-08-15"
       }
     },
     {
@@ -17948,6 +17857,24 @@
         "osm_type": "way",
         "name": "St. Anthony's Lodge B&B",
         "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.4857278,
+          52.0601135
+        ]
+      },
+      "properties": {
+        "id": 361883535,
+        "osm_type": "way",
+        "name": "Wild Atlantic Way Apartments",
+        "tourism": "apartment",
+        "phone": "+353 91 342 569",
+        "website": "https://wildatlanticapartments.ie/en/2247403/killarney1"
       }
     },
     {
@@ -17993,6 +17920,7 @@
       "properties": {
         "id": 361887057,
         "osm_type": "way",
+        "name": "Ros Villa",
         "tourism": "guest_house"
       }
     },
@@ -18110,11 +18038,11 @@
       "properties": {
         "id": 367168763,
         "osm_type": "way",
-        "name": "Pure Camping",
+        "name": "Pure Space",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+353 65 905 7953",
-        "website": "https://purecamping.ie/"
+        "phone": "+353 85 207 1554",
+        "website": "https://purespace.ie/"
       }
     },
     {
@@ -18220,8 +18148,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.0394495,
-          52.4551364
+          -9.0394307,
+          52.455147
         ]
       },
       "properties": {
@@ -18229,7 +18157,7 @@
         "osm_type": "way",
         "name": "The Orchard B&B",
         "tourism": "guest_house",
-        "phone": "+353-69-61029"
+        "phone": "+353 69 61029"
       }
     },
     {
@@ -18245,6 +18173,23 @@
         "id": 398898278,
         "osm_type": "way",
         "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6207303,
+          52.6644352
+        ]
+      },
+      "properties": {
+        "id": 399368713,
+        "osm_type": "way",
+        "name": "Milk Market Inn",
+        "tourism": "guest_house",
+        "check_date": "2026-10-26"
       }
     },
     {
@@ -18392,7 +18337,7 @@
       "properties": {
         "id": 432642966,
         "osm_type": "way",
-        "name": "Randles Court Hotel",
+        "name": "Randles Hotel",
         "tourism": "hotel"
       }
     },
@@ -18410,6 +18355,24 @@
         "osm_type": "way",
         "name": "Dromhall Hotel",
         "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5048245,
+          52.055489
+        ]
+      },
+      "properties": {
+        "id": 432728958,
+        "osm_type": "way",
+        "name": "Emerville House",
+        "tourism": "guest_house",
+        "phone": "+353 64 663 3342",
+        "website": "https://emervillehouse.com/"
       }
     },
     {
@@ -18441,7 +18404,8 @@
         "id": 432732723,
         "osm_type": "way",
         "name": "The Gardens",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "website": "https://www.thegardenskillarney.com"
       }
     },
     {
@@ -18608,7 +18572,8 @@
         "id": 434746046,
         "osm_type": "way",
         "name": "Inveraray Guesthouse",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-08-03"
       }
     },
     {
@@ -18616,8 +18581,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.7584571,
-          52.1290308
+          -9.7584249,
+          52.1290341
         ]
       },
       "properties": {
@@ -18632,8 +18597,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.755839,
-          52.1336293
+          -9.7558195,
+          52.133596
         ]
       },
       "properties": {
@@ -18700,15 +18665,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.1728735,
-          51.8513695
+          -8.1728927,
+          51.851362
         ]
       },
       "properties": {
         "id": 436280592,
         "osm_type": "way",
-        "name": "TEACH NA COILLE",
-        "tourism": "guest_house"
+        "name": "Teach Na Coille",
+        "tourism": "guest_house",
+        "website": "https://teachnacoillecorkbnb.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.2707618,
+          52.1383399
+        ]
+      },
+      "properties": {
+        "id": 438087185,
+        "osm_type": "way",
+        "name": "Griffin's Cottages",
+        "tourism": "chalet"
       }
     },
     {
@@ -18725,7 +18707,7 @@
         "osm_type": "way",
         "name": "Castle Townshend",
         "tourism": "guest_house",
-        "phone": "+353-28-36100",
+        "phone": "+353 28 36100",
         "website": "https://castle-townshend.com/"
       }
     },
@@ -18744,7 +18726,8 @@
         "name": "Rathmore House B&B",
         "tourism": "guest_house",
         "phone": "+353 28 20362",
-        "website": "https://www.baltimorebb.com/"
+        "website": "https://www.baltimorebb.com/",
+        "check_date": "2026-07-16"
       }
     },
     {
@@ -18794,24 +18777,6 @@
         "osm_type": "way",
         "name": "Sea Front",
         "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.1721304,
-          51.945877
-        ]
-      },
-      "properties": {
-        "id": 439527435,
-        "osm_type": "way",
-        "name": "Weston House B&B",
-        "tourism": "guest_house",
-        "phone": "+353 26 45097",
-        "website": "http://www.westonhouse.ie"
       }
     },
     {
@@ -18957,15 +18922,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.8899113,
-          52.5157188
+          -7.8899302,
+          52.5157089
         ]
       },
       "properties": {
         "id": 453299730,
         "osm_type": "way",
         "name": "Bailey's Hotel",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "website": "https://www.baileyshotelcashel.com/dining/",
+        "check_date": "2025-11-13"
       }
     },
     {
@@ -18982,7 +18949,7 @@
         "osm_type": "way",
         "name": "The Address",
         "tourism": "hotel",
-        "phone": "+353-21-4539000",
+        "phone": "+353 21 453 9000",
         "website": "https://www.theaddresscork.com/"
       }
     },
@@ -19057,8 +19024,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.5646975,
-          51.933166
+          -8.5646502,
+          51.9331428
         ]
       },
       "properties": {
@@ -19187,22 +19154,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.2894253,
-          53.0297978
-        ]
-      },
-      "properties": {
-        "id": 490993833,
-        "osm_type": "way",
-        "name": "Banner County Lodge",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -9.2900699,
           53.0298843
         ]
@@ -19293,7 +19244,7 @@
         "name": "Rivermount House",
         "tourism": "guest_house",
         "phone": "+353 21 477 8033",
-        "website": "http://www.rivermount.com"
+        "website": "https://www.rivermount.com/"
       }
     },
     {
@@ -19408,7 +19359,7 @@
         "id": 512025142,
         "osm_type": "way",
         "tourism": "guest_house",
-        "phone": "+353 (0)64 6633 272",
+        "phone": "+353 64 663 3272",
         "website": "https://www.crystalspringsbandb.com"
       }
     },
@@ -19443,7 +19394,7 @@
         "osm_type": "way",
         "name": "Lahinch Coast Hotel & Suites",
         "tourism": "hotel",
-        "phone": "+353-65-7081100",
+        "phone": "+353 65 708 1100",
         "website": "https://www.lahinchgolfhotel.com/"
       }
     },
@@ -19689,7 +19640,7 @@
         "osm_type": "way",
         "name": "Tigh an Phóist",
         "tourism": "hostel",
-        "phone": "+353 (0)66 9155109",
+        "phone": "+353 66 915 5109",
         "website": "http://www.tighanphoist.com/hostel.html"
       }
     },
@@ -19723,7 +19674,7 @@
         "osm_type": "way",
         "name": "Rathkeale House Hotel",
         "tourism": "hotel",
-        "phone": "+353-69-63333",
+        "phone": "+353 69 63333",
         "website": "https://www.rathkealehousehotel.ie/"
       }
     },
@@ -19797,56 +19748,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4881993,
-          51.8959692
-        ]
-      },
-      "properties": {
-        "id": 551887993,
-        "osm_type": "way",
-        "name": "Willow Lodge",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.4884493,
-          51.8959724
-        ]
-      },
-      "properties": {
-        "id": 551887995,
-        "osm_type": "way",
-        "name": "Garnish House",
-        "tourism": "guest_house",
-        "website": "https://www.garnish.ie/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.4883006,
-          51.8959675
-        ]
-      },
-      "properties": {
-        "id": 551889708,
-        "osm_type": "way",
-        "name": "Eagle Lodge",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.4881021,
+          -8.4881002,
           51.8960136
         ]
       },
@@ -19862,8 +19764,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4880159,
-          51.8960284
+          -8.4880068,
+          51.8960136
         ]
       },
       "properties": {
@@ -19878,8 +19780,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.487918,
-          51.8960269
+          -8.487912,
+          51.896027
         ]
       },
       "properties": {
@@ -19903,8 +19805,9 @@
         "osm_type": "way",
         "name": "Maldron Hotel South Mall Cork City",
         "tourism": "hotel",
+        "phone": "+353 21 203 7000",
         "website": "https://www.maldronhotelsouthmall.com/",
-        "check_date": "2024-09-06"
+        "check_date": "2026-08-02"
       }
     },
     {
@@ -19929,15 +19832,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4887381,
-          51.8962183
+          -8.488752,
+          51.8961798
         ]
       },
       "properties": {
         "id": 556609506,
         "osm_type": "way",
-        "name": "Rose Lodge Guest House",
-        "tourism": "guest_house"
+        "name": "Rose Lodge",
+        "tourism": "guest_house",
+        "check_date": "2026-09-17"
       }
     },
     {
@@ -20147,6 +20051,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.4577032,
+          51.9024591
+        ]
+      },
+      "properties": {
+        "id": 577842189,
+        "osm_type": "way",
+        "name": "HandelBars Bed and Breakfast",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -7.950118,
           52.7596957
         ]
@@ -20316,6 +20236,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -10.265194,
+          52.139518
+        ]
+      },
+      "properties": {
+        "id": 605732340,
+        "osm_type": "way",
+        "name": "Dingle Townhouse",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.2713916,
+          52.1373672
+        ]
+      },
+      "properties": {
+        "id": 605732388,
+        "osm_type": "way",
+        "name": "Lovett's Accommodation",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.2711647,
+          52.1375207
+        ]
+      },
+      "properties": {
+        "id": 605732389,
+        "osm_type": "way",
+        "name": "Brosnan's Bed & Breakfast",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -10.2550082,
           52.1455088
         ]
@@ -20407,7 +20375,7 @@
         "osm_type": "way",
         "name": "Aherlow House Hotel and Lodges",
         "tourism": "hotel",
-        "phone": "+353-62-56153",
+        "phone": "+353 62 56153",
         "website": "https://www.aherlowhouse.ie/"
       }
     },
@@ -20861,7 +20829,8 @@
         "id": 611986900,
         "osm_type": "way",
         "name": "Cillcearn House B&B",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -20942,7 +20911,7 @@
         "osm_type": "way",
         "name": "Shannon Springs Hotel",
         "tourism": "hotel",
-        "phone": "+353-61-364588",
+        "phone": "+353 61 364 588",
         "website": "https://www.shannonspringshotel.com/"
       }
     },
@@ -21216,7 +21185,7 @@
         "osm_type": "way",
         "name": "Sea Breeze",
         "tourism": "guest_house",
-        "phone": "+353-27-70508",
+        "phone": "+353 27 70508",
         "website": "https://seabreez.com/"
       }
     },
@@ -21797,14 +21766,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4916617,
-          51.8954808
+          -10.0234768,
+          52.1411633
         ]
       },
       "properties": {
-        "id": 675017671,
+        "id": 671214036,
         "osm_type": "way",
-        "name": "Hazelton House",
+        "name": "The Glass House",
         "tourism": "guest_house"
       }
     },
@@ -21813,13 +21782,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4882179,
-          51.8954563
+          -8.3120044,
+          51.8484915
         ]
       },
       "properties": {
-        "id": 678864898,
+        "id": 671791642,
         "osm_type": "way",
+        "name": "Robin Hill House",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.4916617,
+          51.8954808
+        ]
+      },
+      "properties": {
+        "id": 675017671,
+        "osm_type": "way",
+        "name": "Hazelton House",
         "tourism": "guest_house"
       }
     },
@@ -21892,6 +21878,22 @@
         "name": "Hillview House B&B",
         "tourism": "guest_house",
         "phone": "+353 26 41 878"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.297142,
+          51.8495224
+        ]
+      },
+      "properties": {
+        "id": 683793303,
+        "osm_type": "way",
+        "name": "Ard na Laoi Bed & Breakfast",
+        "tourism": "guest_house"
       }
     },
     {
@@ -22008,7 +22010,8 @@
         "name": "Lios Daire B&B",
         "tourism": "guest_house",
         "phone": "+353 64 662 5642",
-        "website": "https://www.liosdairebnbkillarney.com"
+        "website": "https://www.liosdairebnbkillarney.com",
+        "check_date": "2026-10-20"
       }
     },
     {
@@ -22096,7 +22099,7 @@
         "osm_type": "way",
         "name": "An Riasc B&B",
         "tourism": "guest_house",
-        "phone": "00353669155446",
+        "phone": "+353 66 915 5446",
         "website": "https://www.anriasc.ie/"
       }
     },
@@ -22114,7 +22117,7 @@
         "osm_type": "way",
         "name": "Coill an Rois B&B",
         "tourism": "guest_house",
-        "phone": "+353-66-91-55475",
+        "phone": "+353 66 915 5475",
         "website": "http://www.dinglebb.com"
       }
     },
@@ -22149,7 +22152,8 @@
         "id": 701029926,
         "osm_type": "way",
         "name": "The Glen",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-11-06"
       }
     },
     {
@@ -22232,7 +22236,7 @@
         "osm_type": "way",
         "name": "Coomarkane Visitor Centre",
         "tourism": "camp_site",
-        "phone": "+353 027 63826",
+        "phone": "+353 27 63826",
         "website": "https://www.coomarkanevisitorcentre.com/"
       }
     },
@@ -22292,8 +22296,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5056127,
-          52.0600588
+          -9.5056445,
+          52.060058
         ]
       },
       "properties": {
@@ -22802,21 +22806,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4122147,
-          51.8973952
-        ]
-      },
-      "properties": {
-        "id": 781121751,
-        "osm_type": "way",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -8.4118911,
           51.8974941
         ]
@@ -22848,14 +22837,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.488105,
-          51.8963447
+          -8.4884793,
+          51.8953097
         ]
       },
       "properties": {
-        "id": 784618927,
+        "id": 784618912,
         "osm_type": "way",
-        "tourism": "guest_house"
+        "name": "Shandon Bells Guest House",
+        "tourism": "guest_house",
+        "website": "https://shandonbellscork.ie/"
       }
     },
     {
@@ -22863,14 +22854,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.6010229,
-          51.8888216
+          -8.601009,
+          51.8888246
         ]
       },
       "properties": {
         "id": 790868540,
         "osm_type": "way",
-        "tourism": "guest_house"
+        "name": "The Orchard B&B",
+        "tourism": "guest_house",
+        "phone": "+353 86 251 4986",
+        "website": "https://orchardbnb.com"
       }
     },
     {
@@ -22996,7 +22990,7 @@
         "osm_type": "way",
         "name": "Hollymount House",
         "tourism": "guest_house",
-        "phone": "+353-52-7442888",
+        "phone": "+353 52 744 2888",
         "website": "http://hollymounthouse.ie/"
       }
     },
@@ -23135,7 +23129,23 @@
         "osm_type": "way",
         "name": "Anner Hotel",
         "tourism": "hotel",
-        "phone": "(0504) 21799"
+        "phone": "+353 504 21799"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.2685843,
+          52.1357265
+        ]
+      },
+      "properties": {
+        "id": 835265040,
+        "osm_type": "way",
+        "name": "Emlagh House",
+        "tourism": "guest_house"
       }
     },
     {
@@ -23211,8 +23221,9 @@
       "properties": {
         "id": 853987478,
         "osm_type": "way",
-        "name": "North Main Street",
-        "tourism": "hotel"
+        "name": "The Old Imperial Hotel",
+        "tourism": "hotel",
+        "website": "https://www.theoldimperialhotel.com"
       }
     },
     {
@@ -23267,8 +23278,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4602603,
-          51.9018212
+          -8.460198,
+          51.9017915
         ]
       },
       "properties": {
@@ -23301,8 +23312,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.5083385,
-          51.8935239
+          -8.508326,
+          51.8935205
         ]
       },
       "properties": {
@@ -23520,7 +23531,7 @@
         "osm_type": "way",
         "name": "Woodfield House Hotel",
         "tourism": "hotel",
-        "contact:phone": "+353-61-453022",
+        "contact:phone": "+353 61 453 022",
         "contact:website": "https://www.woodfield.ie/",
         "check_date": "2024-11-16"
       }
@@ -23605,7 +23616,8 @@
         "osm_type": "way",
         "name": "Keanes of Curraheen",
         "tourism": "hotel",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-07-28"
       }
     },
     {
@@ -23635,6 +23647,7 @@
       "properties": {
         "id": 906186984,
         "osm_type": "way",
+        "name": "Dingle Gate Hostel",
         "tourism": "guest_house"
       }
     },
@@ -23695,6 +23708,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -10.0555373,
+          52.1488001
+        ]
+      },
+      "properties": {
+        "id": 907017996,
+        "osm_type": "way",
+        "name": "The Archdeacon's",
+        "tourism": "guest_house",
+        "website": "https://www.airbnb.ie/rooms/672276123607423725"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -10.0564728,
           52.1508025
         ]
@@ -23702,6 +23732,7 @@
       "properties": {
         "id": 907020299,
         "osm_type": "way",
+        "name": "Ardrinane House",
         "tourism": "guest_house"
       }
     },
@@ -23718,6 +23749,38 @@
         "id": 907021059,
         "osm_type": "way",
         "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.0544797,
+          52.1514115
+        ]
+      },
+      "properties": {
+        "id": 907022239,
+        "osm_type": "way",
+        "name": "Teach Seáin B&B",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.0542931,
+          52.1514548
+        ]
+      },
+      "properties": {
+        "id": 907022240,
+        "osm_type": "way",
+        "name": "The Old Anchor",
+        "tourism": "guest_house"
       }
     },
     {
@@ -23915,14 +23978,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.4945608,
-          52.1886167
+          -9.494566,
+          52.1885944
         ]
       },
       "properties": {
         "id": 935609666,
         "osm_type": "way",
-        "tourism": "guest_house"
+        "name": "Glenbrook House",
+        "tourism": "guest_house",
+        "phone": "+353 66 976 4488"
       }
     },
     {
@@ -23961,6 +24026,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.8173295,
+          52.7234496
+        ]
+      },
+      "properties": {
+        "id": 947031816,
+        "osm_type": "way",
+        "name": "The Carriage Houses, Beechpark House",
+        "tourism": "guest_house",
+        "website": "https://beechparkcountryhouse.ie/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.7772101,
           52.2444723
         ]
@@ -23976,15 +24058,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -10.2710027,
-          52.1392565
+          -10.2710125,
+          52.1392604
         ]
       },
       "properties": {
         "id": 949726078,
         "osm_type": "way",
         "name": "Base Dingle",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "phone": "+353 66 915 2284",
+        "website": "https://basedingle.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.7838227,
+          52.1066268
+        ]
+      },
+      "properties": {
+        "id": 953798310,
+        "osm_type": "way",
+        "name": "River's Edge B&B",
+        "tourism": "guest_house",
+        "phone": "+353 66 976 1750",
+        "website": "https://housity.net/hotel/coffey-s-rivers-edge/"
       }
     },
     {
@@ -24182,8 +24284,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.3409962,
-          52.9334853
+          -9.3410224,
+          52.933419
         ]
       },
       "properties": {
@@ -24250,15 +24352,82 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.708976,
-          52.2691187
+          -9.692051,
+          52.2767781
+        ]
+      },
+      "properties": {
+        "id": 978856777,
+        "osm_type": "way",
+        "name": "Maureen's B&B",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.7089764,
+          52.2691384
         ]
       },
       "properties": {
         "id": 979393954,
         "osm_type": "way",
         "name": "Tralee Townhouse",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "website": "http://www.traleetownhouse.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.702432,
+          52.2687882
+        ]
+      },
+      "properties": {
+        "id": 979401999,
+        "osm_type": "way",
+        "name": "Benners Hotel",
+        "tourism": "hotel",
+        "phone": "+353 66 712 9486",
+        "website": "https://www.bennershoteltralee.ie/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.6929481,
+          52.2756778
+        ]
+      },
+      "properties": {
+        "id": 979405642,
+        "osm_type": "way",
+        "name": "Rosemount 3 Bed & Breakfast",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.6928794,
+          52.2757005
+        ]
+      },
+      "properties": {
+        "id": 979405647,
+        "osm_type": "way",
+        "name": "St Martin's B&B",
+        "tourism": "guest_house"
       }
     },
     {
@@ -24388,7 +24557,7 @@
         "osm_type": "way",
         "name": "Lawlor’s Hotel",
         "tourism": "hotel",
-        "phone": "+3535841122",
+        "phone": "+353 58 41122",
         "website": "https://www.lawlorshotel.com",
         "check_date": "2023-08-12"
       }
@@ -24420,6 +24589,7 @@
       "properties": {
         "id": 1022665933,
         "osm_type": "way",
+        "name": "Belvedere Lodge",
         "tourism": "guest_house"
       }
     },
@@ -24485,7 +24655,7 @@
         "osm_type": "way",
         "name": "Killaloe Hotel and Spa",
         "tourism": "hotel",
-        "phone": "+353-61-376665",
+        "phone": "+353 61 376 665",
         "website": "https://killaloehotel.ie/"
       }
     },
@@ -24893,25 +25063,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4663004,
-          51.9015134
-        ]
-      },
-      "properties": {
-        "id": 1051866274,
-        "osm_type": "way",
-        "name": "REZz",
-        "tourism": "hotel",
-        "phone": "+353-21-4551149",
-        "website": "https://www.rezz.ie/",
-        "check_date": "2022-09-26"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.8725745,
           51.9242471
         ]
@@ -24927,8 +25078,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.0045168,
-          51.8278813
+          -8.022642,
+          51.8531726
+        ]
+      },
+      "properties": {
+        "id": 1062307368,
+        "osm_type": "way",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0045411,
+          51.8278823
         ]
       },
       "properties": {
@@ -24996,8 +25162,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.2486466,
-          52.5679303
+          -9.2485089,
+          52.5679707
         ]
       },
       "properties": {
@@ -25038,7 +25204,7 @@
         "osm_type": "way",
         "name": "Fransal House B&B",
         "tourism": "guest_house",
-        "phone": "00353669473233"
+        "phone": "+353 66 947 3233"
       }
     },
     {
@@ -25583,6 +25749,7 @@
       "properties": {
         "id": 1165352017,
         "osm_type": "way",
+        "name": "Blue Dolphin",
         "tourism": "guest_house"
       }
     },
@@ -25683,6 +25850,23 @@
         "osm_type": "way",
         "name": "Eask View",
         "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.0831311,
+          53.0720763
+        ]
+      },
+      "properties": {
+        "id": 1181507088,
+        "osm_type": "way",
+        "name": "Burren Rock Farmhouse B&B",
+        "tourism": "guest_house",
+        "phone": "+353 87 297 2505"
       }
     },
     {
@@ -25816,8 +26000,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.5340607,
-          52.7350026
+          -9.534072,
+          52.7349917
         ]
       },
       "properties": {
@@ -25845,6 +26029,7 @@
         "name": "The Getaway",
         "tourism": "camp_site",
         "tents": "yes",
+        "phone": "+353 87 352 7851",
         "website": "https://www.thegetaway.ie/"
       }
     },
@@ -25862,7 +26047,7 @@
         "osm_type": "way",
         "name": "Kilshane House",
         "tourism": "hotel",
-        "phone": "+353-62-82444",
+        "phone": "+353 62 82444",
         "website": "https://kilshanehouse.ie/"
       }
     },
@@ -25919,7 +26104,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.6559959,
+          -9.6560037,
           52.2598289
         ]
       },
@@ -25953,6 +26138,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -10.2692539,
+          52.1366087
+        ]
+      },
+      "properties": {
+        "id": 1279118202,
+        "osm_type": "way",
+        "name": "Bambury‘s Guesthouse",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -8.4694669,
           51.8962624
         ]
@@ -25970,8 +26171,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4717281,
-          51.9014672
+          -8.4717162,
+          51.9014332
         ]
       },
       "properties": {
@@ -26061,7 +26262,7 @@
         "osm_type": "way",
         "name": "Bibi's Hostel",
         "tourism": "hostel",
-        "phone": "066 712 2674"
+        "phone": "+353 66 712 2674"
       }
     },
     {
@@ -26099,13 +26300,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4883133,
-          51.895478
+          -9.7058818,
+          52.2677504
         ]
       },
       "properties": {
-        "id": 1382279430,
+        "id": 1394964726,
         "osm_type": "way",
+        "name": "The Green Cottage",
         "tourism": "guest_house"
       }
     },
@@ -26140,9 +26342,11 @@
       "properties": {
         "id": 1410342671,
         "osm_type": "way",
-        "name": "Sion Lodge Bed and Breakfast",
+        "name": "Sion Lodge",
         "tourism": "guest_house",
-        "website": "https://traleesionlodge.com/"
+        "phone": "+353 87 935 1790;+353 66 712 3917",
+        "website": "https://traleesionlodge.com/",
+        "check_date": "2026-09-03"
       }
     },
     {
@@ -26166,6 +26370,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -10.2628397,
+          52.133203
+        ]
+      },
+      "properties": {
+        "id": 1414043118,
+        "osm_type": "way",
+        "name": "The Half Door Waterfront Guest House",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.4972285,
           52.0511202
         ]
@@ -26175,7 +26395,7 @@
         "osm_type": "way",
         "name": "Mystical Rose",
         "tourism": "guest_house",
-        "phone": "+353 (0)64 6631453",
+        "phone": "+353 64 663 1453",
         "website": "http://mysticalrosekillarney.com"
       }
     },
@@ -26475,6 +26695,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -9.7877375,
+          52.1718194
+        ]
+      },
+      "properties": {
+        "id": 1456578626,
+        "osm_type": "way",
+        "name": "Mountain View B&B",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.5486132,
           52.170259
         ]
@@ -26605,7 +26841,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4767821,
+          -9.5827935,
+          51.8796578
+        ]
+      },
+      "properties": {
+        "id": 1497609082,
+        "osm_type": "way",
+        "name": "House 15",
+        "tourism": "guest_house",
+        "phone": "+353 64 665 3077",
+        "website": "https://www.house15kenmare.com/",
+        "check_date": "2026-06-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.476781,
           51.9036851
         ]
       },
@@ -26620,8 +26875,3126 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -10.2690987,
-          52.1338966
+          -9.3851929,
+          51.542356
+        ]
+      },
+      "properties": {
+        "id": 1506837476,
+        "osm_type": "way",
+        "name": "Otterly's Retreat",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.7462492,
+          52.2835341
+        ]
+      },
+      "properties": {
+        "id": 1513529064,
+        "osm_type": "way",
+        "name": "Brook Manor Lodge",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.6805009,
+          52.2653931
+        ]
+      },
+      "properties": {
+        "id": 1514825711,
+        "osm_type": "way",
+        "name": "Manor Lodge B&B",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5063918,
+          52.0622673
+        ]
+      },
+      "properties": {
+        "id": 1521396747,
+        "osm_type": "way",
+        "name": "Larkinley Guest Accommodation",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.5355312,
+          51.7753611
+        ]
+      },
+      "properties": {
+        "id": 1522721886,
+        "osm_type": "way",
+        "name": "Copper Beech Farm Holiday Cottages",
+        "tourism": "chalet",
+        "phone": "+353 21 477 1594",
+        "website": "http://copperbeechfarm.net"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.431255,
+          52.8578908
+        ]
+      },
+      "properties": {
+        "id": 1522867685,
+        "osm_type": "way",
+        "name": "ewka",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.763597,
+          51.9688909
+        ]
+      },
+      "properties": {
+        "id": 1523042874,
+        "osm_type": "way",
+        "name": "Ardmore Glamping",
+        "tourism": "chalet",
+        "phone": "+353 24 87600",
+        "website": "https://ardmoreglampingpods.ie/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.9492433,
+          51.737792
+        ]
+      },
+      "properties": {
+        "id": 1523075964,
+        "osm_type": "way",
+        "name": "Pigeon House",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.8789178,
+          52.5925613
+        ]
+      },
+      "properties": {
+        "id": 1529932404,
+        "osm_type": "way",
+        "name": "Curraghchase Caravan and Camping",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.8433608,
+          52.6097151
+        ]
+      },
+      "properties": {
+        "id": 1530211178,
+        "osm_type": "way",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.7847998,
+          52.1060895
+        ]
+      },
+      "properties": {
+        "id": 1532454175,
+        "osm_type": "way",
+        "name": "The Bianconi",
+        "tourism": "hotel",
+        "phone": "+353 66 976 1146",
+        "website": "https://bianconi.ie/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.7876778,
+          52.106772
+        ]
+      },
+      "properties": {
+        "id": 1532670309,
+        "osm_type": "way",
+        "name": "Poc Fada",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5169349,
+          52.0960478
+        ]
+      },
+      "properties": {
+        "id": 1534268415,
+        "osm_type": "way",
+        "name": "Redwood B&B and Apartments",
+        "tourism": "guest_house",
+        "website": "https://www.redwoodkillarney.ie/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.516803,
+          52.0946225
+        ]
+      },
+      "properties": {
+        "id": 1534270577,
+        "osm_type": "way",
+        "name": "Falshea House",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5168263,
+          52.0810459
+        ]
+      },
+      "properties": {
+        "id": 1534293754,
+        "osm_type": "way",
+        "name": "Kathleen's Country House",
+        "tourism": "guest_house",
+        "phone": "+353 64 663 2810",
+        "website": "https://www.kathleens.ie/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0889478,
+          51.8690152
+        ]
+      },
+      "properties": {
+        "id": 1540105713,
+        "osm_type": "way",
+        "name": "Barnabrow Country House",
+        "tourism": "guest_house",
+        "website": "http://www.barnabrowhouse.ie/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5099143,
+          52.0608022
+        ]
+      },
+      "properties": {
+        "id": 1550173523,
+        "osm_type": "way",
+        "name": "Foley's Town House Guest House Grade A",
+        "tourism": "hotel",
+        "website": "https://www.foleystownhouse.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0915537,
+          51.8684254
+        ]
+      },
+      "properties": {
+        "id": 1550793246,
+        "osm_type": "way",
+        "name": "Birdie's Cottage",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0916017,
+          51.8686019
+        ]
+      },
+      "properties": {
+        "id": 1550793247,
+        "osm_type": "way",
+        "name": "Sarah's Cottage",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0916634,
+          51.8687709
+        ]
+      },
+      "properties": {
+        "id": 1550793248,
+        "osm_type": "way",
+        "name": "Ana's Cottage",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.091995,
+          51.8688507
+        ]
+      },
+      "properties": {
+        "id": 1550793249,
+        "osm_type": "way",
+        "name": "Sally's Cottage",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0925199,
+          51.868764
+        ]
+      },
+      "properties": {
+        "id": 1550793250,
+        "osm_type": "way",
+        "name": "Molly's Cottage",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0926998,
+          51.8685962
+        ]
+      },
+      "properties": {
+        "id": 1550793251,
+        "osm_type": "way",
+        "name": "Kate's Cottage",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0926471,
+          51.8683925
+        ]
+      },
+      "properties": {
+        "id": 1550793252,
+        "osm_type": "way",
+        "name": "Sadire's Cottage",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0923897,
+          51.8682146
+        ]
+      },
+      "properties": {
+        "id": 1550793253,
+        "osm_type": "way",
+        "name": "Rosie's Cottage",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0920582,
+          51.8682292
+        ]
+      },
+      "properties": {
+        "id": 1550793254,
+        "osm_type": "way",
+        "name": "Daisy's Cottage",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0747594,
+          52.0080594
+        ]
+      },
+      "properties": {
+        "id": 1551830136,
+        "osm_type": "way",
+        "name": "Leahy's Pod Park",
+        "tourism": "chalet",
+        "phone": "+353 83 848 8142",
+        "website": "https://leahysopenfarm.ie/glamping-pods"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6213439,
+          52.0846228
+        ]
+      },
+      "properties": {
+        "id": 1552269839,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.3446965,
+          51.5216933
+        ]
+      },
+      "properties": {
+        "id": 1554524859,
+        "osm_type": "way",
+        "name": "The Lodge",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.1203196,
+          51.8631893
+        ]
+      },
+      "properties": {
+        "id": 1556551467,
+        "osm_type": "way",
+        "name": "Wisteria House B&B",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2371225,
+          51.7985707
+        ]
+      },
+      "properties": {
+        "id": 1557952611,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2373171,
+          51.7982244
+        ]
+      },
+      "properties": {
+        "id": 1557952612,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2370583,
+          51.7981501
+        ]
+      },
+      "properties": {
+        "id": 1557952613,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.236968,
+          51.7978911
+        ]
+      },
+      "properties": {
+        "id": 1557952614,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2369307,
+          51.7983624
+        ]
+      },
+      "properties": {
+        "id": 1557952615,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2373164,
+          51.7973101
+        ]
+      },
+      "properties": {
+        "id": 1558047810,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2371389,
+          51.7974645
+        ]
+      },
+      "properties": {
+        "id": 1558047811,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2370204,
+          51.7971464
+        ]
+      },
+      "properties": {
+        "id": 1558047812,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2374791,
+          51.7975724
+        ]
+      },
+      "properties": {
+        "id": 1558047813,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2375871,
+          51.797711
+        ]
+      },
+      "properties": {
+        "id": 1558047814,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.237411,
+          51.7978876
+        ]
+      },
+      "properties": {
+        "id": 1558047815,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2379004,
+          51.7978284
+        ]
+      },
+      "properties": {
+        "id": 1558047816,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.237846,
+          51.7980634
+        ]
+      },
+      "properties": {
+        "id": 1558047817,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2372772,
+          51.7967915
+        ]
+      },
+      "properties": {
+        "id": 1558048163,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2376813,
+          51.7971676
+        ]
+      },
+      "properties": {
+        "id": 1558048164,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2377798,
+          51.7971124
+        ]
+      },
+      "properties": {
+        "id": 1558048165,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2371509,
+          51.7977363
+        ]
+      },
+      "properties": {
+        "id": 1558048475,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2375038,
+          51.7986698
+        ]
+      },
+      "properties": {
+        "id": 1558048545,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2372727,
+          51.7987587
+        ]
+      },
+      "properties": {
+        "id": 1558048546,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2367176,
+          51.7984825
+        ]
+      },
+      "properties": {
+        "id": 1558192477,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.236403,
+          51.7986898
+        ]
+      },
+      "properties": {
+        "id": 1558192479,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2367038,
+          51.7988434
+        ]
+      },
+      "properties": {
+        "id": 1558193148,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2363115,
+          51.7988413
+        ]
+      },
+      "properties": {
+        "id": 1558193150,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2382093,
+          51.7974553
+        ]
+      },
+      "properties": {
+        "id": 1558194699,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2379916,
+          51.7973387
+        ]
+      },
+      "properties": {
+        "id": 1558194700,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2386209,
+          51.7972163
+        ]
+      },
+      "properties": {
+        "id": 1558194706,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2381229,
+          51.7971108
+        ]
+      },
+      "properties": {
+        "id": 1558194707,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2382959,
+          51.7969425
+        ]
+      },
+      "properties": {
+        "id": 1558194709,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2378501,
+          51.7969705
+        ]
+      },
+      "properties": {
+        "id": 1558195202,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2377751,
+          51.7969061
+        ]
+      },
+      "properties": {
+        "id": 1558195203,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2378178,
+          51.796746
+        ]
+      },
+      "properties": {
+        "id": 1558195208,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2377163,
+          51.7967912
+        ]
+      },
+      "properties": {
+        "id": 1558195209,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2371621,
+          51.7966087
+        ]
+      },
+      "properties": {
+        "id": 1558195608,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2368536,
+          51.7967129
+        ]
+      },
+      "properties": {
+        "id": 1558195609,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2383909,
+          51.7966568
+        ]
+      },
+      "properties": {
+        "id": 1558196109,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2382897,
+          51.7967053
+        ]
+      },
+      "properties": {
+        "id": 1558196110,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2383582,
+          51.7964425
+        ]
+      },
+      "properties": {
+        "id": 1558196384,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2384196,
+          51.7965112
+        ]
+      },
+      "properties": {
+        "id": 1558196385,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2381069,
+          51.7963872
+        ]
+      },
+      "properties": {
+        "id": 1558196386,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2382094,
+          51.7963397
+        ]
+      },
+      "properties": {
+        "id": 1558196387,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2380062,
+          51.796684
+        ]
+      },
+      "properties": {
+        "id": 1558196388,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2379343,
+          51.7966179
+        ]
+      },
+      "properties": {
+        "id": 1558196389,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2378118,
+          51.7962826
+        ]
+      },
+      "properties": {
+        "id": 1558196390,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2378741,
+          51.7963503
+        ]
+      },
+      "properties": {
+        "id": 1558196391,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2374436,
+          51.7965846
+        ]
+      },
+      "properties": {
+        "id": 1558197022,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2374815,
+          51.7964924
+        ]
+      },
+      "properties": {
+        "id": 1558197023,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2374752,
+          51.7962867
+        ]
+      },
+      "properties": {
+        "id": 1558197024,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2375886,
+          51.7962505
+        ]
+      },
+      "properties": {
+        "id": 1558197025,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.237109,
+          51.7962462
+        ]
+      },
+      "properties": {
+        "id": 1558197026,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2372225,
+          51.7962098
+        ]
+      },
+      "properties": {
+        "id": 1558197027,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2370693,
+          51.796449
+        ]
+      },
+      "properties": {
+        "id": 1558197028,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2369973,
+          51.796383
+        ]
+      },
+      "properties": {
+        "id": 1558197029,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2347138,
+          51.7986317
+        ]
+      },
+      "properties": {
+        "id": 1558287348,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2347994,
+          51.7986083
+        ]
+      },
+      "properties": {
+        "id": 1558287349,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2348139,
+          51.7983789
+        ]
+      },
+      "properties": {
+        "id": 1558287350,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2348302,
+          51.7984362
+        ]
+      },
+      "properties": {
+        "id": 1558287351,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2348466,
+          51.7984936
+        ]
+      },
+      "properties": {
+        "id": 1558287352,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2343134,
+          51.798695
+        ]
+      },
+      "properties": {
+        "id": 1558287353,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2342609,
+          51.7986465
+        ]
+      },
+      "properties": {
+        "id": 1558287354,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2342086,
+          51.7985978
+        ]
+      },
+      "properties": {
+        "id": 1558287355,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.233919,
+          51.7987047
+        ]
+      },
+      "properties": {
+        "id": 1558287356,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339981,
+          51.7986726
+        ]
+      },
+      "properties": {
+        "id": 1558287357,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2340768,
+          51.7986405
+        ]
+      },
+      "properties": {
+        "id": 1558287358,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2342691,
+          51.798062
+        ]
+      },
+      "properties": {
+        "id": 1558287787,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2343326,
+          51.7981053
+        ]
+      },
+      "properties": {
+        "id": 1558287788,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.234396,
+          51.7981484
+        ]
+      },
+      "properties": {
+        "id": 1558287789,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2345707,
+          51.7982571
+        ]
+      },
+      "properties": {
+        "id": 1558287790,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2345084,
+          51.7982133
+        ]
+      },
+      "properties": {
+        "id": 1558287791,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2343822,
+          51.7983754
+        ]
+      },
+      "properties": {
+        "id": 1558287792,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2343192,
+          51.7983307
+        ]
+      },
+      "properties": {
+        "id": 1558287793,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337079,
+          51.7983916
+        ]
+      },
+      "properties": {
+        "id": 1558287794,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2336628,
+          51.7983404
+        ]
+      },
+      "properties": {
+        "id": 1558287795,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2334218,
+          51.7985258
+        ]
+      },
+      "properties": {
+        "id": 1558287796,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.233392,
+          51.7984795
+        ]
+      },
+      "properties": {
+        "id": 1558287797,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337741,
+          51.7985479
+        ]
+      },
+      "properties": {
+        "id": 1558287798,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337227,
+          51.7984994
+        ]
+      },
+      "properties": {
+        "id": 1558287799,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.234337,
+          51.7991947
+        ]
+      },
+      "properties": {
+        "id": 1558288732,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2343922,
+          51.7991473
+        ]
+      },
+      "properties": {
+        "id": 1558288733,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.234447,
+          51.7990999
+        ]
+      },
+      "properties": {
+        "id": 1558288734,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2341116,
+          51.7995171
+        ]
+      },
+      "properties": {
+        "id": 1558288735,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2341422,
+          51.7994618
+        ]
+      },
+      "properties": {
+        "id": 1558288736,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2343468,
+          51.799537
+        ]
+      },
+      "properties": {
+        "id": 1558288737,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2344223,
+          51.7994909
+        ]
+      },
+      "properties": {
+        "id": 1558288738,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2340144,
+          51.7991046
+        ]
+      },
+      "properties": {
+        "id": 1558288741,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2341041,
+          51.7990722
+        ]
+      },
+      "properties": {
+        "id": 1558288742,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2344677,
+          51.7989458
+        ]
+      },
+      "properties": {
+        "id": 1558288743,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2345192,
+          51.7990015
+        ]
+      },
+      "properties": {
+        "id": 1558288744,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2340519,
+          51.7988926
+        ]
+      },
+      "properties": {
+        "id": 1558288745,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339639,
+          51.7989266
+        ]
+      },
+      "properties": {
+        "id": 1558288746,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2343131,
+          51.7989054
+        ]
+      },
+      "properties": {
+        "id": 1558288747,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2342582,
+          51.7989528
+        ]
+      },
+      "properties": {
+        "id": 1558288748,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2338442,
+          51.7985884
+        ]
+      },
+      "properties": {
+        "id": 1558288749,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.234065,
+          51.7984894
+        ]
+      },
+      "properties": {
+        "id": 1558288750,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2340239,
+          51.7984497
+        ]
+      },
+      "properties": {
+        "id": 1558288751,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2338967,
+          51.7984427
+        ]
+      },
+      "properties": {
+        "id": 1558288752,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339823,
+          51.7984094
+        ]
+      },
+      "properties": {
+        "id": 1558288753,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2334533,
+          51.7985746
+        ]
+      },
+      "properties": {
+        "id": 1558288754,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.233333,
+          51.7983076
+        ]
+      },
+      "properties": {
+        "id": 1558288755,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2333692,
+          51.7984075
+        ]
+      },
+      "properties": {
+        "id": 1558288756,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2333506,
+          51.7983562
+        ]
+      },
+      "properties": {
+        "id": 1558288757,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2333075,
+          51.7981249
+        ]
+      },
+      "properties": {
+        "id": 1558288758,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2333294,
+          51.7982264
+        ]
+      },
+      "properties": {
+        "id": 1558288759,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2333181,
+          51.7981743
+        ]
+      },
+      "properties": {
+        "id": 1558288760,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2330114,
+          51.7979224
+        ]
+      },
+      "properties": {
+        "id": 1558288761,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2330727,
+          51.7980175
+        ]
+      },
+      "properties": {
+        "id": 1558288762,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2330412,
+          51.7979687
+        ]
+      },
+      "properties": {
+        "id": 1558288763,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.232935,
+          51.7976611
+        ]
+      },
+      "properties": {
+        "id": 1558288764,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2329964,
+          51.7977562
+        ]
+      },
+      "properties": {
+        "id": 1558288765,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2329649,
+          51.7977073
+        ]
+      },
+      "properties": {
+        "id": 1558288766,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2328463,
+          51.7975007
+        ]
+      },
+      "properties": {
+        "id": 1558288767,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2328812,
+          51.7976007
+        ]
+      },
+      "properties": {
+        "id": 1558288768,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2328632,
+          51.7975493
+        ]
+      },
+      "properties": {
+        "id": 1558288769,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339315,
+          51.7976446
+        ]
+      },
+      "properties": {
+        "id": 1558288770,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2340116,
+          51.7977341
+        ]
+      },
+      "properties": {
+        "id": 1558288771,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339704,
+          51.7976881
+        ]
+      },
+      "properties": {
+        "id": 1558288772,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337042,
+          51.7975012
+        ]
+      },
+      "properties": {
+        "id": 1558289093,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337482,
+          51.7976027
+        ]
+      },
+      "properties": {
+        "id": 1558289094,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337415,
+          51.7975447
+        ]
+      },
+      "properties": {
+        "id": 1558289095,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339449,
+          51.7972716
+        ]
+      },
+      "properties": {
+        "id": 1558289096,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2340246,
+          51.7973613
+        ]
+      },
+      "properties": {
+        "id": 1558289097,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339837,
+          51.7973152
+        ]
+      },
+      "properties": {
+        "id": 1558289098,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337278,
+          51.7973266
+        ]
+      },
+      "properties": {
+        "id": 1558289099,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2338075,
+          51.7974163
+        ]
+      },
+      "properties": {
+        "id": 1558289100,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337665,
+          51.7973702
+        ]
+      },
+      "properties": {
+        "id": 1558289101,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2340203,
+          51.7974554
+        ]
+      },
+      "properties": {
+        "id": 1558289102,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2340998,
+          51.7975451
+        ]
+      },
+      "properties": {
+        "id": 1558289103,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.234059,
+          51.797499
+        ]
+      },
+      "properties": {
+        "id": 1558289104,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2336649,
+          51.7958796
+        ]
+      },
+      "properties": {
+        "id": 1558290393,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337522,
+          51.7958467
+        ]
+      },
+      "properties": {
+        "id": 1558290394,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337985,
+          51.7958936
+        ]
+      },
+      "properties": {
+        "id": 1558290395,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2338514,
+          51.7959479
+        ]
+      },
+      "properties": {
+        "id": 1558290396,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2336771,
+          51.7960549
+        ]
+      },
+      "properties": {
+        "id": 1558290397,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337303,
+          51.7961078
+        ]
+      },
+      "properties": {
+        "id": 1558290398,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337762,
+          51.7961542
+        ]
+      },
+      "properties": {
+        "id": 1558290399,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.23369,
+          51.7961858
+        ]
+      },
+      "properties": {
+        "id": 1558290400,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2335902,
+          51.7962223
+        ]
+      },
+      "properties": {
+        "id": 1558290401,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2340262,
+          51.795997
+        ]
+      },
+      "properties": {
+        "id": 1558290402,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339277,
+          51.7963063
+        ]
+      },
+      "properties": {
+        "id": 1558290403,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2338277,
+          51.7963427
+        ]
+      },
+      "properties": {
+        "id": 1558290404,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339272,
+          51.7961136
+        ]
+      },
+      "properties": {
+        "id": 1558290405,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2340031,
+          51.7960862
+        ]
+      },
+      "properties": {
+        "id": 1558290406,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339785,
+          51.7961666
+        ]
+      },
+      "properties": {
+        "id": 1558290407,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2335173,
+          51.7964484
+        ]
+      },
+      "properties": {
+        "id": 1558291472,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2335814,
+          51.7965144
+        ]
+      },
+      "properties": {
+        "id": 1558291473,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2334641,
+          51.7963939
+        ]
+      },
+      "properties": {
+        "id": 1558291474,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2334175,
+          51.7963466
+        ]
+      },
+      "properties": {
+        "id": 1558291475,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2338093,
+          51.7965295
+        ]
+      },
+      "properties": {
+        "id": 1558291476,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.23381,
+          51.7964455
+        ]
+      },
+      "properties": {
+        "id": 1558291477,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2336839,
+          51.7966915
+        ]
+      },
+      "properties": {
+        "id": 1558291479,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337069,
+          51.7966135
+        ]
+      },
+      "properties": {
+        "id": 1558291480,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2334732,
+          51.7968183
+        ]
+      },
+      "properties": {
+        "id": 1558291481,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2334536,
+          51.7968847
+        ]
+      },
+      "properties": {
+        "id": 1558291482,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2334154,
+          51.7970156
+        ]
+      },
+      "properties": {
+        "id": 1558291483,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.233434,
+          51.7969519
+        ]
+      },
+      "properties": {
+        "id": 1558291484,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337558,
+          51.7968929
+        ]
+      },
+      "properties": {
+        "id": 1558291485,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2337727,
+          51.7968349
+        ]
+      },
+      "properties": {
+        "id": 1558291486,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2336707,
+          51.7968235
+        ]
+      },
+      "properties": {
+        "id": 1558291487,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2338626,
+          51.7970214
+        ]
+      },
+      "properties": {
+        "id": 1558291488,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2338836,
+          51.7969587
+        ]
+      },
+      "properties": {
+        "id": 1558291489,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.233977,
+          51.7969705
+        ]
+      },
+      "properties": {
+        "id": 1558291490,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339045,
+          51.7967454
+        ]
+      },
+      "properties": {
+        "id": 1558291491,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2340367,
+          51.7968051
+        ]
+      },
+      "properties": {
+        "id": 1558291492,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2336741,
+          51.7971688
+        ]
+      },
+      "properties": {
+        "id": 1558291493,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2336988,
+          51.7970906
+        ]
+      },
+      "properties": {
+        "id": 1558291494,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2339133,
+          51.7979382
+        ]
+      },
+      "properties": {
+        "id": 1558291619,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2338742,
+          51.7978915
+        ]
+      },
+      "properties": {
+        "id": 1558291620,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2338372,
+          51.7978473
+        ]
+      },
+      "properties": {
+        "id": 1558291621,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2335199,
+          51.7976729
+        ]
+      },
+      "properties": {
+        "id": 1558291622,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2334454,
+          51.7976984
+        ]
+      },
+      "properties": {
+        "id": 1558291623,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2343883,
+          51.7982922
+        ]
+      },
+      "properties": {
+        "id": 1558294324,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2361923,
+          51.7990911
+        ]
+      },
+      "properties": {
+        "id": 1564410453,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2359518,
+          51.7992636
+        ]
+      },
+      "properties": {
+        "id": 1564410454,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2357736,
+          51.7994866
+        ]
+      },
+      "properties": {
+        "id": 1564410455,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.9452507,
+          52.0617362
+        ]
+      },
+      "properties": {
+        "id": 1579528963,
+        "osm_type": "way",
+        "name": "The Lane B&B",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.4883921,
+          51.8959276
+        ]
+      },
+      "properties": {
+        "id": 1598614986,
+        "osm_type": "way",
+        "name": "Garnish House Hotel",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.2689333,
+          52.1338746
         ]
       },
       "properties": {
@@ -26667,7 +30040,7 @@
         "osm_type": "relation",
         "name": "Killeena House",
         "tourism": "apartment",
-        "contact:phone": "+353-28-21029",
+        "contact:phone": "+353 28 21029",
         "website": "https://www.killeenahouse.ie/",
         "contact:website": "www.killeenahouse.ie"
       }
@@ -26936,7 +30309,7 @@
         "type": "Point",
         "coordinates": [
           -7.7756663,
-          52.6151906
+          52.6151814
         ]
       },
       "properties": {
@@ -26944,7 +30317,7 @@
         "osm_type": "relation",
         "name": "Horse & Jockey Hotel",
         "tourism": "hotel",
-        "phone": "+353-504-44192",
+        "phone": "+353 504 44192",
         "website": "https://www.horseandjockeyhotel.com/"
       }
     },
@@ -27012,7 +30385,7 @@
         "osm_type": "relation",
         "name": "The Rose Hotel",
         "tourism": "hotel",
-        "phone": "+353-66-7199100",
+        "phone": "+353 66 719 9100",
         "website": "https://www.therosehotel.com/"
       }
     }

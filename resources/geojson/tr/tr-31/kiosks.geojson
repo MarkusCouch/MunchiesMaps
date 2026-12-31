@@ -844,20 +844,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.1546114,
-          36.2448973
-        ]
-      },
-      "properties": {
-        "id": 11381990678,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           36.1537915,
           36.2456348
         ]
@@ -1444,6 +1430,51 @@
         "id": 13359456342,
         "osm_type": "node",
         "name": "Kara Bakkaliyesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2101537,
+          36.8254128
+        ]
+      },
+      "properties": {
+        "id": 13887052607,
+        "osm_type": "node",
+        "name": "Polat bakkal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2101603,
+          36.8253911
+        ]
+      },
+      "properties": {
+        "id": 13887052609,
+        "osm_type": "node",
+        "name": "Polat bakkal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8209103,
+          36.3469459
+        ]
+      },
+      "properties": {
+        "id": 14144296001,
+        "osm_type": "node",
+        "name": "Kiosk"
       }
     },
     {

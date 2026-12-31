@@ -230,7 +230,8 @@
         "name": "La City Hotel",
         "tourism": "hotel",
         "phone": "+34 965 131 973",
-        "website": "https://www.lacityhotel.com/"
+        "website": "https://www.lacityhotel.com/",
+        "check_date": "2026-12-02"
       }
     },
     {
@@ -493,7 +494,7 @@
         "osm_type": "node",
         "name": "Hotel AG Express Elche",
         "tourism": "hotel",
-        "website": "http://www.hotelagexpresselche.com/"
+        "website": "https://www.hotelagexpresselche.com/"
       }
     },
     {
@@ -715,8 +716,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4851087,
-          38.3472406
+          -0.4851281,
+          38.3472327
         ]
       },
       "properties": {
@@ -758,22 +759,6 @@
         "tourism": "hotel",
         "phone": "+34 965 72 73 46",
         "website": "https://hotellevante.es/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.4876968,
-          38.3414278
-        ]
-      },
-      "properties": {
-        "id": 774051191,
-        "osm_type": "node",
-        "name": "Hostal Santa Ana",
-        "tourism": "guest_house"
       }
     },
     {
@@ -823,7 +808,8 @@
         "osm_type": "node",
         "name": "Purple Nest Hostel",
         "tourism": "hostel",
-        "phone": "+34 963532561"
+        "phone": "+34 963532561",
+        "check_date": "2026-12-06"
       }
     },
     {
@@ -831,8 +817,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.3779944,
-          39.4744359
+          -0.3780467,
+          39.4744492
         ]
       },
       "properties": {
@@ -979,8 +965,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4293138,
-          39.6844582
+          -0.4295044,
+          39.6844474
         ]
       },
       "properties": {
@@ -1152,8 +1138,8 @@
       "properties": {
         "id": 1080595185,
         "osm_type": "node",
-        "name": "Hostal Asturias",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-06-01"
       }
     },
     {
@@ -1585,7 +1571,6 @@
         "osm_type": "node",
         "name": "Refugio \"El Altico\"",
         "tourism": "hostel",
-        "phone": "+34629647713",
         "website": "https://elaltico.com/",
         "check_date": "2024-04-12"
       }
@@ -1682,7 +1667,8 @@
         "id": 1644978664,
         "osm_type": "node",
         "name": "San Pascual",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "website": "https://campingsanpascual.es/"
       }
     },
     {
@@ -1795,7 +1781,7 @@
         "osm_type": "node",
         "name": "Apartahotel el Faro",
         "tourism": "hotel",
-        "phone": "+34 96 321 51 10",
+        "phone": "+34963215110",
         "website": "https://www.apartamentoselfaro.com/"
       }
     },
@@ -1860,7 +1846,8 @@
         "id": 1659501843,
         "osm_type": "node",
         "name": "Hotel el Chalet",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-04-28"
       }
     },
     {
@@ -1992,21 +1979,6 @@
         "osm_type": "node",
         "name": "Ca La Iaia",
         "tourism": "hostel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.2516284,
-          40.6695342
-        ]
-      },
-      "properties": {
-        "id": 1752655801,
-        "osm_type": "node",
-        "tourism": "guest_house"
       }
     },
     {
@@ -2197,7 +2169,7 @@
         "osm_type": "node",
         "name": "Plata",
         "tourism": "hotel",
-        "website": "http://www.hotel-plata.com/"
+        "website": "https://www.hotel-plata.com/"
       }
     },
     {
@@ -2335,8 +2307,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.7842131,
-          38.4784421
+          -0.7842869,
+          38.4784048
         ]
       },
       "properties": {
@@ -2486,14 +2458,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.7963913,
-          38.105293
+          -0.7964205,
+          38.1052913
         ]
       },
       "properties": {
         "id": 1944627399,
         "osm_type": "node",
-        "name": "Hotel D'Pedro",
+        "name": "Hotel Almoradí",
         "tourism": "hotel"
       }
     },
@@ -2512,8 +2484,8 @@
         "name": "Los Pinos",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+34 964480379;+34 629459947",
-        "website": "http://www.campinglospinos.com/"
+        "phone": "+34 964480379",
+        "website": "https://www.campinglospinos.com/"
       }
     },
     {
@@ -2529,7 +2501,8 @@
         "id": 1976973267,
         "osm_type": "node",
         "name": "Hotel Rey Don Jaime",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-06-25"
       }
     },
     {
@@ -2950,8 +2923,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4813446,
-          38.3447795
+          -0.4813261,
+          38.344709
         ]
       },
       "properties": {
@@ -2968,15 +2941,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4814994,
-          38.344492
+          -0.4814608,
+          38.3444281
         ]
       },
       "properties": {
         "id": 2316880548,
         "osm_type": "node",
-        "name": "Pension Milan",
-        "tourism": "hostel"
+        "name": "Pensión Milán",
+        "tourism": "guest_house",
+        "phone": "+34 865 80 07 41"
       }
     },
     {
@@ -2984,15 +2958,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4817569,
-          38.3443657
+          -0.4817123,
+          38.3443284
         ]
       },
       "properties": {
         "id": 2316880549,
         "osm_type": "node",
-        "name": "Hostal Ventura",
-        "tourism": "hostel"
+        "name": "Ventura Premium",
+        "tourism": "guest_house",
+        "phone": "+34 965 03 96 58",
+        "website": "https://venturapremium.com/"
       }
     },
     {
@@ -3000,8 +2976,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.482308,
-          38.3441426
+          -0.4823083,
+          38.3441087
         ]
       },
       "properties": {
@@ -3041,7 +3017,7 @@
         "osm_type": "node",
         "name": "Hostal Pasaje",
         "tourism": "guest_house",
-        "phone": "+34 633 02 93 38; +34 965 60 12 50",
+        "phone": "+34965601250",
         "check_date": "2024-06-13"
       }
     },
@@ -3195,7 +3171,7 @@
         "name": "Hotel Mayna",
         "tourism": "hotel",
         "phone": "+34 965854412",
-        "website": "http://www.hotelmayna.es/"
+        "website": "https://www.hotelmayna.es/"
       }
     },
     {
@@ -3423,15 +3399,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.3548103,
-          39.4709213
+          -0.3548741,
+          39.4708408
         ]
       },
       "properties": {
         "id": 2854310001,
         "osm_type": "node",
         "name": "Dormavalencia Hostel",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-10-13"
       }
     },
     {
@@ -4063,8 +4040,10 @@
       "properties": {
         "id": 3657800518,
         "osm_type": "node",
-        "name": "Pensión Universal",
-        "tourism": "guest_house"
+        "name": "Valentia Barcas",
+        "tourism": "hotel",
+        "phone": "+34 960 707 607",
+        "website": "https://thevalentia.es/the-valentia-barcas/"
       }
     },
     {
@@ -4319,8 +4298,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4919385,
-          38.3408933
+          -0.4919332,
+          38.3408518
         ]
       },
       "properties": {
@@ -4328,8 +4307,10 @@
         "osm_type": "node",
         "name": "Eurostars Centrum Alicante",
         "tourism": "hotel",
+        "opening_hours": "24/7",
         "phone": "+34 965 98 80 08",
-        "website": "https://www.eurostarshotels.com/eurostars-centrum-alicante.html"
+        "website": "https://www.eurostarshotels.com/eurostars-centrum-alicante.html",
+        "check_date": "2026-12-18"
       }
     },
     {
@@ -4378,7 +4359,6 @@
         "osm_type": "node",
         "name": "Hostal La Paloma II",
         "tourism": "hotel",
-        "phone": "+34 618 61 02 78; +34 687 44 07 40",
         "website": "https://hotelcalpegrupo.com/hostal-la-paloma-ii/",
         "check_date": "2025-09-04"
       }
@@ -5096,25 +5076,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4100556,
-          38.3948044
-        ]
-      },
-      "properties": {
-        "id": 4344530501,
-        "osm_type": "node",
-        "name": "Camper Área Campello",
-        "tourism": "caravan_site",
-        "opening_hours": "Mo-Su 08:00-21:00",
-        "phone": "+34 965 166 960",
-        "website": "https://www.camperareacampellobeach.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.4780611,
           38.3611539
         ]
@@ -5588,7 +5549,7 @@
         "osm_type": "node",
         "name": "DormirDCine (DDC)",
         "tourism": "hotel",
-        "website": "https://dormirdcine.com/es/hotel-dormir-de-cine-alicante/"
+        "website": "https://ddchoteles.com/es/"
       }
     },
     {
@@ -5656,7 +5617,9 @@
         "id": 4568885073,
         "osm_type": "node",
         "name": "The Valentia Cabillers",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "phone": "+34 963 123 666",
+        "website": "https://thevalentia.es/the-valentia-cabillers/"
       }
     },
     {
@@ -5791,7 +5754,7 @@
         "name": "Parking Els Daus",
         "tourism": "caravan_site",
         "tents": "no",
-        "phone": "+34 964481098;+34 645784667",
+        "phone": "+34 964481098",
         "website": "https://parking-els-daus-peniscola.business.site/"
       }
     },
@@ -6023,8 +5986,9 @@
       "properties": {
         "id": 4804311030,
         "osm_type": "node",
-        "name": "Hostal Chema",
-        "tourism": "hotel"
+        "name": "Ca' la Conchin",
+        "tourism": "hotel",
+        "website": "https://calaconchin.es/"
       }
     },
     {
@@ -6123,22 +6087,6 @@
         "name": "Hostal Ruta de Aragón",
         "tourism": "hotel",
         "phone": "+34 964 382 641"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.5993639,
-          40.0026182
-        ]
-      },
-      "properties": {
-        "id": 4825585734,
-        "osm_type": "node",
-        "name": "Albergue Mas de Noguera",
-        "tourism": "hostel"
       }
     },
     {
@@ -6836,16 +6784,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.377856,
-          39.4672052
+          -0.3778969,
+          39.4671927
         ]
       },
       "properties": {
         "id": 5058623524,
         "osm_type": "node",
-        "name": "Casa de Raquel",
-        "tourism": "hotel",
-        "phone": "+34644497887"
+        "name": "Hotel Zenit Valencia",
+        "tourism": "hotel"
       }
     },
     {
@@ -7112,7 +7059,7 @@
         "tourism": "hotel",
         "contact:phone": "+34 963 050 800",
         "website": "https://www.eurostarshotels.com/GranValencia",
-        "check_date": "2025-11-18"
+        "check_date": "2026-10-03"
       }
     },
     {
@@ -7288,7 +7235,7 @@
         "type": "Point",
         "coordinates": [
           0.163973,
-          38.7893332
+          38.7893293
         ]
       },
       "properties": {
@@ -7334,8 +7281,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.3909267,
-          40.3742186
+          0.3910292,
+          40.3741577
         ]
       },
       "properties": {
@@ -7799,7 +7746,7 @@
         "name": "Oliva Nova Beach & Golf Hotel",
         "tourism": "hotel",
         "opening_hours": "24/7",
-        "phone": "+34 96 285 79 44",
+        "phone": "+34962857944",
         "website": "https://www.olivanova.com/alojamiento-hotel"
       }
     },
@@ -8206,7 +8153,7 @@
         "name": "Camping Vizmar",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+34 964473439;+34 658928287",
+        "phone": "+34 964473439",
         "website": "http://www.campingvizmar.com"
       }
     },
@@ -8225,22 +8172,6 @@
         "name": "Chalet",
         "tourism": "guest_house",
         "phone": "+34 638001576"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.2905668,
-          39.5619807
-        ]
-      },
-      "properties": {
-        "id": 6077210233,
-        "osm_type": "node",
-        "name": "Villa del Mar",
-        "tourism": "hotel"
       }
     },
     {
@@ -8320,11 +8251,11 @@
       "properties": {
         "id": 6141312540,
         "osm_type": "node",
-        "name": "Meliá Plaza",
+        "name": "Meliã Plaza",
         "tourism": "hotel",
         "phone": "+34 963 520612",
         "website": "https://www.melia.com/de/hotels/spanien/valencia/melia-plaza",
-        "check_date": "2025-05-20"
+        "check_date": "2026-12-17"
       }
     },
     {
@@ -8358,7 +8289,7 @@
         "name": "Hotel Rural L'Antic Portal",
         "tourism": "hotel",
         "contact:phone": "+34 964 329 384",
-        "website": "http://www.anticportal.com"
+        "website": "https://www.anticportal.com/"
       }
     },
     {
@@ -8470,25 +8401,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.0636224,
-          38.8940765
-        ]
-      },
-      "properties": {
-        "id": 6295148741,
-        "osm_type": "node",
-        "name": "Villas y Apartamentos Oliva Nova",
-        "tourism": "apartment",
-        "opening_hours": "24/7",
-        "phone": "+34 96 285 79 44",
-        "website": "https://www.olivanova.com/alojamiento-alquiler"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.1943874,
           38.547718
         ]
@@ -8522,33 +8434,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4786464,
-          38.3420604
-        ]
-      },
-      "properties": {
-        "id": 6343600380,
-        "osm_type": "node",
-        "name": "Hotel Sercotel Spa Porta Maris",
-        "tourism": "hotel",
-        "website": "https://www.hotelspaportamaris.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.4786403,
-          38.3420093
+          -0.4786022,
+          38.3420439
         ]
       },
       "properties": {
         "id": 6343605918,
         "osm_type": "node",
-        "name": "Sercotel Hotel Suites del Mar",
+        "name": "INNSiDE Alicante Porta Maris",
         "tourism": "hotel",
-        "website": "https://www.suitesdelmar.com/"
+        "website": "https://www.melia.com/es/hoteles/espana/alicante/hotel-spa-porta-maris-by-melia"
       }
     },
     {
@@ -8556,8 +8451,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4787866,
-          38.342612
+          -0.4787529,
+          38.342619
         ]
       },
       "properties": {
@@ -8666,7 +8561,7 @@
         "name": "Hotel Duomo",
         "tourism": "hotel",
         "phone": "+34 961 78 80 85",
-        "website": "http://www.hotelesduomo.com/"
+        "website": "https://www.hotelesduomo.com/"
       }
     },
     {
@@ -8826,24 +8721,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.3382844,
-          38.468764
-        ]
-      },
-      "properties": {
-        "id": 6515014886,
-        "osm_type": "node",
-        "name": "27, El Poblet, Holiday Rental",
-        "tourism": "guest_house",
-        "opening_hours": "Mo-Su 09:00-20:00",
-        "phone": "+34 627134743"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.3707789,
           39.4761162
         ]
@@ -8853,7 +8730,8 @@
         "osm_type": "node",
         "name": "The River Hostel",
         "tourism": "hostel",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-07-08"
       }
     },
     {
@@ -8905,7 +8783,7 @@
         "osm_type": "node",
         "name": "La Fábrica",
         "tourism": "chalet",
-        "website": "http://www.lafabrica.es/joomla/index.php"
+        "website": "https://www.lafabrica.es/joomla/index.php"
       }
     },
     {
@@ -9266,7 +9144,8 @@
         "osm_type": "node",
         "name": "Hotel NH Mindoro",
         "tourism": "hotel",
-        "contact:phone": "+34 964 22 23 00"
+        "contact:phone": "+34 964 22 23 00",
+        "check_date": "2026-07-08"
       }
     },
     {
@@ -9331,22 +9210,6 @@
         "osm_type": "node",
         "name": "Hostal Casa Anna",
         "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.482981,
-          40.4766988
-        ]
-      },
-      "properties": {
-        "id": 6876070385,
-        "osm_type": "node",
-        "name": "Casa anxii",
-        "tourism": "chalet"
       }
     },
     {
@@ -9501,7 +9364,8 @@
         "id": 7084617307,
         "osm_type": "node",
         "name": "Hotel Luz",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-10-15"
       }
     },
     {
@@ -9896,7 +9760,8 @@
         "osm_type": "node",
         "name": "Hotel Costa Azahar",
         "tourism": "hotel",
-        "website": "http://www.costazaharhoteles.com/"
+        "website": "http://www.costazaharhoteles.com/",
+        "check_date": "2026-05-08"
       }
     },
     {
@@ -9992,6 +9857,7 @@
       "properties": {
         "id": 7862454275,
         "osm_type": "node",
+        "name": "Estudios RH|SOL",
         "tourism": "apartment",
         "contact:phone": "+34 96 585 06 11",
         "contact:website": "https://www.hotelesrh.com/hoteles-en-benidorm/hotel-rh-solestudios"
@@ -10046,7 +9912,8 @@
         "name": "Pensión Pardo",
         "tourism": "guest_house",
         "contact:phone": "+34 640 177 989",
-        "contact:website": "http://www.pensionpardo.es/"
+        "contact:website": "http://www.pensionpardo.es/",
+        "check_date": "2026-09-10"
       }
     },
     {
@@ -10828,8 +10695,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.2516047,
-          40.1288987
+          -1.2516116,
+          40.1289329
         ]
       },
       "properties": {
@@ -11005,10 +10872,9 @@
       "properties": {
         "id": 9114708210,
         "osm_type": "node",
-        "name": "Benidorm City",
+        "name": "Calma",
         "tourism": "apartment",
-        "contact:phone": "+34 965 505 001",
-        "contact:website": "https://www.benidormcity.com/apartamentos-lapalma-benidormcity/"
+        "check_date": "2026-12-29"
       }
     },
     {
@@ -11111,23 +10977,6 @@
         "tourism": "camp_site",
         "phone": "+34 658 05 52 41",
         "website": "https://tirig.es/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.4130418,
-          38.3920848
-        ]
-      },
-      "properties": {
-        "id": 9217980417,
-        "osm_type": "node",
-        "name": "CAMPER AREA NATUR PLAYA MUCHAVISTA",
-        "tourism": "camp_site",
-        "tents": "no"
       }
     },
     {
@@ -11848,7 +11697,7 @@
       "properties": {
         "id": 9951419222,
         "osm_type": "node",
-        "name": "Casa Rural Lliber",
+        "name": "Casa Rural Llíber",
         "tourism": "hotel",
         "phone": "+34 648 465 369",
         "website": "https://casarural-lliber.com",
@@ -12010,25 +11859,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4132098,
-          38.3921042
-        ]
-      },
-      "properties": {
-        "id": 10117380418,
-        "osm_type": "node",
-        "name": "Área de Autocaravanas Natur Playa Muchavista",
-        "tourism": "caravan_site",
-        "opening_hours": "Mo-Su 09:00-20:00",
-        "phone": "+34966831371",
-        "website": "https://areanaturplaya.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.5531777,
           38.7831794
         ]
@@ -12091,22 +11921,6 @@
         "name": "Hotel Mare Nostrum",
         "tourism": "hotel",
         "website": "https://hotelmarenostrum.net/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0627118,
-          38.6500671
-        ]
-      },
-      "properties": {
-        "id": 10207636859,
-        "osm_type": "node",
-        "name": "MarySol Camperpark",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -12276,7 +12090,8 @@
         "osm_type": "node",
         "name": "Hakuna Matata Hostel",
         "tourism": "hostel",
-        "phone": "+34 686 023 751"
+        "phone": "+34 686 023 751",
+        "check_date": "2026-07-22"
       }
     },
     {
@@ -12328,7 +12143,8 @@
         "name": "The Little Corner B&B",
         "tourism": "guest_house",
         "phone": "+34 658 57 53 37",
-        "website": "https://the-little-corner-bb.negocio.site/"
+        "website": "https://the-little-corner-bb.negocio.site/",
+        "check_date": "2026-10-09"
       }
     },
     {
@@ -12631,7 +12447,7 @@
       "properties": {
         "id": 10797356409,
         "osm_type": "node",
-        "name": "Area Autocaravanas Tárbena",
+        "name": "Àrea Autocaravanes de Tàrbena",
         "tourism": "caravan_site",
         "opening_hours": "24/7"
       }
@@ -12702,7 +12518,7 @@
         "name": "Student Living",
         "tourism": "guest_house",
         "phone": "+34670263235",
-        "website": "http://www.rocafort-studentliving.com/"
+        "website": "https://www.rocafort-studentliving.com/"
       }
     },
     {
@@ -12787,28 +12603,10 @@
       "properties": {
         "id": 10880951920,
         "osm_type": "node",
-        "name": "Hotel Intur Bonaire",
+        "name": "Hotel Intelier Bonaire",
         "tourism": "hotel",
         "phone": "+34964392480",
-        "website": "https://www.intur.com/hotel-bonaire-benicasim/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.05117,
-          40.0383358
-        ]
-      },
-      "properties": {
-        "id": 10880951921,
-        "osm_type": "node",
-        "name": "Hotel Intur Azor",
-        "tourism": "hotel",
-        "phone": "+34964392000",
-        "website": "https://www.intur.com/hotel-azor-benicasim/"
+        "website": "https://www.intelier.com/hotel-intelier-bonaire-benicasim/"
       }
     },
     {
@@ -13118,7 +12916,9 @@
         "osm_type": "node",
         "name": "Limin Hostel Capsules",
         "tourism": "hostel",
-        "check_date": "2023-06-03"
+        "phone": "+34 960 20 04 36",
+        "website": "https://liminhostelcapsules.com",
+        "check_date": "2026-09-29"
       }
     },
     {
@@ -13256,22 +13056,8 @@
         "id": 11079569852,
         "osm_type": "node",
         "name": "Open Sky Villa",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.0881433,
-          39.8686075
-        ]
-      },
-      "properties": {
-        "id": 11083187599,
-        "osm_type": "node",
-        "tourism": "caravan_site"
+        "tourism": "guest_house",
+        "check_date": "2026-10-01"
       }
     },
     {
@@ -13629,23 +13415,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.0133962,
-          38.7422055
-        ]
-      },
-      "properties": {
-        "id": 11244582706,
-        "osm_type": "node",
-        "name": "Pla de la Séquia",
-        "tourism": "chalet",
-        "phone": "+34 620382550"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.0774092,
           38.6691532
         ]
@@ -13664,8 +13433,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.2923398,
-          39.5656388
+          -0.2923601,
+          39.5655176
         ]
       },
       "properties": {
@@ -14628,24 +14397,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.2823154,
-          39.5663998
-        ]
-      },
-      "properties": {
-        "id": 12053907034,
-        "osm_type": "node",
-        "name": "ESTIMAR Marina Farnals",
-        "tourism": "hotel",
-        "phone": "+34 960666220",
-        "website": "https://estimarhotels.com/valencia/estimar-marina-farnals/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.2043156,
           39.6744319
         ]
@@ -14777,6 +14528,7 @@
       "properties": {
         "id": 12128655823,
         "osm_type": "node",
+        "name": "El Carrascal",
         "tourism": "chalet",
         "phone": "+34 629 754 422",
         "website": "https://casaruralelcarrascal.com/"
@@ -14803,8 +14555,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.267087,
-          39.0706131
+          -0.2670475,
+          39.0705676
         ]
       },
       "properties": {
@@ -14813,7 +14565,7 @@
         "name": "Hotel Valldigna",
         "tourism": "hotel",
         "opening_hours": "Mo-Su 08:00-21:00",
-        "phone": "962 82 10 18",
+        "phone": "+34 962 82 10 18",
         "website": "https://www.hotelvalldigna.es/",
         "check_date": "2026-04-19"
       }
@@ -16144,22 +15896,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4831646,
-          38.3438251
-        ]
-      },
-      "properties": {
-        "id": 13030357813,
-        "osm_type": "node",
-        "name": "Hotel Alicante Gran Sol",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.4870364,
           38.3456223
         ]
@@ -16711,8 +16447,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4245901,
-          39.4672714
+          -0.4245961,
+          39.4672797
         ]
       },
       "properties": {
@@ -16778,24 +16514,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4097936,
-          38.3949111
-        ]
-      },
-      "properties": {
-        "id": 13386754701,
-        "osm_type": "node",
-        "name": "Camper Park Alicante",
-        "tourism": "caravan_site",
-        "phone": "+34611915274",
-        "website": "https://www.camperparkalicante.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.0378191,
           38.6487471
         ]
@@ -16804,24 +16522,6 @@
         "id": 13391207007,
         "osm_type": "node",
         "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.414565,
-          38.3887811
-        ]
-      },
-      "properties": {
-        "id": 13391532401,
-        "osm_type": "node",
-        "name": "Sunset Camper Área",
-        "tourism": "caravan_site",
-        "phone": "+34629794466",
-        "website": "https://www.sunsetcamperarea.com/"
       }
     },
     {
@@ -16994,25 +16694,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.5588638,
-          38.2571144
-        ]
-      },
-      "properties": {
-        "id": 13538447801,
-        "osm_type": "node",
-        "name": "Lomas de Balsares Camper Park",
-        "tourism": "caravan_site",
-        "opening_hours": "24/7",
-        "phone": "+34665920191",
-        "website": "http://www.lomasdebalsarescamperpark.com"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.1670165,
           38.5295065
         ]
@@ -17091,22 +16772,6 @@
         "osm_type": "node",
         "name": "La Laguna de Catral",
         "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.5581372,
-          38.2569562
-        ]
-      },
-      "properties": {
-        "id": 13627147002,
-        "osm_type": "node",
-        "name": "Camperpark Lomas de Balsares",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -17225,7 +16890,6 @@
       "properties": {
         "id": 13675718301,
         "osm_type": "node",
-        "name": "Área de Autocaravanas",
         "tourism": "caravan_site",
         "opening_hours": "24/7"
       }
@@ -17289,6 +16953,1257 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.4669117,
+          39.6073069
+        ]
+      },
+      "properties": {
+        "id": 13786444946,
+        "osm_type": "node",
+        "name": "Finca BabaCool",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.4029694,
+          40.3711532
+        ]
+      },
+      "properties": {
+        "id": 13824107801,
+        "osm_type": "node",
+        "name": "Camping Edén  - Peniscola",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.859355,
+          38.6295202
+        ]
+      },
+      "properties": {
+        "id": 13899430802,
+        "osm_type": "node",
+        "name": "La casa de Félix",
+        "tourism": "guest_house",
+        "website": "https://lacasadefelix.com/",
+        "check_date": "2026-05-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1317056,
+          38.5387003
+        ]
+      },
+      "properties": {
+        "id": 13900862282,
+        "osm_type": "node",
+        "name": "Hostal Bed& Breakfast Benidorm",
+        "tourism": "guest_house",
+        "check_date": "2026-06-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1318852,
+          38.538661
+        ]
+      },
+      "properties": {
+        "id": 13900862285,
+        "osm_type": "node",
+        "name": "Olivia",
+        "tourism": "apartment",
+        "check_date": "2026-06-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1152928,
+          38.540514
+        ]
+      },
+      "properties": {
+        "id": 13903938080,
+        "osm_type": "node",
+        "name": "Palm Court Apartments",
+        "tourism": "apartment",
+        "check_date": "2026-06-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1314516,
+          38.5388173
+        ]
+      },
+      "properties": {
+        "id": 13909110094,
+        "osm_type": "node",
+        "name": "Terraza Suites",
+        "tourism": "apartment",
+        "check_date": "2026-06-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5747166,
+          38.5335378
+        ]
+      },
+      "properties": {
+        "id": 13918202033,
+        "osm_type": "node",
+        "name": "La Petita",
+        "tourism": "chalet",
+        "website": "https://casarurallapetita.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2921451,
+          39.5652557
+        ]
+      },
+      "properties": {
+        "id": 13924623290,
+        "osm_type": "node",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3068384,
+          40.1322168
+        ]
+      },
+      "properties": {
+        "id": 13930886805,
+        "osm_type": "node",
+        "name": "Zona de Autocaravanas",
+        "tourism": "caravan_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3775697,
+          39.4755019
+        ]
+      },
+      "properties": {
+        "id": 13934898315,
+        "osm_type": "node",
+        "name": "San Lorenzo Catedral",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3871439,
+          39.4632664
+        ]
+      },
+      "properties": {
+        "id": 13953595424,
+        "osm_type": "node",
+        "name": "Suites Rooms Valencia",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0502575,
+          38.8071208
+        ]
+      },
+      "properties": {
+        "id": 13963258678,
+        "osm_type": "node",
+        "name": "El Rincón de la Sella",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.161287,
+          38.9885665
+        ]
+      },
+      "properties": {
+        "id": 13997558009,
+        "osm_type": "node",
+        "name": "Hotel Porto",
+        "tourism": "hotel",
+        "phone": "+34 962 84 17 23",
+        "website": "https://hotelporto.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3777345,
+          39.4627356
+        ]
+      },
+      "properties": {
+        "id": 14020753765,
+        "osm_type": "node",
+        "name": "Sercotel Valencia Ruzafa",
+        "tourism": "hotel",
+        "opening_hours": "24/7",
+        "phone": "+34 960 902 823",
+        "website": "https://www.sercotelhoteles.com/es/hotel-valencia-ruzafa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2470423,
+          40.6469509
+        ]
+      },
+      "properties": {
+        "id": 14049325348,
+        "osm_type": "node",
+        "name": "Casa Rural Nuri de Rei - la Todolella",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0568137,
+          38.8579608
+        ]
+      },
+      "properties": {
+        "id": 14049606601,
+        "osm_type": "node",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2876712,
+          40.2451697
+        ]
+      },
+      "properties": {
+        "id": 14057248339,
+        "osm_type": "node",
+        "name": "Casa Feli",
+        "tourism": "chalet",
+        "contact:phone": "+34 663727033"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3892851,
+          38.4285311
+        ]
+      },
+      "properties": {
+        "id": 14063864310,
+        "osm_type": "node",
+        "name": "Jova",
+        "tourism": "hotel",
+        "phone": "+34 966292929",
+        "website": "https://jovahotel.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3737799,
+          39.4701331
+        ]
+      },
+      "properties": {
+        "id": 14064378143,
+        "osm_type": "node",
+        "name": "Starhome",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.4079553,
+          40.3578859
+        ]
+      },
+      "properties": {
+        "id": 14071016701,
+        "osm_type": "node",
+        "name": "Knysna Boutique Rooms",
+        "tourism": "hotel",
+        "check_date": "2026-08-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.339901,
+          39.4601462
+        ]
+      },
+      "properties": {
+        "id": 14079232301,
+        "osm_type": "node",
+        "name": "Beach & Arts Hostel Valencia",
+        "tourism": "hostel",
+        "website": "https://www.beachandarts.es/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3572547,
+          39.4629685
+        ]
+      },
+      "properties": {
+        "id": 14085105201,
+        "osm_type": "node",
+        "name": "Opera House Valencia B&B",
+        "tourism": "hotel",
+        "phone": "+34963118010",
+        "website": "https://operahousevalencia.com",
+        "check_date": "2026-08-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4001448,
+          39.5000452
+        ]
+      },
+      "properties": {
+        "id": 14085343701,
+        "osm_type": "node",
+        "name": "Camplus Valencia Tower",
+        "tourism": "hotel",
+        "phone": "+34 621 26 29 44",
+        "website": "https://camplus.es/hotel-valencia-tower/",
+        "check_date": "2026-08-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3172869,
+          39.42919
+        ]
+      },
+      "properties": {
+        "id": 14088965201,
+        "osm_type": "node",
+        "name": "Vilasira Rooms & Wines",
+        "tourism": "hotel",
+        "website": "http://vilasira.com",
+        "check_date": "2026-08-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4876995,
+          38.3522432
+        ]
+      },
+      "properties": {
+        "id": 14094911402,
+        "osm_type": "node",
+        "name": "Hostal Numero Trece - Alicante",
+        "tourism": "hostel",
+        "website": "https://hostal13.es/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7265191,
+          38.6488659
+        ]
+      },
+      "properties": {
+        "id": 14097542001,
+        "osm_type": "node",
+        "name": "Espai recreatiu forestal \"Cova negra\"",
+        "tourism": "camp_site",
+        "check_date": "2026-08-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3339565,
+          39.464647
+        ]
+      },
+      "properties": {
+        "id": 14106544954,
+        "osm_type": "node",
+        "name": "Lindala Hotel",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0050003,
+          38.7434656
+        ]
+      },
+      "properties": {
+        "id": 14113214915,
+        "osm_type": "node",
+        "name": "Ca la Vall",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4906303,
+          38.3390118
+        ]
+      },
+      "properties": {
+        "id": 14123155697,
+        "osm_type": "node",
+        "name": "Hostel Dos Estaciones",
+        "tourism": "hostel",
+        "phone": "+34604920454",
+        "website": "https://hostal2estaciones.es/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.381987,
+          39.4732074
+        ]
+      },
+      "properties": {
+        "id": 14129205401,
+        "osm_type": "node",
+        "name": "Piso en el centro",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3749694,
+          39.4733477
+        ]
+      },
+      "properties": {
+        "id": 14141499200,
+        "osm_type": "node",
+        "name": "SH Suite Palace",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2946264,
+          39.3072252
+        ]
+      },
+      "properties": {
+        "id": 14141507634,
+        "osm_type": "node",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6723482,
+          38.5487216
+        ]
+      },
+      "properties": {
+        "id": 14159394101,
+        "osm_type": "node",
+        "name": "Casa de la Espartosa",
+        "tourism": "chalet",
+        "check_date": "2026-09-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3705117,
+          39.4690417
+        ]
+      },
+      "properties": {
+        "id": 14175789401,
+        "osm_type": "node",
+        "name": "Moontels Colón",
+        "tourism": "hotel",
+        "check_date": "2026-09-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3706773,
+          39.4652101
+        ]
+      },
+      "properties": {
+        "id": 14190584085,
+        "osm_type": "node",
+        "name": "ABCyou",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1161863,
+          38.9458968
+        ]
+      },
+      "properties": {
+        "id": 14191339002,
+        "osm_type": "node",
+        "name": "Apartamento de Cris y Jose",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3346387,
+          39.464832
+        ]
+      },
+      "properties": {
+        "id": 14202108654,
+        "osm_type": "node",
+        "name": "kora lluna",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3389512,
+          39.4634286
+        ]
+      },
+      "properties": {
+        "id": 14231557701,
+        "osm_type": "node",
+        "name": "Blanq Marina Suites",
+        "tourism": "hotel",
+        "phone": "+34 669 04 10 29",
+        "website": "https://www.blanqhotels.com",
+        "check_date": "2026-09-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3391698,
+          39.4628803
+        ]
+      },
+      "properties": {
+        "id": 14235853501,
+        "osm_type": "node",
+        "name": "Hostal Optimus Comfort",
+        "tourism": "hostel",
+        "phone": "+34 684 79 03 36",
+        "website": "https://optimuscomfort.com/",
+        "check_date": "2026-09-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4825743,
+          38.3444799
+        ]
+      },
+      "properties": {
+        "id": 14245332255,
+        "osm_type": "node",
+        "name": "Hospes Amérigo",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0871883,
+          39.8562696
+        ]
+      },
+      "properties": {
+        "id": 14275368008,
+        "osm_type": "node",
+        "name": "Área de autocaravanas de Burriana",
+        "tourism": "caravan_site",
+        "tents": "no",
+        "website": "https://www.campingcarpark.com/es_ES/estancia-autocaravanas/comunidad-valenciana/castellon/burriana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1305834,
+          38.5370366
+        ]
+      },
+      "properties": {
+        "id": 14335679395,
+        "osm_type": "node",
+        "name": "El Jardín",
+        "tourism": "hotel",
+        "check_date": "2026-10-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1305023,
+          38.537434
+        ]
+      },
+      "properties": {
+        "id": 14335685513,
+        "osm_type": "node",
+        "name": "Estrella De Mar",
+        "tourism": "hotel",
+        "check_date": "2026-10-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1979738,
+          38.7591638
+        ]
+      },
+      "properties": {
+        "id": 14342800102,
+        "osm_type": "node",
+        "name": "Ritual de Terra",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0671709,
+          38.8103378
+        ]
+      },
+      "properties": {
+        "id": 14345220581,
+        "osm_type": "node",
+        "name": "B&B Meta Volante en Bar",
+        "tourism": "guest_house",
+        "phone": "+34 698907714",
+        "website": "https://metavolante.be/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0015028,
+          40.5003475
+        ]
+      },
+      "properties": {
+        "id": 14423372539,
+        "osm_type": "node",
+        "name": "Casa La Glorieta",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0585693,
+          40.143397
+        ]
+      },
+      "properties": {
+        "id": 14471852673,
+        "osm_type": "node",
+        "name": "Mas en Calma",
+        "tourism": "hotel",
+        "phone": "+34 615 614 411",
+        "website": "https://masencalma.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4851975,
+          38.3447102
+        ]
+      },
+      "properties": {
+        "id": 14483236306,
+        "osm_type": "node",
+        "name": "Palacio Salvetti",
+        "tourism": "hotel",
+        "website": "https://www.palaciosalvettisuites.com/",
+        "check_date": "2026-12-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.494441,
+          38.3396426
+        ]
+      },
+      "properties": {
+        "id": 14491599433,
+        "osm_type": "node",
+        "name": "Crisal",
+        "tourism": "hotel",
+        "opening_hours": "24/7",
+        "check_date": "2026-12-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3320745,
+          39.3760057
+        ]
+      },
+      "properties": {
+        "id": 14503412402,
+        "osm_type": "node",
+        "name": "Masía Santa Rita",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3761858,
+          39.476858
+        ]
+      },
+      "properties": {
+        "id": 14505765783,
+        "osm_type": "node",
+        "name": "Palacio Vallier",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1799797,
+          38.7801645
+        ]
+      },
+      "properties": {
+        "id": 14508416890,
+        "osm_type": "node",
+        "name": "Villa Palmview",
+        "tourism": "chalet",
+        "phone": "+34711061570",
+        "website": "https://villapalmview.es/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4824817,
+          38.3460458
+        ]
+      },
+      "properties": {
+        "id": 14527871264,
+        "osm_type": "node",
+        "name": "MyFlats Luxury Cathedral",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4847193,
+          38.3451344
+        ]
+      },
+      "properties": {
+        "id": 14527871265,
+        "osm_type": "node",
+        "name": "MyFlats Luxury Bailén",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.484754,
+          38.345229
+        ]
+      },
+      "properties": {
+        "id": 14527871266,
+        "osm_type": "node",
+        "name": "MyFlats Luxury Downtown",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4121039,
+          38.3850298
+        ]
+      },
+      "properties": {
+        "id": 14527871267,
+        "osm_type": "node",
+        "name": "MyFlats Mid-Term Alicante Beach",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4119903,
+          38.3853578
+        ]
+      },
+      "properties": {
+        "id": 14527871268,
+        "osm_type": "node",
+        "name": "MyFlats Campello Beach",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4862147,
+          38.3438027
+        ]
+      },
+      "properties": {
+        "id": 14527871269,
+        "osm_type": "node",
+        "name": "MyFlats Luxury City Center",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.482066,
+          38.3472982
+        ]
+      },
+      "properties": {
+        "id": 14527871270,
+        "osm_type": "node",
+        "name": "MyFlats Old Corner",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4793254,
+          38.345861
+        ]
+      },
+      "properties": {
+        "id": 14527871271,
+        "osm_type": "node",
+        "name": "MyFlats Luxury Old Town",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4845368,
+          38.3489207
+        ]
+      },
+      "properties": {
+        "id": 14527871272,
+        "osm_type": "node",
+        "name": "MyFlats The Castle",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.487043,
+          38.3458241
+        ]
+      },
+      "properties": {
+        "id": 14527871273,
+        "osm_type": "node",
+        "name": "MyFlats Luxury Navas",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4819598,
+          38.3443026
+        ]
+      },
+      "properties": {
+        "id": 14527871274,
+        "osm_type": "node",
+        "name": "MyFlats La Marina",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4830367,
+          38.3468725
+        ]
+      },
+      "properties": {
+        "id": 14527871275,
+        "osm_type": "node",
+        "name": "MyFlats Central",
+        "tourism": "apartment",
+        "phone": "+34 617 727 223",
+        "website": "https://www.myflats.es"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4882389,
+          38.347187
+        ]
+      },
+      "properties": {
+        "id": 14527889138,
+        "osm_type": "node",
+        "name": "Nuvi Mercado",
+        "tourism": "hotel",
+        "phone": "+34 965 98 01 53",
+        "website": "https://nuvihoteles.com/hoteles/nuvi-mercado"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1299911,
+          38.537886
+        ]
+      },
+      "properties": {
+        "id": 14531189501,
+        "osm_type": "node",
+        "name": "Chloe",
+        "tourism": "apartment",
+        "check_date": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1299154,
+          38.5370319
+        ]
+      },
+      "properties": {
+        "id": 14531189502,
+        "osm_type": "node",
+        "name": "Aplus",
+        "tourism": "apartment",
+        "check_date": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1295656,
+          38.536786
+        ]
+      },
+      "properties": {
+        "id": 14531189509,
+        "osm_type": "node",
+        "name": "Chloe 2",
+        "tourism": "apartment",
+        "check_date": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1296311,
+          38.5369574
+        ]
+      },
+      "properties": {
+        "id": 14531189510,
+        "osm_type": "node",
+        "name": "Gloove",
+        "tourism": "apartment",
+        "check_date": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.48561,
+          38.3448603
+        ]
+      },
+      "properties": {
+        "id": 14531407493,
+        "osm_type": "node",
+        "name": "Apartamentos Bárbara 3",
+        "tourism": "apartment",
+        "phone": "+34 673 138 760",
+        "website": "https://www.apartamentosbarbara3.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.360077,
+          39.4558269
+        ]
+      },
+      "properties": {
+        "id": 14534427785,
+        "osm_type": "node",
+        "name": "Blanco Flats · Las Ciencias",
+        "tourism": "apartment",
+        "phone": "+34 614 340 304",
+        "website": "https://www.apartamentosciudaddelasartesylasciencias.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0401037,
+          38.7492324
+        ]
+      },
+      "properties": {
+        "id": 14535902078,
+        "osm_type": "node",
+        "name": "Casa Rosa",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.3911634,
           39.4799828
         ]
@@ -17300,7 +18215,7 @@
         "tourism": "hotel",
         "phone": "+34 960 88 44 44",
         "website": "https://all.accor.com/hotel/C0F6/index.en.shtml",
-        "check_date": "2025-04-17"
+        "check_date": "2026-06-03"
       }
     },
     {
@@ -17646,7 +18561,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.1559245,
+          0.1559272,
           40.1257495
         ]
       },
@@ -17881,8 +18796,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4831962,
-          38.3438783
+          -0.4831726,
+          38.3438509
         ]
       },
       "properties": {
@@ -17924,8 +18839,9 @@
       "properties": {
         "id": 55275628,
         "osm_type": "way",
-        "name": "Zona Autocaravanes Morella",
-        "tourism": "caravan_site"
+        "name": "Área de autocaravanas de Morella",
+        "tourism": "caravan_site",
+        "website": "https://www.campingcarpark.com/en_GB/motor-home/comunidad-valenciana/castellon/morella"
       }
     },
     {
@@ -18184,8 +19100,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.7733357,
-          38.357572
+          -0.7733527,
+          38.3575639
         ]
       },
       "properties": {
@@ -18642,21 +19558,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.5612416,
-          39.550178
-        ]
-      },
-      "properties": {
-        "id": 152508623,
-        "osm_type": "way",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.1758018,
           39.0203183
         ]
@@ -18805,30 +19706,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.2402528,
-          39.1776212
+          -0.2401295,
+          39.1776233
         ]
       },
       "properties": {
         "id": 154836754,
         "osm_type": "way",
         "name": "Santamarta",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.4786114,
-          38.3428885
-        ]
-      },
-      "properties": {
-        "id": 156841485,
-        "osm_type": "way",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-05-04"
       }
     },
     {
@@ -18904,8 +19791,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.2303796,
-          39.1804848
+          -0.2303536,
+          39.1804717
         ]
       },
       "properties": {
@@ -19047,7 +19934,8 @@
         "id": 171040546,
         "osm_type": "way",
         "name": "Pension Mariola",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-10-14"
       }
     },
     {
@@ -19140,8 +20028,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.1942674,
-          38.6755974
+          -0.1942305,
+          38.6756147
         ]
       },
       "properties": {
@@ -19596,7 +20484,7 @@
         "osm_type": "way",
         "name": "Alannia Resorts Guardamar",
         "tourism": "camp_site",
-        "website": "https://www.alanniaresorts.com"
+        "website": "https://alanniaresorts.com/nl/resorts/alannia-guardamar"
       }
     },
     {
@@ -19611,9 +20499,9 @@
       "properties": {
         "id": 190278799,
         "osm_type": "way",
-        "name": "Camping Amanello",
+        "name": "Camping Armanello",
         "tourism": "camp_site",
-        "opening_hours": "Mo-Su 08:00-22:00",
+        "tents": "yes",
         "website": "https://www.campingarmanello.com/"
       }
     },
@@ -19666,7 +20554,10 @@
         "id": 194349288,
         "osm_type": "way",
         "name": "Barceló Valencia",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "phone": "+34 963 306344",
+        "website": "https://www.barcelo.com/es-es/barcelo-valencia/",
+        "check_date": "2026-08-10"
       }
     },
     {
@@ -19841,21 +20732,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.0014688,
-          40.5004399
-        ]
-      },
-      "properties": {
-        "id": 199701759,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.0009465,
           40.5014908
         ]
@@ -19920,29 +20796,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.0014061,
-          40.5001074
+          -0.0014084,
+          40.5001104
         ]
       },
       "properties": {
         "id": 199701773,
         "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.0014647,
-          40.500307
-        ]
-      },
-      "properties": {
-        "id": 199701774,
-        "osm_type": "way",
-        "name": "La Glorieta",
         "tourism": "chalet"
       }
     },
@@ -20077,7 +20937,7 @@
       "properties": {
         "id": 211049520,
         "osm_type": "way",
-        "name": "Residencia XPERT-CAMPS",
+        "name": "Residencia Xpert-Camps",
         "tourism": "hostel",
         "website": "https://xpert-camps.com/campamento-nautico/"
       }
@@ -20639,24 +21499,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.3944106,
-          40.3599763
-        ]
-      },
-      "properties": {
-        "id": 242478608,
-        "osm_type": "way",
-        "name": "Bellavista",
-        "tourism": "camp_site",
-        "phone": "+34 964480135",
-        "website": "http://www.campingbellavista.net/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.7749156,
           39.6591557
         ]
@@ -20943,8 +21785,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4866396,
-          38.3422175
+          -0.4866302,
+          38.3422007
         ]
       },
       "properties": {
@@ -20952,7 +21794,7 @@
         "osm_type": "way",
         "name": "Casa Alberola Alicante, Curio Collection by Hilton",
         "tourism": "hotel",
-        "phone": "+34965270910",
+        "phone": "+34 965 27 09 10",
         "website": "https://www.hilton.com/en/hotels/alccaqq-casa-alberola-alicante/"
       }
     },
@@ -20961,8 +21803,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4821166,
-          38.3442706
+          -0.4821033,
+          38.3442491
         ]
       },
       "properties": {
@@ -21174,7 +22016,8 @@
         "osm_type": "way",
         "name": "Camping Alegria del Mar",
         "tourism": "camp_site",
-        "tents": "yes"
+        "tents": "yes",
+        "website": "https://www.campingalegria.com/"
       }
     },
     {
@@ -21378,7 +22221,8 @@
         "id": 302209069,
         "osm_type": "way",
         "name": "Pension La Ola",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-05-08"
       }
     },
     {
@@ -21931,7 +22775,9 @@
       "properties": {
         "id": 331723079,
         "osm_type": "way",
-        "tourism": "hotel"
+        "name": "Ramada",
+        "tourism": "hotel",
+        "website": "https://www.wyndhamhotels.com/es-xl/ramada/almussafes-spain/ramada-valencia-almussafes/overview"
       }
     },
     {
@@ -22200,7 +23046,9 @@
         "id": 361635723,
         "osm_type": "way",
         "name": "Hostal Casa Paco",
-        "tourism": "motel"
+        "tourism": "motel",
+        "phone": "+34 964 59 04 50",
+        "website": "https://www.hostalcasapaco.com/"
       }
     },
     {
@@ -22323,8 +23171,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.1493592,
-          40.1045917
+          0.1493561,
+          40.104581
         ]
       },
       "properties": {
@@ -22457,24 +23305,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.0602927,
-          38.6436934
-        ]
-      },
-      "properties": {
-        "id": 376363005,
-        "osm_type": "way",
-        "name": "Camping Sol de Calpe Austral",
-        "tourism": "caravan_site",
-        "phone": "+34 689 547 749",
-        "website": "https://www.campingsoldecalpe.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.0562809,
           38.6452885
         ]
@@ -22503,6 +23333,25 @@
         "osm_type": "way",
         "name": "Finca Santa Bárbara",
         "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0688326,
+          38.6543964
+        ]
+      },
+      "properties": {
+        "id": 383309651,
+        "osm_type": "way",
+        "name": "Camping La Merced",
+        "tourism": "camp_site",
+        "opening_hours": "Jan-Dec",
+        "phone": "+34 965 830097",
+        "website": "http://www.lamerced.eu"
       }
     },
     {
@@ -22604,6 +23453,7 @@
         "osm_type": "way",
         "name": "Camping Kiko",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+34 96 285 09 05",
         "website": "https://kikopark.com/"
       }
@@ -22903,6 +23753,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.0628207,
+          38.6501183
+        ]
+      },
+      "properties": {
+        "id": 419624615,
+        "osm_type": "way",
+        "name": "MarySol Camperpark",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.8151654,
           38.5401852
         ]
@@ -22961,6 +23827,7 @@
         "osm_type": "way",
         "name": "KIKOPARK Camper Area",
         "tourism": "caravan_site",
+        "tents": "no",
         "website": "http://kikopark.com/de/room/camper-area/"
       }
     },
@@ -23195,21 +24062,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.0688326,
-          38.6543964
-        ]
-      },
-      "properties": {
-        "id": 442081135,
-        "osm_type": "way",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.1360357,
           38.8303615
         ]
@@ -23420,8 +24272,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.0223418,
-          39.9800477
+          0.0223324,
+          39.9800174
         ]
       },
       "properties": {
@@ -23749,7 +24601,29 @@
         "osm_type": "way",
         "name": "Only You Hotel Valencia",
         "tourism": "hotel",
+        "opening_hours": "24/7",
+        "phone": "+34 963 98 10 00",
+        "website": "https://www.onlyyouhotels.com/hoteles/only-you-hotel-valencia/",
         "check_date": "2025-04-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.366316,
+          39.4689251
+        ]
+      },
+      "properties": {
+        "id": 496335457,
+        "osm_type": "way",
+        "name": "Petit Palace El Remei",
+        "tourism": "hotel",
+        "opening_hours": "24/7",
+        "phone": "+34 960590355",
+        "website": "https://www.petitpalace.com/en/hotels/petit-palace-el-remei/"
       }
     },
     {
@@ -23766,7 +24640,7 @@
         "osm_type": "way",
         "name": "Dunes Area Camper",
         "tourism": "caravan_site",
-        "website": "http://www.dunesareacamper.com/"
+        "website": "https://www.dunesareacamper.com/"
       }
     },
     {
@@ -23792,7 +24666,7 @@
         "type": "Point",
         "coordinates": [
           0.4054399,
-          40.373514
+          40.3735143
         ]
       },
       "properties": {
@@ -24291,7 +25165,7 @@
         "osm_type": "way",
         "name": "Castillo de La Fenasosa",
         "tourism": "hostel",
-        "website": "http://lafenasosa.es/la_finca.php"
+        "website": "https://www.lafenasosa.es/la_finca.php"
       }
     },
     {
@@ -24309,7 +25183,7 @@
         "name": "Camping Playa Paraiso",
         "tourism": "camp_site",
         "phone": "+34 966 851 838",
-        "website": "http://www.campingplayaparaiso.com/"
+        "website": "https://campingplayaparaiso.com/"
       }
     },
     {
@@ -24423,7 +25297,7 @@
         "id": 561334403,
         "osm_type": "way",
         "name": "El altico",
-        "tourism": "camp_site",
+        "tourism": "caravan_site",
         "tents": "yes"
       }
     },
@@ -25004,7 +25878,8 @@
         "id": 668208989,
         "osm_type": "way",
         "name": "Carrió",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-10-03"
       }
     },
     {
@@ -25056,7 +25931,7 @@
         "tourism": "hotel",
         "opening_hours": "24/7",
         "phone": "+34 963513638",
-        "website": "https://www.petitpalace.com/en/petit-palace-ruzafa/"
+        "website": "https://www.petitpalace.com/en/hotels/petit-palace-ruzafa/"
       }
     },
     {
@@ -25072,7 +25947,8 @@
         "id": 684374351,
         "osm_type": "way",
         "name": "Hotel Senator Parque Central",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-10-03"
       }
     },
     {
@@ -25089,7 +25965,9 @@
         "osm_type": "way",
         "name": "Silken Puerta Valencia",
         "tourism": "hotel",
-        "phone": "+34963936395"
+        "phone": "+34963936395",
+        "website": "https://www.hoteles-silken.com/en/hotel-puerta-valencia/",
+        "check_date": "2026-12-09"
       }
     },
     {
@@ -25381,7 +26259,7 @@
         "osm_type": "way",
         "name": "Camping Colmar",
         "tourism": "camp_site",
-        "website": "http://www.colmarspain.com/"
+        "website": "https://www.colmarspain.com/"
       }
     },
     {
@@ -25415,7 +26293,8 @@
         "id": 706125030,
         "osm_type": "way",
         "name": "Casa Rural Mariola",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-10-14"
       }
     },
     {
@@ -25582,7 +26461,8 @@
         "id": 743219666,
         "osm_type": "way",
         "name": "AR Imperial Park SPA Resorts",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-12-07"
       }
     },
     {
@@ -25782,8 +26662,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4816894,
-          38.1667068
+          -0.4816892,
+          38.1667065
         ]
       },
       "properties": {
@@ -25792,7 +26672,7 @@
         "name": "Hotel Santa Creu",
         "tourism": "hotel",
         "phone": "+34 684 45 93 59",
-        "website": "http://hotelsantacreu.com"
+        "website": "https://hotelsantacreu.com/"
       }
     },
     {
@@ -25808,6 +26688,24 @@
         "id": 804691496,
         "osm_type": "way",
         "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3760664,
+          39.4749398
+        ]
+      },
+      "properties": {
+        "id": 810036776,
+        "osm_type": "way",
+        "name": "The Valentia Corretgeria",
+        "tourism": "hotel",
+        "phone": "+34 960 918 197",
+        "website": "https://thevalentia.es/the-valentia-corretgeria/"
       }
     },
     {
@@ -26141,7 +27039,7 @@
         "name": "Sleep Turia Apartamentos",
         "tourism": "apartment",
         "phone": "+34 669 03 03 36",
-        "website": "http://www.sleepturia.com/"
+        "website": "https://www.sleepturia.com/"
       }
     },
     {
@@ -26158,6 +27056,24 @@
         "osm_type": "way",
         "name": "Escola del Canto",
         "tourism": "alpine_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4847358,
+          39.5090067
+        ]
+      },
+      "properties": {
+        "id": 885563689,
+        "osm_type": "way",
+        "name": "Villa Paula",
+        "tourism": "hotel",
+        "phone": "+34635676888",
+        "website": "https://villapaula.es/"
       }
     },
     {
@@ -26609,8 +27525,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4828919,
-          38.1665413
+          -0.4828925,
+          38.166541
         ]
       },
       "properties": {
@@ -26636,7 +27552,7 @@
         "name": "Hotel Isla Plana",
         "tourism": "hotel",
         "phone": "+34 627 110 402",
-        "website": "http://www.hotelislaplana.com"
+        "website": "https://www.hotelislaplana.com/"
       }
     },
     {
@@ -26816,25 +27732,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.0683738,
-          38.6494634
-        ]
-      },
-      "properties": {
-        "id": 1037070441,
-        "osm_type": "way",
-        "name": "Sol de Calpe Boreal",
-        "tourism": "caravan_site",
-        "tents": "no",
-        "phone": "+34 900 103 787",
-        "website": "https://www.campingsoldecalpe.com/camper-park#is-camper-boreal"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.2747043,
           39.5802836
         ]
@@ -26879,7 +27776,8 @@
       "properties": {
         "id": 1044753118,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -27007,7 +27905,7 @@
         "type": "Point",
         "coordinates": [
           0.1601816,
-          40.1271834
+          40.1272062
         ]
       },
       "properties": {
@@ -27247,8 +28145,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.372099,
-          39.8337871
+          -0.3720593,
+          39.8337794
         ]
       },
       "properties": {
@@ -27620,23 +28518,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.1052319,
-          40.3405467
-        ]
-      },
-      "properties": {
-        "id": 1165076284,
-        "osm_type": "way",
-        "name": "Ruralco",
-        "tourism": "apartment",
-        "website": "https://ruralco.live/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.2627373,
           38.820469
         ]
@@ -27807,8 +28688,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.2805793,
-          40.0239708
+          -0.2805354,
+          40.0239723
         ]
       },
       "properties": {
@@ -27855,8 +28736,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.1897251,
-          40.2185154
+          0.1896844,
+          40.218545
         ]
       },
       "properties": {
@@ -28020,8 +28901,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.2717058,
-          39.9680737
+          -0.5993548,
+          40.002713
+        ]
+      },
+      "properties": {
+        "id": 1231999894,
+        "osm_type": "way",
+        "name": "Albergue Mas de Noguera",
+        "tourism": "hostel",
+        "phone": "+34 964763626",
+        "website": "http://www.masdenoguera.es/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2717054,
+          39.9680691
         ]
       },
       "properties": {
@@ -28030,8 +28929,9 @@
         "name": "Área de camping-car de Onda",
         "tourism": "caravan_site",
         "opening_hours": "24/7",
+        "tents": "no",
         "phone": "+34 964 60 28 55",
-        "website": "https://www.campingcarpark.com/es_ES/estancia-autocaravanas/comunidad-valenciana/castellon/onda"
+        "website": "https://www.campingcarpark.com/es_ES/estancia-autocaravanas/comunidad-valenciana/12-castellon/onda?areaType=area-de-etapa-autocaravanas"
       }
     },
     {
@@ -28247,25 +29147,8 @@
       "properties": {
         "id": 1274991190,
         "osm_type": "way",
-        "name": "NH Hotel",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.0127928,
-          39.9714373
-        ]
-      },
-      "properties": {
-        "id": 1274991192,
-        "osm_type": "way",
         "name": "Hotel Silken Turcosa",
-        "tourism": "hotel",
-        "website": "https://www.hoteles-silken.com/es/hotel-castellon-turcosa/"
+        "tourism": "hotel"
       }
     },
     {
@@ -28283,7 +29166,8 @@
         "name": "UP! hostel",
         "tourism": "hostel",
         "phone": "+34 963528158",
-        "website": "https://uphostel.com/"
+        "website": "https://uphostel.com/",
+        "check_date": "2026-09-28"
       }
     },
     {
@@ -28318,7 +29202,10 @@
       "properties": {
         "id": 1282272637,
         "osm_type": "way",
-        "tourism": "camp_site"
+        "name": "Sunset Camper Área",
+        "tourism": "caravan_site",
+        "phone": "+34629794466",
+        "website": "https://www.sunsetcamperarea.com/"
       }
     },
     {
@@ -28426,15 +29313,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.0996954,
-          40.0585092
+          -0.1505254,
+          38.9368329
         ]
       },
       "properties": {
-        "id": 1308863508,
+        "id": 1317537243,
         "osm_type": "way",
-        "name": "Centro de Interpretación del Mediterráneo",
-        "tourism": "hotel"
+        "name": "Bioalqueria",
+        "tourism": "chalet",
+        "website": "https://bioalqueria.eu/"
       }
     },
     {
@@ -28584,7 +29472,7 @@
       "properties": {
         "id": 1346944355,
         "osm_type": "way",
-        "name": "Área de autocaravanas Biar",
+        "name": "Àrea d'Autocaravanes Biar",
         "tourism": "caravan_site"
       }
     },
@@ -28635,7 +29523,7 @@
         "osm_type": "way",
         "name": "La Casa del Comandante",
         "tourism": "hotel",
-        "website": "lacasadelcomandante.com"
+        "website": "https://lacasadelcomandante.com/"
       }
     },
     {
@@ -28772,22 +29660,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.5099759,
-          38.388926
-        ]
-      },
-      "properties": {
-        "id": 1368930668,
-        "osm_type": "way",
-        "name": "Amro Alicante",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.4652294,
           38.7352463
         ]
@@ -28829,6 +29701,22 @@
         "osm_type": "way",
         "name": "Casa Orbeta",
         "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2464736,
+          38.731216
+        ]
+      },
+      "properties": {
+        "id": 1375859209,
+        "osm_type": "way",
+        "name": "Casa Rural Famorca",
+        "tourism": "chalet"
       }
     },
     {
@@ -28954,7 +29842,9 @@
       "properties": {
         "id": 1391359960,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "Área de autocaravanas de Geldo",
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -28988,7 +29878,8 @@
         "osm_type": "way",
         "name": "AZZ Valencia Táctica Hotel",
         "tourism": "hotel",
-        "website": "https://www.azzhoteles.com"
+        "phone": "+34 961 345400",
+        "website": "https://www.azzhoteles.com/en/azz-valencia-tactica/"
       }
     },
     {
@@ -29158,7 +30049,7 @@
         "opening_hours": "24/7",
         "phone": "+34961868100",
         "website": "https://www.ilunionhotels.com/hoteles/ilunion-valencia-3",
-        "check_date": "2025-11-18"
+        "check_date": "2026-10-03"
       }
     },
     {
@@ -29724,8 +30615,9 @@
       "properties": {
         "id": 1458059435,
         "osm_type": "way",
-        "name": "Hotel Sol Elite Costablanca",
-        "tourism": "hotel"
+        "name": "inmside By Melia Costablanca",
+        "tourism": "hotel",
+        "check_date": "2026-10-29"
       }
     },
     {
@@ -29758,7 +30650,7 @@
       "properties": {
         "id": 1458486322,
         "osm_type": "way",
-        "name": "Hotel NH Puerto de Sagunto",
+        "name": "Exe Puerto de Sagunto",
         "tourism": "hotel"
       }
     },
@@ -30410,8 +31302,10 @@
       "properties": {
         "id": 1494189691,
         "osm_type": "way",
-        "name": "Hampton",
-        "tourism": "hotel"
+        "name": "Hampton by Hilton Alicante Airport",
+        "tourism": "hotel",
+        "phone": "+34 966 82 04 44",
+        "website": "https://www.hilton.com/en/hotels/alcorhx-hampton-alicante-airport/"
       }
     },
     {
@@ -30483,6 +31377,372 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.4294346,
+          39.6844027
+        ]
+      },
+      "properties": {
+        "id": 1520132529,
+        "osm_type": "way",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4302326,
+          39.6855891
+        ]
+      },
+      "properties": {
+        "id": 1520788297,
+        "osm_type": "way",
+        "name": "Ca'ls avis",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1052394,
+          40.3405494
+        ]
+      },
+      "properties": {
+        "id": 1525237421,
+        "osm_type": "way",
+        "name": "Ruralco",
+        "tourism": "apartment",
+        "website": "https://ruralco.live/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2803971,
+          40.0207472
+        ]
+      },
+      "properties": {
+        "id": 1525249496,
+        "osm_type": "way",
+        "name": "Onda-Ribesalbes Hostel & Suites",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2923689,
+          39.5655189
+        ]
+      },
+      "properties": {
+        "id": 1528009912,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2824769,
+          39.5664247
+        ]
+      },
+      "properties": {
+        "id": 1528121851,
+        "osm_type": "way",
+        "name": "Estimar Marina Farnals",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.529809,
+          39.581441
+        ]
+      },
+      "properties": {
+        "id": 1532396483,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.2516626,
+          40.6694994
+        ]
+      },
+      "properties": {
+        "id": 1533523406,
+        "osm_type": "way",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2447795,
+          40.6496545
+        ]
+      },
+      "properties": {
+        "id": 1544589809,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3860965,
+          39.4731187
+        ]
+      },
+      "properties": {
+        "id": 1552042644,
+        "osm_type": "way",
+        "name": "easyHotel",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7905107,
+          38.1190058
+        ]
+      },
+      "properties": {
+        "id": 1556415227,
+        "osm_type": "way",
+        "name": "Ecoparking Caravan",
+        "tourism": "caravan_site",
+        "website": "http://ecoparkingcaravan.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3282343,
+          39.4759368
+        ]
+      },
+      "properties": {
+        "id": 1561502504,
+        "osm_type": "way",
+        "name": "Malvarrosa Plaza",
+        "tourism": "hotel",
+        "phone": "+34 960 04 65 53",
+        "website": "https://www.intelier.com/hotel-intelier-malvarrosa-plaza-valencia/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3067157,
+          40.1323085
+        ]
+      },
+      "properties": {
+        "id": 1572277192,
+        "osm_type": "way",
+        "name": "Huerto del Cura",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4952537,
+          39.5586686
+        ]
+      },
+      "properties": {
+        "id": 1581751227,
+        "osm_type": "way",
+        "name": "Motel Luve",
+        "tourism": "motel",
+        "opening_hours": "24/7",
+        "phone": "+34 961 350 847",
+        "website": "https://www.luvemotel.es/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5187652,
+          38.236989
+        ]
+      },
+      "properties": {
+        "id": 1584575649,
+        "osm_type": "way",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4125689,
+          38.3916988
+        ]
+      },
+      "properties": {
+        "id": 1586200490,
+        "osm_type": "way",
+        "name": "Área Natur Playa Muchavista",
+        "tourism": "caravan_site",
+        "opening_hours": "Mo-Su 09:00-20:00",
+        "tents": "no",
+        "phone": "+34966831371",
+        "website": "https://areanaturplaya.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4105248,
+          38.3947026
+        ]
+      },
+      "properties": {
+        "id": 1586223161,
+        "osm_type": "way",
+        "name": "Camper Área Campello Beach",
+        "tourism": "caravan_site",
+        "opening_hours": "Mo-Su 08:00-21:00",
+        "phone": "+34 965 166 960",
+        "website": "https://www.camperareacampellobeach.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4092057,
+          38.3951184
+        ]
+      },
+      "properties": {
+        "id": 1586233392,
+        "osm_type": "way",
+        "name": "Camper Park Alicante",
+        "tourism": "caravan_site",
+        "tents": "no",
+        "phone": "+34611915274",
+        "website": "https://www.camperparkalicante.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5583678,
+          38.2574333
+        ]
+      },
+      "properties": {
+        "id": 1586244791,
+        "osm_type": "way",
+        "name": "Lomas de Balsares Camper Park",
+        "tourism": "caravan_site",
+        "phone": "+34665920191",
+        "website": "http://www.lomasdebalsarescamperpark.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.080003,
+          40.1195422
+        ]
+      },
+      "properties": {
+        "id": 1591849218,
+        "osm_type": "way",
+        "name": "La Cueva de Miravet",
+        "tourism": "guest_house",
+        "website": "http://www.lacuevademiravet.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5727851,
+          39.9480735
+        ]
+      },
+      "properties": {
+        "id": 1595247820,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5283346,
+          38.485001
+        ]
+      },
+      "properties": {
+        "id": 1596146072,
+        "osm_type": "way",
+        "name": "El Molino del Gallo",
+        "tourism": "chalet",
+        "website": "https://elmolinodelgallo.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.103715,
           38.7792395
         ]
@@ -30492,22 +31752,6 @@
         "osm_type": "relation",
         "name": "Casa Rural El Cantó",
         "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.4826706,
-          38.3446448
-        ]
-      },
-      "properties": {
-        "id": 1256496,
-        "osm_type": "relation",
-        "name": "Hotel HOSPES Amérigo",
-        "tourism": "hotel"
       }
     },
     {
@@ -30569,25 +31813,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.0688326,
-          38.6543964
-        ]
-      },
-      "properties": {
-        "id": 5703711,
-        "osm_type": "relation",
-        "name": "Camping La Merced",
-        "tourism": "camp_site",
-        "opening_hours": "Jan-Dec",
-        "phone": "+34 965 830097",
-        "website": "http://www.lamerced.eu"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.3753018,
           39.4731369
         ]
@@ -30598,7 +31823,8 @@
         "name": "Petit Palace Plaza de la Reina",
         "tourism": "hotel",
         "opening_hours": "24/7",
-        "website": "https://www.petitpalace.com/en/petit-palace-plaza-de-la-reina/"
+        "website": "https://www.petitpalace.com/en/hotels/petit-palace-plaza-de-la-reina/",
+        "check_date": "2026-05-21"
       }
     },
     {
@@ -30634,6 +31860,24 @@
         "osm_type": "relation",
         "name": "Europahouse Guardamar",
         "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3809501,
+          39.4507091
+        ]
+      },
+      "properties": {
+        "id": 9148907,
+        "osm_type": "relation",
+        "name": "Almorada Cabins",
+        "tourism": "hostel",
+        "phone": "+34747403533",
+        "website": "https://www.almorada.es/"
       }
     },
     {
@@ -30736,6 +31980,23 @@
         "tourism": "hotel",
         "phone": "+34 960 479 136",
         "website": "https://hotelhelenberger.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3900428,
+          39.4607671
+        ]
+      },
+      "properties": {
+        "id": 12184262,
+        "osm_type": "relation",
+        "name": "Hotel BESTPRICE Valencia",
+        "tourism": "hotel",
+        "website": "https://hotelesbestprice.com/hotel-bestprice-valencia/"
       }
     },
     {

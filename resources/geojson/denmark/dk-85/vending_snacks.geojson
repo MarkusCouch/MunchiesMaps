@@ -16,6 +16,22 @@
         "name": "Region Sjællands Køkkener madautomat Holbæk",
         "vending": "food"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6727415,
+          55.7007399
+        ]
+      },
+      "properties": {
+        "id": 13208569843,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-06-04"
+      }
     }
   ]
 }

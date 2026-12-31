@@ -85,8 +85,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.3368182,
-          46.4613543
+          15.3367986,
+          46.4613101
         ]
       },
       "properties": {
@@ -118,8 +118,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.3900334,
-          46.368521
+          15.3899999,
+          46.3685307
         ]
       },
       "properties": {
@@ -242,8 +242,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.3021912,
-          46.2802962
+          15.3021858,
+          46.2802712
         ]
       },
       "properties": {
@@ -265,25 +265,6 @@
       "properties": {
         "id": 7706957999,
         "osm_type": "node",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.2574225,
-          46.2328255
-        ]
-      },
-      "properties": {
-        "id": 8027662483,
-        "osm_type": "node",
-        "name": "No1 Burger Celje",
-        "opening_hours": "Mo-Fr 10:00-22:00; Sa 15:00-22:00; Su off",
-        "website": "https://www.facebook.com/okrepcevalnica12/?rc=p",
-        "cuisine": "burger",
         "chain": "unknown"
       }
     },
@@ -385,8 +366,10 @@
         "id": 454563155,
         "osm_type": "way",
         "name": "Riza Kebab",
-        "opening_hours": "Su-Th 07:00-11:00; Fr-Sa 07:00-01:00",
+        "opening_hours": "Mo-Th 09:00-23:00; Fr-Sa 09:00-24:00; Su 10:00-23:00",
+        "phone": "+386 31 449 223",
         "cuisine": "kebab",
+        "check_date": "2026-11-07",
         "chain": "unknown"
       }
     },

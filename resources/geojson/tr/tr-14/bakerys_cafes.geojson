@@ -321,6 +321,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.5724954,
+          40.4092342
+        ]
+      },
+      "properties": {
+        "id": 8810965422,
+        "osm_type": "node",
+        "name": "Senem Cafe",
+        "check_date": "2026-09-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           31.5704129,
           40.408265
         ]
@@ -471,14 +487,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.0630138,
-          40.7209177
+          32.0630589,
+          40.7209216
         ]
       },
       "properties": {
         "id": 12140377345,
         "osm_type": "node",
-        "name": "Ekmek Firini"
+        "name": "Öz Köroğlu Odun Fırını"
       }
     },
     {
@@ -531,6 +547,157 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.5705008,
+          40.4087593
+        ]
+      },
+      "properties": {
+        "id": 14021089128,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.2579631,
+          40.6129369
+        ]
+      },
+      "properties": {
+        "id": 14039124213,
+        "osm_type": "node",
+        "name": "Kahve Dünyası",
+        "brand": "Kahve Dünyası",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.0624433,
+          40.7196657
+        ]
+      },
+      "properties": {
+        "id": 14051256446,
+        "osm_type": "node",
+        "name": "Kardeşler Ekmek Fırını"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.1244524,
+          40.7493853
+        ]
+      },
+      "properties": {
+        "id": 14074550828,
+        "osm_type": "node",
+        "name": "Taşkın Kıraathanesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.617717,
+          40.7489848
+        ]
+      },
+      "properties": {
+        "id": 14257050101,
+        "osm_type": "node",
+        "name": "Erpilic Has Ekmek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6181917,
+          40.7340144
+        ]
+      },
+      "properties": {
+        "id": 14264871601,
+        "osm_type": "node",
+        "name": "Lider Ekmek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6114396,
+          40.7520476
+        ]
+      },
+      "properties": {
+        "id": 14316558001,
+        "osm_type": "node",
+        "name": "Fırından"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6144854,
+          40.746069
+        ]
+      },
+      "properties": {
+        "id": 14316558101,
+        "osm_type": "node",
+        "name": "Fırından Express"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.0305902,
+          40.7701568
+        ]
+      },
+      "properties": {
+        "id": 14503428601,
+        "osm_type": "node",
+        "name": "çay salonu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.457178,
+          40.7204206
+        ]
+      },
+      "properties": {
+        "id": 14524828996,
+        "osm_type": "node",
+        "name": "Vakfıkebir Ekmeği"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           31.5258163,
           40.7194197
         ]
@@ -567,7 +734,8 @@
       },
       "properties": {
         "id": 612719109,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "Coffe Lab"
       }
     },
     {
@@ -641,20 +809,6 @@
       },
       "properties": {
         "id": 1162049990,
-        "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          32.0181045,
-          40.6794318
-        ]
-      },
-      "properties": {
-        "id": 1419429261,
         "osm_type": "way"
       }
     }

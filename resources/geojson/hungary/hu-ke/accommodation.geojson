@@ -128,7 +128,8 @@
         "osm_type": "node",
         "name": "Solaris Kemping és Üdülőházak",
         "tourism": "camp_site",
-        "tents": "yes",
+        "tents": "no",
+        "phone": "+36 30 563 5841;+36 34 342 551 (extension 13)",
         "website": "http://www.komthermal.hu/szallas/solaris-kemping-es-udulohazak"
       }
     },
@@ -368,8 +369,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.3245056,
-          47.6535111
+          18.3244509,
+          47.6534609
         ]
       },
       "properties": {
@@ -474,8 +475,10 @@
         "osm_type": "node",
         "name": "Gran-Camping & Bungalow",
         "tourism": "camp_site",
+        "opening_hours": "May 1-Sep 30 Mo-Su 08:00-20:00",
         "tents": "yes",
-        "phone": "+36 33 311 327"
+        "phone": "+36308509525",
+        "website": "https://grancamping.com/"
       }
     },
     {
@@ -1097,7 +1100,8 @@
         "id": 7237290478,
         "osm_type": "node",
         "name": "Arany Elefánt Panzió",
-        "tourism": "motel"
+        "tourism": "motel",
+        "check_date": "2026-07-10"
       }
     },
     {
@@ -1161,7 +1165,8 @@
         "id": 7261470607,
         "osm_type": "node",
         "name": "Decsi család vendégháza",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-07-01"
       }
     },
     {
@@ -1583,7 +1588,7 @@
         "osm_type": "node",
         "name": "Panoráma apartman",
         "tourism": "apartment",
-        "website": "http://www.panoramaapartmanesztergom.hu/"
+        "website": "https://www.panoramaapartmanesztergom.hu/"
       }
     },
     {
@@ -1831,6 +1836,91 @@
         "name": "K4 Vendégház",
         "tourism": "guest_house",
         "contact:website": "https://k4vendeghaz.webnode.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.5634305,
+          47.7098617
+        ]
+      },
+      "properties": {
+        "id": 13957000121,
+        "osm_type": "node",
+        "name": "Dámvadasi vadászház",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1288266,
+          47.742623
+        ]
+      },
+      "properties": {
+        "id": 14023752028,
+        "osm_type": "node",
+        "name": "Karát",
+        "tourism": "hotel",
+        "phone": "+36 34 342 222",
+        "check_date": "2026-07-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1286956,
+          47.7423737
+        ]
+      },
+      "properties": {
+        "id": 14023779873,
+        "osm_type": "node",
+        "name": "Ilona Apartmanház",
+        "tourism": "apartment",
+        "check_date": "2026-07-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.337615,
+          47.6239765
+        ]
+      },
+      "properties": {
+        "id": 14206399898,
+        "osm_type": "node",
+        "name": "Fábián Apartman",
+        "tourism": "apartment",
+        "phone": "+36705835180"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3123462,
+          47.6434698
+        ]
+      },
+      "properties": {
+        "id": 14366603379,
+        "osm_type": "node",
+        "name": "Kossuth apartman",
+        "tourism": "apartment",
+        "contact:website": "https://www.tataapartmanok.hu/?page_id=129"
       }
     },
     {
@@ -2794,7 +2884,8 @@
         "osm_type": "way",
         "name": "Hoffmann Kunyhó-Vadászház",
         "tourism": "guest_house",
-        "website": "http://hunting.parkerdo.hu/hu/?portfolio-item=498"
+        "contact:phone": "+36 33 471 169",
+        "website": "https://parkerdo.hu/vadvilag/vadaszhazak/hoffmann-vadaszhaz/"
       }
     },
     {
@@ -3615,7 +3706,7 @@
         "name": "Thermál Hotel ** & Camping***",
         "tourism": "camp_site",
         "tents": "yes",
-        "website": "http://www.komthermal.hu/home/"
+        "website": "https://www.eurocampings.co.uk/hungary/komarom-esztergom/komarom/thermal-camping-100570/"
       }
     },
     {

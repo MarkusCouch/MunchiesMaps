@@ -151,8 +151,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.3607392,
-          44.3654385
+          19.360772,
+          44.3654707
         ]
       },
       "properties": {
@@ -288,8 +288,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.7066574,
-          44.7489567
+          19.7065743,
+          44.7489338
         ]
       },
       "properties": {
@@ -375,6 +375,73 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.1530238,
+          44.5147727
+        ]
+      },
+      "properties": {
+        "id": 13920324725,
+        "osm_type": "node",
+        "name": "Tadić",
+        "opening_hours": "Mo-Su 06:00-00:00",
+        "phone": "+381 64 2743107",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8197274,
+          44.46694
+        ]
+      },
+      "properties": {
+        "id": 13980423001,
+        "osm_type": "node",
+        "name": "Antigo",
+        "opening_hours": "Mo-Fr 07:00-22:30; Sa-Su 12:00-22:30",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2146355,
+          44.533464
+        ]
+      },
+      "properties": {
+        "id": 14516618002,
+        "osm_type": "node",
+        "name": "Гриль кинг",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.215082,
+          44.5330195
+        ]
+      },
+      "properties": {
+        "id": 14516618003,
+        "osm_type": "node",
+        "name": "Пекара укус",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.2694688,
           44.4982769
         ]
@@ -407,8 +474,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.3607414,
-          44.3659173
+          19.3608492,
+          44.3659633
         ]
       },
       "properties": {

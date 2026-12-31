@@ -146,22 +146,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.0998115,
-          44.0606442
-        ]
-      },
-      "properties": {
-        "id": 9168869408,
-        "osm_type": "node",
-        "name": "Aman",
-        "opening_hours": "Mo-Su 07:00-22:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.4981167,
           44.3654703
         ]
@@ -169,7 +153,8 @@
       "properties": {
         "id": 9855006135,
         "osm_type": "node",
-        "name": "Supermarkt"
+        "name": "Market Jacob",
+        "check_date": "2026-08-11"
       }
     },
     {
@@ -258,7 +243,8 @@
         "id": 12091383580,
         "osm_type": "node",
         "name": "Aman",
-        "opening_hours": "Mo-Su 07:00-22:00"
+        "opening_hours": "Mo-Su 07:00-22:00",
+        "check_date": "2026-08-09"
       }
     },
     {
@@ -298,16 +284,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.1060171,
-          44.0596702
+          22.1000851,
+          44.0784299
         ]
       },
       "properties": {
-        "id": 13476839535,
+        "id": 14030417394,
         "osm_type": "node",
-        "name": "Maxi",
-        "brand": "Maxi",
-        "opening_hours": "Mo-Su 08:00-22:00"
+        "name": "Стокомак",
+        "opening_hours": "Mo-Su 07:30-21:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.0998164,
+          44.078571
+        ]
+      },
+      "properties": {
+        "id": 14063435324,
+        "osm_type": "node",
+        "name": "iDEA",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-15:00"
       }
     },
     {
@@ -416,7 +417,7 @@
       "properties": {
         "id": 1105737819,
         "osm_type": "way",
-        "name": "Т маркет 44",
+        "name": "Т маркет 44 (Текијанка)",
         "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-14:00"
       }
     },
@@ -450,6 +451,23 @@
         "id": 1244832863,
         "osm_type": "way",
         "name": "Tekijanka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1058125,
+          44.0597992
+        ]
+      },
+      "properties": {
+        "id": 1540342777,
+        "osm_type": "way",
+        "name": "Maxi",
+        "brand": "Maxi",
+        "opening_hours": "Mo-Su 08:00-22:00"
       }
     }
   ]

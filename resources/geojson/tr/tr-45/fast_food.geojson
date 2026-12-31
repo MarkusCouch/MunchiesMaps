@@ -372,8 +372,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3778063,
-          38.6102878
+          27.3777684,
+          38.6102833
         ]
       },
       "properties": {
@@ -698,6 +698,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.3817208,
+          38.6099349
+        ]
+      },
+      "properties": {
+        "id": 13507378255,
+        "osm_type": "node",
+        "name": "Öncü Döner",
+        "cuisine": "diner",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.4289498,
           38.6142069
         ]
@@ -706,6 +723,132 @@
         "id": 13516584247,
         "osm_type": "node",
         "name": "Atom Kokoreç",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8368169,
+          38.9166377
+        ]
+      },
+      "properties": {
+        "id": 13816192581,
+        "osm_type": "node",
+        "name": "BONKÖR APERATİF",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "phone": "+90 535 514 58 45",
+        "website": "https://www.instagram.com/bonkoraperatif",
+        "operator": "BONKÖR APERATİF",
+        "cuisine": "turkish",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3905974,
+          38.6135343
+        ]
+      },
+      "properties": {
+        "id": 14097545160,
+        "osm_type": "node",
+        "name": "Zeliş Abla Çiğ Köfte",
+        "cuisine": "turkish",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.390949,
+          38.6136817
+        ]
+      },
+      "properties": {
+        "id": 14097545161,
+        "osm_type": "node",
+        "name": "Komagene",
+        "brand": "Komagene",
+        "brand:wikidata": "Q108919263",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.381749,
+          38.6097458
+        ]
+      },
+      "properties": {
+        "id": 14107563675,
+        "osm_type": "node",
+        "name": "Komagene",
+        "brand": "Komagene",
+        "brand:wikidata": "Q108919263",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3817611,
+          38.6096389
+        ]
+      },
+      "properties": {
+        "id": 14107563677,
+        "osm_type": "node",
+        "name": "Odundan",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3760027,
+          38.6325992
+        ]
+      },
+      "properties": {
+        "id": 14329260609,
+        "osm_type": "node",
+        "name": "Golden Fingers",
+        "cuisine": "burger",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7067549,
+          38.4939751
+        ]
+      },
+      "properties": {
+        "id": 14518991001,
+        "osm_type": "node",
+        "name": "Komagene çiğ köfte",
         "chain": "unknown"
       }
     },

@@ -316,6 +316,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.9468273,
+          45.1501078
+        ]
+      },
+      "properties": {
+        "id": 13992193592,
+        "osm_type": "node",
+        "name": "BOSO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9486679,
+          45.1496863
+        ]
+      },
+      "properties": {
+        "id": 13992193593,
+        "osm_type": "node",
+        "name": "BOSO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.7976595,
           45.298286
         ]
@@ -556,8 +586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.9528491,
-          45.3754791
+          18.9528539,
+          45.3754383
         ]
       },
       "properties": {
@@ -722,6 +752,22 @@
         "osm_type": "way",
         "name": "Kaufland",
         "brand": "Kaufland"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.8184697,
+          45.2874246
+        ]
+      },
+      "properties": {
+        "id": 1572317418,
+        "osm_type": "way",
+        "name": "EuroSpin",
+        "brand": "EuroSpin"
       }
     }
   ]

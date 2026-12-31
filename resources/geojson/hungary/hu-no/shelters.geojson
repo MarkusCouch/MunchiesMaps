@@ -99,22 +99,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.9674081,
-          47.9219771
-        ]
-      },
-      "properties": {
-        "id": 4165953389,
-        "osm_type": "node",
-        "name": "Szénpataki kulcsosház",
-        "operator": "Ipoly Erdő Zrt. Királyréti Erdészete"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.5851941,
           47.9377924
         ]
@@ -232,6 +216,21 @@
         "osm_type": "node",
         "shelter_type": "weather_shelter",
         "bench": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6016908,
+          48.1859203
+        ]
+      },
+      "properties": {
+        "id": 13918387022,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
       }
     },
     {

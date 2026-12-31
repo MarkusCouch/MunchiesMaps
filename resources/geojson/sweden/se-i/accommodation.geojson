@@ -64,7 +64,7 @@
         "osm_type": "node",
         "name": "Kalk Hotel",
         "tourism": "hotel",
-        "phone": "+46-498-20 33 13",
+        "phone": "+46 498 20 33 13",
         "website": "https://www.kalkhotel.se/"
       }
     },
@@ -217,7 +217,8 @@
         "id": 559420065,
         "osm_type": "node",
         "name": "Smakrike Logi",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-09"
       }
     },
     {
@@ -234,7 +235,7 @@
         "osm_type": "node",
         "name": "Visby fängelse",
         "tourism": "hostel",
-        "check_date": "2024-03-06"
+        "check_date": "2026-07-08"
       }
     },
     {
@@ -461,7 +462,7 @@
         "osm_type": "node",
         "name": "Gutestugan/Stenkumla vandrarhem",
         "tourism": "hostel",
-        "phone": "+46-498-27 10 53"
+        "phone": "+46 498 27 10 53"
       }
     },
     {
@@ -478,7 +479,7 @@
         "osm_type": "node",
         "name": "hablingbo vandrarhem",
         "tourism": "hostel",
-        "phone": "+46-498-48 71 61"
+        "phone": "+46 498 48 71 61"
       }
     },
     {
@@ -528,6 +529,7 @@
         "osm_type": "node",
         "name": "Djupvik Hotell & Restaurang",
         "tourism": "hotel",
+        "phone": "+46 498 24 42 72",
         "website": "https://www.djupvikhotel.com/"
       }
     },
@@ -610,7 +612,7 @@
         "osm_type": "node",
         "name": "Donners Hotel",
         "tourism": "hotel",
-        "phone": "+46-498-259890",
+        "phone": "+46 498 25 98 90",
         "website": "https://www.donnershotell.se/",
         "check_date": "2025-06-02"
       }
@@ -977,7 +979,7 @@
         "osm_type": "node",
         "name": "Hotell Repet",
         "tourism": "hotel",
-        "phone": "0498-20 33 00",
+        "phone": "+46 498 20 33 00",
         "website": "https://hotellrepet.se/",
         "check_date": "2025-05-31"
       }
@@ -1063,8 +1065,42 @@
         "osm_type": "node",
         "name": "Tofta Strandpensionat",
         "tourism": "hotel",
-        "phone": "+46-498-29 70 60",
+        "phone": "+46 498 29 70 60",
         "website": "https://toftastrand.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.7624178,
+          57.6187542
+        ]
+      },
+      "properties": {
+        "id": 13983513159,
+        "osm_type": "node",
+        "name": "Vitvikens Café & Camping",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://vitviken.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1509144,
+          57.4206885
+        ]
+      },
+      "properties": {
+        "id": 14080592084,
+        "osm_type": "node",
+        "name": "The Greathouse Project",
+        "tourism": "apartment"
       }
     },
     {
@@ -1113,8 +1149,9 @@
       "properties": {
         "id": 315908934,
         "osm_type": "way",
-        "name": "Scandic Visby",
-        "tourism": "hotel"
+        "name": "Quality Hotel Visby",
+        "tourism": "hotel",
+        "website": "https://www.strawberry.se/hotell/sverige/visby/quality-hotel-visby/"
       }
     },
     {
@@ -1157,8 +1194,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.3082322,
-          57.6554807
+          18.307082,
+          57.6545287
         ]
       },
       "properties": {
@@ -1218,7 +1255,7 @@
         "osm_type": "way",
         "name": "Kustparken B&B",
         "tourism": "guest_house",
-        "phone": "+46 (0)70-3530412",
+        "phone": "+46 70 353 04 12",
         "website": "https://www.kustparken.se/",
         "check_date": "2025-07-18"
       }
@@ -1289,7 +1326,7 @@
         "name": "Solhaga",
         "tourism": "camp_site",
         "phone": "+46 703423117",
-        "website": "http://solhagacamping.se/"
+        "website": "https://solhagacamping.se/"
       }
     },
     {
@@ -1372,7 +1409,8 @@
         "id": 546620046,
         "osm_type": "way",
         "name": "STF Vandrarhem Ljugarn",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-07-10"
       }
     },
     {
@@ -1664,7 +1702,7 @@
         "name": "Sandvikens camping",
         "tourism": "camp_site",
         "opening_hours": "Mo-Su 09:00-18:00",
-        "phone": "+46 498-523 95",
+        "phone": "+46 498 523 95",
         "website": "https://ostergarnstrand.se/"
       }
     },
@@ -1682,7 +1720,7 @@
         "osm_type": "way",
         "name": "Ihre Gård",
         "tourism": "hostel",
-        "phone": "+46 498-23 23 00",
+        "phone": "+46 498 23 23 00",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-ihre-gard-hostel/"
       }
     },
@@ -1700,7 +1738,7 @@
         "osm_type": "way",
         "name": "Ihre Gård",
         "tourism": "hostel",
-        "phone": "+46 498-23 23 00",
+        "phone": "+46 498 23 23 00",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-ihre-gard-hostel/"
       }
     },
@@ -1718,7 +1756,7 @@
         "osm_type": "way",
         "name": "Ihre Gård",
         "tourism": "hostel",
-        "phone": "+46 498-23 23 00",
+        "phone": "+46 498 23 23 00",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-ihre-gard-hostel/"
       }
     },
@@ -1736,7 +1774,7 @@
         "osm_type": "way",
         "name": "Ihre Gård",
         "tourism": "hostel",
-        "phone": "+46 498-23 23 00",
+        "phone": "+46 498 23 23 00",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-ihre-gard-hostel/"
       }
     },
@@ -1754,7 +1792,7 @@
         "osm_type": "way",
         "name": "Ihre Gård",
         "tourism": "hostel",
-        "phone": "+46 498-23 23 00",
+        "phone": "+46 498 23 23 00",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-ihre-gard-hostel/"
       }
     },
@@ -1772,7 +1810,7 @@
         "osm_type": "way",
         "name": "Ihre Gård",
         "tourism": "hostel",
-        "phone": "+46 498-23 23 00",
+        "phone": "+46 498 23 23 00",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-ihre-gard-hostel/"
       }
     },
@@ -1790,7 +1828,7 @@
         "osm_type": "way",
         "name": "Ihre Gård",
         "tourism": "hostel",
-        "phone": "+46 498-23 23 00",
+        "phone": "+46 498 23 23 00",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-ihre-gard-hostel/"
       }
     },
@@ -1808,7 +1846,7 @@
         "osm_type": "way",
         "name": "Ihre Gård",
         "tourism": "hostel",
-        "phone": "+46 498-23 23 00",
+        "phone": "+46 498 23 23 00",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-ihre-gard-hostel/"
       }
     },
@@ -1826,7 +1864,7 @@
         "osm_type": "way",
         "name": "Ihre Gård",
         "tourism": "hostel",
-        "phone": "+46 498-23 23 00",
+        "phone": "+46 498 23 23 00",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-ihre-gard-hostel/"
       }
     },
@@ -1844,7 +1882,7 @@
         "osm_type": "way",
         "name": "Ihre Gård",
         "tourism": "hostel",
-        "phone": "+46 498-23 23 00",
+        "phone": "+46 498 23 23 00",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-ihre-gard-hostel/"
       }
     },
@@ -1862,7 +1900,7 @@
         "osm_type": "way",
         "name": "Ihre Gård",
         "tourism": "hostel",
-        "phone": "+46 498-23 23 00",
+        "phone": "+46 498 23 23 00",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-ihre-gard-hostel/"
       }
     },
@@ -1880,7 +1918,7 @@
         "osm_type": "way",
         "name": "STF Bunge/Fårösund Vandrarhem",
         "tourism": "hostel",
-        "phone": "+46-498221490",
+        "phone": "+46 498 22 14 90",
         "website": "https://www.swedishtouristassociation.com/facilities/stf-bungefarosund-hostel/"
       }
     },
@@ -1898,7 +1936,7 @@
         "osm_type": "way",
         "name": "Ljugarns Camping och Semesterby",
         "tourism": "camp_site",
-        "phone": "+460498493117",
+        "phone": "+46 498 49 31 17",
         "website": "https://www.semesterby.se/"
       }
     },
@@ -1916,27 +1954,8 @@
         "osm_type": "way",
         "name": "Fide Äventyrsby & Camping",
         "tourism": "camp_site",
-        "phone": "+46 498 - 21 30 00",
+        "phone": "+46 498 21 30 00",
         "website": "https://www.fideaventyrsby.se/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.2559138,
-          57.0319303
-        ]
-      },
-      "properties": {
-        "id": 1083462558,
-        "osm_type": "way",
-        "name": "Burgsviks Camping",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "phone": "+46 73 679 80 81",
-        "website": "http://www.burgsvikscamping.se/"
       }
     },
     {
@@ -2030,11 +2049,9 @@
       "properties": {
         "id": 1163078106,
         "osm_type": "way",
-        "name": "Strandskogens camping",
+        "name": "Sudersand Caravan Area",
         "tourism": "caravan_site",
-        "tents": "no",
-        "phone": "+46 498-22 35 36",
-        "website": "https://www.sudersand.se/vara-boenden/camping/strandcampingen/"
+        "tents": "no"
       }
     },
     {
@@ -2049,11 +2066,8 @@
       "properties": {
         "id": 1163078107,
         "osm_type": "way",
-        "name": "Strandcampingen tältcampingen",
         "tourism": "camp_site",
-        "tents": "only",
-        "phone": "+46 498-22 35 36",
-        "website": "https://www.sudersand.se/vara-boenden/taltcamping/"
+        "tents": "only"
       }
     },
     {
@@ -2101,7 +2115,7 @@
       "properties": {
         "id": 1358332507,
         "osm_type": "way",
-        "name": "Scandic Visby",
+        "name": "Scandic Hotels",
         "tourism": "hotel"
       }
     },

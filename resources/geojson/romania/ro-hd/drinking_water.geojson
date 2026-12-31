@@ -331,7 +331,10 @@
       },
       "properties": {
         "id": 6807985586,
-        "osm_type": "node"
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no"
       }
     },
     {
@@ -775,21 +778,7 @@
       "properties": {
         "id": 12959085415,
         "osm_type": "node",
-        "name": "Strumień"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.8800677,
-          45.4068426
-        ]
-      },
-      "properties": {
-        "id": 13045404598,
-        "osm_type": "node"
+        "fee": "no"
       }
     },
     {

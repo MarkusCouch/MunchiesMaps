@@ -307,10 +307,10 @@
       "properties": {
         "id": 386579894,
         "osm_type": "node",
-        "name": "City Living Schøller hotel",
+        "name": "Villa Nord",
         "tourism": "hotel",
-        "phone": "+47 73 87 08 00",
-        "website": "https://www.cityliving.no/no/vare-hoteller/city-living-scholler-hotel-trondheim"
+        "phone": "+47 33 29 22 20",
+        "website": "https://villanord.no"
       }
     },
     {
@@ -398,8 +398,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.4847213,
-          63.792634
+          11.4849868,
+          63.7923109
         ]
       },
       "properties": {
@@ -1482,7 +1482,7 @@
         "osm_type": "node",
         "name": "Strømnes",
         "tourism": "guest_house",
-        "website": "http://www.stromnes-inderoy.no/"
+        "website": "https://oldefarsgjestehus.no/"
       }
     },
     {
@@ -1808,8 +1808,7 @@
         "osm_type": "node",
         "name": "Gipling Caravan & Fritid",
         "tourism": "camp_site",
-        "phone": "+47 91 31 29 27;+47 99 24 70 05",
-        "website": "http://www.giplingcaravan.no"
+        "phone": "+47 91312927;+47 99247005"
       }
     },
     {
@@ -1935,7 +1934,7 @@
         "name": "Hitra Camping og Kro",
         "tourism": "camp_site",
         "phone": "+47 72 44 37 30",
-        "website": "http://www.hitracamping.com"
+        "website": "https://www.hitracamping.com/"
       }
     },
     {
@@ -2006,7 +2005,7 @@
         "name": "Korsnes Camping",
         "tourism": "camp_site",
         "phone": "+47 95 91 47 13",
-        "website": "http://www.korsnescamping.com"
+        "website": "https://www.korsnes-camping.com/"
       }
     },
     {
@@ -2149,7 +2148,7 @@
         "name": "Lilleøen Gård",
         "tourism": "camp_site",
         "phone": "+47 74 28 21 24;+47 91 38 07 87",
-        "website": "http://www.lilleoen.com"
+        "website": "https://www.lilleoen.com/"
       }
     },
     {
@@ -2167,7 +2166,7 @@
         "name": "Lundamo Camping",
         "tourism": "camp_site",
         "phone": "+47 97 60 87 35",
-        "website": "http://www.lundamocamping.no"
+        "website": "https://lundamocamping.no/"
       }
     },
     {
@@ -2247,8 +2246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.082135,
-          62.964937
+          12.0821874,
+          62.9647581
         ]
       },
       "properties": {
@@ -2383,7 +2382,7 @@
         "tourism": "guest_house",
         "tents": "yes",
         "phone": "+47 72 59 61 50",
-        "website": "http://www.sandmoen.no"
+        "website": "https://sandmoen.no/"
       }
     },
     {
@@ -2993,7 +2992,10 @@
       "properties": {
         "id": 4485145810,
         "osm_type": "node",
-        "tourism": "alpine_hut"
+        "name": "Lyngli",
+        "tourism": "alpine_hut",
+        "website": "https://koiene.org.ntnu.no/koiene/koiene.php?k=lyngli",
+        "check_date": "2026-08-22"
       }
     },
     {
@@ -3080,7 +3082,7 @@
         "tourism": "hotel",
         "phone": "+47 73 80 08 00",
         "website": "https://britannia.no/",
-        "check_date": "2023-07-28"
+        "check_date": "2026-07-11"
       }
     },
     {
@@ -4028,7 +4030,8 @@
         "id": 6817570379,
         "osm_type": "node",
         "name": "IMI Stølen",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "website": "https://imistolen.no/"
       }
     },
     {
@@ -4107,11 +4110,11 @@
       "properties": {
         "id": 6817570384,
         "osm_type": "node",
-        "name": "Solheim pensjonat",
+        "name": "Voi Voi Bed & Breakfast",
         "tourism": "guest_house",
         "phone": "+47 95 52 37 06",
-        "website": "https://www.solheimpensjonat.no",
-        "check_date": "2025-07-19"
+        "website": "https://www.voi-voi.no",
+        "check_date": "2026-07-04"
       }
     },
     {
@@ -6659,7 +6662,7 @@
         "osm_type": "node",
         "name": "Gumdal Farm",
         "tourism": "hostel",
-        "website": "http://www.gumdal.no/"
+        "website": "https://gumdal.no/"
       }
     },
     {
@@ -6676,7 +6679,7 @@
         "osm_type": "node",
         "name": "Gumdal Farm",
         "tourism": "hostel",
-        "website": "http://www.gumdal.no/"
+        "website": "https://gumdal.no/"
       }
     },
     {
@@ -6957,6 +6960,105 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.0557736,
+          63.6643301
+        ]
+      },
+      "properties": {
+        "id": 13960824037,
+        "osm_type": "node",
+        "name": "Ådalsvollen Retreat",
+        "tourism": "chalet",
+        "website": "https://aadalsvollenretreat.no/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0555496,
+          63.6645985
+        ]
+      },
+      "properties": {
+        "id": 13960824038,
+        "osm_type": "node",
+        "name": "Ådalsvollen Pilegrimlodge",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9211032,
+          63.5491006
+        ]
+      },
+      "properties": {
+        "id": 14051306992,
+        "osm_type": "node",
+        "name": "Petterhavna båtforening",
+        "tourism": "camp_site",
+        "phone": "+4790156247",
+        "website": "https://petterhavna.no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8458161,
+          62.4821361
+        ]
+      },
+      "properties": {
+        "id": 14170692694,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2987256,
+          63.3986144
+        ]
+      },
+      "properties": {
+        "id": 14245145543,
+        "osm_type": "node",
+        "name": "BUL-hytta",
+        "tourism": "chalet",
+        "website": "https://bulinidaros.webnode.page/informasjon-om-hytta/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4756033,
+          63.3911268
+        ]
+      },
+      "properties": {
+        "id": 14268022459,
+        "osm_type": "node",
+        "name": "Tømmerholtdammen",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.0903652,
           62.9611991
         ]
@@ -7014,11 +7116,12 @@
       "properties": {
         "id": 75923474,
         "osm_type": "way",
-        "name": "Øysand",
+        "name": "Øysand Camping",
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+47 72 87 24 15",
-        "website": "https://www.oysandcamping.no/"
+        "website": "https://www.oysandcamping.no/",
+        "check_date": "2026-07-21"
       }
     },
     {
@@ -7054,7 +7157,8 @@
         "name": "Scandic Nidelven",
         "tourism": "hotel",
         "phone": "+47 73 56 80 00",
-        "website": "http://www.ricanidelven.no"
+        "website": "http://www.ricanidelven.no",
+        "check_date": "2026-10-03"
       }
     },
     {
@@ -7248,7 +7352,7 @@
         "osm_type": "way",
         "name": "Clarion Hotel Trondheim",
         "tourism": "hotel",
-        "website": "https://www.nordicchoicehotels.no/hotell/norge/trondheim/clarion-hotel-trondheim/?utm_campaign=regular-pictures&utm_medium=organic&utm_source=googlemybusiness",
+        "website": "https://www.nordicchoicehotels.no/hotell/norge/trondheim/clarion-hotel-trondheim/",
         "check_date": "2025-06-23"
       }
     },
@@ -8152,7 +8256,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.742839,
+          11.7427917,
           64.1401185
         ]
       },
@@ -8161,6 +8265,7 @@
         "osm_type": "way",
         "name": "Kvam Motell & Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+47 74 14 97 30",
         "website": "http://www.kvammotell.no"
       }
@@ -8243,8 +8348,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.7423478,
-          63.6998343
+          9.7414515,
+          63.6993068
         ]
       },
       "properties": {
@@ -8254,7 +8359,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+47 72 52 14 70",
-        "website": "http://www.austraat.no"
+        "website": "https://www.austraatt.no"
       }
     },
     {
@@ -8269,7 +8374,9 @@
       "properties": {
         "id": 477680933,
         "osm_type": "way",
-        "tourism": "camp_site"
+        "name": "IMI Stølen",
+        "tourism": "camp_site",
+        "website": "https://imistolen.no/"
       }
     },
     {
@@ -8348,7 +8455,9 @@
       "properties": {
         "id": 529802397,
         "osm_type": "way",
-        "tourism": "camp_site"
+        "name": "Øysand Camping",
+        "tourism": "camp_site",
+        "check_date": "2026-07-21"
       }
     },
     {
@@ -8759,8 +8868,12 @@
       "properties": {
         "id": 688152510,
         "osm_type": "way",
+        "name": "Dora bobilplass",
         "tourism": "caravan_site",
-        "tents": "no"
+        "opening_hours": "24/7",
+        "tents": "no",
+        "website": "https://www.campcation.com/campsite/dora/?lat=63.4305149&lng=10.3950528",
+        "check_date": "2026-07-21"
       }
     },
     {
@@ -9196,7 +9309,7 @@
         "name": "Namsen Fishing Camp / Utheim Gård",
         "tourism": "camp_site",
         "phone": "+47 74 28 21 94;+47 91 39 31 00",
-        "website": "http://www.namsen.no"
+        "website": "https://www.namsen.no/"
       }
     },
     {
@@ -9409,7 +9522,7 @@
         "name": "Heggli Urtehage",
         "tourism": "apartment",
         "phone": "+47 73 85 53 89",
-        "website": "www.heggliurtehage.no"
+        "website": "https://www.heggliurtehage.no/"
       }
     },
     {
@@ -10089,7 +10202,11 @@
       "properties": {
         "id": 1086642652,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "Lade bobilplass",
+        "tourism": "caravan_site",
+        "opening_hours": "24/7",
+        "website": "https://www.campcation.com/campsite/lade/?lat=63.4305149&lng=10.3950528",
+        "check_date": "2026-07-21"
       }
     },
     {
@@ -10498,7 +10615,7 @@
         "type": "Point",
         "coordinates": [
           11.5891598,
-          64.8719179
+          64.8719123
         ]
       },
       "properties": {
@@ -10565,6 +10682,21 @@
         "name": "Midtkil Camping",
         "tourism": "camp_site",
         "phone": "+47 41 69 28 04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0821746,
+          62.940702
+        ]
+      },
+      "properties": {
+        "id": 20707963,
+        "osm_type": "relation",
+        "tourism": "camp_site"
       }
     }
   ]

@@ -79,6 +79,22 @@
         "osm_type": "node",
         "vending": "water"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.183811,
+          41.7887861
+        ]
+      },
+      "properties": {
+        "id": 14338101564,
+        "osm_type": "node",
+        "vending": "water",
+        "operator": "Comune di San Pietro Avellana"
+      }
     }
   ]
 }

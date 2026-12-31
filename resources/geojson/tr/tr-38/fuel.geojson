@@ -448,7 +448,10 @@
       },
       "properties": {
         "id": 6156546274,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Shell",
+        "brand": "Shell",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -463,8 +466,9 @@
       "properties": {
         "id": 6156546277,
         "osm_type": "node",
-        "name": "BP",
-        "brand": "BP"
+        "name": "Petrol Ofisi",
+        "brand": "BP",
+        "check_date": "2026-06-16"
       }
     },
     {
@@ -948,20 +952,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.5617658,
-          38.7140501
-        ]
-      },
-      "properties": {
-        "id": 9144692760,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           35.5431944,
           38.7431846
         ]
@@ -1193,8 +1183,9 @@
       "properties": {
         "id": 9252805481,
         "osm_type": "node",
-        "name": "Shell timüçinler",
-        "brand": "Shell"
+        "name": "Shell",
+        "brand": "Shell",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -1351,7 +1342,8 @@
         "id": 9252822259,
         "osm_type": "node",
         "name": "Shell",
-        "brand": "Shell"
+        "brand": "Shell",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -2431,7 +2423,8 @@
         "id": 9269344755,
         "osm_type": "node",
         "name": "Shell",
-        "brand": "Shell"
+        "brand": "Shell",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -2548,7 +2541,8 @@
         "id": 9273800792,
         "osm_type": "node",
         "name": "Shell",
-        "brand": "Shell"
+        "brand": "Shell",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -2592,7 +2586,8 @@
         "id": 9273800805,
         "osm_type": "node",
         "name": "Shell",
-        "brand": "Shell"
+        "brand": "Shell",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -3003,7 +2998,10 @@
       },
       "properties": {
         "id": 9280107284,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Shell",
+        "brand": "Shell",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -3011,15 +3009,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.5560916,
-          38.7048757
+          35.5560682,
+          38.7049206
         ]
       },
       "properties": {
         "id": 9280107294,
         "osm_type": "node",
-        "name": "Total Petrol",
-        "brand": "Total"
+        "name": "Opet",
+        "brand": "Opet"
       }
     },
     {
@@ -3213,6 +3211,239 @@
       "properties": {
         "id": 12680353292,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8870634,
+          38.9585631
+        ]
+      },
+      "properties": {
+        "id": 13891620486,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5617663,
+          38.7140726
+        ]
+      },
+      "properties": {
+        "id": 14129632217,
+        "osm_type": "node",
+        "name": "Petrol Ofisi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.476171,
+          38.723421
+        ]
+      },
+      "properties": {
+        "id": 14481871101,
+        "osm_type": "node",
+        "name": "Shell",
+        "brand": "Shell",
+        "opening_hours": "24/7",
+        "check_date": "2026-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.480704,
+          38.730337
+        ]
+      },
+      "properties": {
+        "id": 14481871201,
+        "osm_type": "node",
+        "name": "Shell",
+        "brand": "Shell",
+        "opening_hours": "24/7",
+        "check_date": "2026-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.432179,
+          38.693873
+        ]
+      },
+      "properties": {
+        "id": 14481871304,
+        "osm_type": "node",
+        "name": "Aytemiz",
+        "brand": "Aytemiz",
+        "check_date": "2026-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4136,
+          38.7633
+        ]
+      },
+      "properties": {
+        "id": 14481871401,
+        "osm_type": "node",
+        "name": "Shell",
+        "brand": "Shell",
+        "opening_hours": "24/7",
+        "check_date": "2026-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.472762,
+          38.714435
+        ]
+      },
+      "properties": {
+        "id": 14481871403,
+        "osm_type": "node",
+        "name": "Aytemiz",
+        "brand": "Aytemiz",
+        "check_date": "2026-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.460847,
+          38.769723
+        ]
+      },
+      "properties": {
+        "id": 14481871404,
+        "osm_type": "node",
+        "name": "Aytemiz",
+        "brand": "Aytemiz",
+        "check_date": "2026-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4355,
+          38.7372
+        ]
+      },
+      "properties": {
+        "id": 14481875701,
+        "osm_type": "node",
+        "name": "Aytemiz",
+        "brand": "Aytemiz",
+        "check_date": "2026-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.537448,
+          38.696718
+        ]
+      },
+      "properties": {
+        "id": 14481875801,
+        "osm_type": "node",
+        "name": "Aytemiz",
+        "brand": "Aytemiz",
+        "check_date": "2026-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4412306,
+          38.6957314
+        ]
+      },
+      "properties": {
+        "id": 1514471807,
+        "osm_type": "way",
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4881546,
+          38.744695
+        ]
+      },
+      "properties": {
+        "id": 1516602927,
+        "osm_type": "way",
+        "name": "BP",
+        "brand": "BP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5729566,
+          38.7075737
+        ]
+      },
+      "properties": {
+        "id": 1533216494,
+        "osm_type": "way",
+        "name": "Aytemiz",
+        "brand": "Aytemiz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5729068,
+          38.7076394
+        ]
+      },
+      "properties": {
+        "id": 1533216496,
+        "osm_type": "way",
+        "name": "Aytemiz",
+        "brand": "Aytemiz"
       }
     }
   ]

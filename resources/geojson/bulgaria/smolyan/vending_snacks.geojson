@@ -51,8 +51,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.3516345,
-          41.6341644
+          24.3515186,
+          41.6341719
         ]
       },
       "properties": {
@@ -74,6 +74,97 @@
         "id": 13446152141,
         "osm_type": "node",
         "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1627552,
+          41.6634956
+        ]
+      },
+      "properties": {
+        "id": 14162610947,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1590427,
+          41.6468132
+        ]
+      },
+      "properties": {
+        "id": 14162611038,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1591359,
+          41.6466974
+        ]
+      },
+      "properties": {
+        "id": 14162611039,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1597434,
+          41.6462385
+        ]
+      },
+      "properties": {
+        "id": 14162611048,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3971019,
+          41.7421543
+        ]
+      },
+      "properties": {
+        "id": 14222328127,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1627458,
+          41.6490659
+        ]
+      },
+      "properties": {
+        "id": 14283985608,
+        "osm_type": "node",
+        "vending": "milk",
+        "operator": "Млечна Капка"
       }
     }
   ]

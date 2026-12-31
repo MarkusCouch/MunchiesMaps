@@ -305,8 +305,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.8098056,
-          41.096794
+          -7.8097832,
+          41.0968034
         ]
       },
       "properties": {
@@ -430,6 +430,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -7.8541866,
+          40.5291232
+        ]
+      },
+      "properties": {
+        "id": 13844067429,
+        "osm_type": "node",
+        "name": "King Kebab & Pizza",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -7.8113243,
           41.1002206
         ]
@@ -537,6 +554,65 @@
         "brand": "Burger King",
         "opening_hours": "Mo-Th,Su 11:00-23:00; Fr,Sa 11:00-00:00",
         "website": "https://www.burgerking.pt/pt/store-locator/store/restaurant_242073",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
+        "chain": "burger_king"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0876421,
+          40.5302153
+        ]
+      },
+      "properties": {
+        "id": 1541097101,
+        "osm_type": "way",
+        "name": "McDonald's",
+        "brand": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "cuisine": "burger",
+        "chain": "mcdonalds"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9102345,
+          40.6737704
+        ]
+      },
+      "properties": {
+        "id": 1541097111,
+        "osm_type": "way",
+        "name": "McDonald's",
+        "brand": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "cuisine": "burger",
+        "chain": "mcdonalds"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0882689,
+          40.5275985
+        ]
+      },
+      "properties": {
+        "id": 1594607940,
+        "osm_type": "way",
+        "name": "Burger King",
+        "brand": "Burger King",
+        "opening_hours": "Mo-Su 11:00-00:00",
+        "website": "https://www.burgerking.pt/pt/store-locator/store/restaurant_",
         "brand:wikidata": "Q177054",
         "cuisine": "burger",
         "chain": "burger_king"

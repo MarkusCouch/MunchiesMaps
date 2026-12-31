@@ -152,8 +152,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.705522,
-          44.7496567
+          19.7054971,
+          44.7496383
         ]
       },
       "properties": {
@@ -1046,7 +1046,8 @@
         "id": 10604798032,
         "osm_type": "node",
         "name": "IDEA",
-        "brand": "IDEA"
+        "brand": "IDEA",
+        "opening_hours": "Mo-Su 07:00-22:00"
       }
     },
     {
@@ -1378,6 +1379,54 @@
         "name": "Аман",
         "brand": "Аман",
         "opening_hours": "Mo-Su 07:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6872935,
+          44.752297
+        ]
+      },
+      "properties": {
+        "id": 13797332801,
+        "osm_type": "node",
+        "name": "Gomex",
+        "opening_hours": "Mo-Su 07:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4795974,
+          44.8346005
+        ]
+      },
+      "properties": {
+        "id": 13881307801,
+        "osm_type": "node",
+        "name": "Мој киоск",
+        "brand": "Мој киоск"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1530851,
+          44.5151073
+        ]
+      },
+      "properties": {
+        "id": 13920324722,
+        "osm_type": "node",
+        "name": "Purić",
+        "opening_hours": "Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 07:00-21:00"
       }
     },
     {

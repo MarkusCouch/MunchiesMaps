@@ -57,23 +57,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.1540038,
-          42.0233957
-        ]
-      },
-      "properties": {
-        "id": 4461580390,
-        "osm_type": "node",
-        "name": "A101",
-        "brand": "A101",
-        "opening_hours": "Mo-Su 09:00-21:30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           35.1523095,
           42.0269996
         ]
@@ -124,22 +107,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.1478156,
-          42.0250914
-        ]
-      },
-      "properties": {
-        "id": 5832287486,
-        "osm_type": "node",
-        "name": "Şok",
-        "brand": "Şok"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           34.585433,
           41.9482
         ]
@@ -166,6 +133,22 @@
         "osm_type": "node",
         "name": "Şok",
         "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1590504,
+          42.0208087
+        ]
+      },
+      "properties": {
+        "id": 13988392618,
+        "osm_type": "node",
+        "name": "Migros",
+        "brand": "Migros"
       }
     }
   ]

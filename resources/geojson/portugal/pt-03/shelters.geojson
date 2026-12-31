@@ -6,6 +6,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.1415678,
+          41.7332104
+        ]
+      },
+      "properties": {
+        "id": 1678000030,
+        "osm_type": "node",
+        "name": "Abrigo",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -8.3758371,
           41.5543165
         ]
@@ -20,8 +36,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.1072155,
-          41.7397223
+          -8.1073127,
+          41.7396818
         ]
       },
       "properties": {
@@ -111,6 +127,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.1081019,
+          41.7410903
+        ]
+      },
+      "properties": {
+        "id": 14245294657,
+        "osm_type": "node",
+        "name": "Cabana de Entre Águas",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -8.1303677,
           41.7408359
         ]
@@ -127,8 +159,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.1072984,
-          41.7328037
+          -8.1072997,
+          41.7328147
         ]
       },
       "properties": {
@@ -346,8 +378,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.1824171,
-          41.8089501
+          -8.182394,
+          41.8090316
         ]
       },
       "properties": {
@@ -401,6 +433,21 @@
         "id": 807914521,
         "osm_type": "way",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.1249338,
+          41.6832779
+        ]
+      },
+      "properties": {
+        "id": 891728109,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
       }
     },
     {

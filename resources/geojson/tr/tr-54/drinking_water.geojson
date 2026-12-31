@@ -172,6 +172,235 @@
         "id": 13718945201,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.6520591,
+          40.6243148
+        ]
+      },
+      "properties": {
+        "id": 13907802472,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.6552882,
+          40.625211
+        ]
+      },
+      "properties": {
+        "id": 13907802478,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7451814,
+          40.7953516
+        ]
+      },
+      "properties": {
+        "id": 14084691000,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7419625,
+          40.7952787
+        ]
+      },
+      "properties": {
+        "id": 14084725754,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7266819,
+          40.7839744
+        ]
+      },
+      "properties": {
+        "id": 14084732357,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7334865,
+          40.7907503
+        ]
+      },
+      "properties": {
+        "id": 14084733225,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7454807,
+          40.7968371
+        ]
+      },
+      "properties": {
+        "id": 14084733283,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7911098,
+          40.7414639
+        ]
+      },
+      "properties": {
+        "id": 14084742803,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7483485,
+          40.7980428
+        ]
+      },
+      "properties": {
+        "id": 14084742885,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7409324,
+          40.793586
+        ]
+      },
+      "properties": {
+        "id": 14084742902,
+        "osm_type": "node",
+        "opening_hours": "Tu 06:00-21:00; Sa 06:00-20:00",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8016274,
+          40.740782
+        ]
+      },
+      "properties": {
+        "id": 14084746446,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7307503,
+          40.7599818
+        ]
+      },
+      "properties": {
+        "id": 14084769136,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.727744,
+          40.7527675
+        ]
+      },
+      "properties": {
+        "id": 14084769735,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.40255,
+          40.7922618
+        ]
+      },
+      "properties": {
+        "id": 14255390814,
+        "osm_type": "node"
+      }
     }
   ]
 }

@@ -136,6 +136,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          34.846653,
+          38.7179751
+        ]
+      },
+      "properties": {
+        "id": 2910833291,
+        "osm_type": "node",
+        "name": "Gönül Sofrası",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           34.846809,
           38.7188443
         ]
@@ -338,22 +354,6 @@
         "id": 6884278007,
         "osm_type": "node",
         "name": "İnce Kuruyemiş",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8487267,
-          38.719608
-        ]
-      },
-      "properties": {
-        "id": 8958776839,
-        "osm_type": "node",
-        "name": "Gönül Sofrası",
         "chain": "unknown"
       }
     },
@@ -1003,6 +1003,227 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          34.7339473,
+          38.6694719
+        ]
+      },
+      "properties": {
+        "id": 14361899401,
+        "osm_type": "node",
+        "name": "Pizza Palace",
+        "check_date": "2026-11-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7350755,
+          38.6696676
+        ]
+      },
+      "properties": {
+        "id": 14361949801,
+        "osm_type": "node",
+        "name": "Kale Burger",
+        "check_date": "2026-11-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7351055,
+          38.670078
+        ]
+      },
+      "properties": {
+        "id": 14361949802,
+        "osm_type": "node",
+        "name": "Dürümcü Memo",
+        "phone": "+90 533 144 18 50",
+        "cuisine": "turkish",
+        "check_date": "2026-11-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7351526,
+          38.670086
+        ]
+      },
+      "properties": {
+        "id": 14361949803,
+        "osm_type": "node",
+        "name": "Mersin Tantuni",
+        "phone": "+90 384 213 50 70",
+        "cuisine": "turkish",
+        "check_date": "2026-11-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7352003,
+          38.6700978
+        ]
+      },
+      "properties": {
+        "id": 14361958801,
+        "osm_type": "node",
+        "name": "Protein Çiğ Köfte",
+        "cuisine": "turkish",
+        "check_date": "2026-11-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7358892,
+          38.6699027
+        ]
+      },
+      "properties": {
+        "id": 14364478502,
+        "osm_type": "node",
+        "name": "Dürümcü Memo",
+        "phone": "+90 533 144 18 50",
+        "cuisine": "turkish",
+        "check_date": "2026-11-10",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7355428,
+          38.6682596
+        ]
+      },
+      "properties": {
+        "id": 14364547802,
+        "osm_type": "node",
+        "name": "Köftedokya",
+        "phone": "+90 501 153 50 15",
+        "check_date": "2026-11-10",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7346195,
+          38.668199
+        ]
+      },
+      "properties": {
+        "id": 14364577202,
+        "osm_type": "node",
+        "name": "Clau Garden",
+        "cuisine": "pizza",
+        "check_date": "2026-11-10",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7363719,
+          38.6679279
+        ]
+      },
+      "properties": {
+        "id": 14366599001,
+        "osm_type": "node",
+        "name": "Pizza Yedi",
+        "phone": "+90 384 213 12 13",
+        "cuisine": "pizza;turkish",
+        "check_date": "2026-11-11",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7361022,
+          38.6679322
+        ]
+      },
+      "properties": {
+        "id": 14366599201,
+        "osm_type": "node",
+        "name": "Hasan Şef - Burger & Patisserie House",
+        "cuisine": "burger;turkish",
+        "check_date": "2026-11-11",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.735966,
+          38.6679409
+        ]
+      },
+      "properties": {
+        "id": 14366599202,
+        "osm_type": "node",
+        "name": "Terra Pizza",
+        "opening_hours": "Mo-Su 10:00-01:00",
+        "phone": "4444500",
+        "website": "http://www.terrapizza.com.tr",
+        "cuisine": "pizza;turkish",
+        "check_date": "2026-11-11",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.9137736,
+          38.6282871
+        ]
+      },
+      "properties": {
+        "id": 14377589701,
+        "osm_type": "node",
+        "name": "Cajun Corner",
+        "cuisine": "burger;turkish",
+        "check_date": "2026-11-11",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           34.8460552,
           38.7177516
         ]
@@ -1031,6 +1252,23 @@
         "osm_type": "way",
         "name": "Guzzii Pizza Express",
         "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8645877,
+          38.6201893
+        ]
+      },
+      "properties": {
+        "id": 1273089803,
+        "osm_type": "way",
+        "name": "Barrus Coffee & Breakfast",
+        "cuisine": "pizza;coffee_shop;ice_cream;turkish;fries",
         "chain": "unknown"
       }
     },

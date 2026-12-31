@@ -218,6 +218,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.9859484,
+          50.7753754
+        ]
+      },
+      "properties": {
+        "id": 7100119507,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.1684354,
           51.5202959
         ]

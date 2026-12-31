@@ -1148,6 +1148,65 @@
         "name": "Halk Toptan Gıda",
         "opening_hours": "Mo-Su 09:00-21:00"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.3485937,
+          37.4241096
+        ]
+      },
+      "properties": {
+        "id": 14076342254,
+        "osm_type": "node",
+        "name": "Mevlana Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.7347506,
+          37.583477
+        ]
+      },
+      "properties": {
+        "id": 14298670701,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.7373886,
+          37.5812992
+        ]
+      },
+      "properties": {
+        "id": 14308812803,
+        "osm_type": "node",
+        "name": "Budak market",
+        "check_date": "2026-10-22"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.3542745,
+          37.4144262
+        ]
+      },
+      "properties": {
+        "id": 14402752801,
+        "osm_type": "node"
+      }
     }
   ]
 }

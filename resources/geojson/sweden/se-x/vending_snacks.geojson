@@ -1,4 +1,37 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.098991,
+          61.728995
+        ]
+      },
+      "properties": {
+        "id": 14127522159,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "vending": "drinks;sweets"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.097324,
+          61.7288861
+        ]
+      },
+      "properties": {
+        "id": 14127630592,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "vending": "drinks;sweets"
+      }
+    }
+  ]
 }

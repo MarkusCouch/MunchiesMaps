@@ -192,6 +192,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.1866849,
+          45.9843728
+        ]
+      },
+      "properties": {
+        "id": 13971218501,
+        "osm_type": "node",
+        "name": "Gostišče Barbara",
+        "tourism": "guest_house",
+        "check_date": "2026-06-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.2919825,
           46.0066743
         ]
@@ -219,7 +236,7 @@
         "osm_type": "way",
         "name": "Hotel Toplice",
         "tourism": "hotel",
-        "website": "http://www.terme-catez.si/catez/namestitev-119/hotel-toplice/"
+        "website": "https://www.terme-catez.si/catez/namestitev-119/hotel-toplice/"
       }
     },
     {
@@ -432,8 +449,9 @@
       "properties": {
         "id": 692753594,
         "osm_type": "way",
-        "name": "Brežice",
-        "tourism": "caravan_site"
+        "name": "PZA Brežice",
+        "tourism": "caravan_site",
+        "check_date": "2026-10-20"
       }
     },
     {
@@ -544,8 +562,9 @@
       "properties": {
         "id": 1179911863,
         "osm_type": "way",
-        "name": "Kostanjevica na Krki",
-        "tourism": "caravan_site"
+        "name": "PZA Kostanjevica na Krki",
+        "tourism": "caravan_site",
+        "check_date": "2026-10-22"
       }
     },
     {
@@ -576,7 +595,9 @@
       "properties": {
         "id": 1317456018,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "PZA Sevnica",
+        "tourism": "caravan_site",
+        "check_date": "2026-10-20"
       }
     },
     {
@@ -625,7 +646,10 @@
       "properties": {
         "id": 18144233,
         "osm_type": "relation",
-        "tourism": "caravan_site"
+        "name": "PZA Stadion Krško",
+        "tourism": "caravan_site",
+        "opening_hours": "24/7",
+        "check_date": "2026-10-21"
       }
     }
   ]

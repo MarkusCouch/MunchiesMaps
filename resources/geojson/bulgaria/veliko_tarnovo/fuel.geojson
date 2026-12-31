@@ -30,7 +30,8 @@
         "id": 1446414686,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 06:00-22:00"
       }
     },
     {
@@ -122,7 +123,8 @@
         "id": 1503743986,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 06:00-22:00"
       }
     },
     {
@@ -251,20 +253,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.738805,
-          43.2047442
-        ]
-      },
-      "properties": {
-        "id": 1846720183,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.7019268,
           43.1280544
         ]
@@ -273,7 +261,8 @@
         "id": 1925180023,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -551,14 +540,57 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.5683948,
-          43.4040707
+          25.5684579,
+          43.404087
         ]
       },
       "properties": {
         "id": 12088633462,
         "osm_type": "node",
         "name": "Йоана"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7388595,
+          43.1549232
+        ]
+      },
+      "properties": {
+        "id": 14380816520,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7361272,
+          43.1538608
+        ]
+      },
+      "properties": {
+        "id": 14380984712,
+        "osm_type": "node",
+        "name": "Йоана"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9514214,
+          43.2254163
+        ]
+      },
+      "properties": {
+        "id": 14457917722,
+        "osm_type": "node"
       }
     },
     {
@@ -607,7 +639,8 @@
         "id": 222944967,
         "osm_type": "way",
         "name": "Shell",
-        "brand": "Shell"
+        "brand": "Shell",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -654,7 +687,8 @@
         "id": 223806370,
         "osm_type": "way",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -822,7 +856,8 @@
       "properties": {
         "id": 371534580,
         "osm_type": "way",
-        "name": "Газпром"
+        "name": "Газпром",
+        "brand": "Gazprom"
       }
     },
     {
@@ -851,8 +886,8 @@
       "properties": {
         "id": 418575558,
         "osm_type": "way",
-        "name": "VM Petroleum",
-        "brand": "VM Petroleum"
+        "name": "Бензиностанция - Екотрансгаз",
+        "brand": "Eкотрансгаз"
       }
     },
     {

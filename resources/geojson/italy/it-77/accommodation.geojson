@@ -167,38 +167,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.1760179,
-          39.9800946
-        ]
-      },
-      "properties": {
-        "id": 426193645,
-        "osm_type": "node",
-        "name": "Ostello il Salice, Hotel & Restaurant",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.1780023,
-          39.9487861
-        ]
-      },
-      "properties": {
-        "id": 471514046,
-        "osm_type": "node",
-        "name": "Rifugio pino loricato",
-        "tourism": "alpine_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.1469884,
           39.9398786
         ]
@@ -215,8 +183,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8215394,
-          40.9636671
+          15.8215689,
+          40.9636712
         ]
       },
       "properties": {
@@ -239,7 +207,8 @@
         "id": 700120674,
         "osm_type": "node",
         "name": "Terme di Rapolla",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-09-17"
       }
     },
     {
@@ -273,7 +242,7 @@
         "name": "Tourist Hotel",
         "tourism": "hotel",
         "phone": "+39 097121437",
-        "website": "http://www.touristhotelpotenza.com/",
+        "website": "https://www.touristhotelpotenza.com/",
         "check_date": "2025-10-11"
       }
     },
@@ -609,7 +578,7 @@
         "name": "Sextantio Le Grotte della Civita",
         "tourism": "hotel",
         "phone": "+39 0835 332744",
-        "website": "http://www.sextantio.it/grotte-civita/",
+        "website": "https://www.sextantio.it/grotte-civita/",
         "check_date": "2022-06-12"
       }
     },
@@ -644,7 +613,8 @@
         "id": 2229571520,
         "osm_type": "node",
         "name": "Albergo Italia",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -889,6 +859,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.6118356,
+          40.6628979
+        ]
+      },
+      "properties": {
+        "id": 2524133804,
+        "osm_type": "node",
+        "name": "Il Geco Affittacamere",
+        "tourism": "guest_house",
+        "phone": "+39 3201144236",
+        "website": "https://www.ilgecomatera.it"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.5944951,
           40.6398155
         ]
@@ -1001,7 +989,7 @@
         "name": "Bosco Magnano",
         "tourism": "hotel",
         "phone": "+39 346 3601273",
-        "website": "http://www.albergoboscomagnano.it"
+        "website": "https://www.albergoboscomagnano.it/"
       }
     },
     {
@@ -1295,7 +1283,8 @@
         "id": 3481371127,
         "osm_type": "node",
         "name": "Hotel Due Pini",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-09-15"
       }
     },
     {
@@ -1480,7 +1469,8 @@
         "id": 4192062318,
         "osm_type": "node",
         "name": "Residenza dei Suoni",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -1498,7 +1488,8 @@
         "name": "Albergo del Sedile",
         "tourism": "hotel",
         "phone": "+39 0835 333436",
-        "website": "https://www.albergodelsedile.it/"
+        "website": "https://www.albergodelsedile.it/",
+        "check_date": "2026-07-01"
       }
     },
     {
@@ -1762,7 +1753,8 @@
         "osm_type": "node",
         "name": "Sassisuite B&B",
         "tourism": "hotel",
-        "website": "https://www.sassisuite.it/it/home/"
+        "website": "https://www.sassisuite.it/it/home/",
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -1793,7 +1785,7 @@
       "properties": {
         "id": 5014164472,
         "osm_type": "node",
-        "name": "Rifugio Segheria",
+        "name": "Rifugio Segheria (chiuso)",
         "tourism": "alpine_hut"
       }
     },
@@ -1853,16 +1845,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.577173,
-          40.9246366
+          15.5771928,
+          40.9245943
         ]
       },
       "properties": {
         "id": 5451380537,
         "osm_type": "node",
-        "name": "Il Cantuccio del Vulture",
+        "name": "Vulcano Monticchio",
         "tourism": "hotel",
-        "website": "http://www.cantucciodelvulture.it/"
+        "phone": "+393792888288"
       }
     },
     {
@@ -1929,7 +1921,7 @@
       "properties": {
         "id": 5602837178,
         "osm_type": "node",
-        "name": "Rifugio \"La Faggeta\"",
+        "name": "Rifugio La Faggeta\"",
         "tourism": "alpine_hut"
       }
     },
@@ -2340,7 +2332,8 @@
         "id": 6485299232,
         "osm_type": "node",
         "name": "Hotel Residence San Giorgio",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -2404,7 +2397,8 @@
         "id": 6485299236,
         "osm_type": "node",
         "name": "Piccolo Albergo",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -2634,7 +2628,8 @@
         "osm_type": "node",
         "name": "Affittacamere Domus Matera",
         "tourism": "apartment",
-        "phone": "+39 329 6888085"
+        "phone": "+39 329 6888085",
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -2667,7 +2662,8 @@
         "name": "B&B Fiorentini",
         "tourism": "guest_house",
         "phone": "+39 329 3639640;+39 327 6936796",
-        "website": "https://www.bebfiorentini.com/"
+        "website": "https://www.bebfiorentini.com/",
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -2684,7 +2680,7 @@
         "osm_type": "node",
         "name": "Il Risveglio nei Sassi",
         "tourism": "guest_house",
-        "check_date": "2024-08-29"
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -2750,7 +2746,8 @@
         "id": 6821894786,
         "osm_type": "node",
         "name": "Ai Maestri Rooms & Caffè",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -2854,8 +2851,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.2993992,
-          39.9751944
+          16.2993077,
+          39.9751873
         ]
       },
       "properties": {
@@ -3362,22 +3359,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.1598722,
-          40.4844137
-        ]
-      },
-      "properties": {
-        "id": 9477113587,
-        "osm_type": "node",
-        "name": "Area camper Accettura",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.4703378,
           40.2518157
         ]
@@ -3404,7 +3385,8 @@
         "id": 9737959504,
         "osm_type": "node",
         "name": "Da Vinci",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -3438,7 +3420,7 @@
         "name": "Hotel Ristorante Pietrapanna",
         "tourism": "hotel",
         "phone": "+39 0971 921495",
-        "website": "http://www.pietrapanna.it/"
+        "website": "https://www.pietrapanna.it/"
       }
     },
     {
@@ -3473,7 +3455,7 @@
         "osm_type": "node",
         "name": "Il risveglio nei sassi",
         "tourism": "guest_house",
-        "check_date": "2024-08-29"
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -3507,7 +3489,7 @@
         "osm_type": "node",
         "name": "Casa Vacanze ELENA",
         "tourism": "guest_house",
-        "check_date": "2024-08-29"
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -3558,7 +3540,7 @@
         "osm_type": "node",
         "name": "Hydria Residence",
         "tourism": "guest_house",
-        "check_date": "2022-06-20"
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -3576,7 +3558,7 @@
         "name": "L'affaccio Casa Vacanze",
         "tourism": "guest_house",
         "phone": "+39 329 203 9091",
-        "check_date": "2022-06-20"
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -3847,8 +3829,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.6067709,
-          40.6652185
+          16.606642,
+          40.6652682
         ]
       },
       "properties": {
@@ -3856,7 +3838,7 @@
         "osm_type": "node",
         "name": "Livingstone bed&breakslow",
         "tourism": "guest_house",
-        "check_date": "2022-07-19"
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -3874,7 +3856,8 @@
         "name": "La Suite Matera Hotel & SPA",
         "tourism": "hotel",
         "contact:phone": "+39 0835 197 0204",
-        "contact:website": "https://www.lasuitematera.com/"
+        "contact:website": "https://www.lasuitematera.com/",
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -4251,7 +4234,7 @@
         "tourism": "guest_house",
         "phone": "+39 320 464 9882",
         "website": "http://www.lavoltabuonamatera.it/",
-        "check_date": "2022-08-01"
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -4568,7 +4551,7 @@
         "osm_type": "node",
         "name": "ANTICA PEPICE SUITE DELUXE",
         "tourism": "guest_house",
-        "check_date": "2022-10-09"
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -4602,7 +4585,7 @@
         "osm_type": "node",
         "name": "Residenza del Corso",
         "tourism": "hotel",
-        "check_date": "2022-11-13"
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -5062,7 +5045,8 @@
         "id": 12144368720,
         "osm_type": "node",
         "name": "Il caminetto",
-        "tourism": "apartment"
+        "tourism": "apartment",
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -5078,7 +5062,8 @@
         "id": 12144433744,
         "osm_type": "node",
         "name": "Vivere nei sassi",
-        "tourism": "apartment"
+        "tourism": "apartment",
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -5227,6 +5212,21 @@
         "name": "Corte dei Venti",
         "tourism": "guest_house",
         "website": "https://beb.it/cortedeiventi/it/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8067096,
+          40.0921679
+        ]
+      },
+      "properties": {
+        "id": 12770097627,
+        "osm_type": "node",
+        "tourism": "caravan_site"
       }
     },
     {
@@ -5523,22 +5523,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.2063977,
-          40.1211323
-        ]
-      },
-      "properties": {
-        "id": 13254525618,
-        "osm_type": "node",
-        "name": "Area sosta Camper Chiaromonte",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.5894936,
           40.668208
         ]
@@ -5588,6 +5572,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.1397833,
+          40.0254842
+        ]
+      },
+      "properties": {
+        "id": 13737256411,
+        "osm_type": "node",
+        "name": "Area attrezzata Sottozero",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.6564417,
           40.9958141
         ]
@@ -5597,6 +5597,274 @@
         "osm_type": "node",
         "name": "Le Stanze di Giulia",
         "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.629764,
+          41.0754077
+        ]
+      },
+      "properties": {
+        "id": 13828529175,
+        "osm_type": "node",
+        "name": "Masseria Spinale Wine Resort",
+        "tourism": "guest_house",
+        "phone": "+39 0972 209808",
+        "website": "https://www.masseriaspinale.it/",
+        "check_date": "2026-05-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8033475,
+          40.9584468
+        ]
+      },
+      "properties": {
+        "id": 13830910754,
+        "osm_type": "node",
+        "name": "Hotel Villa del Sorriso",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8152182,
+          40.9651337
+        ]
+      },
+      "properties": {
+        "id": 13838863203,
+        "osm_type": "node",
+        "name": "Hotel Venusia",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4341736,
+          40.7793716
+        ]
+      },
+      "properties": {
+        "id": 13874291978,
+        "osm_type": "node",
+        "name": "Casa Naturando",
+        "tourism": "guest_house",
+        "phone": "+39 350 5790597",
+        "website": "https://infotricromia.wixsite.com/casanaturando"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8400462,
+          40.050253
+        ]
+      },
+      "properties": {
+        "id": 14014077571,
+        "osm_type": "node",
+        "name": "Pensione Vittoria",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8431021,
+          40.0491242
+        ]
+      },
+      "properties": {
+        "id": 14014098164,
+        "osm_type": "node",
+        "name": "La Fontana Borbone",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9743776,
+          40.2683843
+        ]
+      },
+      "properties": {
+        "id": 14094224608,
+        "osm_type": "node",
+        "name": "Divino",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8048222,
+          40.6397777
+        ]
+      },
+      "properties": {
+        "id": 14121828942,
+        "osm_type": "node",
+        "name": "Hotel Miramonti",
+        "tourism": "hotel",
+        "phone": "+39 0971 411623",
+        "website": "https://www.miramontipotenza.it"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4748632,
+          40.2450096
+        ]
+      },
+      "properties": {
+        "id": 14125062376,
+        "osm_type": "node",
+        "name": "An&Gi House",
+        "tourism": "guest_house",
+        "phone": "333 183 1830"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2154591,
+          40.1251221
+        ]
+      },
+      "properties": {
+        "id": 14127402729,
+        "osm_type": "node",
+        "name": "Casa Miraglia",
+        "tourism": "guest_house",
+        "phone": "+393347122646"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0134066,
+          40.0869593
+        ]
+      },
+      "properties": {
+        "id": 14134865366,
+        "osm_type": "node",
+        "name": "Savonarola 45",
+        "tourism": "guest_house",
+        "phone": "+393357980909"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6459637,
+          40.6754146
+        ]
+      },
+      "properties": {
+        "id": 14141962439,
+        "osm_type": "node",
+        "name": "Agriturismo Nonna Rosa",
+        "tourism": "caravan_site",
+        "contact:website": "https://nonnarosamatera.it/area-camper/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6549917,
+          40.9972597
+        ]
+      },
+      "properties": {
+        "id": 14183208775,
+        "osm_type": "node",
+        "name": "B&B Nonna Ninetta",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6655804,
+          40.9722679
+        ]
+      },
+      "properties": {
+        "id": 14191010735,
+        "osm_type": "node",
+        "name": "B&B L'Oasi del Vulture",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0478487,
+          39.935641
+        ]
+      },
+      "properties": {
+        "id": 14250721101,
+        "osm_type": "node",
+        "name": "Dolce Dormen Campeggio",
+        "tourism": "caravan_site",
+        "website": "https://www.escursioninelpollino.it/area-campeggio.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6344014,
+          40.5482467
+        ]
+      },
+      "properties": {
+        "id": 14265105901,
+        "osm_type": "node",
+        "name": "19 Strada Comunale Campo di Rato 85050 Satriano di Lucania",
+        "tourism": "caravan_site"
       }
     },
     {
@@ -5662,6 +5930,7 @@
         "name": "Internazionale",
         "tourism": "camp_site",
         "tents": "yes",
+        "contact:phone": "+39 0835 74 19 16",
         "website": "https://www.villageinternazionale.com/"
       }
     },
@@ -5751,8 +6020,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.8414415,
-          40.3673442
+          16.8414863,
+          40.3673651
         ]
       },
       "properties": {
@@ -5797,8 +6066,9 @@
         "osm_type": "way",
         "name": "Riva dei Greci",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+39 0835 745014",
-        "website": "www.rivadeigreci.it"
+        "website": "https://www.rivadeigreci.it/"
       }
     },
     {
@@ -5927,30 +6197,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8328236,
-          40.0460373
+          15.8328274,
+          40.0460333
         ]
       },
       "properties": {
         "id": 276140686,
         "osm_type": "way",
+        "name": "Area sosta Camper",
         "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.840049,
-          40.0503473
-        ]
-      },
-      "properties": {
-        "id": 278056232,
-        "osm_type": "way",
-        "name": "Pensione Vittoria",
-        "tourism": "hotel"
       }
     },
     {
@@ -5993,8 +6248,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.6439297,
-          40.1217012
+          16.6439262,
+          40.121702
         ]
       },
       "properties": {
@@ -6044,8 +6299,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.7136245,
-          40.1881408
+          16.7136722,
+          40.1880498
         ]
       },
       "properties": {
@@ -6054,6 +6309,7 @@
         "name": "Area Camper Policoro Autog Manolio",
         "tourism": "caravan_site",
         "tents": "no",
+        "contact:phone": "+39 0835981327",
         "website": "https://www.autogmanolio.com/area-camper/"
       }
     },
@@ -6080,14 +6336,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8056334,
-          40.0931963
+          15.8056634,
+          40.0931439
         ]
       },
       "properties": {
         "id": 358489134,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "AREA SOSTA CAMPER LAGO SIRINO",
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -6195,14 +6453,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.2063492,
-          40.1210954
+          16.2062817,
+          40.1208532
         ]
       },
       "properties": {
         "id": 477349637,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "AREA CAMPER CHIAROMONTE",
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -6253,7 +6513,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+39 0835 910168",
-        "website": "http://www.policorovillage.net/"
+        "website": "https://www.policorovillage.net/"
       }
     },
     {
@@ -6277,8 +6537,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.7488409,
-          40.2473819
+          16.7487966,
+          40.2473934
         ]
       },
       "properties": {
@@ -6322,7 +6582,7 @@
         "name": "Agriturismo Olivara",
         "tourism": "guest_house",
         "contact:phone": "+39 0835 201040",
-        "website": "http://www.olivara.it/"
+        "website": "https://www.olivara.it/"
       }
     },
     {
@@ -6354,38 +6614,6 @@
         "id": 586087231,
         "osm_type": "way",
         "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.8153944,
-          40.9651468
-        ]
-      },
-      "properties": {
-        "id": 613813275,
-        "osm_type": "way",
-        "name": "Hotel Venusia",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.8033379,
-          40.9585073
-        ]
-      },
-      "properties": {
-        "id": 614082998,
-        "osm_type": "way",
-        "name": "Hotel Villa del Sorriso",
-        "tourism": "hotel"
       }
     },
     {
@@ -6467,7 +6695,10 @@
         "id": 736983669,
         "osm_type": "way",
         "name": "Parco Vacanze Olympus",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+390835745311;+39 329 989 6055",
+        "website": "https://www.parcovacanzeolympus.it"
       }
     },
     {
@@ -6560,30 +6791,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8431302,
-          40.0491415
-        ]
-      },
-      "properties": {
-        "id": 816222720,
-        "osm_type": "way",
-        "name": "La Fontana Borbone",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.1743211,
-          40.1130911
+          16.1742762,
+          40.1131168
         ]
       },
       "properties": {
         "id": 840185763,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "AREA CAMPER FARDELLA",
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -6591,15 +6808,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.6538674,
-          40.127719
+          16.653836,
+          40.1276938
         ]
       },
       "properties": {
         "id": 863818317,
         "osm_type": "way",
-        "name": "Sosta Camper Nova Siri",
-        "tourism": "caravan_site"
+        "name": "Area Sosta Camper Siris Nova Siri",
+        "tourism": "caravan_site",
+        "contact:phone": "+39 334 691 7632"
       }
     },
     {
@@ -6758,15 +6976,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.2286019,
-          40.3129969
+          16.2286046,
+          40.3130217
         ]
       },
       "properties": {
         "id": 995264823,
         "osm_type": "way",
-        "name": "Area Aliano",
-        "tourism": "caravan_site"
+        "name": "Sosta Camper Aliano",
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -6890,8 +7109,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.7612741,
-          40.1293755
+          15.7613239,
+          40.1293554
         ]
       },
       "properties": {
@@ -7197,7 +7416,7 @@
         "name": "Pantaleone",
         "tourism": "caravan_site",
         "phone": "+39 0835 335239",
-        "website": "http://www.agriturismopantaleonematera.it"
+        "website": "https://www.agriturismopantaleonematera.it/"
       }
     },
     {
@@ -7205,7 +7424,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.826813,
+          15.8268106,
           40.9600874
         ]
       },
@@ -7338,14 +7557,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8063101,
-          40.0922997
+          16.292581,
+          39.976493
         ]
       },
       "properties": {
-        "id": 1379085878,
+        "id": 1389987657,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "Hotel Pino Loricato",
+        "tourism": "hotel"
       }
     },
     {
@@ -7370,7 +7590,7 @@
         "type": "Point",
         "coordinates": [
           15.7545054,
-          39.9293464
+          39.9293461
         ]
       },
       "properties": {
@@ -7386,8 +7606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.7548448,
-          39.928673
+          15.7548428,
+          39.9286643
         ]
       },
       "properties": {
@@ -7396,23 +7616,6 @@
         "name": "Balai BeachClub Maratea",
         "tourism": "caravan_site",
         "contact:phone": "+39 338 883 3709"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.1398134,
-          40.0254728
-        ]
-      },
-      "properties": {
-        "id": 1500211776,
-        "osm_type": "way",
-        "name": "Area attrezzata Sottosero",
-        "tourism": "caravan_site",
-        "contact:phone": "+39 347 2913085"
       }
     },
     {
@@ -7450,6 +7653,228 @@
         "tourism": "camp_site",
         "tents": "yes",
         "contact:phone": "+39 349 368 2348"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2932519,
+          39.9790708
+        ]
+      },
+      "properties": {
+        "id": 1510713934,
+        "osm_type": "way",
+        "name": "B&B Bed Fantasy",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1777542,
+          39.9800976
+        ]
+      },
+      "properties": {
+        "id": 1511127798,
+        "osm_type": "way",
+        "name": "Casa Vacanze Nonno Agostino",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1697528,
+          39.9812773
+        ]
+      },
+      "properties": {
+        "id": 1511129274,
+        "osm_type": "way",
+        "name": "Residence Il Varco Del Pollino",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0358295,
+          39.9545478
+        ]
+      },
+      "properties": {
+        "id": 1511996754,
+        "osm_type": "way",
+        "name": "Hotel Santa Filomena",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5303432,
+          40.6971513
+        ]
+      },
+      "properties": {
+        "id": 1554450956,
+        "osm_type": "way",
+        "name": "Agriturismo Le Matinelle",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8683927,
+          40.3812159
+        ]
+      },
+      "properties": {
+        "id": 1576073552,
+        "osm_type": "way",
+        "name": "Area sosta camper Montagna Grande Viggiano",
+        "tourism": "caravan_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8984874,
+          40.3504166
+        ]
+      },
+      "properties": {
+        "id": 1589198965,
+        "osm_type": "way",
+        "name": "AREA SOSTA CAMPER VIGGIANO",
+        "tourism": "caravan_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0123631,
+          40.0923643
+        ]
+      },
+      "properties": {
+        "id": 1590401009,
+        "osm_type": "way",
+        "name": "AREA CAMPER LATRONICO",
+        "tourism": "caravan_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6555038,
+          40.1314167
+        ]
+      },
+      "properties": {
+        "id": 1594614490,
+        "osm_type": "way",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6569386,
+          40.1324303
+        ]
+      },
+      "properties": {
+        "id": 1594614492,
+        "osm_type": "way",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6573206,
+          40.1327426
+        ]
+      },
+      "properties": {
+        "id": 1594614493,
+        "osm_type": "way",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6578455,
+          40.132542
+        ]
+      },
+      "properties": {
+        "id": 1594614494,
+        "osm_type": "way",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6580741,
+          40.132199
+        ]
+      },
+      "properties": {
+        "id": 1594614495,
+        "osm_type": "way",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1599686,
+          40.4843234
+        ]
+      },
+      "properties": {
+        "id": 1596187212,
+        "osm_type": "way",
+        "name": "Area camper Accettura",
+        "tourism": "caravan_site"
       }
     },
     {

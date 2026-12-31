@@ -21,21 +21,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.8740985,
-          43.9975058
-        ]
-      },
-      "properties": {
-        "id": 4423871589,
-        "osm_type": "node",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.6842496,
           43.6260099
         ]
@@ -113,17 +98,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.7469043,
-          43.658586
+          22.9188403,
+          43.8108767
         ]
       },
       "properties": {
-        "id": 8510304317,
+        "id": 9968642507,
         "osm_type": "node",
-        "name": "При Яйчо",
-        "opening_hours": "Mo-Su 08:00-17:00",
-        "phone": "+359 88 338 3491",
-        "cuisine": "barbecue;coffee_shop",
         "chain": "unknown"
       }
     },
@@ -132,13 +113,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.9188403,
-          43.8108767
+          22.6862464,
+          43.6261154
         ]
       },
       "properties": {
-        "id": 9968642507,
+        "id": 14004577604,
         "osm_type": "node",
+        "name": "Caffe-Restauran Mexaha",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8766327,
+          43.9842851
+        ]
+      },
+      "properties": {
+        "id": 14014275587,
+        "osm_type": "node",
+        "name": "Толи",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.87736,
+          43.9849953
+        ]
+      },
+      "properties": {
+        "id": 14015171837,
+        "osm_type": "node",
+        "name": "Нико",
+        "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-16:00",
         "chain": "unknown"
       }
     }

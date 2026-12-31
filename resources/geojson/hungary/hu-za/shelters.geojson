@@ -68,24 +68,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.2695399,
-          46.7663116
-        ]
-      },
-      "properties": {
-        "id": 2957829923,
-        "osm_type": "node",
-        "name": "Libás Strand",
-        "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.2926096,
-          46.763477
+          17.2926411,
+          46.7635275
         ]
       },
       "properties": {
@@ -155,6 +139,7 @@
         "id": 3454650773,
         "osm_type": "node",
         "shelter_type": "weather_shelter",
+        "bench": "yes",
         "url": "http://turistautak.hu/poi.php?id=169641"
       }
     },

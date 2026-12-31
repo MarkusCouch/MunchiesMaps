@@ -62,6 +62,22 @@
         "vending": "food",
         "brand": "Quiosk"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8369545,
+          52.7557908
+        ]
+      },
+      "properties": {
+        "id": 14072584865,
+        "osm_type": "node",
+        "vending": "drinks;fruit;chips",
+        "operator": "Verhage Fruit"
+      }
     }
   ]
 }

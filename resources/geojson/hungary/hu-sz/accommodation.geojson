@@ -70,22 +70,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.3205419,
-          47.954213
-        ]
-      },
-      "properties": {
-        "id": 1750847915,
-        "osm_type": "node",
-        "name": "Európa Panzió",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           21.7174229,
           47.9560375
         ]
@@ -120,8 +104,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.0780171,
-          48.2261926
+          22.0781157,
+          48.2262028
         ]
       },
       "properties": {
@@ -165,24 +149,6 @@
         "name": "Parish Bull",
         "tourism": "hotel",
         "check_date": "2024-04-13"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.418372,
-          48.1235685
-        ]
-      },
-      "properties": {
-        "id": 2860017359,
-        "osm_type": "node",
-        "name": "Tiszavirág Camping és Vendégház",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "website": "https://tiszavirag-camping-2.webnode.hu/"
       }
     },
     {
@@ -312,7 +278,7 @@
         "name": "Diófa Kemping és Étterem",
         "tourism": "camp_site",
         "phone": "+36 45 712 298;+36 70 335 2757",
-        "website": "http://www.namenynet.hu/~diofakemping/index1.html"
+        "website": "https://www.namenynet.hu/~diofakemping/index1.html"
       }
     },
     {
@@ -864,8 +830,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.16736,
-          47.997228
+          22.1671696,
+          47.9974003
         ]
       },
       "properties": {
@@ -1109,22 +1075,6 @@
         "tourism": "camp_site",
         "phone": "+36 44 434 075;+36 30 289 9808",
         "website": "https://www.turvizimalom.hu/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.3809513,
-          48.0212418
-        ]
-      },
-      "properties": {
-        "id": 3902022067,
-        "osm_type": "node",
-        "name": "Tiszapart Panzió, Ifjúsági Centrum és Kemping",
-        "tourism": "guest_house"
       }
     },
     {
@@ -2152,7 +2102,8 @@
         "id": 318769895,
         "osm_type": "way",
         "name": "Kemping",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -2188,7 +2139,7 @@
         "name": "Hotel Barbizon",
         "tourism": "hotel",
         "phone": "+36 42 475 731",
-        "website": "http://barbizon.hu"
+        "website": "https://barbizon.hu/"
       }
     },
     {
@@ -4186,7 +4137,10 @@
       "properties": {
         "id": 1448062709,
         "osm_type": "way",
-        "tourism": "camp_site"
+        "name": "Tiszavirág Camping és Vendégház",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://tiszavirag-camping-2.webnode.hu/"
       }
     },
     {
@@ -4218,6 +4172,22 @@
         "osm_type": "way",
         "name": "Cserepi vendégház",
         "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5917093,
+          48.1629379
+        ]
+      },
+      "properties": {
+        "id": 1526083455,
+        "osm_type": "way",
+        "name": "Zöldövezet Gyermek- és Ifjúsági Tábor",
+        "tourism": "hostel"
       }
     },
     {

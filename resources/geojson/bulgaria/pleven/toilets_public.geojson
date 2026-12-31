@@ -113,6 +113,48 @@
         "id": 13188673171,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.5475677,
+          43.3252926
+        ]
+      },
+      "properties": {
+        "id": 13929394000,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1278009,
+          43.6521794
+        ]
+      },
+      "properties": {
+        "id": 14080547642,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6954143,
+          43.6387771
+        ]
+      },
+      "properties": {
+        "id": 14082147431,
+        "osm_type": "node"
+      }
     }
   ]
 }

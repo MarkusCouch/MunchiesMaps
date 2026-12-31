@@ -84,7 +84,8 @@
       "properties": {
         "id": 2294743412,
         "osm_type": "node",
-        "name": "Shell"
+        "name": "Shell",
+        "brand": "Shell"
       }
     },
     {
@@ -1459,14 +1460,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.8056134,
-          37.0002443
+          37.8055409,
+          37.0002433
         ]
       },
       "properties": {
         "id": 5034415758,
         "osm_type": "node",
-        "name": "Türkiye Petrolleri"
+        "name": "Türkiye Petrolleri",
+        "brand": "Türkiye Petrolleri"
       }
     },
     {
@@ -3291,6 +3293,76 @@
       },
       "properties": {
         "id": 13342396492,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4123295,
+          37.0736231
+        ]
+      },
+      "properties": {
+        "id": 14006018706,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3788264,
+          37.038732
+        ]
+      },
+      "properties": {
+        "id": 14006523110,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3722887,
+          37.0199147
+        ]
+      },
+      "properties": {
+        "id": 14396118585,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9297167,
+          37.0255594
+        ]
+      },
+      "properties": {
+        "id": 14528961122,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9561216,
+          37.0305743
+        ]
+      },
+      "properties": {
+        "id": 14528961125,
         "osm_type": "node"
       }
     }

@@ -376,21 +376,8 @@
       "properties": {
         "id": 10939280260,
         "osm_type": "node",
-        "name": "Güven Market"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.1509304,
-          38.6398893
-        ]
-      },
-      "properties": {
-        "id": 10939280261,
-        "osm_type": "node"
+        "name": "Güven Market",
+        "opening_hours": "Mo-Su 09:00+"
       }
     },
     {
@@ -445,8 +432,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.1578806,
-          38.6381905
+          39.1580192,
+          38.6380894
         ]
       },
       "properties": {

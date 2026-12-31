@@ -171,7 +171,7 @@
       "properties": {
         "id": 5108698081,
         "osm_type": "node",
-        "opening_hours": "Mo-Fr 7:00-21:30;Sa-Su 7:00-21:30"
+        "opening_hours": "Mo-Fr 07:00-21:30; Sa-Su 07:00-21:30"
       }
     },
     {
@@ -838,6 +838,68 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.6972842,
+          42.2907433
+        ]
+      },
+      "properties": {
+        "id": 13970521619,
+        "osm_type": "node",
+        "check_date": "2024-06-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6975987,
+          42.2908801
+        ]
+      },
+      "properties": {
+        "id": 13970521626,
+        "osm_type": "node",
+        "check_date": "2024-06-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8497266,
+          42.3144906
+        ]
+      },
+      "properties": {
+        "id": 14028562124,
+        "osm_type": "node",
+        "name": "Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9515146,
+          42.3308948
+        ]
+      },
+      "properties": {
+        "id": 14111676002,
+        "osm_type": "node",
+        "name": "Магазинъ",
+        "opening_hours": "Mo-Sa 08:00-12:00,17:00-19:00",
+        "check_date": "2026-08-22"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.7812038,
           42.3243446
         ]
@@ -918,7 +980,7 @@
       "properties": {
         "id": 988932311,
         "osm_type": "way",
-        "name": "Mаркет КОП",
+        "name": "Маркет КОП",
         "opening_hours": "Mo-Su 09:00-18:00"
       }
     },

@@ -273,8 +273,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3098066,
-          43.5585192
+          26.3098251,
+          43.5584004
         ]
       },
       "properties": {
@@ -304,8 +304,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3098,
-          43.5585234
+          26.3097975,
+          43.5584377
         ]
       },
       "properties": {
@@ -313,6 +313,22 @@
         "osm_type": "way",
         "name": "Sport Café \"Spirkata\"",
         "opening_hours": "We-Mo 06:30-12:00; 15:00-23:30",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8263562,
+          43.7112501
+        ]
+      },
+      "properties": {
+        "id": 1578961776,
+        "osm_type": "way",
+        "name": "Бистро „Макао“",
         "outdoor_seating": "yes"
       }
     }

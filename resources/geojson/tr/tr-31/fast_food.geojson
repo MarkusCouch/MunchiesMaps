@@ -120,7 +120,7 @@
         "id": 10963836707,
         "osm_type": "node",
         "name": "Yesemek yemekçilik",
-        "phone": "03263444433",
+        "phone": "+90 326 344 44 33",
         "chain": "unknown"
       }
     },
@@ -138,7 +138,7 @@
         "osm_type": "node",
         "name": "Nano Burger Arsuz",
         "opening_hours": "17:00 - 01:00",
-        "phone": "0532 529 90 99",
+        "phone": "+90 532 529 90 99",
         "operator": "Nano Burger Arsuz",
         "cuisine": "pizza;burger;chicken",
         "chain": "unknown"
@@ -234,25 +234,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.154626,
-          36.2448272
-        ]
-      },
-      "properties": {
-        "id": 11381911855,
-        "osm_type": "node",
-        "name": "Komagene",
-        "brand": "Komagene",
-        "brand:wikidata": "Q108919263",
-        "cuisine": "kebab",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           36.153823,
           36.2457419
         ]
@@ -294,7 +275,7 @@
         "id": 11513813151,
         "osm_type": "node",
         "name": "CAFE's",
-        "phone": "0538 478 95 17",
+        "phone": "+90 538 478 95 17",
         "chain": "unknown"
       }
     },
@@ -520,6 +501,91 @@
         "brand:wikidata": "Q177054",
         "cuisine": "burger",
         "chain": "burger_king"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.1375711,
+          36.229367
+        ]
+      },
+      "properties": {
+        "id": 14056474560,
+        "osm_type": "node",
+        "name": "Pehlivan Döner & Kebap",
+        "phone": "+90 326 227 27 28",
+        "website": "https://pehlivandoner.com.tr/",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.1381038,
+          36.2290797
+        ]
+      },
+      "properties": {
+        "id": 14056513132,
+        "osm_type": "node",
+        "name": "By Ton Ton Döner",
+        "phone": "+905526960003",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8223841,
+          36.3604181
+        ]
+      },
+      "properties": {
+        "id": 14142534001,
+        "osm_type": "node",
+        "name": "Dolphi Achca",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8178999,
+          36.358392
+        ]
+      },
+      "properties": {
+        "id": 14142534002,
+        "osm_type": "node",
+        "name": "Reis Balik Ekmek",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.225811,
+          36.83786
+        ]
+      },
+      "properties": {
+        "id": 14454980301,
+        "osm_type": "node",
+        "name": "Tavuk Dünyası",
+        "chain": "unknown"
       }
     },
     {

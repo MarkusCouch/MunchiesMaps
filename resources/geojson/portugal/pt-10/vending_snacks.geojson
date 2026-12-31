@@ -110,6 +110,21 @@
         "name": "Power Pizza",
         "vending": "food"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.71072,
+          39.712243
+        ]
+      },
+      "properties": {
+        "id": 13967779047,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
     }
   ]
 }

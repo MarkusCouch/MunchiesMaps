@@ -6,6 +6,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.4673758,
+          40.0397438
+        ]
+      },
+      "properties": {
+        "id": 2386190400,
+        "osm_type": "node",
+        "name": "Άνω Πηγάδι"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.7087292,
           40.6459145
         ]
@@ -220,6 +235,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.1572527,
+          41.1187088
+        ]
+      },
+      "properties": {
+        "id": 13855364213,
+        "osm_type": "node",
+        "name": "Ορειβατικό Καταφύγιο ανάγκης",
+        "access": "permissive",
+        "shelter_type": "basic_hut",
+        "description": "Μεταλλικό κλειστό δωμάτιο πάνω σε βράχο περίπου 2x2x1.5m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7287367,
+          40.6374705
+        ]
+      },
+      "properties": {
+        "id": 14160100726,
+        "osm_type": "node",
+        "name": "Καλύβα ανάγκης"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.4966797,
+          40.6152659
+        ]
+      },
+      "properties": {
+        "id": 14234740265,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "operator": "Ομάδα κυνηγών Κοκαλούς"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.9088316,
           40.0855026
         ]
@@ -348,6 +413,36 @@
         "id": 1024516316,
         "osm_type": "way",
         "name": "Καλύβα"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3512686,
+          40.0675413
+        ]
+      },
+      "properties": {
+        "id": 1318325162,
+        "osm_type": "way",
+        "name": "Καταφύγιο Ανάγκης Αγίου Αντωνίου"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.4300862,
+          40.0667006
+        ]
+      },
+      "properties": {
+        "id": 1318325164,
+        "osm_type": "way",
+        "name": "Λιβαδάκι"
       }
     },
     {

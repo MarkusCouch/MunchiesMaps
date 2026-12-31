@@ -358,25 +358,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.5940255,
-          47.6883827
-        ]
-      },
-      "properties": {
-        "id": 1406975286,
-        "osm_type": "node",
-        "name": "Jégverem",
-        "tourism": "guest_house",
-        "opening_hours": "Mo-Th 11:00-23:00; Fr-Sa 11:00-24:00; Su 11:00-22:00",
-        "phone": "+36 99 510 113",
-        "website": "http://jegverem.hu/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.6290254,
           47.6958562
         ]
@@ -738,7 +719,7 @@
         "tourism": "guest_house",
         "opening_hours": "Mo-Th 11:30-22:00; Fr-Sa 11:30-23:00; Su 11:30-16:00",
         "phone": "+36 99 506 588",
-        "website": "http://csoszkunyho.hu/"
+        "website": "https://csoszkunyho.hu/"
       }
     },
     {
@@ -1305,7 +1286,7 @@
         "name": "Dolmány",
         "tourism": "guest_house",
         "phone": "+36 99 313 396",
-        "website": "http://www.dolmanyvendeghaz.hu/"
+        "website": "https://dolmanyvendeghaz.hu/"
       }
     },
     {
@@ -1414,7 +1395,7 @@
         "name": "Anna",
         "tourism": "guest_house",
         "phone": "+36 20 570 3309",
-        "website": "http://annapanzio.net/"
+        "website": "https://annapanzio.net/"
       }
     },
     {
@@ -1628,7 +1609,7 @@
         "name": "Alpesi Trimmel",
         "tourism": "guest_house",
         "phone": "+36 99 316 374",
-        "website": "http://szallassopron.hu/"
+        "website": "https://szallassopron.hu/"
       }
     },
     {
@@ -4037,8 +4018,59 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.5944014,
-          47.6897029
+          17.4050085,
+          47.8261003
+        ]
+      },
+      "properties": {
+        "id": 13811816777,
+        "osm_type": "node",
+        "name": "Kompasz Kemping",
+        "tourism": "camp_site",
+        "phone": "+36 70 661 6863",
+        "website": "https://www.kompaszkemping.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6506359,
+          47.7360744
+        ]
+      },
+      "properties": {
+        "id": 13914519769,
+        "osm_type": "node",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6335815,
+          47.6886823
+        ]
+      },
+      "properties": {
+        "id": 14023737941,
+        "osm_type": "node",
+        "name": "Soda Apartman",
+        "tourism": "apartment",
+        "phone": "+36 70 366 9243",
+        "check_date": "2026-07-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5943856,
+          47.689752
         ]
       },
       "properties": {
@@ -4055,8 +4087,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.5765353,
-          47.6669987
+          16.5765425,
+          47.6669827
         ]
       },
       "properties": {
@@ -4260,8 +4292,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.590573,
-          47.6841977
+          16.5905628,
+          47.6842511
         ]
       },
       "properties": {
@@ -5147,8 +5179,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.7095399,
-          47.4333309
+          16.7095409,
+          47.4332697
         ]
       },
       "properties": {
@@ -5268,6 +5300,7 @@
       "properties": {
         "id": 370166307,
         "osm_type": "way",
+        "name": "Pásztorszállás",
         "tourism": "apartment"
       }
     },
@@ -5283,7 +5316,7 @@
       "properties": {
         "id": 370166308,
         "osm_type": "way",
-        "name": "Vendégházak",
+        "name": "Vadász lak",
         "tourism": "apartment"
       }
     },
@@ -5299,6 +5332,7 @@
       "properties": {
         "id": 370166309,
         "osm_type": "way",
+        "name": "Aranyász lésza",
         "tourism": "apartment"
       }
     },
@@ -5314,6 +5348,7 @@
       "properties": {
         "id": 370166310,
         "osm_type": "way",
+        "name": "Halász kunyhó",
         "tourism": "apartment"
       }
     },
@@ -5331,7 +5366,7 @@
         "osm_type": "way",
         "name": "Park panzió",
         "tourism": "guest_house",
-        "website": "http://www.parkhedervar.hu"
+        "website": "https://www.parkhedervar.hu/"
       }
     },
     {
@@ -5466,8 +5501,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.4585468,
-          47.8362688
+          17.4585522,
+          47.8362437
         ]
       },
       "properties": {
@@ -5734,8 +5769,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.2767122,
-          47.8755784
+          17.2767206,
+          47.8755729
         ]
       },
       "properties": {
@@ -5743,7 +5778,8 @@
         "osm_type": "way",
         "name": "Thermal Hotel",
         "tourism": "hotel",
-        "website": "http://www.thermal-movar.hu/"
+        "website": "http://www.thermal-movar.hu/",
+        "check_date": "2026-07-04"
       }
     },
     {
@@ -5767,8 +5803,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.4552273,
-          47.8394547
+          17.4553849,
+          47.8395154
         ]
       },
       "properties": {
@@ -5795,7 +5831,7 @@
         "name": "Vízpart Camping Dunakiliti",
         "tourism": "camp_site",
         "phone": "+36 30 225 3318",
-        "website": "http://www.vizpartkemping.hu"
+        "website": "https://www.vizpartkemping.hu/"
       }
     },
     {
@@ -5811,7 +5847,8 @@
         "id": 500693253,
         "osm_type": "way",
         "name": "Szárnyaskerék Hotel",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-27"
       }
     },
     {
@@ -6091,7 +6128,8 @@
         "name": "Tópart Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "website": "https://www.camping.info/ungarn/westtransdanubien/t%C3%B3part-camping-20344"
+        "phone": "+36 96 311 745;+36 30 2541998",
+        "website": "https://topart-camping-gyor.webnode.hu/"
       }
     },
     {
@@ -6132,8 +6170,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.5874031,
-          47.694524
+          16.5873883,
+          47.6945599
         ]
       },
       "properties": {
@@ -6211,6 +6249,7 @@
         "osm_type": "way",
         "name": "Cvika Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "website": "https://cvikacamping.com"
       }
     },
@@ -6260,8 +6299,12 @@
       "properties": {
         "id": 694020017,
         "osm_type": "way",
-        "name": "Lipot thermal camping",
-        "tourism": "camp_site"
+        "name": "Lipóti Termál Camping",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+36 30 4737 656",
+        "website": "https://campinglipot.hu/",
+        "check_date": "2026-07-13"
       }
     },
     {
@@ -6312,6 +6355,23 @@
         "name": "Esthajnalcsillag Kemping",
         "tourism": "camp_site",
         "website": "https://szigetkoz-vizitura.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5788836,
+          47.6669627
+        ]
+      },
+      "properties": {
+        "id": 749596850,
+        "osm_type": "way",
+        "name": "Fagus Hotel",
+        "tourism": "hotel",
+        "phone": "+36 99 886 010"
       }
     },
     {
@@ -6412,8 +6472,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.8626164,
-          47.5928735
+          16.8626138,
+          47.5928811
         ]
       },
       "properties": {
@@ -6444,8 +6504,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.8788089,
-          47.5769561
+          16.8787988,
+          47.5769629
         ]
       },
       "properties": {
@@ -6556,7 +6616,7 @@
         "type": "Point",
         "coordinates": [
           17.0157991,
-          47.5563861
+          47.5564015
         ]
       },
       "properties": {
@@ -6571,8 +6631,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0158745,
-          47.5562393
+          17.0158748,
+          47.5562422
         ]
       },
       "properties": {
@@ -6699,8 +6759,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.8748013,
-          47.6193146
+          16.8747897,
+          47.6193048
         ]
       },
       "properties": {
@@ -7001,7 +7061,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.5933163,
+          16.5933186,
           47.6893295
         ]
       },
@@ -7160,6 +7220,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.4954538,
+          47.6887063
+        ]
+      },
+      "properties": {
+        "id": 1227987317,
+        "osm_type": "way",
+        "name": "Nancy apartment",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.6700535,
           47.4607368
         ]
@@ -7228,8 +7304,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.5892366,
-          47.6843641
+          16.5892338,
+          47.6844208
         ]
       },
       "properties": {
@@ -7273,7 +7349,7 @@
         "osm_type": "relation",
         "name": "Aranykárász Kemping",
         "tourism": "camp_site",
-        "opening_hours": "Mo-Sa 08:00-22:00",
+        "opening_hours": "Mo-Su 08:00-22:00",
         "tents": "yes",
         "phone": "+36 30 216 4122",
         "website": "https://www.aranykarasz.hu/"

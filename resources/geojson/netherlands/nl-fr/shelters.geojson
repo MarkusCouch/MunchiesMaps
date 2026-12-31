@@ -81,30 +81,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.902499,
-          53.4582606
+          5.9024976,
+          53.4582756
         ]
       },
       "properties": {
         "id": 289702211,
         "osm_type": "way",
-        "name": "Oerd Hut",
-        "shelter_type": "weather_shelter",
-        "bench": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.4334041,
-          52.9725486
-        ]
-      },
-      "properties": {
-        "id": 527921064,
-        "osm_type": "way",
+        "name": "De Oerdhut",
         "shelter_type": "weather_shelter",
         "bench": "yes"
       }

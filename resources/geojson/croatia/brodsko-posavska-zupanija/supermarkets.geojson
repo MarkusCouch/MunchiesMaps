@@ -134,21 +134,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.0175075,
-          45.1621157
-        ]
-      },
-      "properties": {
-        "id": 12480653657,
-        "osm_type": "node",
-        "name": "EuroSpin"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.0190113,
           45.162628
         ]
@@ -336,6 +321,21 @@
         "osm_type": "way",
         "name": "NTL",
         "opening_hours": "Mo-Sa 06:30-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.017373,
+          45.1621757
+        ]
+      },
+      "properties": {
+        "id": 1349233729,
+        "osm_type": "way",
+        "name": "EuroSpin"
       }
     }
   ]

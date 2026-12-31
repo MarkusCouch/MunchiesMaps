@@ -49,8 +49,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.0935025,
-          47.7920243
+          24.0934626,
+          47.7920265
         ]
       },
       "properties": {
@@ -282,6 +282,34 @@
         "osm_type": "way",
         "name": "Toalete și dușuri",
         "access": "customers"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.4398039,
+          47.8230103
+        ]
+      },
+      "properties": {
+        "id": 1566629359,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2791799,
+          47.7538127
+        ]
+      },
+      "properties": {
+        "id": 1596286347,
+        "osm_type": "way"
       }
     }
   ]

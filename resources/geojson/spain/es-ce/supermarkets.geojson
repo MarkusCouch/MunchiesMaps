@@ -54,29 +54,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.3194689,
-          35.89107
-        ]
-      },
-      "properties": {
-        "id": 12697009418,
-        "osm_type": "node",
-        "name": "Supeco",
-        "brand": "Supeco"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -5.3029973,
           35.8895306
         ]
       },
       "properties": {
         "id": 13618076401,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Real Market"
       }
     },
     {
@@ -116,8 +101,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.335612,
-          35.8807869
+          -5.3356314,
+          35.8807813
         ]
       },
       "properties": {

@@ -174,7 +174,7 @@
       "properties": {
         "id": 4699019339,
         "osm_type": "node",
-        "name": "Opet Kütahya Merkez",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -190,7 +190,7 @@
       "properties": {
         "id": 4699019953,
         "osm_type": "node",
-        "name": "TotalEnergies Akaryakıt İstasyonu",
+        "name": "Opet",
         "brand": "Opet",
         "opening_hours": "24/7"
       }
@@ -207,7 +207,7 @@
       "properties": {
         "id": 4699020242,
         "osm_type": "node",
-        "name": "Opet Kütahya Merkez",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -223,23 +223,7 @@
       "properties": {
         "id": 4699023894,
         "osm_type": "node",
-        "name": "Opet Kütahya Merkez",
-        "brand": "Opet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          29.9871669,
-          39.4211201
-        ]
-      },
-      "properties": {
-        "id": 4699023933,
-        "osm_type": "node",
-        "name": "Opet Kütahya Merkez",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -255,7 +239,7 @@
       "properties": {
         "id": 4714692585,
         "osm_type": "node",
-        "name": "Total",
+        "name": "TotalEnergies",
         "brand": "TotalEnergies"
       }
     },
@@ -1007,7 +991,9 @@
       },
       "properties": {
         "id": 7032804728,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Sunpet",
+        "brand": "Sunpet"
       }
     },
     {
@@ -1050,7 +1036,7 @@
       "properties": {
         "id": 7046076489,
         "osm_type": "node",
-        "name": "Total",
+        "name": "TotalEnergies",
         "brand": "TotalEnergies"
       }
     },
@@ -1082,7 +1068,7 @@
       "properties": {
         "id": 7046384471,
         "osm_type": "node",
-        "name": "Total",
+        "name": "TotalEnergies",
         "brand": "TotalEnergies"
       }
     },
@@ -1494,8 +1480,8 @@
       "properties": {
         "id": 11505939085,
         "osm_type": "node",
-        "name": "Total",
-        "brand": "Total"
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -1680,6 +1666,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          28.8661023,
+          39.1207358
+        ]
+      },
+      "properties": {
+        "id": 14058398105,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.9903271,
           39.4261825
         ]
@@ -1702,7 +1702,9 @@
       },
       "properties": {
         "id": 402967777,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "Opet",
+        "brand": "Opet"
       }
     },
     {

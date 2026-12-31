@@ -75,7 +75,8 @@
         "id": 1348214985,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Sa 07:00-19:00; Su closed"
       }
     },
     {
@@ -219,7 +220,8 @@
         "id": 5520077221,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -423,8 +425,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.7573079,
-          42.2745698
+          22.7569592,
+          42.2746631
         ]
       },
       "properties": {
@@ -562,6 +564,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.7050428,
+          42.2874272
+        ]
+      },
+      "properties": {
+        "id": 13937365841,
+        "osm_type": "node",
+        "name": "Юг ойл"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.0963026,
           42.2525924
         ]
@@ -600,7 +617,8 @@
         "id": 1146831981,
         "osm_type": "way",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 06:00-22:00"
       }
     },
     {
@@ -614,20 +632,6 @@
       },
       "properties": {
         "id": 1146833468,
-        "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          23.0583342,
-          42.1902277
-        ]
-      },
-      "properties": {
-        "id": 1146833502,
         "osm_type": "way"
       }
     },
@@ -659,7 +663,22 @@
         "id": 1460224978,
         "osm_type": "way",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.473607,
+          42.2217734
+        ]
+      },
+      "properties": {
+        "id": 1512584123,
+        "osm_type": "way"
       }
     }
   ]

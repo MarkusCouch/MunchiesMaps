@@ -6,15 +6,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.3408042,
-          42.134117
+          23.3407081,
+          42.1341338
         ]
       },
       "properties": {
         "id": 1429042413,
         "osm_type": "node",
         "opening_hours": "Mo-Su 09:30-16:30",
-        "outdoor_seating": "yes"
+        "outdoor_seating": "yes",
+        "check_date": "2026-11-23"
       }
     },
     {
@@ -147,6 +148,21 @@
       "properties": {
         "id": 4911410486,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6897615,
+          42.2789516
+        ]
+      },
+      "properties": {
+        "id": 4992608329,
+        "osm_type": "node",
+        "check_date": "2024-01-01"
       }
     },
     {
@@ -343,6 +359,66 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.3775239,
+          42.1514023
+        ]
+      },
+      "properties": {
+        "id": 13891387001,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6977273,
+          42.2909935
+        ]
+      },
+      "properties": {
+        "id": 13970521614,
+        "osm_type": "node",
+        "check_date": "2024-06-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8497199,
+          42.3144755
+        ]
+      },
+      "properties": {
+        "id": 14028539934,
+        "osm_type": "node",
+        "name": "Caffe-bar",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.548405,
+          42.2557725
+        ]
+      },
+      "properties": {
+        "id": 14030324046,
+        "osm_type": "node",
+        "name": "Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.6750015,
           42.2801217
         ]
@@ -433,8 +509,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.1441553,
-          42.2488071
+          23.1442402,
+          42.2487986
         ]
       },
       "properties": {

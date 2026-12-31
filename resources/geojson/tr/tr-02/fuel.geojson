@@ -421,7 +421,8 @@
       },
       "properties": {
         "id": 3946669257,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "AYEL PETROL"
       }
     },
     {
@@ -908,8 +909,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          38.6166347,
-          37.7878872
+          38.6167362,
+          37.7877511
         ]
       },
       "properties": {
@@ -930,7 +931,8 @@
       "properties": {
         "id": 4871262496,
         "osm_type": "node",
-        "name": "Türkiye Petrolleri"
+        "name": "Türkiye Petrolleri",
+        "brand": "Türkiye Petrolleri"
       }
     },
     {

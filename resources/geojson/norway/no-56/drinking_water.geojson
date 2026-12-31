@@ -215,7 +215,8 @@
       },
       "properties": {
         "id": 12068472576,
-        "osm_type": "node"
+        "osm_type": "node",
+        "indoor": "no"
       }
     },
     {
@@ -259,6 +260,80 @@
         "id": 13071152167,
         "osm_type": "node",
         "name": "Eau potable"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7245945,
+          70.6346161
+        ]
+      },
+      "properties": {
+        "id": 13819286402,
+        "osm_type": "node",
+        "access": "customers",
+        "operator": "Båtsfjord Havn KF"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2505744,
+          69.9074066
+        ]
+      },
+      "properties": {
+        "id": 13954522602,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1095471,
+          70.3726914
+        ]
+      },
+      "properties": {
+        "id": 14042075801,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9604583,
+          70.0522297
+        ]
+      },
+      "properties": {
+        "id": 14104758949,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0690811,
+          70.4749279
+        ]
+      },
+      "properties": {
+        "id": 14111919315,
+        "osm_type": "node"
       }
     }
   ]

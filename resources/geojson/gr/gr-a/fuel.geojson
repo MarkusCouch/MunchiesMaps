@@ -38,22 +38,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.4862693,
-          40.4734736
-        ]
-      },
-      "properties": {
-        "id": 764952654,
-        "osm_type": "node",
-        "name": "EKO",
-        "brand": "EKO"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.2194363,
           40.927758
         ]
@@ -1560,20 +1544,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.2573356,
-          41.0625209
-        ]
-      },
-      "properties": {
-        "id": 4052074649,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.0888001,
           41.1601637
         ]
@@ -1786,38 +1756,6 @@
       },
       "properties": {
         "id": 5093347880,
-        "osm_type": "node",
-        "name": "AEGEAN",
-        "brand": "Aegean"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.2234646,
-          41.4237302
-        ]
-      },
-      "properties": {
-        "id": 5093349190,
-        "osm_type": "node",
-        "name": "EKO",
-        "brand": "EKO"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.2241053,
-          41.4222832
-        ]
-      },
-      "properties": {
-        "id": 5093349192,
         "osm_type": "node",
         "name": "AEGEAN",
         "brand": "Aegean"
@@ -2912,22 +2850,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4919612,
-          41.3400982
-        ]
-      },
-      "properties": {
-        "id": 9043691394,
-        "osm_type": "node",
-        "name": "ΕΚΟ",
-        "brand": "EKO"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.2566622,
           41.0350385
         ]
@@ -3264,8 +3186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.277748,
-          41.481735
+          26.2777133,
+          41.4817003
         ]
       },
       "properties": {
@@ -3321,22 +3243,6 @@
         "osm_type": "node",
         "name": "EKO",
         "brand": "EKO"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.4897838,
-          41.3533434
-        ]
-      },
-      "properties": {
-        "id": 9194526164,
-        "osm_type": "node",
-        "name": "SHELL",
-        "brand": "Shell"
       }
     },
     {
@@ -4272,8 +4178,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.0470124,
-          41.0358181
+          25.0469842,
+          41.0358535
         ]
       },
       "properties": {
@@ -4704,22 +4610,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.6878056,
-          40.9869611
-        ]
-      },
-      "properties": {
-        "id": 9204573151,
-        "osm_type": "node",
-        "name": "SHELL",
-        "brand": "Shell"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.6867198,
           40.9936382
         ]
@@ -4775,8 +4665,7 @@
       "properties": {
         "id": 9205605791,
         "osm_type": "node",
-        "name": "ΑΠ",
-        "brand": "ΑΠ"
+        "name": "Horizon"
       }
     },
     {
@@ -4808,7 +4697,8 @@
         "id": 9205605806,
         "osm_type": "node",
         "name": "BP",
-        "brand": "BP"
+        "brand": "BP",
+        "opening_hours": "Mo-Sa 07:00-21:00"
       }
     },
     {
@@ -6433,6 +6323,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.5175361,
+          40.9619672
+        ]
+      },
+      "properties": {
+        "id": 14099106410,
+        "osm_type": "node",
+        "name": "Shell",
+        "brand": "Shell",
+        "opening_hours": "Mo-Su 07:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.226452,
           41.5724588
         ]
@@ -6545,15 +6452,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.4240156,
-          40.9438357
+          24.4238608,
+          40.943849
         ]
       },
       "properties": {
-        "id": 677385146,
+        "id": 677385142,
         "osm_type": "way",
         "name": "Shell",
-        "brand": "Shell"
+        "brand": "Shell",
+        "opening_hours": "Mo-Su 06:00-22:00"
       }
     },
     {
@@ -6586,22 +6494,6 @@
         "osm_type": "way",
         "name": "REVOIL",
         "brand": "Revoil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.5175629,
-          40.9619869
-        ]
-      },
-      "properties": {
-        "id": 682352532,
-        "osm_type": "way",
-        "name": "Shell",
-        "brand": "Shell"
       }
     },
     {
@@ -6650,6 +6542,23 @@
         "osm_type": "way",
         "name": "Kaoil",
         "brand": "Kaoil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6878899,
+          40.9870085
+        ]
+      },
+      "properties": {
+        "id": 682702362,
+        "osm_type": "way",
+        "name": "SHELL",
+        "brand": "Shell",
+        "opening_hours": "Mo-Sa 06:00-22:00; Su 07:00-22:00"
       }
     },
     {
@@ -6751,15 +6660,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.2240098,
-          41.4223219
+          26.2239897,
+          41.4223357
         ]
       },
       "properties": {
         "id": 1071712128,
         "osm_type": "way",
         "name": "AEGEAN",
-        "brand": "Aegean"
+        "brand": "Aegean",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -6776,6 +6686,54 @@
         "osm_type": "way",
         "name": "BP",
         "brand": "BP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4862193,
+          40.4734462
+        ]
+      },
+      "properties": {
+        "id": 1072762788,
+        "osm_type": "way",
+        "name": "EKO",
+        "brand": "EKO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4918829,
+          41.3401267
+        ]
+      },
+      "properties": {
+        "id": 1082753931,
+        "osm_type": "way",
+        "name": "ΕΚΟ",
+        "brand": "EKO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4897687,
+          41.353358
+        ]
+      },
+      "properties": {
+        "id": 1082753932,
+        "osm_type": "way",
+        "name": "SHELL",
+        "brand": "Shell"
       }
     },
     {

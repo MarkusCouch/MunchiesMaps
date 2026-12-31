@@ -36,6 +36,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.8186036,
+          40.0021551
+        ]
+      },
+      "properties": {
+        "id": 9718339717,
+        "osm_type": "node",
+        "name": "Καλύβα Σάδι Μύγας"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.2126151,
           39.2634518
         ]
@@ -195,6 +210,21 @@
         "id": 13034029986,
         "osm_type": "node",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7746208,
+          40.004106
+        ]
+      },
+      "properties": {
+        "id": 14132645498,
+        "osm_type": "node",
+        "name": "Καλύβα Μυστακίδη"
       }
     },
     {

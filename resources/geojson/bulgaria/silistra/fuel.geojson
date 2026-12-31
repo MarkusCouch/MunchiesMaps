@@ -23,8 +23,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.2757368,
-          44.1063315
+          27.2757872,
+          44.1062775
         ]
       },
       "properties": {
@@ -63,7 +63,8 @@
         "id": 4286427716,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -317,6 +318,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.2524955,
+          44.0841448
+        ]
+      },
+      "properties": {
+        "id": 14087000629,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0143827,
+          43.8313926
+        ]
+      },
+      "properties": {
+        "id": 14231725009,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2755197,
+          44.1064771
+        ]
+      },
+      "properties": {
+        "id": 14285928243,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.6304492,
           44.0467149
         ]
@@ -386,7 +429,8 @@
         "id": 369167487,
         "osm_type": "way",
         "name": "Shell",
-        "brand": "Shell"
+        "brand": "Shell",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {

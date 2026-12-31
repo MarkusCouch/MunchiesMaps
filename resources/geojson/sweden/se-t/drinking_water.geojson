@@ -275,6 +275,34 @@
         "seasonal": "yes",
         "indoor": "yes"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8039706,
+          58.7598892
+        ]
+      },
+      "properties": {
+        "id": 13977487036,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8996222,
+          58.878546
+        ]
+      },
+      "properties": {
+        "id": 14017627981,
+        "osm_type": "node"
+      }
     }
   ]
 }

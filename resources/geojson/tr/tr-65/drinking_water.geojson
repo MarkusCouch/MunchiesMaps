@@ -294,6 +294,34 @@
         "id": 13344150301,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.3471831,
+          38.5005897
+        ]
+      },
+      "properties": {
+        "id": 14112143602,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.3671601,
+          39.0296038
+        ]
+      },
+      "properties": {
+        "id": 14127744657,
+        "osm_type": "node"
+      }
     }
   ]
 }

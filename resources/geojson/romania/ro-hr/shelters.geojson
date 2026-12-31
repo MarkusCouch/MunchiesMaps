@@ -123,7 +123,11 @@
       "properties": {
         "id": 4827628531,
         "osm_type": "node",
-        "shelter_type": "basic_hut"
+        "name": "refugiul Somlyó",
+        "access": "yes",
+        "shelter_type": "basic_hut",
+        "capacity": "10",
+        "operator": "Salvamont Dancurás Hegyimentő Szolgálat"
       }
     },
     {
@@ -188,6 +192,21 @@
         "id": 7092961020,
         "osm_type": "node",
         "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5930615,
+          46.4526146
+        ]
+      },
+      "properties": {
+        "id": 7983843106,
+        "osm_type": "node",
+        "name": "Sízőház"
       }
     },
     {

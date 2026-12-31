@@ -63,20 +63,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.3319295,
-          43.5675856
-        ]
-      },
-      "properties": {
-        "id": 1800947532,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           21.3093319,
           43.5844145
         ]
@@ -298,7 +284,7 @@
         "type": "Point",
         "coordinates": [
           21.0117721,
-          43.6160347
+          43.6160017
         ]
       },
       "properties": {
@@ -403,8 +389,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.3454118,
-          43.5880615
+          21.3454168,
+          43.5880786
         ]
       },
       "properties": {
@@ -511,8 +497,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.2110535,
-          43.5821759
+          21.2109838,
+          43.5821963
         ]
       },
       "properties": {
@@ -646,6 +632,69 @@
         "osm_type": "node",
         "name": "Belissimo",
         "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-16:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.340693,
+          43.5862087
+        ]
+      },
+      "properties": {
+        "id": 14201752748,
+        "osm_type": "node",
+        "name": "Maxi",
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1509512,
+          43.5775246
+        ]
+      },
+      "properties": {
+        "id": 14382148303,
+        "osm_type": "node",
+        "name": "Imperija"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1514,
+          43.5775967
+        ]
+      },
+      "properties": {
+        "id": 14382148304,
+        "osm_type": "node",
+        "name": "Ide voz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1525695,
+          43.5775622
+        ]
+      },
+      "properties": {
+        "id": 14382148305,
+        "osm_type": "node",
+        "name": "Kruna",
+        "opening_hours": "Mo-Su 06:00-21:00"
       }
     },
     {
@@ -817,6 +866,36 @@
         "name": "Gomex",
         "brand": "Gomex",
         "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0744207,
+          43.5891554
+        ]
+      },
+      "properties": {
+        "id": 1579991280,
+        "osm_type": "way",
+        "name": "Imperija"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0331532,
+          43.6069626
+        ]
+      },
+      "properties": {
+        "id": 1580807796,
+        "osm_type": "way",
+        "name": "Supermarket 10"
       }
     }
   ]

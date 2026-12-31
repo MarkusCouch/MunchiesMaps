@@ -725,21 +725,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.7961854,
-          46.3619952
-        ]
-      },
-      "properties": {
-        "id": 4309185786,
-        "osm_type": "node",
-        "name": "Primulact"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.7950428,
           46.3623302
         ]
@@ -791,7 +776,8 @@
       },
       "properties": {
         "id": 4313980809,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Magazin Mixt"
       }
     },
     {
@@ -1193,6 +1179,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.5600036,
+          46.9722423
+        ]
+      },
+      "properties": {
+        "id": 5839451776,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.7116414,
           46.9756701
         ]
@@ -1243,7 +1245,8 @@
       },
       "properties": {
         "id": 6175191792,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Magazin 1001+1 Üzlet"
       }
     },
     {
@@ -2147,21 +2150,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.3660562,
-          46.3895548
-        ]
-      },
-      "properties": {
-        "id": 12051768830,
-        "osm_type": "node",
-        "opening_hours": "Mo-Fr 06:00-21:00; Sa 07:00-20:00; Su 08:00-13:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.5088587,
           46.3574856
         ]
@@ -2265,6 +2253,80 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.6651775,
+          46.7397646
+        ]
+      },
+      "properties": {
+        "id": 14066012022,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7959968,
+          46.362035
+        ]
+      },
+      "properties": {
+        "id": 14066886058,
+        "osm_type": "node",
+        "name": "Amigo",
+        "opening_hours": "Mo-Fr 07:00-21:00; Sa 08:00-19:00; Su 08:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3581061,
+          46.3711823
+        ]
+      },
+      "properties": {
+        "id": 14078536401,
+        "osm_type": "node",
+        "name": "Sebok ABC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8406567,
+          46.44084
+        ]
+      },
+      "properties": {
+        "id": 14114751947,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7527747,
+          46.4322161
+        ]
+      },
+      "properties": {
+        "id": 14433544396,
+        "osm_type": "node",
+        "name": "ABC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.0597351,
           46.3127106
         ]
@@ -2303,6 +2365,20 @@
         "id": 292529326,
         "osm_type": "way",
         "name": "Szécsenyi Bolt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5399446,
+          46.3580221
+        ]
+      },
+      "properties": {
+        "id": 292532644,
+        "osm_type": "way"
       }
     },
     {
@@ -2523,7 +2599,7 @@
       "properties": {
         "id": 606026097,
         "osm_type": "way",
-        "name": "Magazin la Arpad"
+        "name": "Magazin Luky ABC"
       }
     },
     {
@@ -2800,6 +2876,51 @@
         "name": "La Doi Pași",
         "brand": "La Doi Pași",
         "opening_hours": "Mo-Sa 07:00-20:00; Su 08:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.784092,
+          46.4094386
+        ]
+      },
+      "properties": {
+        "id": 1537392087,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7608017,
+          46.4386847
+        ]
+      },
+      "properties": {
+        "id": 1537392089,
+        "osm_type": "way",
+        "name": "Szidor Mini Market",
+        "opening_hours": "Mo-Fr 07:30-21:00, Sa 08:00-20:00, Su 08:00-14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7560851,
+          46.452271
+        ]
+      },
+      "properties": {
+        "id": 1537392090,
+        "osm_type": "way",
+        "name": "Falusi Kosaras"
       }
     }
   ]

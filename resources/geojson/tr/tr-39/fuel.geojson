@@ -6,15 +6,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.1025566,
-          41.4274923
+          27.1027216,
+          41.427534
         ]
       },
       "properties": {
         "id": 577368135,
         "osm_type": "node",
         "name": "BP",
-        "brand": "BP"
+        "brand": "Petrol Ofisi"
       }
     },
     {
@@ -28,7 +28,9 @@
       },
       "properties": {
         "id": 577368178,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Kadoil",
+        "brand": "Kadoil"
       }
     },
     {
@@ -150,7 +152,7 @@
       "properties": {
         "id": 2848305526,
         "osm_type": "node",
-        "name": "Opet Aksoylar",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -198,7 +200,7 @@
       "properties": {
         "id": 4699018414,
         "osm_type": "node",
-        "name": "Opet Babaeski",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -214,7 +216,8 @@
       "properties": {
         "id": 4699018441,
         "osm_type": "node",
-        "name": "Opet Pul-Kar Petrol Babaeski"
+        "name": "Opet",
+        "brand": "Opet"
       }
     },
     {
@@ -229,7 +232,7 @@
       "properties": {
         "id": 4699020947,
         "osm_type": "node",
-        "name": "Opet Babaeski",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -245,7 +248,7 @@
       "properties": {
         "id": 4699020948,
         "osm_type": "node",
-        "name": "Opet Lüleburgaz",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -277,7 +280,7 @@
       "properties": {
         "id": 4699020950,
         "osm_type": "node",
-        "name": "Opet Kurukahveciler",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -293,7 +296,7 @@
       "properties": {
         "id": 4699020951,
         "osm_type": "node",
-        "name": "Opet Vize",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -325,7 +328,7 @@
       "properties": {
         "id": 4870227785,
         "osm_type": "node",
-        "name": "BP",
+        "name": "Petrol Ofisi",
         "brand": "BP"
       }
     },
@@ -341,8 +344,8 @@
       "properties": {
         "id": 4912588033,
         "osm_type": "node",
-        "name": "Total",
-        "brand": "Total"
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -399,7 +402,7 @@
       "properties": {
         "id": 4972948274,
         "osm_type": "node",
-        "name": "Termo"
+        "name": "Türkiye Petrolleri"
       }
     },
     {
@@ -475,8 +478,8 @@
       "properties": {
         "id": 5140605831,
         "osm_type": "node",
-        "name": "Türkiye Petrolleri",
-        "brand": "Türkiye Petrolleri"
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -600,8 +603,8 @@
       "properties": {
         "id": 5509607983,
         "osm_type": "node",
-        "name": "Türkiye Petrolleri",
-        "brand": "Türkiye Petrolleri"
+        "name": "Sunpet",
+        "brand": "Sunpet"
       }
     },
     {
@@ -773,7 +776,7 @@
       "properties": {
         "id": 6754466489,
         "osm_type": "node",
-        "name": "Total Energies",
+        "name": "TotalEnergies",
         "brand": "TotalEnergies"
       }
     },
@@ -912,7 +915,7 @@
       "properties": {
         "id": 8006464762,
         "osm_type": "node",
-        "name": "Total",
+        "name": "TotalEnergies",
         "brand": "TotalEnergies"
       }
     },
@@ -928,7 +931,7 @@
       "properties": {
         "id": 8307426740,
         "osm_type": "node",
-        "name": "Petrol Ofisi Kayalı Petrolcülük",
+        "name": "Petrol Ofisi",
         "brand": "Petrol Ofisi"
       }
     },
@@ -944,8 +947,8 @@
       "properties": {
         "id": 8474148879,
         "osm_type": "node",
-        "name": "Total",
-        "brand": "Total"
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -1215,20 +1218,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3923575,
-          41.3841675
-        ]
-      },
-      "properties": {
-        "id": 9307963978,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.4304336,
           41.3528647
         ]
@@ -1236,8 +1225,7 @@
       "properties": {
         "id": 9308064368,
         "osm_type": "node",
-        "name": "PowerX Oil",
-        "brand": "termo"
+        "name": "Hazar"
       }
     },
     {
@@ -1300,7 +1288,7 @@
       "properties": {
         "id": 9308064376,
         "osm_type": "node",
-        "name": "Türkiye Petrolleri",
+        "name": "Shell",
         "brand": "Türkiye Petrolleri"
       }
     },
@@ -1489,6 +1477,146 @@
         "osm_type": "node",
         "name": "termo",
         "brand": "termo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3178314,
+          41.6920022
+        ]
+      },
+      "properties": {
+        "id": 13785136279,
+        "osm_type": "node",
+        "name": "Hypco",
+        "brand": "Hypco"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0814517,
+          41.4055784
+        ]
+      },
+      "properties": {
+        "id": 13899719333,
+        "osm_type": "node",
+        "name": "Sunpet",
+        "brand": "Sunpet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5349583,
+          41.6230541
+        ]
+      },
+      "properties": {
+        "id": 13900229646,
+        "osm_type": "node",
+        "name": "Opet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2402256,
+          41.74065
+        ]
+      },
+      "properties": {
+        "id": 14066140901,
+        "osm_type": "node",
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1456133,
+          41.4216681
+        ]
+      },
+      "properties": {
+        "id": 14220521155,
+        "osm_type": "node",
+        "name": "Hazar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2169063,
+          41.7226432
+        ]
+      },
+      "properties": {
+        "id": 14270282044,
+        "osm_type": "node",
+        "name": "Aygaz",
+        "brand": "Aygaz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8842261,
+          41.5010768
+        ]
+      },
+      "properties": {
+        "id": 14292032602,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3925023,
+          41.3842324
+        ]
+      },
+      "properties": {
+        "id": 1261888428,
+        "osm_type": "way",
+        "name": "Opet",
+        "brand": "Opet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2171301,
+          41.7274772
+        ]
+      },
+      "properties": {
+        "id": 1557367072,
+        "osm_type": "way",
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi"
       }
     }
   ]

@@ -22,6 +22,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.8817395,
+          61.4146294
+        ]
+      },
+      "properties": {
+        "id": 2967577808,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no",
+        "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.8250988,
           61.4140693
         ]
@@ -42,7 +60,8 @@
       },
       "properties": {
         "id": 5590290124,
-        "osm_type": "node"
+        "osm_type": "node",
+        "check_date": "2026-08-02"
       }
     },
     {
@@ -106,6 +125,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          29.0047109,
+          61.8776143
+        ]
+      },
+      "properties": {
+        "id": 8932827122,
+        "osm_type": "node",
+        "name": "Lähteelän lähde"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.7472383,
           61.6730972
         ]
@@ -135,13 +169,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.879267,
-          61.4167308
+          29.209335,
+          62.1717549
         ]
       },
       "properties": {
-        "id": 12134179376,
-        "osm_type": "node"
+        "id": 12058824483,
+        "osm_type": "node",
+        "access": "yes",
+        "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-21:00; Su 09:00-21:00",
+        "fee": "no",
+        "operator": "S Suur-Savo"
       }
     },
     {
@@ -172,6 +210,187 @@
         "osm_type": "node",
         "access": "yes",
         "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9211873,
+          61.9130355
+        ]
+      },
+      "properties": {
+        "id": 14066689779,
+        "osm_type": "node",
+        "access": "yes",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9220067,
+          62.0911787
+        ]
+      },
+      "properties": {
+        "id": 14070376768,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "operator": "S Suur-Savo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.279415,
+          61.9112078
+        ]
+      },
+      "properties": {
+        "id": 14070395696,
+        "osm_type": "node",
+        "access": "yes",
+        "opening_hours": "24/7",
+        "fee": "no",
+        "operator": "S Suur-Savo",
+        "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6426797,
+          61.9880064
+        ]
+      },
+      "properties": {
+        "id": 14073210667,
+        "osm_type": "node",
+        "indoor": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8081743,
+          61.8966858
+        ]
+      },
+      "properties": {
+        "id": 14085796705,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "yes",
+        "indoor": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2818572,
+          61.687642
+        ]
+      },
+      "properties": {
+        "id": 14090080693,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4002039,
+          61.3538009
+        ]
+      },
+      "properties": {
+        "id": 14091472802,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9173509,
+          62.0906703
+        ]
+      },
+      "properties": {
+        "id": 14094211701,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2633281,
+          61.5010584
+        ]
+      },
+      "properties": {
+        "id": 14100670301,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8793618,
+          61.4162895
+        ]
+      },
+      "properties": {
+        "id": 14100923174,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no",
+        "operator": "K-Market",
+        "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2720909,
+          61.6875201
+        ]
+      },
+      "properties": {
+        "id": 14398885612,
+        "osm_type": "node"
       }
     }
   ]

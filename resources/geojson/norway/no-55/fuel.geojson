@@ -335,8 +335,8 @@
       "properties": {
         "id": 872454576,
         "osm_type": "node",
-        "name": "Best Lyngseidet",
-        "brand": "Best",
+        "name": "YX Lyngseidet",
+        "brand": "YX",
         "opening_hours": "Mo-Fr 08:00-21:00, Sa 09:00-20:00, Su 11:00-20:00"
       }
     },
@@ -532,7 +532,7 @@
       "properties": {
         "id": 1323910837,
         "osm_type": "node",
-        "name": "YX Harstad (automat)",
+        "name": "YX Harstad",
         "brand": "YX"
       }
     },
@@ -658,8 +658,8 @@
       "properties": {
         "id": 1974502200,
         "osm_type": "node",
-        "name": "Best Samuelsberg",
-        "brand": "Best",
+        "name": "YX Manndalen",
+        "brand": "YX",
         "opening_hours": "Mo-Fr 08:00-22:00, Sa 09:00-22:00, Su 12:00-22:00"
       }
     },
@@ -755,8 +755,10 @@
       "properties": {
         "id": 3370148019,
         "osm_type": "node",
+        "name": "Bunker Oil",
         "brand": "Bunker Oil",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-08-11"
       }
     },
     {
@@ -789,7 +791,7 @@
         "osm_type": "node",
         "name": "St1 Øverbygd",
         "brand": "St1",
-        "opening_hours": "Mo-Fr 07:00-21:00, Sa-Su 12:00-19:00"
+        "opening_hours": "Mo-Sa 09:00-21:00, Su 12:00-19:00"
       }
     },
     {
@@ -871,7 +873,7 @@
         "osm_type": "node",
         "name": "YX Sjøvegan",
         "brand": "YX",
-        "opening_hours": "Mo-Fr 08:00-22:00, Sa 10:00-20:00, Su 11:00-22:00"
+        "opening_hours": "Mo-Fr 08:00-19:00, Sa 10:00-18:00, Su 12:00-20:00"
       }
     },
     {
@@ -946,8 +948,8 @@
       "properties": {
         "id": 4323481522,
         "osm_type": "node",
-        "name": "Best Stonglandseidet (automat)",
-        "brand": "Best"
+        "name": "YX Stonglandseidet",
+        "brand": "YX"
       }
     },
     {
@@ -994,7 +996,7 @@
       "properties": {
         "id": 4501163144,
         "osm_type": "node",
-        "name": "YX Birtavarre (automat)",
+        "name": "YX Birtavarre",
         "brand": "YX"
       }
     },
@@ -1088,7 +1090,8 @@
         "id": 5043050613,
         "osm_type": "node",
         "name": "St1 Tromsø Strandvegen",
-        "brand": "St1"
+        "brand": "St1",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -1269,7 +1272,7 @@
       "properties": {
         "id": 6117260857,
         "osm_type": "node",
-        "name": "YX Borkenes (automat)",
+        "name": "YX Borkenes",
         "brand": "YX"
       }
     },
@@ -1320,7 +1323,7 @@
         "osm_type": "node",
         "name": "YX Evenskjer",
         "brand": "YX",
-        "opening_hours": "Mo-Fr 09:00-17:00, Su 12:00-17:00"
+        "opening_hours": "Mo-Fr 09:00-18:00, Su 12:00-18:00"
       }
     },
     {
@@ -1396,7 +1399,8 @@
         "id": 8003986786,
         "osm_type": "node",
         "name": "Bunker Oil Gullesfjord",
-        "brand": "Bunker Oil"
+        "brand": "Bunker Oil",
+        "opening_hours": "Mo-Su,PH 00:00-24:00"
       }
     },
     {
@@ -1427,8 +1431,8 @@
       "properties": {
         "id": 11277913595,
         "osm_type": "node",
-        "name": "YX Truck Bardufoss",
-        "brand": "YX Truck"
+        "name": "Uno-X Truck Bardufoss",
+        "brand": "Uno-X"
       }
     },
     {
@@ -1484,22 +1488,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.922864,
-          69.6757212
-        ]
-      },
-      "properties": {
-        "id": 12297164565,
-        "osm_type": "node",
-        "name": "Circle K Automat Langnes",
-        "brand": "Circle K"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.5316304,
           69.603306
         ]
@@ -1514,8 +1502,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.720018,
-          68.9085162
+          17.71981,
+          68.9085095
         ]
       },
       "properties": {
@@ -1546,16 +1534,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.0073226,
-          69.6544073
+          19.0072931,
+          69.6544241
         ]
       },
       "properties": {
         "id": 13597261682,
         "osm_type": "node",
         "name": "Esso Express Tomasjord",
-        "brand": "Esso",
-        "opening_hours": "24/7"
+        "brand": "Esso"
       }
     },
     {
@@ -1587,6 +1574,38 @@
         "id": 13664447292,
         "osm_type": "node",
         "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9228593,
+          69.6757217
+        ]
+      },
+      "properties": {
+        "id": 14045134535,
+        "osm_type": "node",
+        "name": "YX Jekta",
+        "brand": "YX"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3226949,
+          69.9066705
+        ]
+      },
+      "properties": {
+        "id": 14088146687,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "check_date": "2026-08-11"
       }
     },
     {
@@ -1639,8 +1658,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.7200159,
-          68.9085149
+          17.7198079,
+          68.9085082
         ]
       },
       "properties": {
@@ -1662,6 +1681,21 @@
         "osm_type": "way",
         "name": "Bunker Oil Skattøra Marina",
         "brand": "Bunker Oil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.5783496,
+          69.1338716
+        ]
+      },
+      "properties": {
+        "id": 1582608740,
+        "osm_type": "way",
+        "brand": "Circle K"
       }
     }
   ]

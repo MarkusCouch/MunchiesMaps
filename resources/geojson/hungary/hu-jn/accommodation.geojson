@@ -189,21 +189,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.7322625,
-          47.6243681
-        ]
-      },
-      "properties": {
-        "id": 1853492300,
-        "osm_type": "node",
-        "tourism": "motel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.2571095,
           46.9860243
         ]
@@ -786,24 +771,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.7496274,
-          47.0965276
-        ]
-      },
-      "properties": {
-        "id": 4020211963,
-        "osm_type": "node",
-        "name": "Termál Kemping (gyógy- és strandfürdő)",
-        "tourism": "camp_site",
-        "phone": "+36 56 362 608",
-        "website": "http://www.turkevetermal.hu"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.751633,
           47.096567
         ]
@@ -888,22 +855,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.8587835,
-          47.4296861
-        ]
-      },
-      "properties": {
-        "id": 4351445085,
-        "osm_type": "node",
-        "name": "Jászberényi TE kulcsosháza",
-        "tourism": "hostel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.307084,
           47.1821025
         ]
@@ -970,6 +921,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.6256359,
+          47.371049
+        ]
+      },
+      "properties": {
+        "id": 4933474083,
+        "osm_type": "node",
+        "name": "Malom Vendéglő",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.7241359,
           47.5758711
         ]
@@ -1029,7 +996,8 @@
         "name": "Sóház Panzió és Apartmanház",
         "tourism": "hotel",
         "phone": "+36 56 516 560",
-        "website": "https://www.sohazhotel.hu/"
+        "website": "https://www.sohazhotel.hu/",
+        "check_date": "2026-10-23"
       }
     },
     {
@@ -1391,6 +1359,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.5061666,
+          47.3924176
+        ]
+      },
+      "properties": {
+        "id": 13971010907,
+        "osm_type": "node",
+        "name": "Puszta Eldorado",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://www.pusztawildlife.com/",
+        "check_date": "2026-06-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.1923028,
           47.1765588
         ]
@@ -1399,7 +1386,8 @@
         "id": 168719545,
         "osm_type": "way",
         "name": "Pelikán szálló",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-08-25"
       }
     },
     {
@@ -1452,7 +1440,7 @@
         "osm_type": "way",
         "name": "Tisza Szálló",
         "tourism": "hotel",
-        "check_date": "2024-06-02"
+        "check_date": "2026-10-23"
       }
     },
     {
@@ -1495,8 +1483,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.7470988,
-          47.6218277
+          20.7470703,
+          47.6218545
         ]
       },
       "properties": {
@@ -1552,7 +1540,7 @@
       "properties": {
         "id": 221525573,
         "osm_type": "way",
-        "name": "7-8. appartman",
+        "name": "7-8. apartman",
         "tourism": "chalet",
         "website": "https://balneum.hu/"
       }
@@ -1569,7 +1557,7 @@
       "properties": {
         "id": 221525574,
         "osm_type": "way",
-        "name": "15-16. appartman",
+        "name": "15-16. apartman",
         "tourism": "chalet",
         "website": "https://balneum.hu/"
       }
@@ -1586,7 +1574,7 @@
       "properties": {
         "id": 221525578,
         "osm_type": "way",
-        "name": "5-6. appartman",
+        "name": "5-6. apartman",
         "tourism": "chalet",
         "website": "https://balneum.hu/"
       }
@@ -1603,7 +1591,7 @@
       "properties": {
         "id": 221525579,
         "osm_type": "way",
-        "name": "13-14. appartman",
+        "name": "13-14. apartman",
         "tourism": "chalet",
         "website": "https://balneum.hu/"
       }
@@ -1620,7 +1608,7 @@
       "properties": {
         "id": 221525581,
         "osm_type": "way",
-        "name": "3-4. appartman",
+        "name": "3-4. apartman",
         "tourism": "chalet",
         "website": "https://balneum.hu/"
       }
@@ -1637,7 +1625,7 @@
       "properties": {
         "id": 221525584,
         "osm_type": "way",
-        "name": "11-12. appartman",
+        "name": "11-12. apartman",
         "tourism": "chalet",
         "website": "https://balneum.hu/"
       }
@@ -1654,7 +1642,7 @@
       "properties": {
         "id": 221525587,
         "osm_type": "way",
-        "name": "1-2. appartman",
+        "name": "1-2. apartman",
         "tourism": "chalet",
         "website": "https://balneum.hu/"
       }
@@ -1671,7 +1659,7 @@
       "properties": {
         "id": 221525590,
         "osm_type": "way",
-        "name": "9-10. appartman",
+        "name": "9-10. apartman",
         "tourism": "chalet",
         "website": "https://balneum.hu/"
       }
@@ -1688,9 +1676,25 @@
       "properties": {
         "id": 221525592,
         "osm_type": "way",
-        "name": "17-18. appartman",
+        "name": "17-18. apartman",
         "tourism": "chalet",
         "website": "https://balneum.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7461015,
+          47.6217462
+        ]
+      },
+      "properties": {
+        "id": 221596143,
+        "osm_type": "way",
+        "name": "Szabó Vendégház",
+        "tourism": "guest_house"
       }
     },
     {
@@ -1762,8 +1766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.7499012,
-          47.6251806
+          20.7498824,
+          47.6251987
         ]
       },
       "properties": {
@@ -1899,6 +1903,7 @@
         "name": "Túrkeve Termál Kemping",
         "tourism": "camp_site",
         "opening_hours": "Apr 01-Oct 31 00:00-24:00",
+        "phone": "+36 56 362 608",
         "website": "http://www.turkevetermal.hu"
       }
     },

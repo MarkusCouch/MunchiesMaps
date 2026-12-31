@@ -46,7 +46,7 @@
       "properties": {
         "id": 442870496,
         "osm_type": "node",
-        "name": "LukOil",
+        "name": "Lukoil",
         "brand": "Lukoil"
       }
     },
@@ -438,23 +438,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4554,
-          44.2323
-        ]
-      },
-      "properties": {
-        "id": 9396798635,
-        "osm_type": "node",
-        "name": "Rompetrol",
-        "brand": "Rompetrol",
-        "opening_hours": "24/7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.574905,
           44.196964
         ]
@@ -549,6 +532,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.2521371,
+          44.2494674
+        ]
+      },
+      "properties": {
+        "id": 13764737969,
+        "osm_type": "node",
+        "name": "Rompetrol",
+        "brand": "Rompetrol"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5146641,
+          44.4623572
+        ]
+      },
+      "properties": {
+        "id": 13810289609,
+        "osm_type": "node",
+        "name": "RO Oscar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.894485,
           44.4289574
         ]
@@ -590,8 +604,8 @@
       "properties": {
         "id": 231226544,
         "osm_type": "way",
-        "name": "Rompetrol",
-        "opening_hours": "24/7"
+        "name": "Lukoil",
+        "brand": "Lukoil"
       }
     },
     {
@@ -606,8 +620,8 @@
       "properties": {
         "id": 236272823,
         "osm_type": "way",
-        "name": "IGOL",
-        "brand": "IGOL"
+        "name": "Rompetrol",
+        "brand": "Rompetrol"
       }
     },
     {
@@ -759,6 +773,21 @@
         "osm_type": "way",
         "name": "MOL",
         "brand": "MOL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4314416,
+          44.2086208
+        ]
+      },
+      "properties": {
+        "id": 1556819922,
+        "osm_type": "way",
+        "name": "Icom Oil"
       }
     }
   ]

@@ -235,6 +235,35 @@
         "id": 13723207801,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.1104468,
+          54.6538695
+        ]
+      },
+      "properties": {
+        "id": 14028438989,
+        "osm_type": "node",
+        "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.175465,
+          55.1461442
+        ]
+      },
+      "properties": {
+        "id": 14419391001,
+        "osm_type": "node"
+      }
     }
   ]
 }

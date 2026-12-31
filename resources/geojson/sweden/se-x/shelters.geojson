@@ -274,6 +274,7 @@
       "properties": {
         "id": 1702511504,
         "osm_type": "node",
+        "name": "Tre-dubbla",
         "shelter_type": "weather_shelter",
         "bench": "yes",
         "table": "yes",
@@ -1991,6 +1992,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.0320782,
+          61.5281787
+        ]
+      },
+      "properties": {
+        "id": 7466002690,
+        "osm_type": "node",
+        "name": "Holtmyrkojan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.2965494,
           60.7725143
         ]
@@ -2684,8 +2700,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.9922659,
-          61.7863698
+          16.9922043,
+          61.7864098
         ]
       },
       "properties": {
@@ -3790,6 +3806,131 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.1705942,
+          60.6492743
+        ]
+      },
+      "properties": {
+        "id": 14053176246,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2838434,
+          61.2214667
+        ]
+      },
+      "properties": {
+        "id": 14074888505,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8295682,
+          60.6714438
+        ]
+      },
+      "properties": {
+        "id": 14080145881,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8783684,
+          61.715291
+        ]
+      },
+      "properties": {
+        "id": 14119546348,
+        "osm_type": "node",
+        "access": "unknown",
+        "fee": "no",
+        "description": "A really small old hunters cabin with a guest book"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5493486,
+          61.9149023
+        ]
+      },
+      "properties": {
+        "id": 14140086027,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5374763,
+          61.8112368
+        ]
+      },
+      "properties": {
+        "id": 14219873310,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0757676,
+          61.730632
+        ]
+      },
+      "properties": {
+        "id": 14223809265,
+        "osm_type": "node",
+        "access": "yes",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.103067,
+          61.7461532
+        ]
+      },
+      "properties": {
+        "id": 14316184348,
+        "osm_type": "node",
+        "access": "yes",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.1754093,
           60.6395094
         ]
@@ -4260,6 +4401,82 @@
         "id": 1482807571,
         "osm_type": "way",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9946849,
+          61.7761079
+        ]
+      },
+      "properties": {
+        "id": 1556269665,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8696079,
+          61.7591604
+        ]
+      },
+      "properties": {
+        "id": 1560561616,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9824963,
+          61.7197402
+        ]
+      },
+      "properties": {
+        "id": 1562173457,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9837864,
+          61.7125979
+        ]
+      },
+      "properties": {
+        "id": 1562173459,
+        "osm_type": "way",
+        "access": "yes",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3198455,
+          61.9869231
+        ]
+      },
+      "properties": {
+        "id": 1597555512,
+        "osm_type": "way",
+        "shelter_type": "weather_shelterq"
       }
     }
   ]

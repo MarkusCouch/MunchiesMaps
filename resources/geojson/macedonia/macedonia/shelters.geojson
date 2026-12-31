@@ -640,8 +640,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.787179,
-          42.02336
+          20.7874106,
+          42.0235984
         ]
       },
       "properties": {
@@ -709,6 +709,69 @@
         "id": 13342691367,
         "osm_type": "node",
         "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5882278,
+          41.6061254
+        ]
+      },
+      "properties": {
+        "id": 13955872786,
+        "osm_type": "node",
+        "shelter_type": "basic_hut",
+        "description": "Tree hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8317821,
+          40.9687499
+        ]
+      },
+      "properties": {
+        "id": 14197148146,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8315005,
+          40.9698203
+        ]
+      },
+      "properties": {
+        "id": 14197173725,
+        "osm_type": "node",
+        "shelter_type": "basic_hut",
+        "description": "concrete floor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0491807,
+          42.1662714
+        ]
+      },
+      "properties": {
+        "id": 463466460,
+        "osm_type": "way",
+        "shelter_type": "basic_hut",
+        "capacity": "10"
       }
     },
     {

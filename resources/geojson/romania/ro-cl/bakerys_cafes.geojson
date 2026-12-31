@@ -6,21 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3445192,
-          44.1887165
-        ]
-      },
-      "properties": {
-        "id": 953964843,
-        "osm_type": "node",
-        "name": "La Andrei"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.315632,
           44.2047694
         ]
@@ -43,6 +28,22 @@
       "properties": {
         "id": 2355949726,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6380791,
+          44.0873743
+        ]
+      },
+      "properties": {
+        "id": 4259364838,
+        "osm_type": "node",
+        "name": "Luca",
+        "brand": "Luca"
       }
     },
     {
@@ -80,8 +81,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3080032,
-          44.209544
+          27.3080943,
+          44.2094737
         ]
       },
       "properties": {
@@ -102,8 +103,10 @@
       "properties": {
         "id": 9334882323,
         "osm_type": "node",
-        "name": "Ted’s Coffee",
-        "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-21:00"
+        "name": "Ted's Coffee Co.",
+        "brand": "Ted's Coffee Co.",
+        "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-21:00",
+        "takeaway": "yes"
       }
     },
     {
@@ -128,23 +131,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3075247,
-          44.2162108
-        ]
-      },
-      "properties": {
-        "id": 13677425003,
-        "osm_type": "node",
-        "name": "Attila Home's"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.3150624,
-          44.2037284
+          27.3150697,
+          44.2037238
         ]
       },
       "properties": {

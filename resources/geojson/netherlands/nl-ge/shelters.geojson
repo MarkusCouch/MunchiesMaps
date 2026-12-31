@@ -180,22 +180,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.0397746,
-          52.4644381
-        ]
-      },
-      "properties": {
-        "id": 13110074760,
-        "osm_type": "node",
-        "shelter_type": "weather_shelter",
-        "bench": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.0710359,
           52.3655552
         ]
@@ -207,6 +191,21 @@
         "access": "permissive",
         "shelter_type": "weather_shelter",
         "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.2638318,
+          51.7409156
+        ]
+      },
+      "properties": {
+        "id": 14354928206,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
       }
     },
     {
@@ -421,6 +420,54 @@
         "osm_type": "way",
         "shelter_type": "weather_shelter",
         "bench": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3590894,
+          51.9703895
+        ]
+      },
+      "properties": {
+        "id": 1520528890,
+        "osm_type": "way",
+        "access": "customers",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0756723,
+          52.4690198
+        ]
+      },
+      "properties": {
+        "id": 1530838990,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0397673,
+          52.4644402
+        ]
+      },
+      "properties": {
+        "id": 1574128637,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
       }
     }
   ]

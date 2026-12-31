@@ -843,6 +843,23 @@
         "access": "yes",
         "fee": "no"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0864636,
+          37.7717416
+        ]
+      },
+      "properties": {
+        "id": 14284803301,
+        "osm_type": "node",
+        "name": "Çatal çeşme karşısı",
+        "operator": "ücretsiz içme suyu",
+        "check_date": "2026-10-14"
+      }
     }
   ]
 }

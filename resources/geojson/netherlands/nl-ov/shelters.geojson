@@ -158,14 +158,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.524325,
-          52.237388
+          6.5243853,
+          52.2374192
         ]
       },
       "properties": {
         "id": 7038951644,
         "osm_type": "node",
-        "shelter_type": "lean_to"
+        "shelter_type": "lean_to",
+        "fee": "no"
       }
     },
     {
@@ -226,21 +227,6 @@
         "id": 12218918365,
         "osm_type": "node",
         "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.2009647,
-          52.4807738
-        ]
-      },
-      "properties": {
-        "id": 12644034809,
-        "osm_type": "node",
-        "name": "De Kapelle"
       }
     },
     {

@@ -87,7 +87,8 @@
       "properties": {
         "id": 2260175070,
         "osm_type": "node",
-        "name": "Магнит"
+        "name": "Магнит",
+        "brand": "Магнит"
       }
     },
     {
@@ -722,6 +723,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.3418752,
+          42.6828041
+        ]
+      },
+      "properties": {
+        "id": 14477464883,
+        "osm_type": "node",
+        "name": "Kaufland",
+        "brand": "Kaufland",
+        "opening_hours": "Mo-Sa 07:00-21:30; Su 08:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3236862,
+          42.673871
+        ]
+      },
+      "properties": {
+        "id": 14478630099,
+        "osm_type": "node",
+        "name": "Kaufland",
+        "brand": "Kaufland",
+        "opening_hours": "Mo-Sa 07:00-21:30; Su 08:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.0111465,
           42.4999784
         ]
@@ -784,25 +819,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.341941,
-          42.6827248
-        ]
-      },
-      "properties": {
-        "id": 290849023,
-        "osm_type": "way",
-        "name": "Kaufland",
-        "brand": "Kaufland",
-        "opening_hours": "Mo-Sa 07:00-21:30; Su 08:00-20:30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.3211538,
-          42.6757521
+          26.3211462,
+          42.6757327
         ]
       },
       "properties": {
@@ -843,23 +861,6 @@
         "name": "Lidl",
         "brand": "Lidl",
         "opening_hours": "Mo-Sa 08:00-21:00; Su 09:00-20:30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.3236394,
-          42.6737993
-        ]
-      },
-      "properties": {
-        "id": 340828521,
-        "osm_type": "way",
-        "name": "Kaufland",
-        "brand": "Kaufland",
-        "opening_hours": "Mo-Tu 07:00-21:30; We 07:00-21:00; Th-Sa 07:00-21:30; Su 07:00-20:30"
       }
     },
     {

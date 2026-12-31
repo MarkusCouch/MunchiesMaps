@@ -774,7 +774,7 @@
         "id": 4918174805,
         "osm_type": "node",
         "name": "Total",
-        "brand": "Total"
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -1060,7 +1060,8 @@
       },
       "properties": {
         "id": 5863202917,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Çiçek Petrol"
       }
     },
     {
@@ -2025,6 +2026,54 @@
       },
       "properties": {
         "id": 1392415085,
+        "osm_type": "way",
+        "name": "Opet",
+        "brand": "Opet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.5574706,
+          40.3296273
+        ]
+      },
+      "properties": {
+        "id": 1520592686,
+        "osm_type": "way",
+        "name": "Opet",
+        "brand": "Opet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.5579793,
+          40.3295657
+        ]
+      },
+      "properties": {
+        "id": 1520592687,
+        "osm_type": "way",
+        "name": "Shell",
+        "brand": "Shell"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.5478571,
+          40.3350138
+        ]
+      },
+      "properties": {
+        "id": 1520592711,
         "osm_type": "way",
         "name": "Opet",
         "brand": "Opet"

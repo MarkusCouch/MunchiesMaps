@@ -168,6 +168,37 @@
         "vending": "ice_cream;drinks",
         "operator": "Enemærkets Hostahave"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4334522,
+          56.3144628
+        ]
+      },
+      "properties": {
+        "id": 14000613407,
+        "osm_type": "node",
+        "vending": "sweets;drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2477613,
+          56.0890395
+        ]
+      },
+      "properties": {
+        "id": 14159794726,
+        "osm_type": "node",
+        "vending": "drinks;sweets;water",
+        "check_date": "2026-09-07"
+      }
     }
   ]
 }

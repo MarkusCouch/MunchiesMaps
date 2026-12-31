@@ -179,6 +179,66 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.6390385,
+          45.5618632
+        ]
+      },
+      "properties": {
+        "id": 14138003301,
+        "osm_type": "node",
+        "access": "customers",
+        "check_date": "2026-08-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6562604,
+          45.5467372
+        ]
+      },
+      "properties": {
+        "id": 14138005001,
+        "osm_type": "node",
+        "check_date": "2026-08-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4131215,
+          45.3089444
+        ]
+      },
+      "properties": {
+        "id": 14365631551,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.7095065,
+          45.5447638
+        ]
+      },
+      "properties": {
+        "id": 14512246101,
+        "osm_type": "node",
+        "check_date": "2026-12-22"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.6970137,
           45.5660869
         ]
@@ -284,7 +344,8 @@
       },
       "properties": {
         "id": 693969730,
-        "osm_type": "way"
+        "osm_type": "way",
+        "opening_hours": "24/7"
       }
     },
     {

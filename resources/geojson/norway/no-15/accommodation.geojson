@@ -40,8 +40,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.731237,
-          63.10926
+          7.7313382,
+          63.1092488
         ]
       },
       "properties": {
@@ -59,8 +59,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.7311012,
-          63.1122218
+          7.7312625,
+          63.1121988
         ]
       },
       "properties": {
@@ -166,7 +166,8 @@
         "id": 282263220,
         "osm_type": "node",
         "name": "THON Ålesund (former: Scandic Ålesund)",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-16"
       }
     },
     {
@@ -182,7 +183,8 @@
         "id": 282272129,
         "osm_type": "node",
         "name": "Brosundet",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-16"
       }
     },
     {
@@ -390,8 +392,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.1545571,
-          62.735012
+          7.1544647,
+          62.734861
         ]
       },
       "properties": {
@@ -400,7 +402,7 @@
         "name": "Scandic Alexandra Molde",
         "tourism": "hotel",
         "phone": "+47 71 20 36 00",
-        "website": "https://www.scandichotels.no/hotell/norge/molde/scandic-alexandra-molde",
+        "website": "https://www.scandichotels.com/no/hotell/scandic-alexandra-molde",
         "check_date": "2024-08-24"
       }
     },
@@ -563,25 +565,6 @@
         "osm_type": "node",
         "name": "Gråhaugen fjellstue",
         "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.7373093,
-          63.1256241
-        ]
-      },
-      "properties": {
-        "id": 1298793574,
-        "osm_type": "node",
-        "name": "Atlanten Motell og Camping",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "phone": "+47 71 671104",
-        "website": "https://www.atlanten.no"
       }
     },
     {
@@ -1019,8 +1002,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.255048,
-          62.068615
+          7.2552958,
+          62.0689953
         ]
       },
       "properties": {
@@ -1030,7 +1013,8 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+47 908 77 460",
-        "website": "https://www.dalengaard.no/"
+        "website": "https://www.dalengaard.no/",
+        "check_date": "2026-08-02"
       }
     },
     {
@@ -1135,42 +1119,6 @@
         "tourism": "camp_site",
         "phone": "+47 70 01 50 80",
         "website": "https://www.floe-feriesenter.no/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.609242,
-          62.664528
-        ]
-      },
-      "properties": {
-        "id": 3663314976,
-        "osm_type": "node",
-        "name": "Furu Camping",
-        "tourism": "camp_site",
-        "phone": "+47 71 69 13 61",
-        "website": "https://sunndal.com/profil.asp?firma=136"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.6171,
-          62.664327
-        ]
-      },
-      "properties": {
-        "id": 3663314977,
-        "osm_type": "node",
-        "name": "Furu Laksvald Og Campingsenter",
-        "tourism": "camp_site",
-        "phone": "+47 71 69 13 68",
-        "website": "http://www.furu-campingsenter.no"
       }
     },
     {
@@ -1522,24 +1470,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.69188,
-          62.700271
-        ]
-      },
-      "properties": {
-        "id": 3663315942,
-        "osm_type": "node",
-        "name": "Mittet Camping",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "phone": "+47 71 22 84 83"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           7.721554,
           62.544682
         ]
@@ -1678,6 +1608,7 @@
         "osm_type": "node",
         "name": "Skjerneset Bryggecamping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+47 916 93 480",
         "website": "http://www.skjerneset.com"
       }
@@ -1715,7 +1646,7 @@
         "osm_type": "node",
         "name": "Småøyan Camping",
         "tourism": "camp_site",
-        "website": "http://ilevende.wix.com/smaaoyan"
+        "website": "https://ilevende.wix.com/smaaoyan"
       }
     },
     {
@@ -1952,7 +1883,8 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+47 948 49 755",
-        "website": "https://www.trollstigen.no/"
+        "website": "https://www.trollstigen.no/",
+        "check_date": "2026-08-03"
       }
     },
     {
@@ -2554,8 +2486,10 @@
       "properties": {
         "id": 6793650458,
         "osm_type": "node",
-        "name": "Molde vandrerhjem",
-        "tourism": "hostel"
+        "name": "Moldefjord Hostel",
+        "tourism": "hostel",
+        "phone": "+47 71 25 94 70;+47 40 41 30 42",
+        "website": "https://moldefjordhostel.no/"
       }
     },
     {
@@ -2976,7 +2910,8 @@
         "osm_type": "node",
         "name": "Innerdal Turisthytte",
         "tourism": "alpine_hut",
-        "website": "https://ut.no/hytte/10940/innerdalshytta"
+        "website": "https://ut.no/hytte/10940/innerdalshytta",
+        "check_date": "2026-10-24"
       }
     },
     {
@@ -3568,7 +3503,7 @@
         "name": "Lillenes rorbuer",
         "tourism": "chalet",
         "phone": "+47 4764829",
-        "website": "http://lillenesrorbuer.no"
+        "website": "https://lillenesrorbuer.no/"
       }
     },
     {
@@ -3739,6 +3674,87 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.8588035,
+          62.5799573
+        ]
+      },
+      "properties": {
+        "id": 14024098931,
+        "osm_type": "node",
+        "name": "Villa Isfjorden",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7948132,
+          62.2708026
+        ]
+      },
+      "properties": {
+        "id": 14024099013,
+        "osm_type": "node",
+        "name": "Wildcamp spot",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7561558,
+          62.7047822
+        ]
+      },
+      "properties": {
+        "id": 14028295657,
+        "osm_type": "node",
+        "name": "Wild camp spor",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1649587,
+          62.2561334
+        ]
+      },
+      "properties": {
+        "id": 14080026302,
+        "osm_type": "node",
+        "name": "Nord Hotel Og Restaurant",
+        "tourism": "hotel",
+        "phone": "+4740324747",
+        "website": "https://www.nordhotell.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6128719,
+          62.4385908
+        ]
+      },
+      "properties": {
+        "id": 14152908915,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.9274659,
           62.7212388
         ]
@@ -3767,7 +3783,7 @@
         "name": "Hjørundfjord Camping",
         "tourism": "camp_site",
         "phone": "+47 70 04 00 16",
-        "website": "http://www.hjorundfjord-camping.no"
+        "website": "https://www.hjorundfjord-camping.no/"
       }
     },
     {
@@ -3800,10 +3816,10 @@
       "properties": {
         "id": 88452674,
         "osm_type": "way",
-        "name": "Scandic Seilet Hotel",
+        "name": "Scandic Seilet",
         "tourism": "hotel",
         "phone": "+47 71 11 40 00",
-        "website": "https://www.scandichotels.no/Hotels/Norge/molde/seilet"
+        "website": "https://www.scandichotels.com/no/hotell/scandic-seilet"
       }
     },
     {
@@ -3821,7 +3837,7 @@
         "name": "Tingvoll Camping AS",
         "tourism": "camp_site",
         "phone": "+47 71 531057",
-        "website": "http://www.tingvollcamping.no"
+        "website": "https://www.tingvollcamping.no/"
       }
     },
     {
@@ -3893,6 +3909,22 @@
         "name": "Grodås Camping",
         "tourism": "camp_site",
         "phone": "+47 57 87 96 86"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.524588,
+          61.967581
+        ]
+      },
+      "properties": {
+        "id": 323472467,
+        "osm_type": "way",
+        "name": "Havila hotel raftevold",
+        "tourism": "hotel"
       }
     },
     {
@@ -4029,10 +4061,11 @@
       "properties": {
         "id": 437181590,
         "osm_type": "way",
-        "name": "Hotell Geiranger",
+        "name": "Havila Hotel Geiranger",
         "tourism": "hotel",
         "phone": "+47 70 26 30 05",
-        "website": "http://www.hotel-geiranger.no/"
+        "website": "https://havilahotels.no/geiranger/",
+        "check_date": "2026-08-02"
       }
     },
     {
@@ -4050,7 +4083,8 @@
         "name": "Hotel Union Geiranger",
         "tourism": "hotel",
         "phone": "+47 70 26 83 00",
-        "website": "https://www.hotelunion.no/"
+        "website": "https://www.hotelunion.no/",
+        "check_date": "2026-08-03"
       }
     },
     {
@@ -4068,7 +4102,8 @@
         "name": "Hotell Utsikten",
         "tourism": "hotel",
         "phone": "+47 70 26 96 60",
-        "website": "http://www.hotellutsikten.no/"
+        "website": "https://hotell-utsikten.no",
+        "check_date": "2026-08-02"
       }
     },
     {
@@ -4256,7 +4291,8 @@
         "id": 499505419,
         "osm_type": "way",
         "name": "Sagafjord Hotel",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-09"
       }
     },
     {
@@ -4598,6 +4634,7 @@
         "osm_type": "way",
         "name": "Kviltorp Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+47 71 21 17 42",
         "website": "https://www.kviltorpcamping.no/"
       }
@@ -5041,7 +5078,8 @@
         "osm_type": "way",
         "name": "Bud Camping",
         "tourism": "camp_site",
-        "phone": "+47 71 26 10 23",
+        "tents": "yes",
+        "phone": "+47 940 75 190",
         "website": "https://www.budcamping.no/"
       }
     },
@@ -5050,8 +5088,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.1056296,
-          62.5421252
+          9.1055746,
+          62.5421255
         ]
       },
       "properties": {
@@ -5252,7 +5290,9 @@
       "properties": {
         "id": 931480922,
         "osm_type": "way",
-        "tourism": "guest_house"
+        "name": "Fjordglytt Overnatting",
+        "tourism": "guest_house",
+        "check_date": "2026-08-03"
       }
     },
     {
@@ -5316,6 +5356,24 @@
         "tourism": "guest_house",
         "phone": "+47 97 00 03 31",
         "website": "https://jervellgjestehus.no/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.1515381,
+          63.1541318
+        ]
+      },
+      "properties": {
+        "id": 944808075,
+        "osm_type": "way",
+        "name": "Tustna ladestasjon",
+        "tourism": "guest_house",
+        "phone": "+4792289016",
+        "website": "https://tustnaladestasjon.no"
       }
     },
     {
@@ -5821,6 +5879,7 @@
         "osm_type": "way",
         "name": "Skjerva bobilparkering",
         "tourism": "caravan_site",
+        "tents": "no",
         "website": "https://www.alesundbobil.no/parkering/skjerva-bobilparkering/"
       }
     },
@@ -6072,6 +6131,79 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          8.617933,
+          62.6645511
+        ]
+      },
+      "properties": {
+        "id": 1543155696,
+        "osm_type": "way",
+        "name": "Furu Laksvald Og Campingsenter",
+        "tourism": "camp_site",
+        "phone": "+47 71 69 13 68",
+        "website": "http://www.furu-campingsenter.no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6088497,
+          62.6647001
+        ]
+      },
+      "properties": {
+        "id": 1543155697,
+        "osm_type": "way",
+        "name": "Furu Camping",
+        "tourism": "camp_site",
+        "phone": "+47 71 69 13 61",
+        "website": "https://sunndal.com/profil.asp?firma=136"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6917819,
+          62.7004295
+        ]
+      },
+      "properties": {
+        "id": 1543161542,
+        "osm_type": "way",
+        "name": "Mittet Camping",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+47 71 22 84 83"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.739608,
+          63.1254553
+        ]
+      },
+      "properties": {
+        "id": 1551221121,
+        "osm_type": "way",
+        "name": "Atlanten Motell og Camping",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+47 71 671104",
+        "website": "https://www.atlanten.no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.4167423,
           62.6815059
         ]
@@ -6216,8 +6348,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.8736575,
-          62.083486
+          6.873814,
+          62.0834895
         ]
       },
       "properties": {

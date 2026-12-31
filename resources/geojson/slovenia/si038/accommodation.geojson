@@ -118,9 +118,11 @@
       "properties": {
         "id": 1725617806,
         "osm_type": "node",
-        "name": "Furman guest house pizzeria",
+        "name": "Gostišče Furman",
         "tourism": "guest_house",
-        "contact:phone": "+386 1 7051124"
+        "opening_hours": "08:00-21:00",
+        "contact:phone": "+386 1 7051124",
+        "check_date": "2026-05-17"
       }
     },
     {
@@ -178,62 +180,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.2349193,
-          45.5705049
-        ]
-      },
-      "properties": {
-        "id": 2329737470,
-        "osm_type": "node",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.2484244,
-          45.5641101
-        ]
-      },
-      "properties": {
-        "id": 3106061137,
-        "osm_type": "node",
-        "name": "Gostilna in Pizzeria TRIGLAV",
-        "tourism": "guest_house",
-        "contact:phone": "+386 5 7100022"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.2450734,
-          45.5638399
+          14.2450161,
+          45.5638877
         ]
       },
       "properties": {
         "id": 3585167790,
         "osm_type": "node",
         "name": "Bar Galeja",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.2513446,
-          45.528437
-        ]
-      },
-      "properties": {
-        "id": 3585167791,
-        "osm_type": "node",
-        "name": "GOSTILNA",
         "tourism": "guest_house"
       }
     },
@@ -249,6 +203,7 @@
       "properties": {
         "id": 3585170803,
         "osm_type": "node",
+        "name": "Okrepčevalnica Zemonska vaga",
         "tourism": "guest_house"
       }
     },
@@ -424,6 +379,7 @@
         "osm_type": "node",
         "name": "Camp Mirjam",
         "tourism": "camp_site",
+        "tents": "yes",
         "website": "https://www.mirjam.si/en/campsite/",
         "check_date": "2026-04-27"
       }
@@ -586,7 +542,8 @@
         "osm_type": "node",
         "name": "Youth Hostel Arsviva",
         "tourism": "hostel",
-        "check_date": "2024-08-31"
+        "website": "https://www.youth-hostel-ars-viva.si",
+        "check_date": "2026-05-15"
       }
     },
     {
@@ -666,8 +623,8 @@
       "properties": {
         "id": 6668184651,
         "osm_type": "node",
-        "name": "Krašna",
-        "tourism": "apartment"
+        "name": "Adelsberg Inn",
+        "tourism": "guest_house"
       }
     },
     {
@@ -821,10 +778,11 @@
       "properties": {
         "id": 12075939771,
         "osm_type": "node",
-        "name": "CamperPark",
+        "name": "CamperPark Pension Patrik",
         "tourism": "caravan_site",
         "phone": "+386 41 651 212",
-        "website": "https://www.pensionpatrik.com/"
+        "website": "https://www.pensionpatrik.com/",
+        "check_date": "2026-10-26"
       }
     },
     {
@@ -886,13 +844,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.1214971,
-          45.5334809
+          14.2416895,
+          45.5529081
         ]
       },
       "properties": {
-        "id": 13705678897,
+        "id": 13981605907,
         "osm_type": "node",
+        "name": "Belakapa",
         "tourism": "apartment"
       }
     },
@@ -901,14 +860,112 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.1203578,
-          45.532897
+          14.244202,
+          45.5632184
         ]
       },
       "properties": {
-        "id": 13750130601,
+        "id": 13982332394,
         "osm_type": "node",
+        "name": "Sobodajalec",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2465138,
+          45.5631761
+        ]
+      },
+      "properties": {
+        "id": 13982978437,
+        "osm_type": "node",
+        "name": "Franz apartments",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3239749,
+          45.5324826
+        ]
+      },
+      "properties": {
+        "id": 13990371206,
+        "osm_type": "node",
+        "name": "Na vrti",
         "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2200535,
+          45.6547185
+        ]
+      },
+      "properties": {
+        "id": 14077654924,
+        "osm_type": "node",
+        "name": "The Sunrise Hill",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+386 70 456 744",
+        "website": "https://sunrisehill.si/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.21114,
+          45.7743359
+        ]
+      },
+      "properties": {
+        "id": 14128989802,
+        "osm_type": "node",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.244961,
+          45.5639267
+        ]
+      },
+      "properties": {
+        "id": 14134915181,
+        "osm_type": "node",
+        "name": "Guest House Rože",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2403983,
+          45.5720094
+        ]
+      },
+      "properties": {
+        "id": 14180879507,
+        "osm_type": "node",
+        "tourism": "apartment"
       }
     },
     {
@@ -976,7 +1033,7 @@
         "name": "Pivka jama",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+386 (0)5 720 39 93",
+        "phone": "+386 5 720 39 93",
         "website": "http://camping-postojna.com/en/"
       }
     },
@@ -1159,6 +1216,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.2571009,
+          45.5580351
+        ]
+      },
+      "properties": {
+        "id": 455080115,
+        "osm_type": "way",
+        "name": "Rooms Antonija",
+        "tourism": "apartment",
+        "phone": "031555622"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.4993342,
           45.7120398
         ]
@@ -1170,6 +1244,74 @@
         "tourism": "hotel",
         "phone": "+386 1 7058347",
         "website": "www.mlakar.info"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2570414,
+          45.6334338
+        ]
+      },
+      "properties": {
+        "id": 476924348,
+        "osm_type": "way",
+        "name": "Tourist Farm Pri Požarju",
+        "tourism": "guest_house",
+        "phone": "041733640",
+        "website": "http://www.tk-pozar.si/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2556223,
+          45.6338506
+        ]
+      },
+      "properties": {
+        "id": 476924515,
+        "osm_type": "way",
+        "name": "Frane house",
+        "tourism": "apartment",
+        "phone": "051441356"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1215809,
+          45.5334869
+        ]
+      },
+      "properties": {
+        "id": 480667018,
+        "osm_type": "way",
+        "name": "Sobodajalstvo, Danijel Cek s.p.",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1573486,
+          45.5641701
+        ]
+      },
+      "properties": {
+        "id": 483057546,
+        "osm_type": "way",
+        "name": "Apartment Adori",
+        "tourism": "apartment",
+        "phone": "070472101"
       }
     },
     {
@@ -1202,6 +1344,24 @@
         "osm_type": "way",
         "name": "Koča Carina",
         "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2508893,
+          45.5284128
+        ]
+      },
+      "properties": {
+        "id": 488662241,
+        "osm_type": "way",
+        "name": "Gostilna Potok",
+        "tourism": "apartment",
+        "phone": "057142648",
+        "website": "http://www.gostilna-potok.si/gostisce-potok/kontakt/"
       }
     },
     {
@@ -1297,7 +1457,10 @@
       "properties": {
         "id": 519298974,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "PZA Pivka",
+        "tourism": "caravan_site",
+        "website": "https://www.parkvojaskezgodovine.si/parkirisce-za-avtodome/",
+        "check_date": "2026-10-22"
       }
     },
     {
@@ -1392,7 +1555,11 @@
       "properties": {
         "id": 704212336,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "PZA Postojnska Jama",
+        "tourism": "caravan_site",
+        "opening_hours": "Apr-Oct",
+        "website": "https://www.postojnska-jama.eu/en/information/parking-facilities/",
+        "check_date": "2026-10-26"
       }
     },
     {
@@ -1447,7 +1614,23 @@
         "name": "Tekavča ograda",
         "tourism": "guest_house",
         "phone": "+386 51 261 322",
-        "website": "http://tekavca-ograda.com"
+        "website": "https://tekavca-ograda.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3912964,
+          45.5137651
+        ]
+      },
+      "properties": {
+        "id": 951670093,
+        "osm_type": "way",
+        "name": "Lovska koča na Paki",
+        "tourism": "alpine_hut"
       }
     },
     {
@@ -1462,7 +1645,9 @@
       "properties": {
         "id": 992529353,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "PZA Stari trg pri Ložu",
+        "tourism": "caravan_site",
+        "check_date": "2026-10-26"
       }
     },
     {
@@ -1497,6 +1682,24 @@
         "osm_type": "way",
         "name": "Apartmaji Lavrič",
         "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4204546,
+          45.7397146
+        ]
+      },
+      "properties": {
+        "id": 1091294930,
+        "osm_type": "way",
+        "name": "Dormouse House",
+        "tourism": "apartment",
+        "phone": "+386 31 502 566",
+        "website": "https://dormousehouse.eu/"
       }
     },
     {
@@ -1590,6 +1793,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.328371,
+          45.4869183
+        ]
+      },
+      "properties": {
+        "id": 1243995112,
+        "osm_type": "way",
+        "name": "Apartma Deni",
+        "tourism": "apartment",
+        "phone": "031314637"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1180349,
+          45.761206
+        ]
+      },
+      "properties": {
+        "id": 1268148248,
+        "osm_type": "way",
+        "name": "Pira Hotel",
+        "tourism": "hotel",
+        "phone": "+386 41 692 331",
+        "website": "https://www.pirahotel.si"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.4042267,
           45.5723192
         ]
@@ -1615,6 +1853,22 @@
         "id": 1278267932,
         "osm_type": "way",
         "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3295518,
+          45.5240364
+        ]
+      },
+      "properties": {
+        "id": 1280652127,
+        "osm_type": "way",
+        "name": "Turizem Gotnik",
+        "tourism": "apartment"
       }
     },
     {
@@ -1702,6 +1956,7 @@
         "osm_type": "way",
         "name": "PZA Postojna",
         "tourism": "caravan_site",
+        "tents": "no",
         "website": "https://visit-postojna.si/en/where-to-stay/campsites-and-motorhome-parks/camper-stop-postojna/"
       }
     },
@@ -1717,7 +1972,73 @@
       "properties": {
         "id": 1433398434,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "PZA Danilo",
+        "tourism": "caravan_site",
+        "check_date": "2026-10-22"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2492886,
+          45.5589175
+        ]
+      },
+      "properties": {
+        "id": 1549047363,
+        "osm_type": "way",
+        "name": "VP Sobe",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2609474,
+          45.639611
+        ]
+      },
+      "properties": {
+        "id": 1550132456,
+        "osm_type": "way",
+        "name": "Silvija",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2597434,
+          45.5089337
+        ]
+      },
+      "properties": {
+        "id": 1552802943,
+        "osm_type": "way",
+        "name": "Vila Otokar",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2944007,
+          45.4862935
+        ]
+      },
+      "properties": {
+        "id": 1575108688,
+        "osm_type": "way",
+        "name": "Koča na Sv.Katarini",
+        "tourism": "alpine_hut"
       }
     },
     {

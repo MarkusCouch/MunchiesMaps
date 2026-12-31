@@ -292,22 +292,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.367825,
-          44.4281527
-        ]
-      },
-      "properties": {
-        "id": 13355588323,
-        "osm_type": "node",
-        "access": "yes",
-        "fee": "no"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.3701682,
           44.4272062
         ]
@@ -347,8 +331,7 @@
       "properties": {
         "id": 13380705101,
         "osm_type": "node",
-        "name": "Cișmea publică / Apă potabilă",
-        "operator": "CAO (Compania de Apă Olt)"
+        "operator": "Compania de Apa Olt"
       }
     },
     {
@@ -363,8 +346,7 @@
       "properties": {
         "id": 13392230901,
         "osm_type": "node",
-        "name": "Cișmea publică / Apă potabilă",
-        "operator": "CAO Compania de Apa Olt"
+        "operator": "Compania de Apa Olt"
       }
     },
     {
@@ -379,8 +361,7 @@
       "properties": {
         "id": 13392230902,
         "osm_type": "node",
-        "name": "Cișmea publică / Apă potabilă",
-        "operator": "CAO"
+        "operator": "Compania de Apa Olt"
       }
     },
     {
@@ -443,8 +424,7 @@
       "properties": {
         "id": 13392231002,
         "osm_type": "node",
-        "name": "Cișmea publică / Apă potabilă",
-        "operator": "CAO"
+        "operator": "Compania de Apa Olt"
       }
     },
     {
@@ -459,8 +439,7 @@
       "properties": {
         "id": 13392231101,
         "osm_type": "node",
-        "name": "Cișmea publică / Apă potabilă",
-        "operator": "CAO"
+        "operator": "Compania de Apa Olt"
       }
     },
     {
@@ -475,8 +454,7 @@
       "properties": {
         "id": 13392231201,
         "osm_type": "node",
-        "name": "Cișmea publică / Apă potabilă",
-        "operator": "CAO"
+        "operator": "Compania de Apa Olt"
       }
     },
     {
@@ -491,8 +469,7 @@
       "properties": {
         "id": 13392231202,
         "osm_type": "node",
-        "name": "Cișmea publică / Apă potabilă",
-        "operator": "CAO"
+        "operator": "Compania de Apa Olt"
       }
     },
     {
@@ -507,8 +484,7 @@
       "properties": {
         "id": 13392231301,
         "osm_type": "node",
-        "name": "Cișmea publică / Apă potabilă",
-        "operator": "CAO"
+        "operator": "Compania de Apa Olt"
       }
     },
     {
@@ -541,6 +517,65 @@
         "osm_type": "node",
         "name": "Cișmea publică / Apă potabilă",
         "operator": "CAO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3597383,
+          44.4298875
+        ]
+      },
+      "properties": {
+        "id": 13798665430,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.367285,
+          44.4290221
+        ]
+      },
+      "properties": {
+        "id": 14041333341,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3671886,
+          44.4313733
+        ]
+      },
+      "properties": {
+        "id": 14104905447,
+        "osm_type": "node",
+        "operator": "S.C. Compania de Apă Olt S.A."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3845094,
+          44.4273474
+        ]
+      },
+      "properties": {
+        "id": 14104926124,
+        "osm_type": "node"
       }
     }
   ]

@@ -13,7 +13,6 @@
       "properties": {
         "id": 4840380226,
         "osm_type": "node",
-        "name": "Vending machines",
         "vending": "drinks"
       }
     },
@@ -150,6 +149,21 @@
         "id": 5366604868,
         "osm_type": "node",
         "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4228076,
+          42.4666383
+        ]
+      },
+      "properties": {
+        "id": 14268546199,
+        "osm_type": "node",
+        "vending": "coffee"
       }
     }
   ]

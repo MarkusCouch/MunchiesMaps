@@ -30,8 +30,9 @@
       "properties": {
         "id": 254133756,
         "osm_type": "node",
-        "name": "MOL Podul de Piatră",
-        "brand": "MOL"
+        "name": "MOL Podu de Piatră",
+        "brand": "MOL",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -47,7 +48,8 @@
         "id": 320857646,
         "osm_type": "node",
         "name": "Petrom",
-        "brand": "Petrom"
+        "brand": "Petrom",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -576,6 +578,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.4472029,
+          47.1870086
+        ]
+      },
+      "properties": {
+        "id": 14458174906,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5638967,
+          46.9208899
+        ]
+      },
+      "properties": {
+        "id": 14502305918,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.62334,
           47.1535672
         ]
@@ -646,8 +676,9 @@
       "properties": {
         "id": 204181185,
         "osm_type": "way",
-        "name": "Mol (Pacurari)",
-        "brand": "MOL"
+        "name": "MOL",
+        "brand": "MOL",
+        "opening_hours": "24/7"
       }
     },
     {

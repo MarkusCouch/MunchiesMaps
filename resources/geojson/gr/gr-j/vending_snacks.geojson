@@ -1,4 +1,35 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8111846,
+          37.5616274
+        ]
+      },
+      "properties": {
+        "id": 13840052770,
+        "osm_type": "node",
+        "vending": "water;drinks;coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3695513,
+          37.0752999
+        ]
+      },
+      "properties": {
+        "id": 13844225394,
+        "osm_type": "node",
+        "vending": "water;drinks"
+      }
+    }
+  ]
 }

@@ -21,8 +21,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.2012828,
-          39.9882419
+          28.2003226,
+          39.9876932
         ]
       },
       "properties": {
@@ -2027,7 +2027,22 @@
       "properties": {
         "id": 10984344880,
         "osm_type": "node",
-        "name": "Uzay Tekel Shop"
+        "name": "Papel Tekel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9868281,
+          40.3355601
+        ]
+      },
+      "properties": {
+        "id": 10990447182,
+        "osm_type": "node",
+        "name": "Seta A Aperatif"
       }
     },
     {
@@ -2224,8 +2239,7 @@
       "properties": {
         "id": 11335672385,
         "osm_type": "node",
-        "name": "Ekomini",
-        "brand": "Ekomini"
+        "name": "Livatya Market"
       }
     },
     {
@@ -2329,8 +2343,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.9451998,
-          40.3427066
+          27.9451837,
+          40.3426913
         ]
       },
       "properties": {
@@ -2968,21 +2982,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.9731833,
-          40.3529413
-        ]
-      },
-      "properties": {
-        "id": 12752180958,
-        "osm_type": "node",
-        "name": "Happy Center"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.9684794,
           40.347412
         ]
@@ -3066,36 +3065,6 @@
         "id": 12809974862,
         "osm_type": "node",
         "name": "Yuvam Tekel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.9659686,
-          40.3434614
-        ]
-      },
-      "properties": {
-        "id": 12809974866,
-        "osm_type": "node",
-        "name": "Ak Market"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.9653311,
-          40.3430691
-        ]
-      },
-      "properties": {
-        "id": 12809974874,
-        "osm_type": "node",
-        "name": "Edincik's Büfe"
       }
     },
     {
@@ -3466,7 +3435,7 @@
       "properties": {
         "id": 13025355458,
         "osm_type": "node",
-        "name": "Seven Büfe"
+        "name": "Saban Tekel"
       }
     },
     {
@@ -3497,6 +3466,21 @@
         "id": 13027300839,
         "osm_type": "node",
         "name": "Can Pars Tekel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9760384,
+          40.3592942
+        ]
+      },
+      "properties": {
+        "id": 13027300944,
+        "osm_type": "node",
+        "name": "Banket Market"
       }
     },
     {
@@ -3556,7 +3540,7 @@
       "properties": {
         "id": 13030475137,
         "osm_type": "node",
-        "name": "Promil Büfe"
+        "name": "Can Büfe"
       }
     },
     {
@@ -3819,21 +3803,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.943228,
-          40.3419158
-        ]
-      },
-      "properties": {
-        "id": 13200713613,
-        "osm_type": "node",
-        "name": "Albay Gıda"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.9750039,
           40.3550741
         ]
@@ -3864,21 +3833,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.9458258,
-          40.3425404
-        ]
-      },
-      "properties": {
-        "id": 13238942237,
-        "osm_type": "node",
-        "name": "Edincik's Diamond"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.9659041,
           40.3504909
         ]
@@ -3894,8 +3848,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.9507161,
-          40.3397529
+          27.9507563,
+          40.3397795
         ]
       },
       "properties": {
@@ -3909,8 +3863,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.9503848,
-          40.3397176
+          27.950425,
+          40.3397442
         ]
       },
       "properties": {
@@ -3954,6 +3908,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.9612816,
+          40.3423536
+        ]
+      },
+      "properties": {
+        "id": 13275438040,
+        "osm_type": "node",
+        "name": "Kuytu Aperatif"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.9615073,
           40.3458542
         ]
@@ -3962,6 +3931,21 @@
         "id": 13279775086,
         "osm_type": "node",
         "name": "Dandin Gıda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9630822,
+          40.347495
+        ]
+      },
+      "properties": {
+        "id": 13279775130,
+        "osm_type": "node",
+        "name": "Edincik's Büfe"
       }
     },
     {
@@ -4121,6 +4105,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.9662467,
+          40.350031
+        ]
+      },
+      "properties": {
+        "id": 13299578186,
+        "osm_type": "node",
+        "name": "Günev Büfe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.9679493,
           40.3495312
         ]
@@ -4166,8 +4165,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.956507,
-          40.3464169
+          27.9564547,
+          40.346376
         ]
       },
       "properties": {
@@ -4211,8 +4210,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.9582618,
-          40.3435426
+          27.9582531,
+          40.3435625
         ]
       },
       "properties": {
@@ -4729,7 +4728,7 @@
       "properties": {
         "id": 13371862070,
         "osm_type": "node",
-        "name": "Has Market"
+        "name": "Özlem Market"
       }
     },
     {
@@ -5031,21 +5030,6 @@
         "id": 13394944107,
         "osm_type": "node",
         "name": "Duru Büfe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.980555,
-          40.3518047
-        ]
-      },
-      "properties": {
-        "id": 13394944132,
-        "osm_type": "node",
-        "name": "Bandırma Belediyesi Sosyal Market"
       }
     },
     {
@@ -5542,7 +5526,7 @@
       "properties": {
         "id": 13430801710,
         "osm_type": "node",
-        "name": "Şirin Babanın Yeri"
+        "name": "Balcı Market"
       }
     },
     {
@@ -5707,7 +5691,7 @@
       "properties": {
         "id": 13452693407,
         "osm_type": "node",
-        "name": "Keskin Tekel"
+        "name": "Kale Tekel"
       }
     },
     {
@@ -5910,21 +5894,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.9880504,
-          40.3369294
-        ]
-      },
-      "properties": {
-        "id": 13483447588,
-        "osm_type": "node",
-        "name": "Villa Market"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.9889396,
           40.3353822
         ]
@@ -6023,6 +5992,21 @@
         "id": 13510382480,
         "osm_type": "node",
         "name": "Yeni Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9409648,
+          40.3443443
+        ]
+      },
+      "properties": {
+        "id": 13516533539,
+        "osm_type": "node",
+        "name": "Compass Alcohol Center"
       }
     },
     {
@@ -6465,6 +6449,194 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.9190184,
+          40.4079247
+        ]
+      },
+      "properties": {
+        "id": 14015077352,
+        "osm_type": "node",
+        "name": "Migros Jet",
+        "brand": "Migros Jet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8352658,
+          39.5693348
+        ]
+      },
+      "properties": {
+        "id": 14021757659,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7828204,
+          39.2221334
+        ]
+      },
+      "properties": {
+        "id": 14053773801,
+        "osm_type": "node",
+        "name": "Migros Jet",
+        "brand": "Migros Jet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.555757,
+          40.5868916
+        ]
+      },
+      "properties": {
+        "id": 14093184257,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6913717,
+          39.3170052
+        ]
+      },
+      "properties": {
+        "id": 14177833421,
+        "osm_type": "node",
+        "check_date": "2026-09-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6492356,
+          40.1073055
+        ]
+      },
+      "properties": {
+        "id": 14228279653,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.562328,
+          40.02967
+        ]
+      },
+      "properties": {
+        "id": 14228437403,
+        "osm_type": "node",
+        "name": "Dağılıcası Bakkalı"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7120494,
+          39.5632035
+        ]
+      },
+      "properties": {
+        "id": 14360398065,
+        "osm_type": "node",
+        "name": "Migros",
+        "brand": "Migros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7144845,
+          39.5636845
+        ]
+      },
+      "properties": {
+        "id": 14360398066,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7476364,
+          39.5689818
+        ]
+      },
+      "properties": {
+        "id": 14460922277,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7445961,
+          39.5682096
+        ]
+      },
+      "properties": {
+        "id": 14460922280,
+        "osm_type": "node",
+        "name": "Doruk Tekel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9812303,
+          40.344888
+        ]
+      },
+      "properties": {
+        "id": 14485626670,
+        "osm_type": "node",
+        "name": "Uğurdur Gıda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.9322451,
           39.5001531
         ]
@@ -6845,6 +7017,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.9357225,
+          39.5070621
+        ]
+      },
+      "properties": {
+        "id": 738133533,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           28.0013464,
           40.3272091
         ]
@@ -7185,21 +7371,6 @@
         "id": 1184086729,
         "osm_type": "way",
         "name": "Happy Center"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.9946253,
-          40.34492
-        ]
-      },
-      "properties": {
-        "id": 1185731221,
-        "osm_type": "way",
-        "name": "Tarım Kredi Kooperatif Market"
       }
     },
     {
@@ -7622,6 +7793,51 @@
         "id": 1487694756,
         "osm_type": "way",
         "name": "Saka Su"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9954809,
+          39.7371574
+        ]
+      },
+      "properties": {
+        "id": 1547413304,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5384991,
+          40.6138258
+        ]
+      },
+      "properties": {
+        "id": 1547775201,
+        "osm_type": "way",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9818506,
+          40.3615874
+        ]
+      },
+      "properties": {
+        "id": 1551508084,
+        "osm_type": "way",
+        "name": "10.5 Büfe"
       }
     }
   ]

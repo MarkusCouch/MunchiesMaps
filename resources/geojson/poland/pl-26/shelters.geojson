@@ -461,21 +461,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.7238183,
-          50.7037627
-        ]
-      },
-      "properties": {
-        "id": 13610117788,
-        "osm_type": "node",
-        "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.6684006,
           50.4773068
         ]
@@ -499,6 +484,21 @@
         "id": 1429063494,
         "osm_type": "way",
         "name": "MOR Krakowska",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7238178,
+          50.7037627
+        ]
+      },
+      "properties": {
+        "id": 1568532455,
+        "osm_type": "way",
         "shelter_type": "weather_shelter"
       }
     }

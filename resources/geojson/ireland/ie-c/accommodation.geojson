@@ -79,7 +79,7 @@
         "osm_type": "node",
         "name": "The Helm",
         "tourism": "hotel",
-        "phone": "+353-98-26398",
+        "phone": "+353 98 26398",
         "website": "https://www.thehelm.ie/"
       }
     },
@@ -123,8 +123,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.0431235,
-          53.2739034
+          -9.0432534,
+          53.2740846
         ]
       },
       "properties": {
@@ -132,7 +132,8 @@
         "osm_type": "node",
         "name": "The Galmont Hotel",
         "tourism": "hotel",
-        "phone": "+353 91 538 300"
+        "phone": "+353 91 538 300",
+        "website": "https://www.thegalmont.com"
       }
     },
     {
@@ -391,7 +392,7 @@
       "properties": {
         "id": 699720917,
         "osm_type": "node",
-        "name": "Conneely`s B&B",
+        "name": "Conneely's B&B",
         "tourism": "guest_house",
         "contact:phone": "+35391637206"
       }
@@ -478,7 +479,8 @@
         "name": "The House Hotel",
         "tourism": "hotel",
         "phone": "+353 91 538 900",
-        "website": "https://www.thehousehotel.ie/"
+        "website": "https://www.thehousehotel.ie/",
+        "check_date": "2026-06-21"
       }
     },
     {
@@ -561,7 +563,7 @@
         "osm_type": "node",
         "name": "Michaeleen’s Manor B&B",
         "tourism": "guest_house",
-        "phone": "+353-94-954-6089",
+        "phone": "+353 94 954 6089",
         "website": "https://www.michaeleensmanor.com",
         "check_date": "2026-03-05"
       }
@@ -580,7 +582,7 @@
         "osm_type": "node",
         "name": "Cong Camping Caravan & Glamping Park",
         "tourism": "camp_site",
-        "phone": "+353-94-954-6089",
+        "phone": "+353 94 954 6089",
         "website": "https://www.congcamping.com/",
         "check_date": "2026-03-05"
       }
@@ -632,7 +634,7 @@
         "osm_type": "node",
         "name": "MoyCarn Lodge & Marina",
         "tourism": "hotel",
-        "phone": "+353-90-9645050",
+        "phone": "+353 90 964 5050",
         "website": "https://www.moycarnlodge.ie/"
       }
     },
@@ -652,7 +654,7 @@
         "tourism": "hotel",
         "phone": "+353 90 644 4444",
         "website": "https://www.athlonespringshotel.com/",
-        "check_date": "2022-09-17"
+        "check_date": "2026-06-18"
       }
     },
     {
@@ -938,9 +940,9 @@
       "properties": {
         "id": 1489952341,
         "osm_type": "node",
-        "name": "The Connemara Hostel",
+        "name": "Otter Hostel",
         "tourism": "hostel",
-        "phone": "+353 (0)95 42929",
+        "phone": "+353 95 42929",
         "website": "https://www.sleepzone.ie/"
       }
     },
@@ -1135,7 +1137,9 @@
         "osm_type": "node",
         "name": "Railway Hostel",
         "tourism": "hostel",
-        "check_date": "2025-07-31"
+        "phone": "+353 87 6905539",
+        "website": "https://therailway.ie/",
+        "check_date": "2026-09-21"
       }
     },
     {
@@ -1152,7 +1156,8 @@
         "osm_type": "node",
         "name": "The Imperial Hotel",
         "tourism": "hotel",
-        "website": "https://www.imperialhotelgalway.ie/"
+        "website": "https://www.imperialhotelgalway.ie/",
+        "check_date": "2026-06-14"
       }
     },
     {
@@ -1250,7 +1255,7 @@
         "osm_type": "node",
         "name": "Twin Trees Hotel",
         "tourism": "hotel",
-        "phone": "+353 (0) 96 21033",
+        "phone": "+353 96 21033",
         "website": "https://www.twintreeshotel.ie/"
       }
     },
@@ -1452,7 +1457,7 @@
         "name": "Clifden Bay Lodge B&B",
         "tourism": "guest_house",
         "phone": "+353 95 21795",
-        "website": "http://www.clifdenbaylodge.com"
+        "website": "https://www.clifdenbaylodge.com/"
       }
     },
     {
@@ -1468,7 +1473,8 @@
         "id": 1865571864,
         "osm_type": "node",
         "name": "St. Martin's Bed and Breakfast",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-09-24"
       }
     },
     {
@@ -1554,7 +1560,7 @@
         "osm_type": "node",
         "name": "Claddagh Self-Catering",
         "tourism": "guest_house",
-        "phone": "0863950282"
+        "phone": "+353 86 395 0282"
       }
     },
     {
@@ -1700,7 +1706,8 @@
         "id": 2181688240,
         "osm_type": "node",
         "name": "The Four Seasons",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-09-24"
       }
     },
     {
@@ -1834,7 +1841,7 @@
         "osm_type": "node",
         "name": "Rocksberry Bed and Breakfast",
         "tourism": "guest_house",
-        "phone": "353 94 902 7254",
+        "phone": "+353 94 902 7254",
         "website": "https://www.mayo-accommodation.com/"
       }
     },
@@ -1971,8 +1978,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.0519656,
-          53.2744833
+          -9.0519638,
+          53.2744785
         ]
       },
       "properties": {
@@ -1980,7 +1987,7 @@
         "osm_type": "node",
         "name": "The Savoy Hostel",
         "tourism": "hostel",
-        "phone": "+353 (0)91 375 421",
+        "phone": "+353 91 375 421",
         "website": "http://www.galwayhostel.ie/"
       }
     },
@@ -2054,8 +2061,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.8615125,
-          54.1027642
+          -8.8611812,
+          54.1028263
         ]
       },
       "properties": {
@@ -2255,7 +2262,7 @@
         "osm_type": "node",
         "name": "Annaree House Bed and Breakfast",
         "tourism": "guest_house",
-        "phone": "+353 (0)91 522 583",
+        "phone": "+353 91 522 583",
         "website": "www.annareehouse.ie"
       }
     },
@@ -2366,7 +2373,7 @@
         "osm_type": "node",
         "name": "Keadyville House B&B",
         "tourism": "guest_house",
-        "phone": "+353 096 43288"
+        "phone": "+353 96 43288"
       }
     },
     {
@@ -2399,7 +2406,7 @@
         "osm_type": "node",
         "name": "Kilmurray House B&B",
         "tourism": "guest_house",
-        "phone": "003539631227",
+        "phone": "+353 96 31227",
         "website": "https://www.kilmurrayhouse.com/"
       }
     },
@@ -2417,7 +2424,7 @@
         "osm_type": "node",
         "name": "'Cois Na Mara' Farmhouse B&B",
         "tourism": "guest_house",
-        "phone": "003539781365"
+        "phone": "+353 97 81365"
       }
     },
     {
@@ -2448,6 +2455,7 @@
       "properties": {
         "id": 3022212393,
         "osm_type": "node",
+        "name": "Five Glens Inn",
         "tourism": "guest_house"
       }
     },
@@ -2540,8 +2548,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.7791255,
-          53.9062177
+          -9.7792086,
+          53.9061908
         ]
       },
       "properties": {
@@ -2698,7 +2706,7 @@
         "osm_type": "node",
         "name": "Bertra House B & B",
         "tourism": "guest_house",
-        "phone": "+353 (0) 98 64833",
+        "phone": "+353 98 64833",
         "website": "http://www.bertrahouse.com/"
       }
     },
@@ -2779,7 +2787,7 @@
         "osm_type": "node",
         "name": "Dún Rí Guest House",
         "tourism": "guest_house",
-        "phone": "+353 (0) 95 21625",
+        "phone": "+353 95 21625",
         "website": "https://www.dunri.ie"
       }
     },
@@ -3269,8 +3277,7 @@
         "id": 4426171622,
         "osm_type": "node",
         "name": "Old Rectory Retreat",
-        "tourism": "guest_house",
-        "phone": "0353  87  7764820"
+        "tourism": "guest_house"
       }
     },
     {
@@ -3336,7 +3343,7 @@
         "osm_type": "node",
         "name": "Killary Harbour Hostel",
         "tourism": "hostel",
-        "phone": "+353-95-43933",
+        "phone": "+353 95 43933",
         "website": "http://www.killaryharbourhostel.com"
       }
     },
@@ -3407,7 +3414,7 @@
         "osm_type": "node",
         "name": "Rocksberry Bed and Breakfast",
         "tourism": "guest_house",
-        "phone": "353 94 902 7254",
+        "phone": "+353 94 902 7254",
         "website": "https://www.mayo-accommodation.com/"
       }
     },
@@ -3562,7 +3569,7 @@
         "osm_type": "node",
         "name": "Commercial Hotel",
         "tourism": "hotel",
-        "phone": "071 96 44675"
+        "phone": "+353 71 964 4675"
       }
     },
     {
@@ -3668,8 +3675,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.6136347,
-          54.1721003
+          -9.6136602,
+          54.1720697
         ]
       },
       "properties": {
@@ -4214,7 +4221,7 @@
         "osm_type": "node",
         "name": "Corralea Court Hotel",
         "tourism": "hotel",
-        "phone": "+353-93-24188"
+        "phone": "+353 93 24188"
       }
     },
     {
@@ -4263,7 +4270,7 @@
         "osm_type": "node",
         "name": "Currarevagh House",
         "tourism": "hotel",
-        "phone": "+353-91-552312",
+        "phone": "+353 91 552 312",
         "website": "https://www.currarevagh.com/"
       }
     },
@@ -4317,24 +4324,6 @@
         "tourism": "guest_house",
         "phone": "+353 98 43324",
         "website": "http://www.mulhollow.com"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -10.0756379,
-          53.9767601
-        ]
-      },
-      "properties": {
-        "id": 6920718050,
-        "osm_type": "node",
-        "name": "Keel Holiday Cottages",
-        "tourism": "chalet",
-        "phone": "+353 87 2434077",
-        "website": "https://www.mayoholidays.com/"
       }
     },
     {
@@ -4500,10 +4489,10 @@
       "properties": {
         "id": 7989292172,
         "osm_type": "node",
-        "name": "Aaron House B&B",
-        "tourism": "guest_house",
+        "name": "The Urban Nest",
+        "tourism": "hotel",
         "phone": "+353 91 563 315",
-        "website": "https://aaronhouse.ie/"
+        "website": "https://www.urbannesttownhouse.com/"
       }
     },
     {
@@ -4520,7 +4509,7 @@
         "osm_type": "node",
         "name": "Westside B&B",
         "tourism": "guest_house",
-        "phone": "+353 (0)95 21565",
+        "phone": "+353 95 21565",
         "website": "https://facebook.com/westsidebnb/"
       }
     },
@@ -4603,7 +4592,8 @@
         "id": 9043783117,
         "osm_type": "node",
         "name": "Kinvara Inn B&B",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-05-23"
       }
     },
     {
@@ -4721,7 +4711,8 @@
         "name": "Residence Hotel",
         "tourism": "hotel",
         "phone": "+353 91 569 600",
-        "website": "https://www.theresidencehotel.ie/en/"
+        "website": "https://www.theresidencehotel.ie/en/",
+        "check_date": "2026-12-13"
       }
     },
     {
@@ -4739,7 +4730,8 @@
         "name": "The Skeffington Arms Hotel",
         "tourism": "hotel",
         "phone": "+353 91 563 173",
-        "website": "https://www.skeffington.ie/"
+        "website": "https://www.skeffington.ie/",
+        "check_date": "2026-06-14"
       }
     },
     {
@@ -4789,7 +4781,8 @@
         "id": 10086392728,
         "osm_type": "node",
         "name": "Rose Cottage",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-08-14"
       }
     },
     {
@@ -4823,7 +4816,7 @@
         "osm_type": "node",
         "name": "Consilio",
         "tourism": "guest_house",
-        "phone": "+353-91-586450",
+        "phone": "+353 91 586 450",
         "website": "http://www.consiliobandb.com"
       }
     },
@@ -4858,7 +4851,8 @@
         "id": 10236019180,
         "osm_type": "node",
         "name": "Adare Guest House",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "website": "https://adareguesthouse.ie/"
       }
     },
     {
@@ -4926,7 +4920,7 @@
         "osm_type": "node",
         "name": "Casagastone",
         "tourism": "guest_house",
-        "phone": "+353 087 1021428",
+        "phone": "+353 87 102 1428",
         "website": "https://www.casagastone.eu/"
       }
     },
@@ -4962,7 +4956,7 @@
         "osm_type": "node",
         "name": "Amber Heights B&B",
         "tourism": "guest_house",
-        "phone": "+353-91-582088",
+        "phone": "+353 91 582 088",
         "website": "http://www.amberheightsbb.ie/"
       }
     },
@@ -4980,7 +4974,7 @@
         "osm_type": "node",
         "name": "Amber Heights B&B",
         "tourism": "guest_house",
-        "phone": "+353-91-582266",
+        "phone": "+353 91 582 266",
         "website": "http://www.amberhillbb.ie/"
       }
     },
@@ -5460,7 +5454,7 @@
         "osm_type": "node",
         "name": "7 Boutique",
         "tourism": "hotel",
-        "check_date": "2025-02-19"
+        "check_date": "2026-10-31"
       }
     },
     {
@@ -5509,7 +5503,7 @@
         "osm_type": "node",
         "name": "Within the Village",
         "tourism": "chalet",
-        "phone": "+353  (0) 952 4032",
+        "phone": "+353 95 24032",
         "website": "https://withinthevillage.ie/"
       }
     },
@@ -5527,7 +5521,7 @@
         "osm_type": "node",
         "name": "Emlaghmore Lodge",
         "tourism": "chalet",
-        "phone": "+353 (0) 9523539",
+        "phone": "+353 95 23539",
         "website": "https://emlaghmore.com/"
       }
     },
@@ -5545,8 +5539,8 @@
         "osm_type": "node",
         "name": "Island View Bed and Breakfast",
         "tourism": "guest_house",
-        "phone": "+353 (0) 9535701",
-        "website": "https.//www.islandview.ie"
+        "phone": "+353 95 35701",
+        "website": "https://islandview.ie/"
       }
     },
     {
@@ -5564,7 +5558,7 @@
         "name": "Wits End",
         "tourism": "guest_house",
         "phone": "+353 95 35813",
-        "website": "roundstoneaccomodation.com"
+        "website": "https://roundstoneaccommodation.com/"
       }
     },
     {
@@ -5702,7 +5696,7 @@
         "osm_type": "node",
         "name": "The Hawthorn by Galway Bay",
         "tourism": "hotel",
-        "phone": "+353-91-335500",
+        "phone": "+353 91 335 500",
         "website": "https://www.thehawthornhotel.ie/"
       }
     },
@@ -5783,6 +5777,159 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -9.6716349,
+          53.9070223
+        ]
+      },
+      "properties": {
+        "id": 13874669678,
+        "osm_type": "node",
+        "name": "Roskeen House",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.2903531,
+          53.5432363
+        ]
+      },
+      "properties": {
+        "id": 13958362253,
+        "osm_type": "node",
+        "name": "Salmon Weir Lodge",
+        "tourism": "guest_house",
+        "phone": "+353 85 877 7869",
+        "website": "https://www.salmonweirlodge.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.5764721,
+          54.3738471
+        ]
+      },
+      "properties": {
+        "id": 13972971220,
+        "osm_type": "node",
+        "name": "Tiny Home - Huge Views - Coastal - Surf",
+        "tourism": "chalet",
+        "phone": "+353 83 354 3900",
+        "website": "https://www.booking.com/hotel/ie/tiny-home-huge-views-coastal-surf.en-gb.html",
+        "check_date": "2026-07-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.5498358,
+          54.355554
+        ]
+      },
+      "properties": {
+        "id": 14002109563,
+        "osm_type": "node",
+        "name": "Lissadell Lodge",
+        "tourism": "guest_house",
+        "website": "https://lissadelllodge.ie/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.3191724,
+          53.4334056
+        ]
+      },
+      "properties": {
+        "id": 14003061433,
+        "osm_type": "node",
+        "name": "Camillaun Lodge",
+        "tourism": "guest_house",
+        "phone": "+35391552678",
+        "website": "https://www.camillaun.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.0452944,
+          53.2743702
+        ]
+      },
+      "properties": {
+        "id": 14032229559,
+        "osm_type": "node",
+        "name": "City Hideaway",
+        "tourism": "apartment",
+        "website": "https://www.cityhideaway.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.044352,
+          53.2740948
+        ]
+      },
+      "properties": {
+        "id": 14038502243,
+        "osm_type": "node",
+        "name": "Lakeside Apartments",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2440511,
+          53.3083009
+        ]
+      },
+      "properties": {
+        "id": 14073568295,
+        "osm_type": "node",
+        "tourism": "guest_house",
+        "check_date": "2026-08-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.9619738,
+          54.2861613
+        ]
+      },
+      "properties": {
+        "id": 14078437033,
+        "osm_type": "node",
+        "name": "Rest Easkey",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -8.2192867,
           53.3263953
         ]
@@ -5792,7 +5939,7 @@
         "osm_type": "way",
         "name": "Shearwater Hotel",
         "tourism": "hotel",
-        "phone": "+353-90-9630400",
+        "phone": "+353 90 963 0400",
         "website": "https://www.shearwaterhotel.com/"
       }
     },
@@ -5930,8 +6077,7 @@
         "osm_type": "way",
         "name": "Atlantic Caravan Park",
         "tourism": "camp_site",
-        "tents": "yes",
-        "phone": "+353-96-36132",
+        "phone": "+353 96 36132",
         "website": "https://www.atlanticcaravanpark.com/"
       }
     },
@@ -5956,6 +6102,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.5705224,
+          54.3075589
+        ]
+      },
+      "properties": {
+        "id": 89632339,
+        "osm_type": "way",
+        "name": "Rosses Point Caravan & Camping Park",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://www.sligocaravanandcamping.ie/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.5281027,
           53.8010555
         ]
@@ -5963,10 +6127,10 @@
       "properties": {
         "id": 94209232,
         "osm_type": "way",
-        "name": "Hotel Westport",
+        "name": "The Grace",
         "tourism": "hotel",
-        "phone": "098 25122",
-        "website": "https://www.hotelwestport.ie/"
+        "phone": "+353 98 25122",
+        "website": "https://www.thegrace.ie/"
       }
     },
     {
@@ -6051,7 +6215,7 @@
         "osm_type": "way",
         "name": "Sligo Park Hotel",
         "tourism": "hotel",
-        "phone": "+353-71-9190400",
+        "phone": "+353 71 919 0400",
         "website": "https://www.sligoparkhotel.com/",
         "check_date": "2024-09-30"
       }
@@ -6102,8 +6266,10 @@
       "properties": {
         "id": 138953792,
         "osm_type": "way",
-        "name": "Mill Times Hotel",
-        "tourism": "hotel"
+        "name": "The Mariner",
+        "tourism": "hotel",
+        "phone": "+353 98 29200",
+        "website": "https://www.themariner.ie/"
       }
     },
     {
@@ -6153,7 +6319,7 @@
         "osm_type": "way",
         "name": "Downhill Inn",
         "tourism": "hotel",
-        "phone": "+353 (0) 96 73444",
+        "phone": "+353 96 73444",
         "website": "https://www.downhillinn.ie/"
       }
     },
@@ -6326,9 +6492,9 @@
         "osm_type": "way",
         "name": "Maldron Hotel Sandy Road Galway",
         "tourism": "hotel",
-        "phone": "+353-91-513200",
+        "phone": "+353 91 513 200",
         "website": "https://www.maldronhotelsandyroadgalway.com",
-        "check_date": "2024-05-05"
+        "check_date": "2026-10-22"
       }
     },
     {
@@ -6379,7 +6545,7 @@
         "osm_type": "way",
         "name": "Anno Santo Hotel",
         "tourism": "hotel",
-        "phone": "+353-91-523011"
+        "phone": "+353 91 523 011"
       }
     },
     {
@@ -6396,7 +6562,7 @@
         "osm_type": "way",
         "name": "Ardilaun Hotel",
         "tourism": "hotel",
-        "phone": "+353-91-521433",
+        "phone": "+353 91 521 433",
         "website": "https://www.theardilaunhotel.ie/"
       }
     },
@@ -6716,7 +6882,7 @@
         "name": "Gurteen Bay Caravan Park",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+353 95-35882",
+        "phone": "+353 95 35882",
         "website": "https://roundstonevillage.ie/caravan-park/"
       }
     },
@@ -6750,7 +6916,7 @@
         "osm_type": "way",
         "name": "Knock House",
         "tourism": "hotel",
-        "phone": "+353-94-9388088",
+        "phone": "+353 94 938 8088",
         "website": "https://www.knockhousehotel.ie/"
       }
     },
@@ -6825,24 +6991,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.3004929,
-          53.4219107
-        ]
-      },
-      "properties": {
-        "id": 194514458,
-        "osm_type": "way",
-        "name": "Connemara Gateway Hotel",
-        "tourism": "hotel",
-        "contact:phone": "+353 91552328",
-        "website": "http://www.connemaragateway.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -8.8517502,
           53.5272193
         ]
@@ -6901,7 +7049,7 @@
         "osm_type": "way",
         "name": "Abbey Hotel",
         "tourism": "hotel",
-        "phone": "0906626240",
+        "phone": "+353 90 662 6240",
         "website": "https://www.abbeyhotel.ie/"
       }
     },
@@ -6950,8 +7098,9 @@
       "properties": {
         "id": 202490138,
         "osm_type": "way",
-        "name": "The Ellison Hotel",
-        "tourism": "hotel"
+        "name": "The Ellison",
+        "tourism": "hotel",
+        "website": "https://www.theellisonhotel.ie/"
       }
     },
     {
@@ -6960,7 +7109,7 @@
         "type": "Point",
         "coordinates": [
           -9.3041462,
-          53.853389
+          53.8534149
         ]
       },
       "properties": {
@@ -6985,7 +7134,7 @@
         "osm_type": "way",
         "name": "VeeCeeze",
         "tourism": "guest_house",
-        "phone": "0719161000"
+        "phone": "+353 71 916 1000"
       }
     },
     {
@@ -7034,7 +7183,7 @@
         "osm_type": "way",
         "name": "Castle Dargan Hotel",
         "tourism": "hotel",
-        "phone": "+353 (0)71 911 8080",
+        "phone": "+353 71 911 8080",
         "website": "https://www.castledargan.com/"
       }
     },
@@ -7294,7 +7443,7 @@
         "id": 216817345,
         "osm_type": "way",
         "tourism": "guest_house",
-        "phone": "+353 (0)71 9144911",
+        "phone": "+353 71 914 4911",
         "website": "http://www.sligoiorrasbandb.com/"
       }
     },
@@ -7381,7 +7530,7 @@
         "osm_type": "way",
         "name": "Hill Hotel",
         "tourism": "hotel",
-        "phone": "(071) 918 2882",
+        "phone": "+353 71 918 2882",
         "website": "https://www.thehillhotel.ie/"
       }
     },
@@ -7397,8 +7546,9 @@
       "properties": {
         "id": 220963436,
         "osm_type": "way",
-        "name": "Hotel Ballina",
+        "name": "Great National Hotel Ballina",
         "tourism": "hotel",
+        "phone": "+353 96 23600",
         "website": "https://www.hotelballina.ie/"
       }
     },
@@ -7804,7 +7954,8 @@
         "id": 243773683,
         "osm_type": "way",
         "name": "Old Monastery Hostel",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "website": "https://oldmonasteryhostel.com/"
       }
     },
     {
@@ -7821,7 +7972,7 @@
         "osm_type": "way",
         "name": "Ellis House",
         "tourism": "hostel",
-        "phone": "+353-87-2414169"
+        "phone": "+353 87 241 4169"
       }
     },
     {
@@ -7886,7 +8037,7 @@
         "osm_type": "way",
         "name": "The Landmark Hotel",
         "tourism": "hotel",
-        "phone": "+353-71-9622222",
+        "phone": "+353 71 962 2222",
         "website": "https://www.thelandmarkhotel.com/"
       }
     },
@@ -7903,7 +8054,8 @@
         "id": 251092654,
         "osm_type": "way",
         "name": "Cryan's Hotel",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-09-24"
       }
     },
     {
@@ -8018,7 +8170,7 @@
         "osm_type": "way",
         "name": "Lough Rynn Country House",
         "tourism": "guest_house",
-        "phone": "+353 (0)7196 32121",
+        "phone": "+353 71 963 2121",
         "website": "http://www.loughrynnbandb.ie/contact.html"
       }
     },
@@ -8127,7 +8279,7 @@
         "osm_type": "way",
         "name": "Murlach Lodge B&B",
         "tourism": "guest_house",
-        "phone": "+353 95-23921",
+        "phone": "+353 95 23921",
         "website": "https://www.murlachlodge.com/"
       }
     },
@@ -8240,7 +8392,7 @@
         "osm_type": "way",
         "name": "Battlebridge Caravan & Camping Park",
         "tourism": "caravan_site",
-        "phone": "+353-71-9650824",
+        "phone": "+353 71 965 0824",
         "website": "https://battlebridgecaravanandcamping.ie/"
       }
     },
@@ -8275,7 +8427,7 @@
         "tourism": "camp_site",
         "opening_hours": "Mar 01-Oct 31",
         "tents": "yes",
-        "phone": "+353 96 71533;+353 96 71533",
+        "phone": "+353 96 71533",
         "website": "https://belleekpark.com/"
       }
     },
@@ -8294,7 +8446,7 @@
         "name": "Carrowkeel Camping Park",
         "tourism": "caravan_site",
         "tents": "yes",
-        "phone": "+353-94-903-1264",
+        "phone": "+353 94 903 1264",
         "website": "http://www.carrowkeelpark.ie/"
       }
     },
@@ -8399,7 +8551,7 @@
         "osm_type": "way",
         "name": "Cong Caravan & Camping Park",
         "tourism": "camp_site",
-        "phone": "+353-94-954-6089",
+        "phone": "+353 94 954 6089",
         "website": "http://www.quietman-cong.com/cong-caravan-and-camping-park/"
       }
     },
@@ -8466,8 +8618,10 @@
       "properties": {
         "id": 289481547,
         "osm_type": "way",
-        "name": "The Three Towers",
-        "tourism": "guest_house"
+        "name": "Slieve Aughty Centre",
+        "tourism": "guest_house",
+        "phone": "+353 90 974 5246",
+        "website": "https://slieveaughtycentre.com/"
       }
     },
     {
@@ -8641,23 +8795,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.8426511,
-          53.4707039
-        ]
-      },
-      "properties": {
-        "id": 302210430,
-        "osm_type": "way",
-        "name": "Ben Lettery Hostel",
-        "tourism": "hostel",
-        "check_date": "2025-07-29"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -8.9900307,
           53.7253384
         ]
@@ -8789,8 +8926,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.6724188,
-          53.1271666
+          -9.6724134,
+          53.1271639
         ]
       },
       "properties": {
@@ -8849,7 +8986,7 @@
         "osm_type": "way",
         "name": "Tigh Fitz",
         "tourism": "guest_house",
-        "contact:phone": "+353-99-61213",
+        "contact:phone": "+353 99 61213",
         "website": "https://www.tighfitz.com/"
       }
     },
@@ -8867,7 +9004,7 @@
         "osm_type": "way",
         "name": "Árd Éinne House",
         "tourism": "guest_house",
-        "phone": "+353-99-61126",
+        "phone": "+353 99 61126",
         "website": "https://ardeinne.com/"
       }
     },
@@ -8951,7 +9088,7 @@
         "osm_type": "way",
         "name": "Millhouse Bed & Breakfast",
         "tourism": "guest_house",
-        "phone": "353 94 9024279"
+        "phone": "+353 94 902 4279"
       }
     },
     {
@@ -9128,7 +9265,7 @@
         "osm_type": "way",
         "name": "Go Explore Hostel",
         "tourism": "hostel",
-        "phone": "+353-98-26307",
+        "phone": "+353 98 26307",
         "website": "https://www.goexplorehostel.ie/"
       }
     },
@@ -9275,7 +9412,7 @@
         "osm_type": "way",
         "name": "The Dolphin Hotel",
         "tourism": "hotel",
-        "phone": "+353-95-45991",
+        "phone": "+353 95 45991",
         "website": "https://www.dolphinhotel.ie/"
       }
     },
@@ -9291,9 +9428,9 @@
       "properties": {
         "id": 445905301,
         "osm_type": "way",
-        "name": "Inishbofin Island Hostal",
+        "name": "Inishbofin Island Hostel",
         "tourism": "hostel",
-        "phone": "+353-95-45855",
+        "phone": "+353 95 45855",
         "website": "https://www.inishbofin-hostel.ie/"
       }
     },
@@ -9345,7 +9482,7 @@
         "osm_type": "way",
         "name": "Doogarry House",
         "tourism": "guest_house",
-        "phone": "353 94 9021793",
+        "phone": "+353 94 902 1793",
         "website": "http://doogarryhouse.com/"
       }
     },
@@ -9528,7 +9665,7 @@
         "osm_type": "way",
         "name": "Doonmore Hotel",
         "tourism": "hotel",
-        "phone": "+353-95-45804",
+        "phone": "+353 95 45804",
         "website": "https://www.doonmore.com/"
       }
     },
@@ -9725,7 +9862,7 @@
         "osm_type": "way",
         "name": "Snoozles",
         "tourism": "hostel",
-        "phone": "+353-91-530064",
+        "phone": "+353 91 530 064",
         "website": "https://www.snoozleshostelgalway.ie/"
       }
     },
@@ -9839,7 +9976,7 @@
         "osm_type": "way",
         "name": "Lough Gill House",
         "tourism": "guest_house",
-        "phone": "+353 (0) 719150045"
+        "phone": "+353 71 915 0045"
       }
     },
     {
@@ -9904,7 +10041,7 @@
         "osm_type": "way",
         "name": "The Atlantic Breeze",
         "tourism": "guest_house",
-        "phone": "+353 (0)86 358 3205",
+        "phone": "+353 86 358 3205",
         "website": "https://atlanticbreeze-achill.com/"
       }
     },
@@ -9971,7 +10108,7 @@
         "osm_type": "way",
         "name": "Bervie",
         "tourism": "guest_house",
-        "phone": "+353 (0)98 43114",
+        "phone": "+353 98 43114",
         "website": "https://bervieachill.com/"
       }
     },
@@ -10038,7 +10175,7 @@
         "osm_type": "way",
         "name": "Hillcrest House B&B",
         "tourism": "guest_house",
-        "phone": "+3530860776842"
+        "phone": "+353 86 077 6842"
       }
     },
     {
@@ -10174,7 +10311,7 @@
         "osm_type": "way",
         "name": "Anne's B&B",
         "tourism": "guest_house",
-        "phone": "087-8208534",
+        "phone": "+353 87 820 8534",
         "website": "http://www.visittulsk.com/"
       }
     },
@@ -10226,7 +10363,7 @@
         "osm_type": "way",
         "name": "Portfinn Lodge B&B",
         "tourism": "guest_house",
-        "phone": "+353-95-42265",
+        "phone": "+353 95 42265",
         "website": "http://www.portfinn.com"
       }
     },
@@ -10294,7 +10431,7 @@
         "osm_type": "way",
         "name": "Yeats County Inn",
         "tourism": "hotel",
-        "phone": "+353-94-9255050",
+        "phone": "+353 94 925 5050",
         "website": "http://yeatscountyinn.com/"
       }
     },
@@ -10723,7 +10860,7 @@
         "id": 881294761,
         "osm_type": "way",
         "tourism": "chalet",
-        "phone": "(353) 86 877 7270",
+        "phone": "+353 86 877 7270",
         "website": "https://burkesholidaycottages.com/"
       }
     },
@@ -10740,7 +10877,7 @@
         "id": 881294762,
         "osm_type": "way",
         "tourism": "chalet",
-        "phone": "(353) 86 877 7270",
+        "phone": "+353 86 877 7270",
         "website": "https://burkesholidaycottages.com/"
       }
     },
@@ -11013,17 +11150,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.0989483,
+          -9.0995022,
           53.3000391
         ]
       },
       "properties": {
         "id": 972903366,
         "osm_type": "way",
-        "name": "Glenlo Abbey",
+        "name": "Glenlo Abbey Hotel & Estate",
         "tourism": "hotel",
-        "phone": "+353 91 526666",
-        "website": "http://www.glenlo.com"
+        "phone": "+353 91 519 600",
+        "website": "https://www.glenloabbeyhotel.ie/"
       }
     },
     {
@@ -11082,8 +11219,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.666813,
-          53.1201485
+          -9.6668092,
+          53.120136
         ]
       },
       "properties": {
@@ -11262,7 +11399,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.6761785,
+          -9.6761082,
           53.1182197
         ]
       },
@@ -11329,22 +11466,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.4834121,
-          54.2717596
-        ]
-      },
-      "properties": {
-        "id": 1152634835,
-        "osm_type": "way",
-        "name": "Great Southern Hotel",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -8.5443384,
           53.9205003
         ]
@@ -11353,6 +11474,22 @@
         "id": 1152751979,
         "osm_type": "way",
         "name": "Edmondstown House",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.6398486,
+          53.3147884
+        ]
+      },
+      "properties": {
+        "id": 1164653344,
+        "osm_type": "way",
+        "name": "Radharc na nOileán",
         "tourism": "guest_house"
       }
     },
@@ -11401,7 +11538,7 @@
         "osm_type": "way",
         "name": "Ellis House",
         "tourism": "hostel",
-        "phone": "+353-87-2414169"
+        "phone": "+353 87 241 4169"
       }
     },
     {
@@ -11503,7 +11640,7 @@
         "osm_type": "way",
         "name": "Ice House",
         "tourism": "hotel",
-        "phone": "+353-96-23500",
+        "phone": "+353 96 23500",
         "website": "https://www.icehousehotel.ie/"
       }
     },
@@ -11586,8 +11723,11 @@
       "properties": {
         "id": 1378766334,
         "osm_type": "way",
+        "name": "Geraghtys Farmyard Pods",
         "tourism": "camp_site",
-        "tents": "no"
+        "tents": "no",
+        "website": "https://geraghtysfarmyardpods.ie/",
+        "check_date": "2026-09-08"
       }
     },
     {
@@ -11835,6 +11975,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -10.07566,
+          53.9767989
+        ]
+      },
+      "properties": {
+        "id": 1485325326,
+        "osm_type": "way",
+        "name": "Keel Holiday Cottages",
+        "tourism": "chalet",
+        "phone": "+353 87 2434077",
+        "website": "https://www.mayoholidays.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -10.1035531,
           53.9716375
         ]
@@ -11850,17 +12008,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.5705224,
-          54.3075589
+          -10.0214431,
+          54.0090385
         ]
       },
       "properties": {
-        "id": 2387248,
-        "osm_type": "relation",
-        "name": "Rosses Point Caravan & Camping Park",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "website": "https://www.sligocaravanandcamping.ie/"
+        "id": 1533232253,
+        "osm_type": "way",
+        "name": "Seal Caves",
+        "tourism": "camp_site"
       }
     },
     {
@@ -11873,8 +12029,8 @@
         ]
       },
       "properties": {
-        "id": 2833893,
-        "osm_type": "relation",
+        "id": 1533710081,
+        "osm_type": "way",
         "name": "Strandhill Caravan & Camping Park",
         "tourism": "camp_site",
         "website": "https://www.sligocaravanandcamping.ie/strandhill-park/"
@@ -11924,7 +12080,7 @@
         "osm_type": "relation",
         "name": "The Lodge at Ashford Castle",
         "tourism": "hotel",
-        "phone": "+353-94-954-5400",
+        "phone": "+353 94 954 5400",
         "website": "https://www.thelodgeac.com/"
       }
     },
@@ -11990,23 +12146,7 @@
         "osm_type": "relation",
         "name": "Doorus House Hostel",
         "tourism": "hostel",
-        "phone": "+353 (0) 91-637512"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -10.0214431,
-          54.0090385
-        ]
-      },
-      "properties": {
-        "id": 8186855,
-        "osm_type": "relation",
-        "name": "Seal Caves",
-        "tourism": "camp_site"
+        "phone": "+353 91 637 512"
       }
     },
     {
@@ -12031,8 +12171,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.758297,
-          53.1307629
+          -9.7582734,
+          53.1307614
         ]
       },
       "properties": {

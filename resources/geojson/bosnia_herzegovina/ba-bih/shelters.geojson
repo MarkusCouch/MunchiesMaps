@@ -72,8 +72,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.5486323,
-          43.9677614
+          16.5486935,
+          43.967728
         ]
       },
       "properties": {
@@ -524,7 +524,12 @@
       },
       "properties": {
         "id": 12243747156,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Kada",
+        "access": "yes",
+        "capacity": "4",
+        "fee": "no",
+        "operator": "Muamer Kevric"
       }
     },
     {
@@ -557,6 +562,21 @@
         "osm_type": "node",
         "name": "Runolista kuća",
         "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1613441,
+          43.9774796
+        ]
+      },
+      "properties": {
+        "id": 13798487201,
+        "osm_type": "node",
+        "name": "Villa Forest Paradise"
       }
     },
     {

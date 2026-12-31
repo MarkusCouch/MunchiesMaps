@@ -44,6 +44,111 @@
         "osm_type": "node",
         "name": "Kaivo"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4731561,
+          61.1341213
+        ]
+      },
+      "properties": {
+        "id": 14015763664,
+        "osm_type": "node",
+        "operator": "Poroholman lomakeskus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4716569,
+          61.1347902
+        ]
+      },
+      "properties": {
+        "id": 14015763687,
+        "osm_type": "node",
+        "operator": "Poroholman lomakeskus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4731326,
+          61.1343918
+        ]
+      },
+      "properties": {
+        "id": 14015763688,
+        "osm_type": "node",
+        "operator": "Poroholman lomakeskus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4724089,
+          61.1347542
+        ]
+      },
+      "properties": {
+        "id": 14015763689,
+        "osm_type": "node",
+        "operator": "Poroholman lomakeskus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4703045,
+          61.1349262
+        ]
+      },
+      "properties": {
+        "id": 14015763690,
+        "osm_type": "node",
+        "operator": "Poroholman lomakeskus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4713024,
+          61.1353314
+        ]
+      },
+      "properties": {
+        "id": 14015763699,
+        "osm_type": "node",
+        "operator": "Poroholman lomakeskus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4754331,
+          61.1350543
+        ]
+      },
+      "properties": {
+        "id": 14015820003,
+        "osm_type": "node",
+        "operator": "Poroholman lomakeskus"
+      }
     }
   ]
 }

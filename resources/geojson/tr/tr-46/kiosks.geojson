@@ -346,8 +346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.9180576,
-          38.2363043
+          36.9180871,
+          38.2363022
         ]
       },
       "properties": {
@@ -469,6 +469,21 @@
       "properties": {
         "id": 13196674734,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.5045324,
+          38.022279
+        ]
+      },
+      "properties": {
+        "id": 13947584336,
+        "osm_type": "node",
+        "name": "PARK GROSS"
       }
     },
     {

@@ -1,4 +1,37 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1337872,
+          44.8681353
+        ]
+      },
+      "properties": {
+        "id": 13891763177,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0834626,
+          44.8748424
+        ]
+      },
+      "properties": {
+        "id": 13892209009,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "vending": "coffee"
+      }
+    }
+  ]
 }

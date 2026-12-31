@@ -13,8 +13,9 @@
       "properties": {
         "id": 282575794,
         "osm_type": "node",
-        "name": "Clarion Collection Hotel Bryggeparken",
-        "tourism": "hotel"
+        "name": "Home Hotel Bryggeparken",
+        "tourism": "hotel",
+        "website": "https://www.strawberry.no/hotell/norge/skien/home-hotel-bryggeparken"
       }
     },
     {
@@ -198,7 +199,7 @@
         "osm_type": "node",
         "name": "Kalhovd turisthytte",
         "tourism": "alpine_hut",
-        "website": "https://ut.no/hytte/kalhovd"
+        "website": "https://ut.no/hytte/10627/kalhovd-turisthytte"
       }
     },
     {
@@ -215,7 +216,7 @@
         "osm_type": "node",
         "name": "Mogen",
         "tourism": "alpine_hut",
-        "website": "https://ut.no/hytte/mogen"
+        "website": "https://ut.no/hytte/10746"
       }
     },
     {
@@ -336,7 +337,7 @@
         "osm_type": "node",
         "name": "Rjukan Gjestegård",
         "tourism": "guest_house",
-        "phone": "35 08 06 50",
+        "phone": "+47 35 08 06 50",
         "website": "https://www.rjukangjestegard.no/"
       }
     },
@@ -403,7 +404,9 @@
         "id": 2679075119,
         "osm_type": "node",
         "name": "Ski Lodge Gautefall",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "phone": "+47 35 49 99 77",
+        "website": "https://gautefall.no/mat-og-drikke/ski-lodge-gautefall/"
       }
     },
     {
@@ -576,7 +579,7 @@
         "name": "Bø Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+47  35 95 20 12",
+        "phone": "+47 35 95 20 12",
         "website": "https://www.bocamping.com/"
       }
     },
@@ -765,8 +768,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.0009382,
-          59.5812486
+          8.0012569,
+          59.5820215
         ]
       },
       "properties": {
@@ -775,7 +778,8 @@
         "name": "Hyllandsfoss Camping",
         "tourism": "camp_site",
         "phone": "+47 91 55 11 55",
-        "website": "https://visitvinje.no/teneste/hyllandsfoss-camping/"
+        "website": "https://visitvinje.no/teneste/hyllandsfoss-camping/",
+        "check_date": "2026-07-21"
       }
     },
     {
@@ -792,7 +796,7 @@
         "osm_type": "node",
         "name": "Jomfruland Camping",
         "tourism": "camp_site",
-        "website": "http://jomfrulandcamping.no"
+        "website": "https://jomfrulandcamping.no/"
       }
     },
     {
@@ -932,6 +936,7 @@
         "osm_type": "node",
         "name": "Nedre Strand Hytteutleie og Familicamping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+47 35 05 61 85",
         "website": "https://www.nedrestrand.no/",
         "check_date": "2024-07-13"
@@ -952,7 +957,7 @@
         "name": "Nisser Hyttegrend og Camping",
         "tourism": "camp_site",
         "phone": "+47 35 04 78 67",
-        "website": "http://www.nisser.no"
+        "website": "https://www.nisser.no/"
       }
     },
     {
@@ -1024,24 +1029,6 @@
         "tourism": "camp_site",
         "phone": "+47 410 27 888",
         "website": "https://www.sagacamp.no/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.904948,
-          59.419167
-        ]
-      },
-      "properties": {
-        "id": 3663316338,
-        "osm_type": "node",
-        "name": "Sanda Camping og Hytteutleie",
-        "tourism": "camp_site",
-        "phone": "+47 35 95 47 10",
-        "website": "https://www.sandacamping.no/"
       }
     },
     {
@@ -1258,25 +1245,6 @@
         "name": "Skinnarbu Nasjonalparkhotell",
         "tourism": "hotel",
         "website": "https://www.skinnarbu.no/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.408645,
-          58.901491
-        ]
-      },
-      "properties": {
-        "id": 3920631585,
-        "osm_type": "node",
-        "name": "Lovisenberg Familiecamping",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "phone": "+47 35 98 87 77",
-        "website": "http://www.campingplassen.com"
       }
     },
     {
@@ -1616,6 +1584,24 @@
         "osm_type": "node",
         "name": "Gaustasyn",
         "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.730033,
+          59.883255
+        ]
+      },
+      "properties": {
+        "id": 5648247153,
+        "osm_type": "node",
+        "name": "Gaustahome",
+        "tourism": "apartment",
+        "phone": "+45 26814482",
+        "website": "https://gaustahome.com"
       }
     },
     {
@@ -2176,25 +2162,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.8006191,
-          59.6340043
-        ]
-      },
-      "properties": {
-        "id": 7198921966,
-        "osm_type": "node",
-        "name": "Mjonøy Camping",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "website": "http://mjonoy.no/camping/",
-        "check_date": "2024-07-12"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           8.639719,
           59.507152
         ]
@@ -2254,6 +2221,24 @@
         "name": "Sandnesodden Camping",
         "tourism": "camp_site",
         "website": "https://www.sandnesodden.no/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7199019,
+          59.0597869
+        ]
+      },
+      "properties": {
+        "id": 10296540801,
+        "osm_type": "node",
+        "name": "Ski Lodge Gautefall",
+        "tourism": "hotel",
+        "phone": "+47 35 49 99 77",
+        "website": "https://gautefall.no/mat-og-drikke/ski-lodge-gautefall/"
       }
     },
     {
@@ -2501,6 +2486,23 @@
         "tourism": "guest_house",
         "phone": "+47 911 97 667",
         "website": "https://www.tjonnas.no/gjestehuset"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8224421,
+          59.0878694
+        ]
+      },
+      "properties": {
+        "id": 13894707598,
+        "osm_type": "node",
+        "name": "Comfort Hotel",
+        "tourism": "hotel",
+        "check_date": "2026-05-29"
       }
     },
     {
@@ -2859,6 +2861,7 @@
         "name": "Sanda Camping og Hytteutleie",
         "tourism": "camp_site",
         "tents": "yes",
+        "phone": "+47 35 95 47 10",
         "contact:phone": "+47 35 95 47 10",
         "website": "https://www.sandacamping.no/"
       }
@@ -3122,6 +3125,24 @@
         "tents": "yes",
         "phone": "+47 35 97 39 11",
         "website": "https://rognstrandacamping.no/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2090652,
+          59.2949569
+        ]
+      },
+      "properties": {
+        "id": 939766388,
+        "osm_type": "way",
+        "name": "Telemark Guesthouse",
+        "tourism": "chalet",
+        "phone": "+47 906 74 582",
+        "website": "https://www.telemarkguesthouse.no/"
       }
     },
     {
@@ -3783,14 +3804,85 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.4123949,
-          58.9027023
+          9.083913,
+          59.2038005
+        ]
+      },
+      "properties": {
+        "id": 1512458971,
+        "osm_type": "way",
+        "tourism": "caravan_site",
+        "website": "https://www.villmarkseventyret.no/%C3%A5slandsdammen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0836851,
+          59.2037037
+        ]
+      },
+      "properties": {
+        "id": 1512458972,
+        "osm_type": "way",
+        "tourism": "caravan_site",
+        "website": "https://www.villmarkseventyret.no/%C3%A5slandsdammen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4854033,
+          59.3255664
+        ]
+      },
+      "properties": {
+        "id": 1546588739,
+        "osm_type": "way",
+        "tourism": "caravan_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.8004317,
+          59.6343887
+        ]
+      },
+      "properties": {
+        "id": 1560541796,
+        "osm_type": "way",
+        "name": "Mjonøy Camping",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "http://mjonoy.no/camping/",
+        "check_date": "2026-09-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4116263,
+          58.9026755
         ]
       },
       "properties": {
         "id": 5815390,
         "osm_type": "relation",
-        "tourism": "camp_site"
+        "name": "Lovisenberg Familiecamping",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+47 35 98 87 77",
+        "website": "http://www.campingplassen.com"
       }
     },
     {

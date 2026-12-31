@@ -688,6 +688,7 @@
       "properties": {
         "id": 3324306079,
         "osm_type": "node",
+        "name": "Borgerhøgda",
         "shelter_type": "lean_to"
       }
     },
@@ -1253,20 +1254,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.3759317,
-          59.6016874
-        ]
-      },
-      "properties": {
-        "id": 7997784885,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.4908011,
           60.4961519
         ]
@@ -1565,6 +1552,7 @@
         "osm_type": "node",
         "name": "Hamborgstrømpaviljongen",
         "capacity": "5",
+        "fee": "yes",
         "operator": "DNT (Drammen og Omegn)"
       }
     },
@@ -2221,6 +2209,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.0070282,
+          60.6338579
+        ]
+      },
+      "properties": {
+        "id": 14068524173,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6576524,
+          59.6889562
+        ]
+      },
+      "properties": {
+        "id": 14078629584,
+        "osm_type": "node",
+        "name": "Gard's plass",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4967207,
+          60.4702644
+        ]
+      },
+      "properties": {
+        "id": 14508667058,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.8024255,
           60.606008
         ]
@@ -2464,6 +2498,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.9873202,
+          60.5514438
+        ]
+      },
+      "properties": {
+        "id": 1011068151,
+        "osm_type": "way",
+        "name": "Skarveredet",
+        "shelter_type": "weather_shelter",
+        "operator": "Geilo Klatreklubb"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.1866566,
           60.3385604
         ]
@@ -2570,6 +2621,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.4020779,
+          59.567876
+        ]
+      },
+      "properties": {
+        "id": 1421436116,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.1871543,
           59.7250404
         ]
@@ -2612,6 +2678,21 @@
         "id": 1437119350,
         "osm_type": "way",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4356411,
+          60.3859317
+        ]
+      },
+      "properties": {
+        "id": 1573441604,
+        "osm_type": "way",
+        "shelter_type": "basic_hut"
       }
     }
   ]

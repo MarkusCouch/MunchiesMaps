@@ -356,22 +356,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.8722737,
-          45.9183226
-        ]
-      },
-      "properties": {
-        "id": 9686703923,
-        "osm_type": "node",
-        "name": "Studenac",
-        "brand": "Studenac"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.8633644,
           45.9204664
         ]
@@ -652,8 +636,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.9190379,
-          45.8896121
+          16.9189745,
+          45.8896426
         ]
       },
       "properties": {
@@ -2076,8 +2060,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.9801106,
-          45.8170342
+          16.9802686,
+          45.816987
         ]
       },
       "properties": {
@@ -2101,6 +2085,68 @@
         "osm_type": "node",
         "name": "Studenac",
         "brand": "Studenac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9812412,
+          45.7244867
+        ]
+      },
+      "properties": {
+        "id": 13971854765,
+        "osm_type": "node",
+        "name": "Studenac",
+        "brand": "Studenac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8589798,
+          45.9105318
+        ]
+      },
+      "properties": {
+        "id": 14207672869,
+        "osm_type": "node",
+        "name": "Studenac",
+        "brand": "Studenac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9801203,
+          45.8170576
+        ]
+      },
+      "properties": {
+        "id": 14377293725,
+        "osm_type": "node",
+        "name": "PPK Bjelovar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8491893,
+          45.8954355
+        ]
+      },
+      "properties": {
+        "id": 14400160505,
+        "osm_type": "node",
+        "name": "Magma d.o.o."
       }
     },
     {

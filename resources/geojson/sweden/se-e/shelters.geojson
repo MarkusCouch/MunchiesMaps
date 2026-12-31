@@ -6,6 +6,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.6362024,
+          58.3706639
+        ]
+      },
+      "properties": {
+        "id": 527878891,
+        "osm_type": "node",
+        "name": "Vidingsjö vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.6499156,
           58.1924496
         ]
@@ -17,6 +33,39 @@
         "shelter_type": "weather_shelter",
         "bench": "yes",
         "table": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.363007,
+          58.5402826
+        ]
+      },
+      "properties": {
+        "id": 620774789,
+        "osm_type": "node",
+        "name": "Ruda bro rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7961052,
+          58.4288616
+        ]
+      },
+      "properties": {
+        "id": 727769768,
+        "osm_type": "node",
+        "name": "Linghem vindskydd",
+        "shelter_type": "lean_to",
+        "bench": "yes"
       }
     },
     {
@@ -80,7 +129,7 @@
       "properties": {
         "id": 1855623959,
         "osm_type": "node",
-        "name": "Älvarums udde",
+        "name": "Älvarums udde vindskydd",
         "shelter_type": "lean_to"
       }
     },
@@ -121,6 +170,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.5346472,
+          58.2764624
+        ]
+      },
+      "properties": {
+        "id": 2459775496,
+        "osm_type": "node",
+        "name": "Skeda Udde rastskydd",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.3803182,
           58.6652949
         ]
@@ -144,7 +210,8 @@
       "properties": {
         "id": 2593945262,
         "osm_type": "node",
-        "shelter_type": "lean_to",
+        "name": "Hallången rastskydd",
+        "shelter_type": "weather_shelter",
         "bench": "yes",
         "table": "yes",
         "url": "https://vindskyddskartan.se/en/places/1250/Hall%C3%A5ngen%20Vindskydd"
@@ -164,6 +231,23 @@
         "osm_type": "node",
         "name": "Marmorbruket vindskydd",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5417694,
+          58.2857469
+        ]
+      },
+      "properties": {
+        "id": 2927232288,
+        "osm_type": "node",
+        "name": "Skålebohumpens vindskydd",
+        "shelter_type": "lean_to",
+        "bench": "yes"
       }
     },
     {
@@ -212,6 +296,22 @@
         "id": 3083287948,
         "osm_type": "node",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5721571,
+          58.1463938
+        ]
+      },
+      "properties": {
+        "id": 3113158688,
+        "osm_type": "node",
+        "name": "Trollegater rastskydd",
+        "shelter_type": "weather_shelter"
       }
     },
     {
@@ -341,6 +441,7 @@
       "properties": {
         "id": 3851656353,
         "osm_type": "node",
+        "name": "Skvättsjön rastskydd",
         "shelter_type": "weather_shelter"
       }
     },
@@ -357,6 +458,22 @@
         "id": 3851667080,
         "osm_type": "node",
         "name": "Stenkullen vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4037873,
+          58.2478844
+        ]
+      },
+      "properties": {
+        "id": 3851756881,
+        "osm_type": "node",
+        "name": "Notholmen vindskydd",
         "shelter_type": "lean_to"
       }
     },
@@ -390,6 +507,7 @@
       "properties": {
         "id": 3851768850,
         "osm_type": "node",
+        "name": "Svensbokärret vindskydd",
         "shelter_type": "lean_to"
       }
     },
@@ -512,8 +630,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.1261956,
-          58.6623979
+          16.1264389,
+          58.6624016
         ]
       },
       "properties": {
@@ -535,6 +653,7 @@
       "properties": {
         "id": 4719058655,
         "osm_type": "node",
+        "name": "Lomgölen rastskydd",
         "shelter_type": "weather_shelter"
       }
     },
@@ -550,7 +669,7 @@
       "properties": {
         "id": 4719065359,
         "osm_type": "node",
-        "name": "Brevik vindskydd",
+        "name": "Brevik rastskydd",
         "shelter_type": "weather_shelter"
       }
     },
@@ -582,6 +701,22 @@
       "properties": {
         "id": 4809656964,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.707602,
+          58.3701144
+        ]
+      },
+      "properties": {
+        "id": 4815239894,
+        "osm_type": "node",
+        "name": "Harvestad vindskydd",
+        "shelter_type": "lean_to"
       }
     },
     {
@@ -644,6 +779,7 @@
       "properties": {
         "id": 5427491779,
         "osm_type": "node",
+        "name": "Hallevadet vindskydd",
         "shelter_type": "lean_to",
         "bench": "no",
         "fee": "no",
@@ -662,7 +798,7 @@
       "properties": {
         "id": 5427493765,
         "osm_type": "node",
-        "name": "Ugglebo",
+        "name": "Ugglebo vindskydd",
         "shelter_type": "lean_to"
       }
     },
@@ -709,6 +845,7 @@
       "properties": {
         "id": 5808374039,
         "osm_type": "node",
+        "name": "Kråkeryd vindskydd",
         "shelter_type": "lean_to"
       }
     },
@@ -725,6 +862,22 @@
         "id": 6486681088,
         "osm_type": "node",
         "name": "Västanblick vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6475502,
+          58.2962552
+        ]
+      },
+      "properties": {
+        "id": 6900447233,
+        "osm_type": "node",
+        "name": "Almelyckan vindskydd",
         "shelter_type": "lean_to"
       }
     },
@@ -792,8 +945,8 @@
       "properties": {
         "id": 7125248157,
         "osm_type": "node",
-        "name": "Stora Haddebo Vindskydd",
-        "shelter_type": "lean_to",
+        "name": "Stora Haddebo rastskydd",
+        "shelter_type": "weather_shelter",
         "bench": "yes",
         "capacity": "3",
         "description": "Tillhör jaktlag. Rent och välordnat. Fin eldplats. Ligger på vändplan. Ej vatten ej dass. Längs led: Nej Totalbetyg Ved: ja. Gott om ved Grillplats: Ja Bänkar/Bord (platser): Ja (10). Antal personer (sovande i skydd): på bänkar 3"
@@ -811,7 +964,7 @@
       "properties": {
         "id": 7125248172,
         "osm_type": "node",
-        "name": "Eklabo rastplats",
+        "name": "Ekeln rastskydd",
         "shelter_type": "weather_shelter",
         "description": "Ligger längs Östgötaleden. Härifrån kan du vandra in i \"Paradisets gammelskog\" - en nyckelbiotop frivilligt avsatt av markägaren. Hade hoppats på vindskydd med golv för övernattning"
       }
@@ -895,7 +1048,8 @@
       "properties": {
         "id": 7125728560,
         "osm_type": "node",
-        "shelter_type": "lean_to"
+        "name": "Misterfalls askäng rastskydd",
+        "shelter_type": "weather_shelter"
       }
     },
     {
@@ -910,6 +1064,7 @@
       "properties": {
         "id": 7125728561,
         "osm_type": "node",
+        "name": "Jordgölen östra rastskydd",
         "shelter_type": "weather_shelter",
         "url": "https://vindskyddskartan.se/en/places/934/Jordg%C3%B6len%20V%C3%A4st%20Vindskydd"
       }
@@ -955,6 +1110,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.6787838,
+          58.3528989
+        ]
+      },
+      "properties": {
+        "id": 7504233781,
+        "osm_type": "node",
+        "name": "Ullabergs våtmark rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.2550663,
           58.805137
         ]
@@ -962,7 +1133,7 @@
       "properties": {
         "id": 7706751792,
         "osm_type": "node",
-        "name": "vindskydd Dammhult",
+        "name": "Dammhult rastskydd",
         "shelter_type": "weather_shelter",
         "bench": "yes",
         "table": "yes",
@@ -997,7 +1168,7 @@
       "properties": {
         "id": 7948610140,
         "osm_type": "node",
-        "name": "Gäddå vindskydd",
+        "name": "Gäddån vindskydd",
         "shelter_type": "lean_to"
       }
     },
@@ -1043,6 +1214,7 @@
       "properties": {
         "id": 8816942081,
         "osm_type": "node",
+        "name": "Hälle källor rastskydd",
         "shelter_type": "weather_shelter"
       }
     },
@@ -1091,8 +1263,25 @@
         "id": 8917661471,
         "osm_type": "node",
         "name": "Hallstad Ängar vindskydd",
-        "shelter_type": "weather_shelter",
+        "shelter_type": "lean_to",
         "url": "https://vindskyddskartan.se/en/places/872/Hallstad%20%C3%A4ngars%20vindskydd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6133531,
+          58.2642329
+        ]
+      },
+      "properties": {
+        "id": 8983198489,
+        "osm_type": "node",
+        "name": "Stora Lund rastskydd",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
       }
     },
     {
@@ -1325,24 +1514,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.0997772,
-          58.3267975
-        ]
-      },
-      "properties": {
-        "id": 9137431082,
-        "osm_type": "node",
-        "name": "Grisön vindskydd",
-        "shelter_type": "lean_to",
-        "bench": "yes",
-        "url": "https://vindskyddskartan.se/en/places/952/Gris%C3%B6n%20Vindskydd"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.4498554,
           58.2123428
         ]
@@ -1384,6 +1555,7 @@
       "properties": {
         "id": 9137445044,
         "osm_type": "node",
+        "name": "Åken rastskydd",
         "shelter_type": "weather_shelter"
       }
     },
@@ -1623,7 +1795,7 @@
       "properties": {
         "id": 9137626225,
         "osm_type": "node",
-        "name": "Nästången rastplats",
+        "name": "Nästången rastskydd",
         "shelter_type": "weather_shelter"
       }
     },
@@ -1632,8 +1804,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.3688402,
-          58.1190605
+          15.3685001,
+          58.1192059
         ]
       },
       "properties": {
@@ -1714,8 +1886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.25949,
-          58.0582199
+          15.2613901,
+          58.0536659
         ]
       },
       "properties": {
@@ -1763,15 +1935,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1981746,
-          58.0839465
+          15.1974736,
+          58.0838856
         ]
       },
       "properties": {
         "id": 9137682759,
         "osm_type": "node",
-        "name": "Dämshult Såggölen vindskydd",
-        "shelter_type": "basic_hut"
+        "name": "Dämshult Såggölen raststuga",
+        "shelter_type": "weather_shelter"
       }
     },
     {
@@ -1891,8 +2063,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1102514,
-          58.5798454
+          15.1106543,
+          58.5798898
         ]
       },
       "properties": {
@@ -1930,6 +2102,23 @@
         "id": 9200985931,
         "osm_type": "node",
         "name": "Kråkvik raststuga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6486364,
+          58.3038113
+        ]
+      },
+      "properties": {
+        "id": 9212836353,
+        "osm_type": "node",
+        "name": "Skjutbanevägen vindskydd",
+        "shelter_type": "lean_to",
+        "bench": "yes"
       }
     },
     {
@@ -1987,6 +2176,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.3546837,
+          58.7474716
+        ]
+      },
+      "properties": {
+        "id": 9502611126,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.2287556,
           58.7444574
         ]
@@ -2010,6 +2214,7 @@
       "properties": {
         "id": 9657898626,
         "osm_type": "node",
+        "name": "Mossbrogölen rastskydd",
         "shelter_type": "weather_shelter"
       }
     },
@@ -2072,7 +2277,23 @@
       "properties": {
         "id": 9741736322,
         "osm_type": "node",
+        "name": "Långa Getsjön vindskydd",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2596266,
+          58.1701757
+        ]
+      },
+      "properties": {
+        "id": 9849988116,
+        "osm_type": "node",
+        "name": "Ekdammen raststuga"
       }
     },
     {
@@ -2151,11 +2372,27 @@
       "properties": {
         "id": 11804251405,
         "osm_type": "node",
-        "name": "Emerge",
+        "name": "Arknat Emerge vindskydd",
         "shelter_type": "lean_to",
         "bench": "no",
         "fee": "no",
         "url": "https://vindskyddskartan.se/en/places/4083/Emerge%20%28ArkNat%29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9909142,
+          58.1931708
+        ]
+      },
+      "properties": {
+        "id": 11847209051,
+        "osm_type": "node",
+        "name": "Kvarngölen rastskydd",
+        "shelter_type": "weather_shelter"
       }
     },
     {
@@ -2178,6 +2415,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.8418329,
+          58.154064
+        ]
+      },
+      "properties": {
+        "id": 11847221368,
+        "osm_type": "node",
+        "name": "Trehörnabadet vindskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.0014769,
           58.7146868
         ]
@@ -2185,6 +2438,7 @@
       "properties": {
         "id": 12040560898,
         "osm_type": "node",
+        "name": "Getsjötorp vindskydd",
         "shelter_type": "lean_to",
         "bench": "no",
         "fee": "no"
@@ -2250,7 +2504,7 @@
       "properties": {
         "id": 12645515510,
         "osm_type": "node",
-        "name": "Vindskydd Glimmingen badplats",
+        "name": "Glimmingen vindskydd",
         "shelter_type": "lean_to"
       }
     },
@@ -2266,8 +2520,27 @@
       "properties": {
         "id": 12708130499,
         "osm_type": "node",
-        "shelter_type": "lean_to",
+        "name": "Djupvik rastskydd",
+        "shelter_type": "weather_shelter",
         "operator": "Djupviks gård"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5498807,
+          58.1339399
+        ]
+      },
+      "properties": {
+        "id": 12734540852,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "bench": "yes",
+        "table": "no",
+        "url": "https://vindskyddskartan.se/en/places/1233/Dr%C3%B6gen%20Vindskydd"
       }
     },
     {
@@ -2282,6 +2555,7 @@
       "properties": {
         "id": 12734543925,
         "osm_type": "node",
+        "name": "Drögen vindskydd",
         "shelter_type": "lean_to",
         "bench": "no",
         "url": "https://vindskyddskartan.se/en/places/852/Dr%C3%B6gens%20vindskydd"
@@ -2331,6 +2605,7 @@
       "properties": {
         "id": 12823578298,
         "osm_type": "node",
+        "name": "Jordgölen södra rastskydd",
         "shelter_type": "weather_shelter"
       }
     },
@@ -2400,6 +2675,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.8417721,
+          58.3872081
+        ]
+      },
+      "properties": {
+        "id": 13058045348,
+        "osm_type": "node",
+        "name": "Arknat Solfjäder vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2777075,
+          57.84094
+        ]
+      },
+      "properties": {
+        "id": 13668458041,
+        "osm_type": "node",
+        "name": "Mosshult rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.7085459,
           57.9557699
         ]
@@ -2408,6 +2715,703 @@
         "id": 13668488067,
         "osm_type": "node",
         "name": "Glan Vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8484095,
+          58.1885441
+        ]
+      },
+      "properties": {
+        "id": 13895929222,
+        "osm_type": "node",
+        "name": "Beta vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6027703,
+          58.1323523
+        ]
+      },
+      "properties": {
+        "id": 13914006600,
+        "osm_type": "node",
+        "name": "Lilla Kullgölen vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8137226,
+          58.8065567
+        ]
+      },
+      "properties": {
+        "id": 13917621176,
+        "osm_type": "node",
+        "name": "Västjuten rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8722496,
+          58.8056374
+        ]
+      },
+      "properties": {
+        "id": 13917630570,
+        "osm_type": "node",
+        "name": "Östjuten rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8288336,
+          58.8157501
+        ]
+      },
+      "properties": {
+        "id": 13917660049,
+        "osm_type": "node",
+        "name": "Mellanjuten Rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9423332,
+          58.7702789
+        ]
+      },
+      "properties": {
+        "id": 13917664394,
+        "osm_type": "node",
+        "name": "Ljusfallet rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7688608,
+          58.7898598
+        ]
+      },
+      "properties": {
+        "id": 13917669128,
+        "osm_type": "node",
+        "name": "Ormlången vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8851948,
+          58.7343063
+        ]
+      },
+      "properties": {
+        "id": 13917670611,
+        "osm_type": "node",
+        "name": "Näfstorp rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8935003,
+          58.7983895
+        ]
+      },
+      "properties": {
+        "id": 13917680389,
+        "osm_type": "node",
+        "name": "Björnviken rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1777096,
+          58.3900986
+        ]
+      },
+      "properties": {
+        "id": 13917686745,
+        "osm_type": "node",
+        "name": "Östra ryd vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8826164,
+          58.823706
+        ]
+      },
+      "properties": {
+        "id": 13938965683,
+        "osm_type": "node",
+        "name": "Östjuten vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6596658,
+          58.1717006
+        ]
+      },
+      "properties": {
+        "id": 13939068632,
+        "osm_type": "node",
+        "name": "Bromön vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2277658,
+          58.482835
+        ]
+      },
+      "properties": {
+        "id": 13942035261,
+        "osm_type": "node",
+        "name": "Fornåsa rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0681291,
+          58.5668852
+        ]
+      },
+      "properties": {
+        "id": 13942086347,
+        "osm_type": "node",
+        "name": "Soldatängen rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0789429,
+          58.5712726
+        ]
+      },
+      "properties": {
+        "id": 13942091323,
+        "osm_type": "node",
+        "name": "Offerbyskogen rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9271278,
+          58.6843681
+        ]
+      },
+      "properties": {
+        "id": 13942102766,
+        "osm_type": "node",
+        "name": "Kagen rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9292393,
+          58.6739807
+        ]
+      },
+      "properties": {
+        "id": 13942133034,
+        "osm_type": "node",
+        "name": "Badudden rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.68873,
+          58.3861118
+        ]
+      },
+      "properties": {
+        "id": 13942238484,
+        "osm_type": "node",
+        "name": "Borghamn rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1031761,
+          58.0808372
+        ]
+      },
+      "properties": {
+        "id": 13942717760,
+        "osm_type": "node",
+        "name": "Stensjön rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.342556,
+          57.7701378
+        ]
+      },
+      "properties": {
+        "id": 13942730412,
+        "osm_type": "node",
+        "name": "Råsasjön vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.367528,
+          57.8894997
+        ]
+      },
+      "properties": {
+        "id": 13942741141,
+        "osm_type": "node",
+        "name": "Kungabordet vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9071941,
+          57.9360008
+        ]
+      },
+      "properties": {
+        "id": 13942775432,
+        "osm_type": "node",
+        "name": "Bjuggö vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4077614,
+          58.1248058
+        ]
+      },
+      "properties": {
+        "id": 13942789448,
+        "osm_type": "node",
+        "name": "Ycke urskog rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7407999,
+          58.1749878
+        ]
+      },
+      "properties": {
+        "id": 13943019339,
+        "osm_type": "node",
+        "name": "Lövsveden vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7129259,
+          58.367485
+        ]
+      },
+      "properties": {
+        "id": 13943045467,
+        "osm_type": "node",
+        "name": "Nybro rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6332244,
+          58.399083
+        ]
+      },
+      "properties": {
+        "id": 13943049869,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7024946,
+          58.4294739
+        ]
+      },
+      "properties": {
+        "id": 13943065413,
+        "osm_type": "node",
+        "name": "Tallbodaskogen rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5046759,
+          58.4166565
+        ]
+      },
+      "properties": {
+        "id": 13943065661,
+        "osm_type": "node",
+        "name": "Hellgrenshagen rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0025558,
+          58.2228622
+        ]
+      },
+      "properties": {
+        "id": 13943071281,
+        "osm_type": "node",
+        "name": "Tapptstället rastskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2619057,
+          58.1668777
+        ]
+      },
+      "properties": {
+        "id": 13943075543,
+        "osm_type": "node",
+        "name": "Långgölen vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2280598,
+          58.1371384
+        ]
+      },
+      "properties": {
+        "id": 13943133229,
+        "osm_type": "node",
+        "name": "Åkervristen vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.370945,
+          58.3512497
+        ]
+      },
+      "properties": {
+        "id": 13943140417,
+        "osm_type": "node",
+        "name": "Ken vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1928616,
+          58.2204933
+        ]
+      },
+      "properties": {
+        "id": 13943147117,
+        "osm_type": "node",
+        "name": "Storskogen vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3595009,
+          58.3590851
+        ]
+      },
+      "properties": {
+        "id": 13943168534,
+        "osm_type": "node",
+        "name": "Sandfjärdsholmarna vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.186388,
+          58.4960289
+        ]
+      },
+      "properties": {
+        "id": 13943178918,
+        "osm_type": "node",
+        "name": "Klämman rastskydd",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0329723,
+          58.6742516
+        ]
+      },
+      "properties": {
+        "id": 13943204344,
+        "osm_type": "node",
+        "name": "Sarven vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5650368,
+          58.4189911
+        ]
+      },
+      "properties": {
+        "id": 13943219121,
+        "osm_type": "node",
+        "name": "Kvarndammen vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5777035,
+          58.2035446
+        ]
+      },
+      "properties": {
+        "id": 13943219831,
+        "osm_type": "node",
+        "name": "Banvallen vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4278707,
+          58.1280345
+        ]
+      },
+      "properties": {
+        "id": 14051754406,
+        "osm_type": "node",
+        "name": "Kolarkoja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2785051,
+          58.0363575
+        ]
+      },
+      "properties": {
+        "id": 14051754429,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3321995,
+          58.48286
+        ]
+      },
+      "properties": {
+        "id": 14053144698,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0159144,
+          58.819568
+        ]
+      },
+      "properties": {
+        "id": 14078280198,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.017927,
+          58.81854
+        ]
+      },
+      "properties": {
+        "id": 14078286186,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.72086,
+          58.3319035
+        ]
+      },
+      "properties": {
+        "id": 14248553726,
+        "osm_type": "node",
         "shelter_type": "lean_to"
       }
     },
@@ -2442,6 +3446,7 @@
       "properties": {
         "id": 327341498,
         "osm_type": "way",
+        "name": "Gårasjön vindskydd",
         "shelter_type": "lean_to",
         "bench": "no",
         "url": "https://vindskyddskartan.se/en/places/267/G%C3%A5rasj%C3%B6n%20Vindskydd"
@@ -2610,6 +3615,36 @@
         "id": 1459950313,
         "osm_type": "way",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5863076,
+          58.3997892
+        ]
+      },
+      "properties": {
+        "id": 1539370828,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5892133,
+          58.4047483
+        ]
+      },
+      "properties": {
+        "id": 1539407403,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
       }
     }
   ]

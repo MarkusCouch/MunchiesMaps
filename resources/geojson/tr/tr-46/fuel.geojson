@@ -40,7 +40,9 @@
       },
       "properties": {
         "id": 1056790520,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -110,7 +112,8 @@
       },
       "properties": {
         "id": 1155235429,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Petrol Ofisi"
       }
     },
     {
@@ -1304,7 +1307,8 @@
       },
       "properties": {
         "id": 5660881993,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "İstanbulluoğlu Petrol"
       }
     },
     {
@@ -1318,7 +1322,9 @@
       },
       "properties": {
         "id": 5660882000,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Opet",
+        "brand": "Opet"
       }
     },
     {
@@ -1332,7 +1338,9 @@
       },
       "properties": {
         "id": 5660882001,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Shell",
+        "brand": "Shell"
       }
     },
     {
@@ -1654,20 +1662,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.4985018,
-          38.0034904
-        ]
-      },
-      "properties": {
-        "id": 6041039508,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           36.9157159,
           38.2545389
         ]
@@ -1724,8 +1718,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.1348176,
-          37.383959
+          37.1348149,
+          37.3840351
         ]
       },
       "properties": {
@@ -1831,7 +1825,9 @@
       },
       "properties": {
         "id": 6403573725,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Opet",
+        "brand": "Opet"
       }
     },
     {
@@ -2397,7 +2393,9 @@
       },
       "properties": {
         "id": 9263801922,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Nusretoğulları Petrol Lukoil",
+        "brand": "Lukoil"
       }
     },
     {
@@ -2633,6 +2631,22 @@
       },
       "properties": {
         "id": 482234921,
+        "osm_type": "way",
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.0738833,
+          37.468382
+        ]
+      },
+      "properties": {
+        "id": 1138980705,
         "osm_type": "way",
         "name": "Petrol Ofisi",
         "brand": "Petrol Ofisi"

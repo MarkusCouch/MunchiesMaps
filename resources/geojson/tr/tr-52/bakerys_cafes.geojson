@@ -74,9 +74,9 @@
       "properties": {
         "id": 2906105697,
         "osm_type": "node",
-        "name": "Gloria Jean's",
+        "name": "Gloria Jean's Coffee",
         "brand": "Gloria Jean's",
-        "opening_hours": "Mo-Su 09:00-00:00",
+        "opening_hours": "Mo-Su 09:00-23:00",
         "takeaway": "yes"
       }
     },
@@ -351,7 +351,8 @@
       },
       "properties": {
         "id": 7185063745,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Gülyalı Hüsem Dinlenme Tesisleri"
       }
     },
     {
@@ -415,6 +416,21 @@
         "id": 8251776798,
         "osm_type": "node",
         "name": "Bilgin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9046979,
+          40.9786179
+        ]
+      },
+      "properties": {
+        "id": 8252654748,
+        "osm_type": "node",
+        "name": "Grano Vita"
       }
     },
     {
@@ -1332,6 +1348,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.4934217,
+          41.0343357
+        ]
+      },
+      "properties": {
+        "id": 13809339402,
+        "osm_type": "node",
+        "name": "Günbatımı Kafe",
+        "opening_hours": "Mo-Sa 09:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.8794654,
           40.9871146
         ]
@@ -1339,7 +1371,22 @@
       "properties": {
         "id": 724285158,
         "osm_type": "way",
-        "name": "Ayışığı"
+        "name": "Nane Bistro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8812822,
+          40.9868331
+        ]
+      },
+      "properties": {
+        "id": 813269038,
+        "osm_type": "way",
+        "name": "Ayışığı Kafe"
       }
     },
     {
@@ -1485,8 +1532,9 @@
       "properties": {
         "id": 1163038846,
         "osm_type": "way",
-        "name": "KORU by HÜNKAR",
-        "outdoor_seating": "yes"
+        "name": "KORU by Hünkar",
+        "outdoor_seating": "yes",
+        "check_date": "2026-08-25"
       }
     },
     {
@@ -1676,6 +1724,20 @@
       },
       "properties": {
         "id": 1461511665,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5376453,
+          41.020662
+        ]
+      },
+      "properties": {
+        "id": 1598643958,
         "osm_type": "way"
       }
     }

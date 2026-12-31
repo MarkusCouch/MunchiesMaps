@@ -132,6 +132,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.1038425,
+          44.7575847
+        ]
+      },
+      "properties": {
+        "id": 14495564890,
+        "osm_type": "node",
+        "name": "Cantonul Voinicovăţ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.8416093,
           44.7625569
         ]
@@ -140,21 +155,6 @@
         "id": 469011148,
         "osm_type": "way",
         "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.8611063,
-          44.7514949
-        ]
-      },
-      "properties": {
-        "id": 469015549,
-        "osm_type": "way",
-        "name": "Salaš U Filipa"
       }
     },
     {
@@ -215,6 +215,21 @@
         "id": 770659644,
         "osm_type": "way",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.4148038,
+          44.9195045
+        ]
+      },
+      "properties": {
+        "id": 1543182113,
+        "osm_type": "way",
+        "shelter_type": "basic_hut"
       }
     }
   ]

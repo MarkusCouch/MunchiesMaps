@@ -613,7 +613,10 @@
       },
       "properties": {
         "id": 6398360725,
-        "osm_type": "node"
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no"
       }
     },
     {
@@ -922,8 +925,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.7157818,
-          41.0044919
+          39.7078132,
+          41.0047778
         ]
       },
       "properties": {
@@ -1098,6 +1101,38 @@
       },
       "properties": {
         "id": 13191883701,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4129272,
+          40.9325161
+        ]
+      },
+      "properties": {
+        "id": 13997711521,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no",
+        "operator": "Cami"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.1507038,
+          40.6430739
+        ]
+      },
+      "properties": {
+        "id": 14094027201,
         "osm_type": "node"
       }
     }

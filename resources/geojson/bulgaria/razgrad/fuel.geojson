@@ -47,7 +47,8 @@
         "id": 276707217,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -239,7 +240,8 @@
         "id": 5128789922,
         "osm_type": "node",
         "name": "Shell",
-        "brand": "Shell"
+        "brand": "Shell",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -324,6 +326,51 @@
         "name": "Петрол",
         "brand": "Петрол",
         "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7633175,
+          43.6384019
+        ]
+      },
+      "properties": {
+        "id": 13978727024,
+        "osm_type": "node",
+        "name": "Levcho Oil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5204539,
+          43.5370131
+        ]
+      },
+      "properties": {
+        "id": 14285746998,
+        "osm_type": "node",
+        "name": "Бенита",
+        "brand": "Бенита"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6744239,
+          43.7590223
+        ]
+      },
+      "properties": {
+        "id": 14285909840,
+        "osm_type": "node"
       }
     },
     {

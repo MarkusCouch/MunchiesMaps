@@ -94,6 +94,22 @@
         "cuisine": "pizza",
         "chain": "unknown"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.498833,
+          43.7958763
+        ]
+      },
+      "properties": {
+        "id": 13787809721,
+        "osm_type": "node",
+        "check_date": "2021",
+        "chain": "unknown"
+      }
     }
   ]
 }

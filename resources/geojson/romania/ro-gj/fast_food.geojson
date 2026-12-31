@@ -260,10 +260,12 @@
         "id": 8287808298,
         "osm_type": "node",
         "name": "Spartan",
+        "brand": "Spartan",
         "opening_hours": "Mo-Su 10:00-22:00",
         "phone": "+40 770 860 931",
         "website": "https://spartan.ro",
-        "cuisine": "greek;kebab",
+        "brand:wikidata": "Q25467338",
+        "cuisine": "greek",
         "chain": "unknown"
       }
     },
@@ -335,6 +337,72 @@
         "osm_type": "node",
         "name": "Food Story",
         "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5147441,
+          44.9624488
+        ]
+      },
+      "properties": {
+        "id": 13905029958,
+        "osm_type": "node",
+        "name": "Bistro by Select",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6654278,
+          45.1746739
+        ]
+      },
+      "properties": {
+        "id": 14142987718,
+        "osm_type": "node",
+        "name": "Pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8046726,
+          45.1691854
+        ]
+      },
+      "properties": {
+        "id": 14142987722,
+        "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2648143,
+          45.0222928
+        ]
+      },
+      "properties": {
+        "id": 14400653922,
+        "osm_type": "node",
+        "name": "McDonald's",
+        "brand": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "cuisine": "burger",
+        "chain": "mcdonalds"
       }
     }
   ]

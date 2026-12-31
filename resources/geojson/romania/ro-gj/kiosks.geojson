@@ -757,7 +757,7 @@
       "properties": {
         "id": 8287790659,
         "osm_type": "node",
-        "name": "Shop 'n Go La Barieră"
+        "name": "Shop 2 Go La Barieră"
       }
     },
     {
@@ -844,6 +844,22 @@
       "properties": {
         "id": 9397115610,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3953118,
+          44.8841082
+        ]
+      },
+      "properties": {
+        "id": 10056547436,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
       }
     },
     {
@@ -976,7 +992,7 @@
         "id": 12921999974,
         "osm_type": "node",
         "name": "Success",
-        "opening_hours": "Mo-Fr 7:00-20:00"
+        "opening_hours": "Mo-Fr 07:00-20:00"
       }
     },
     {
@@ -1044,6 +1060,465 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.7896818,
+          45.1521397
+        ]
+      },
+      "properties": {
+        "id": 13904375280,
+        "osm_type": "node",
+        "name": "My Auchan",
+        "brand": "My Auchan",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.685376,
+          45.0702026
+        ]
+      },
+      "properties": {
+        "id": 13904525434,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6851272,
+          45.0700441
+        ]
+      },
+      "properties": {
+        "id": 13904525439,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6053825,
+          45.0305192
+        ]
+      },
+      "properties": {
+        "id": 13905029938,
+        "osm_type": "node",
+        "name": "La Jenga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6417195,
+          45.0424066
+        ]
+      },
+      "properties": {
+        "id": 13905029944,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5950748,
+          45.0167484
+        ]
+      },
+      "properties": {
+        "id": 13905029956,
+        "osm_type": "node",
+        "name": "La Jega"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.507579,
+          44.9626903
+        ]
+      },
+      "properties": {
+        "id": 13905434819,
+        "osm_type": "node",
+        "name": "Blue Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2979917,
+          44.8489166
+        ]
+      },
+      "properties": {
+        "id": 13906611185,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2965371,
+          44.8482169
+        ]
+      },
+      "properties": {
+        "id": 13906611193,
+        "osm_type": "node",
+        "name": "La Cinciulescu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3115318,
+          44.8590994
+        ]
+      },
+      "properties": {
+        "id": 13906620520,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași",
+        "opening_hours": "Mo-Su 07:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2642448,
+          44.8365813
+        ]
+      },
+      "properties": {
+        "id": 13906620547,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2846452,
+          44.815501
+        ]
+      },
+      "properties": {
+        "id": 13906668504,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2931568,
+          44.7986248
+        ]
+      },
+      "properties": {
+        "id": 13906752231,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2898263,
+          44.806546
+        ]
+      },
+      "properties": {
+        "id": 13906752238,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2986055,
+          44.7851204
+        ]
+      },
+      "properties": {
+        "id": 13906965372,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3196344,
+          44.7593822
+        ]
+      },
+      "properties": {
+        "id": 13906965385,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2982604,
+          44.7878209
+        ]
+      },
+      "properties": {
+        "id": 13906965389,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3246695,
+          44.7489911
+        ]
+      },
+      "properties": {
+        "id": 13906988602,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3194122,
+          44.759605
+        ]
+      },
+      "properties": {
+        "id": 13906988605,
+        "osm_type": "node",
+        "name": "eTotal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.280115,
+          44.6931974
+        ]
+      },
+      "properties": {
+        "id": 13909894021,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași",
+        "opening_hours": "Mo-Fr 07:00-22:00; Sa 07:00-22:00; Su 07:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2758124,
+          44.6926613
+        ]
+      },
+      "properties": {
+        "id": 13909894023,
+        "osm_type": "node",
+        "name": "La Motu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6133608,
+          45.0325624
+        ]
+      },
+      "properties": {
+        "id": 13924291851,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6663344,
+          45.0538756
+        ]
+      },
+      "properties": {
+        "id": 13924291857,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7995303,
+          45.1033536
+        ]
+      },
+      "properties": {
+        "id": 13924291864,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7946326,
+          45.124489
+        ]
+      },
+      "properties": {
+        "id": 13924291866,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2571688,
+          44.8420328
+        ]
+      },
+      "properties": {
+        "id": 13924392456,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1382977,
+          45.0890324
+        ]
+      },
+      "properties": {
+        "id": 14008183966,
+        "osm_type": "node",
+        "brand": "LaDoiPasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1349999,
+          45.0888667
+        ]
+      },
+      "properties": {
+        "id": 14008189803,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2624956,
+          44.8754767
+        ]
+      },
+      "properties": {
+        "id": 14008451712,
+        "osm_type": "node",
+        "name": "Market Doman Lik"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6815619,
+          45.297814
+        ]
+      },
+      "properties": {
+        "id": 14054893343,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6692613,
+          44.9561603
+        ]
+      },
+      "properties": {
+        "id": 14319602154,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.8016129,
           45.1733144
         ]
@@ -1082,6 +1557,36 @@
         "id": 1442809331,
         "osm_type": "way",
         "name": "Magazin Mixt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3569182,
+          44.7727242
+        ]
+      },
+      "properties": {
+        "id": 1537433363,
+        "osm_type": "way",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2697833,
+          44.8690139
+        ]
+      },
+      "properties": {
+        "id": 1537912286,
+        "osm_type": "way"
       }
     }
   ]

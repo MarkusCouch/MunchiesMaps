@@ -118,7 +118,8 @@
       "properties": {
         "id": 12676429146,
         "osm_type": "node",
-        "vending": "food"
+        "vending": "food",
+        "check_date": "2026-08-01"
       }
     },
     {
@@ -133,7 +134,38 @@
       "properties": {
         "id": 12676429147,
         "osm_type": "node",
-        "vending": "food"
+        "vending": "food",
+        "check_date": "2026-08-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4444208,
+          53.7728749
+        ]
+      },
+      "properties": {
+        "id": 13935182414,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4471092,
+          53.7759733
+        ]
+      },
+      "properties": {
+        "id": 13935182415,
+        "osm_type": "node",
+        "vending": "drinks"
       }
     }
   ]

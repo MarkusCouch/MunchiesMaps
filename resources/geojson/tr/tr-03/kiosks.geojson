@@ -146,6 +146,20 @@
         "osm_type": "node",
         "name": "Market Plus"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8662293,
+          37.9285013
+        ]
+      },
+      "properties": {
+        "id": 1526840638,
+        "osm_type": "way"
+      }
     }
   ]
 }

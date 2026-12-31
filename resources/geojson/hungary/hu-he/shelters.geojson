@@ -14,7 +14,9 @@
         "id": 889188405,
         "osm_type": "node",
         "name": "Galyatető bivakszállás",
-        "shelter_type": "basic_hut"
+        "shelter_type": "basic_hut",
+        "capacity": "15",
+        "fee": "yes"
       }
     },
     {
@@ -317,8 +319,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.4724125,
-          48.0718176
+          20.4724362,
+          48.0718499
         ]
       },
       "properties": {
@@ -688,6 +690,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.801674,
+          47.8303018
+        ]
+      },
+      "properties": {
+        "id": 14277330627,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.4365421,
           47.9964096
         ]
@@ -821,6 +837,21 @@
         "access": "yes",
         "shelter_type": "basic_hut",
         "description": "Kunyhó kályhával, kéménnyel. 3 személynek elegendő fa priccsekkel, rajtuk szivacs. 2019-ben felújítva."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4159046,
+          48.0914225
+        ]
+      },
+      "properties": {
+        "id": 1307353193,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
       }
     }
   ]

@@ -187,23 +187,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.3567231,
-          69.9663929
-        ]
-      },
-      "properties": {
-        "id": 739327041,
-        "osm_type": "node",
-        "name": "LPG Alta",
-        "brand": "LPG Norge",
-        "opening_hours": "Mo-Fr 08:00-16:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           23.6918319,
           70.6696441
         ]
@@ -466,7 +449,7 @@
       "properties": {
         "id": 2940341395,
         "osm_type": "node",
-        "name": "YX Vardø (automat)",
+        "name": "YX Vardø",
         "brand": "YX"
       }
     },
@@ -624,14 +607,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.3566501,
-          69.9662633
+          23.3565401,
+          69.9661806
         ]
       },
       "properties": {
         "id": 3640752698,
         "osm_type": "node",
-        "name": "Pedersen varmeservice"
+        "name": "Pedersen varmeservice",
+        "brand": "Pedersen varmeservice"
       }
     },
     {
@@ -815,8 +799,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.3915037,
-          69.8628165
+          23.3914568,
+          69.8628608
         ]
       },
       "properties": {
@@ -839,8 +823,8 @@
       "properties": {
         "id": 9424578225,
         "osm_type": "node",
-        "name": "YX Truck Tana",
-        "brand": "YX Truck"
+        "name": "Uno-X Truck Tana",
+        "brand": "Uno-X"
       }
     },
     {
@@ -848,8 +832,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.249648,
-          69.9092851
+          23.2498411,
+          69.9092353
         ]
       },
       "properties": {
@@ -880,8 +864,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.6920311,
-          70.6226939
+          29.6920681,
+          70.6226775
         ]
       },
       "properties": {
@@ -927,6 +911,85 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.9625214,
+          70.0519144
+        ]
+      },
+      "properties": {
+        "id": 14041016241,
+        "osm_type": "node",
+        "name": "Uno-X Truck Lakselv",
+        "brand": "Uno-X"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1097672,
+          70.3726552
+        ]
+      },
+      "properties": {
+        "id": 14049083901,
+        "osm_type": "node",
+        "name": "Minol"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2240355,
+          69.9594204
+        ]
+      },
+      "properties": {
+        "id": 14092035766,
+        "osm_type": "node",
+        "name": "LPG Alta",
+        "brand": "LPG Norge",
+        "opening_hours": "Mo-Fr 08:00-16:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2516032,
+          69.909055
+        ]
+      },
+      "properties": {
+        "id": 14092035768,
+        "osm_type": "node",
+        "name": "Pedersen varmeservice",
+        "brand": "Pedersen varmeservice"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6857969,
+          70.6635464
+        ]
+      },
+      "properties": {
+        "id": 14092449074,
+        "osm_type": "node",
+        "check_date": "2026-08-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.9680943,
           70.0514973
         ]
@@ -961,15 +1024,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.6920874,
-          70.6226526
+          28.4859262,
+          70.443017
         ]
       },
       "properties": {
-        "id": 1416607820,
+        "id": 1577473368,
         "osm_type": "way",
-        "name": "Bunker oil Båtsfjord",
-        "brand": "Bunker oil"
+        "name": "Bunker Oil"
       }
     }
   ]

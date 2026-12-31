@@ -202,6 +202,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.395589,
+          44.8850886
+        ]
+      },
+      "properties": {
+        "id": 10056547428,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.3809374,
           45.1790468
         ]
@@ -256,6 +270,35 @@
         "id": 13453345824,
         "osm_type": "node",
         "name": "Iuly Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2970084,
+          44.8480494
+        ]
+      },
+      "properties": {
+        "id": 13906620533,
+        "osm_type": "node",
+        "name": "Sweet Dibra City"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6663621,
+          45.1753914
+        ]
+      },
+      "properties": {
+        "id": 14007877906,
+        "osm_type": "node"
       }
     },
     {

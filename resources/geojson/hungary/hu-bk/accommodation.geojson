@@ -322,22 +322,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.7528168,
-          46.7407952
-        ]
-      },
-      "properties": {
-        "id": 1693162346,
-        "osm_type": "node",
-        "name": "Róna Panzió",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.9506213,
           46.1781671
         ]
@@ -345,9 +329,9 @@
       "properties": {
         "id": 1944039643,
         "osm_type": "node",
-        "name": "Kaiser Hotel",
-        "tourism": "hotel",
-        "contact:website": "https://www.hotelkaiser.hu"
+        "name": "Főtér Panzió",
+        "tourism": "guest_house",
+        "contact:website": "https://www.foterpanzio.hu"
       }
     },
     {
@@ -565,7 +549,7 @@
         "osm_type": "node",
         "name": "Fekete Gólya Pihenőház",
         "tourism": "motel",
-        "phone": "+36 30 698 5897"
+        "phone": "+36708824275"
       }
     },
     {
@@ -740,8 +724,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.6964816,
-          46.9071485
+          19.6964923,
+          46.9071109
         ]
       },
       "properties": {
@@ -756,8 +740,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.6915982,
-          46.9044845
+          19.6915459,
+          46.9045047
         ]
       },
       "properties": {
@@ -784,22 +768,6 @@
         "name": "Indiai Vendégmunkás Szálló",
         "tourism": "guest_house",
         "contact:phone": "+36 76 323 963"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.684105,
-          46.90611
-        ]
-      },
-      "properties": {
-        "id": 3439443892,
-        "osm_type": "node",
-        "name": "Panzió Noir",
-        "tourism": "guest_house"
       }
     },
     {
@@ -937,8 +905,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.102744,
-          47.019396
+          19.1026785,
+          47.0196687
         ]
       },
       "properties": {
@@ -1054,8 +1022,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.95775,
-          46.39026
+          18.9588095,
+          46.3904894
         ]
       },
       "properties": {
@@ -1305,7 +1273,8 @@
         "id": 3485199023,
         "osm_type": "node",
         "name": "Táltos Lovaspanzió",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "phone": "+36 76 372633"
       }
     },
     {
@@ -1512,22 +1481,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.0497333,
-          46.8609462
-        ]
-      },
-      "properties": {
-        "id": 3488383757,
-        "osm_type": "node",
-        "name": "Pegasus",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.7800766,
           46.5687737
         ]
@@ -1662,8 +1615,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.9775943,
-          46.5264551
+          18.9774129,
+          46.5263963
         ]
       },
       "properties": {
@@ -1723,23 +1676,6 @@
         "osm_type": "node",
         "name": "Pilvax Hotel Kalocsa",
         "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.9443421,
-          45.950534
-        ]
-      },
-      "properties": {
-        "id": 4983402278,
-        "osm_type": "node",
-        "name": "Locomotiv Vendégház",
-        "tourism": "guest_house",
-        "phone": "+36 70 342 4070"
       }
     },
     {
@@ -2242,6 +2178,7 @@
       "properties": {
         "id": 7849742652,
         "osm_type": "node",
+        "name": "Meszes Dunapart Önkormányzati Üdülő",
         "tourism": "camp_site"
       }
     },
@@ -2473,7 +2410,10 @@
         "id": 11990254079,
         "osm_type": "node",
         "name": "Claudi's Eden",
-        "tourism": "camp_site"
+        "tourism": "caravan_site",
+        "contact:phone": "+49 176 23550315",
+        "contact:website": "https://claudis-eden.de/",
+        "check_date": "2023-04-24"
       }
     },
     {
@@ -2587,7 +2527,9 @@
         "name": "Napsugár Szálló",
         "tourism": "camp_site",
         "opening_hours": "24/7",
-        "website": "https://www.bajaiturizmus.hu/"
+        "tents": "yes",
+        "phone": "+36 70 702 9818",
+        "website": "https://bajaiturizmus.hu/cikk/kemping"
       }
     },
     {
@@ -2611,8 +2553,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.7182942,
-          46.8964921
+          19.7183277,
+          46.8965113
         ]
       },
       "properties": {
@@ -2676,8 +2618,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.6906609,
-          46.9081408
+          20.0562233,
+          46.8555122
+        ]
+      },
+      "properties": {
+        "id": 14427692283,
+        "osm_type": "node",
+        "name": "Botond Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 30 905 9785",
+        "check_date": "2026-11-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0563922,
+          46.8508017
+        ]
+      },
+      "properties": {
+        "id": 14427692284,
+        "osm_type": "node",
+        "name": "Kemencés Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 30 325 6428",
+        "check_date": "2026-11-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6906306,
+          46.908142
         ]
       },
       "properties": {
@@ -2728,8 +2706,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.6922828,
-          46.9089867
+          19.6922794,
+          46.9089618
         ]
       },
       "properties": {
@@ -2746,8 +2724,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.9592789,
-          46.1850161
+          18.9592889,
+          46.1850129
         ]
       },
       "properties": {
@@ -2755,7 +2733,7 @@
         "osm_type": "way",
         "name": "Malom Panzió",
         "tourism": "hotel",
-        "website": "http://www.malomclubbaja.hu/index.php?option=com_content&view=article&id=6:panzio&catid=24:cimlap-jobb-user3&Itemid=6"
+        "website": "https://malomclubbaja.hu/panzio/"
       }
     },
     {
@@ -2763,8 +2741,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.3829993,
-          46.2122842
+          19.3829617,
+          46.2122322
         ]
       },
       "properties": {
@@ -2854,8 +2832,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.1651808,
-          46.1272247
+          19.1651821,
+          46.1272107
         ]
       },
       "properties": {
@@ -2879,6 +2857,7 @@
         "osm_type": "way",
         "name": "Holdfény Kemping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+36 78 425 707",
         "website": "http://szelidinyar.hu/szallasajanlo/holdfeny-kemping-szallo/"
       }
@@ -3112,8 +3091,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.987203,
-          46.2771054
+          18.9871457,
+          46.27705
         ]
       },
       "properties": {
@@ -3405,7 +3384,8 @@
         "id": 514136790,
         "osm_type": "way",
         "name": "Zarándokszállás",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-07-24"
       }
     },
     {
@@ -3528,8 +3508,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.7345352,
-          46.8936366
+          19.7344708,
+          46.8936119
         ]
       },
       "properties": {
@@ -3671,6 +3651,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.9443206,
+          45.9505848
+        ]
+      },
+      "properties": {
+        "id": 771269059,
+        "osm_type": "way",
+        "name": "Locomotiv Vendégház",
+        "tourism": "guest_house",
+        "opening_hours": "Mo-Su 01:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.3897118,
           46.6108495
         ]
@@ -3695,22 +3692,6 @@
         "id": 837660282,
         "osm_type": "way",
         "name": "Borsihalmi Művésztelep és Ifjúsági Szállás",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.9091663,
-          46.769092
-        ]
-      },
-      "properties": {
-        "id": 837660290,
-        "osm_type": "way",
-        "name": "Borsihalom Ifjúsági Szálló és Művésztelep",
         "tourism": "hostel",
         "contact:phone": "+36 20 344 1114"
       }
@@ -3788,7 +3769,7 @@
         "type": "Point",
         "coordinates": [
           19.6698006,
-          46.913181
+          46.9131805
         ]
       },
       "properties": {
@@ -3881,7 +3862,7 @@
         "tourism": "guest_house",
         "opening_hours": "24/7",
         "contact:phone": "+36 79 342 569",
-        "website": "http://www.sargacsiko.hu"
+        "website": "https://www.sargacsiko.hu/"
       }
     },
     {
@@ -3907,18 +3888,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.7679931,
-          46.0809845
+          19.013182,
+          46.6934496
         ]
       },
       "properties": {
-        "id": 1168212323,
+        "id": 1075849398,
         "osm_type": "way",
-        "name": "Claudia`s Eden Wohnmobilstellplatz",
-        "tourism": "caravan_site",
-        "contact:phone": "+49 176 23550315",
-        "contact:website": "https://claudis-eden.de/",
-        "check_date": "2023-04-24"
+        "name": "Zarándokszállás",
+        "tourism": "guest_house"
       }
     },
     {
@@ -4028,6 +4006,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.0676252,
+          46.8614484
+        ]
+      },
+      "properties": {
+        "id": 1242590069,
+        "osm_type": "way",
+        "name": "Viola Horgász- és Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 20 318 4653"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0702371,
+          46.8515739
+        ]
+      },
+      "properties": {
+        "id": 1242590485,
+        "osm_type": "way",
+        "name": "A mesés Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 70 38 2751",
+        "check_date": "2026-11-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.9129805,
           45.9935696
         ]
@@ -4055,6 +4068,25 @@
         "osm_type": "way",
         "name": "Tó kemping",
         "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9317968,
+          46.1853382
+        ]
+      },
+      "properties": {
+        "id": 1361385564,
+        "osm_type": "way",
+        "name": "Sugó Panzió",
+        "tourism": "hotel",
+        "opening_hours": "08:00-18:00",
+        "contact:phone": "+36 70 518 6276",
+        "contact:website": "https://www.sugopanzio.hu/"
       }
     },
     {
@@ -4163,6 +4195,93 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.8913481,
+          46.9531709
+        ]
+      },
+      "properties": {
+        "id": 1518469249,
+        "osm_type": "way",
+        "name": "Faház",
+        "tourism": "chalet",
+        "contact:phone": "+36 20 377 3120",
+        "contact:website": "https://mercihorgaszto.hu/szallas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8925919,
+          46.952407
+        ]
+      },
+      "properties": {
+        "id": 1518469250,
+        "osm_type": "way",
+        "name": "Apartman",
+        "tourism": "chalet",
+        "contact:phone": "+36 20 377 3120",
+        "contact:website": "https://mercihorgaszto.hu/apartman"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0580993,
+          46.3373218
+        ]
+      },
+      "properties": {
+        "id": 1552407294,
+        "osm_type": "way",
+        "name": "Pihentetö",
+        "tourism": "chalet",
+        "contact:phone": "+36 20 940 2607"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8256315,
+          46.7638511
+        ]
+      },
+      "properties": {
+        "id": 1578501545,
+        "osm_type": "way",
+        "name": "Zsigó tanya- Vendégház és Rendezvényház",
+        "tourism": "guest_house",
+        "phone": "+36 20 985 37 82"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0507593,
+          46.8606336
+        ]
+      },
+      "properties": {
+        "id": 1585890051,
+        "osm_type": "way",
+        "name": "Gólya Apartman",
+        "tourism": "apartment",
+        "check_date": "2026-11-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.8928582,
           46.0052538
         ]
@@ -4208,6 +4327,25 @@
         "opening_hours": "Jun 01-Aug 31",
         "tents": "yes",
         "contact:website": "https://www.vadkerti-to.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0497837,
+          46.8610228
+        ]
+      },
+      "properties": {
+        "id": 22336340,
+        "osm_type": "relation",
+        "name": "Club Hotel Pegasus",
+        "tourism": "hotel",
+        "contact:phone": "+36 70 908 1550",
+        "contact:website": "https://clubhotelpegasus.hu/",
+        "check_date": "2026-11-23"
       }
     }
   ]

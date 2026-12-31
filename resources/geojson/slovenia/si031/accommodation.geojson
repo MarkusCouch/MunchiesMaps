@@ -207,6 +207,7 @@
       "properties": {
         "id": 7083601565,
         "osm_type": "node",
+        "name": "Lovenjak",
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+386 2 52 52 158",
@@ -412,8 +413,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.2914764,
-          46.5202305
+          16.2914704,
+          46.5202439
         ]
       },
       "properties": {
@@ -546,8 +547,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.3361778,
-          46.571607
+          16.3361744,
+          46.5716122
         ]
       },
       "properties": {
@@ -585,7 +586,10 @@
       "properties": {
         "id": 320223980,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "PZA Bioterme",
+        "tourism": "caravan_site",
+        "website": "https://bioterme.si/en/postajalisce-za-avtodome-cenik/",
+        "check_date": "2026-10-21"
       }
     },
     {
@@ -593,8 +597,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.197063,
-          46.5180789
+          16.1970563,
+          46.5180687
         ]
       },
       "properties": {
@@ -687,8 +691,7 @@
         "osm_type": "way",
         "name": "Kmetija z nastanitvijo Mali Raj",
         "tourism": "guest_house",
-        "phone": "+386 41 694 761",
-        "website": "http://www.kmetija-mali-raj.si/si/o-kmetiji/3/informacije.html"
+        "contact:website": "http://www.kmetija-mali-raj.si/si/o-kmetiji/3/informacije.html"
       }
     },
     {
@@ -712,8 +715,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.2062941,
-          46.5071356
+          16.2062929,
+          46.5071264
         ]
       },
       "properties": {
@@ -933,8 +936,7 @@
         "id": 394687750,
         "osm_type": "way",
         "name": "Dom Jurček",
-        "tourism": "guest_house",
-        "contact:phone": "+386 31 556 955"
+        "tourism": "guest_house"
       }
     },
     {
@@ -942,8 +944,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.2268099,
-          46.5097198
+          16.2268166,
+          46.5097346
         ]
       },
       "properties": {
@@ -1225,7 +1227,10 @@
       "properties": {
         "id": 641220294,
         "osm_type": "way",
-        "tourism": "camp_site"
+        "name": "Camping Terme 3000",
+        "tourism": "camp_site",
+        "website": "https://www.sava-hotels-resorts.com/de/terme-3000/camping/camping-terme-3000/",
+        "check_date": "2026-10-26"
       }
     },
     {
@@ -1363,8 +1368,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.2905735,
-          46.5199747
+          16.2905762,
+          46.5199784
         ]
       },
       "properties": {
@@ -1553,7 +1558,7 @@
         "name": "Prekmurje na dlani",
         "tourism": "guest_house",
         "phone": "+38640838642",
-        "website": "http://www.prekmurje-slo.com"
+        "website": "https://www.prekmurje-slo.com/"
       }
     },
     {
@@ -1687,8 +1692,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.1859112,
-          46.5035708
+          16.1859099,
+          46.503575
         ]
       },
       "properties": {
@@ -1699,7 +1704,8 @@
         "opening_hours": "Tu-Fr 07:00-20:00; Sa 07:00-21:00; Su 08:00-16:00",
         "phone": "+386 2 5848980",
         "contact:phone": "+386 41 772 432",
-        "website": "https://www.starihrast.com/"
+        "website": "https://www.starihrast.com/",
+        "check_date": "2026-08-30"
       }
     },
     {
@@ -1707,8 +1713,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.1865538,
-          46.5033927
+          16.1865591,
+          46.5033976
         ]
       },
       "properties": {

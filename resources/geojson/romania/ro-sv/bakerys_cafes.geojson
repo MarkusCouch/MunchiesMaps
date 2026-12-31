@@ -215,21 +215,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.2769746,
-          47.6738239
-        ]
-      },
-      "properties": {
-        "id": 5911495578,
-        "osm_type": "node",
-        "name": "Mopan"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.2549026,
           47.6417867
         ]
@@ -238,6 +223,22 @@
         "id": 6482391985,
         "osm_type": "node",
         "name": "Apropo Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3027271,
+          47.460709
+        ]
+      },
+      "properties": {
+        "id": 6579518085,
+        "osm_type": "node",
+        "name": "Luca",
+        "brand": "Luca"
       }
     },
     {
@@ -567,22 +568,7 @@
       "properties": {
         "id": 13128108189,
         "osm_type": "node",
-        "name": "Mopan fabrica"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.2485733,
-          47.6633164
-        ]
-      },
-      "properties": {
-        "id": 13128108196,
-        "osm_type": "node",
-        "name": "mopan magazin"
+        "name": "Fabrica Mopan"
       }
     },
     {
@@ -763,6 +749,195 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.5666117,
+          47.8475259
+        ]
+      },
+      "properties": {
+        "id": 13789890708,
+        "osm_type": "node",
+        "name": "Galeria de dulciuri",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6090114,
+          47.8690432
+        ]
+      },
+      "properties": {
+        "id": 13800569647,
+        "osm_type": "node",
+        "name": "Mishu Coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9148342,
+          47.8447253
+        ]
+      },
+      "properties": {
+        "id": 13957429037,
+        "osm_type": "node",
+        "name": "Zireto Caffe - Rădăuți Centru",
+        "opening_hours": "Mo-Su 07:00-19:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8902557,
+          47.5553115
+        ]
+      },
+      "properties": {
+        "id": 13960982144,
+        "osm_type": "node",
+        "name": "Luca",
+        "brand": "Luca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8900562,
+          47.55516
+        ]
+      },
+      "properties": {
+        "id": 13971827043,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3003354,
+          47.660742
+        ]
+      },
+      "properties": {
+        "id": 14077512804,
+        "osm_type": "node",
+        "name": "Luca",
+        "brand": "Luca",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3262752,
+          47.3475906
+        ]
+      },
+      "properties": {
+        "id": 14080106601,
+        "osm_type": "node",
+        "name": "ATI-MALI",
+        "opening_hours": "Mo-Su 06:00-22:00",
+        "check_date": "2026-08-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2777054,
+          47.671257
+        ]
+      },
+      "properties": {
+        "id": 14175538150,
+        "osm_type": "node",
+        "name": "Luca",
+        "brand": "Luca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2593059,
+          47.6439155
+        ]
+      },
+      "properties": {
+        "id": 14323898363,
+        "osm_type": "node",
+        "name": "Camea cu cafea",
+        "opening_hours": "Mo-Sa 08:00-22:00; Su 10:00-22:00",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2562138,
+          47.641048
+        ]
+      },
+      "properties": {
+        "id": 14372701903,
+        "osm_type": "node",
+        "name": "Aroma Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2557733,
+          47.6409973
+        ]
+      },
+      "properties": {
+        "id": 14372706402,
+        "osm_type": "node",
+        "name": "Lunna"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2973729,
+          47.6215024
+        ]
+      },
+      "properties": {
+        "id": 14374268636,
+        "osm_type": "node",
+        "name": "La Mămuca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.9829497,
           47.6709202
         ]
@@ -793,8 +968,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9228541,
-          47.835221
+          25.9230096,
+          47.8352286
         ]
       },
       "properties": {
@@ -809,8 +984,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.923808,
-          47.8366147
+          25.9239254,
+          47.836643
         ]
       },
       "properties": {
@@ -873,6 +1048,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.8638379,
+          47.526848
+        ]
+      },
+      "properties": {
+        "id": 1152494241,
+        "osm_type": "way",
+        "name": "Evergreen Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.2552442,
           47.8369808
         ]
@@ -911,6 +1101,50 @@
         "id": 1374648025,
         "osm_type": "way",
         "name": "Krew Coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.248559,
+          47.6632764
+        ]
+      },
+      "properties": {
+        "id": 1427979637,
+        "osm_type": "way",
+        "name": "Magazin Mopan Fabrica",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.287035,
+          47.6302329
+        ]
+      },
+      "properties": {
+        "id": 1527792135,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.29737,
+          47.6215151
+        ]
+      },
+      "properties": {
+        "id": 1578783583,
+        "osm_type": "way"
       }
     }
   ]

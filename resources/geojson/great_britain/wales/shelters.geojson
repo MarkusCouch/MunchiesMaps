@@ -67,21 +67,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.7356011,
-          52.9944954
-        ]
-      },
-      "properties": {
-        "id": 3235304823,
-        "osm_type": "node",
-        "name": "Cefn Gwyn"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.9501856,
           53.1948024
         ]
@@ -91,6 +76,23 @@
         "osm_type": "node",
         "shelter_type": "lean_to",
         "description": "Basic dry stone shelter with room for 1 or 2 people."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2605335,
+          52.239585
+        ]
+      },
+      "properties": {
+        "id": 8901698274,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "bench": "yes",
+        "check_date": "2026-08-31"
       }
     },
     {
@@ -122,21 +124,6 @@
         "id": 12049068059,
         "osm_type": "node",
         "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.8564962,
-          52.3996111
-        ]
-      },
-      "properties": {
-        "id": 12298119381,
-        "osm_type": "node",
-        "name": "Yurtopia LTD"
       }
     },
     {
@@ -192,6 +179,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.9627623,
+          53.174496
+        ]
+      },
+      "properties": {
+        "id": 14349601560,
+        "osm_type": "node",
+        "name": "Cwt Dafydd Ross",
+        "access": "yes",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.7399486,
           51.8836561
         ]
@@ -201,6 +205,38 @@
         "osm_type": "way",
         "shelter_type": "weather_shelter",
         "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9627608,
+          53.1744961
+        ]
+      },
+      "properties": {
+        "id": 136577871,
+        "osm_type": "way",
+        "name": "Cwt Dafydd Ross",
+        "shelter_type": "basic_hut",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1261123,
+          53.2405113
+        ]
+      },
+      "properties": {
+        "id": 166109351,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
       }
     },
     {
@@ -249,6 +285,21 @@
         "id": 272046474,
         "osm_type": "way",
         "name": "Nantmor Mountain Centre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7357547,
+          52.9944977
+        ]
+      },
+      "properties": {
+        "id": 317289206,
+        "osm_type": "way",
+        "name": "Cefn Gwyn"
       }
     },
     {
@@ -367,37 +418,6 @@
         "osm_type": "way",
         "shelter_type": "weather_shelter",
         "bench": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.661338,
-          52.0820345
-        ]
-      },
-      "properties": {
-        "id": 525195944,
-        "osm_type": "way",
-        "shelter_type": "lean_to",
-        "bench": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.6614364,
-          52.0820344
-        ]
-      },
-      "properties": {
-        "id": 545855435,
-        "osm_type": "way",
-        "shelter_type": "lean_to"
       }
     },
     {
@@ -757,6 +777,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.9298151,
+          53.2694069
+        ]
+      },
+      "properties": {
+        "id": 1232264799,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.53115,
           52.9412928
         ]
@@ -817,21 +853,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.6611554,
-          51.7282399
-        ]
-      },
-      "properties": {
-        "id": 1303524192,
-        "osm_type": "way",
-        "name": "Spring Valley Lodges"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.0053384,
           53.0259011
         ]
@@ -841,6 +862,22 @@
         "osm_type": "way",
         "shelter_type": "weather_shelter",
         "operator": "Guntersville Electric Board"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.8564964,
+          52.3995874
+        ]
+      },
+      "properties": {
+        "id": 1329232181,
+        "osm_type": "way",
+        "name": "Pant y Rhedyn",
+        "operator": "Yurtopia LTD"
       }
     },
     {
@@ -875,6 +912,53 @@
         "capacity": "8",
         "fee": "yes",
         "operator": "National Trust"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3911098,
+          51.836923
+        ]
+      },
+      "properties": {
+        "id": 1509939526,
+        "osm_type": "way",
+        "name": "BIrch Hall Bothy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1257331,
+          53.2406306
+        ]
+      },
+      "properties": {
+        "id": 1521483644,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2637664,
+          52.2435801
+        ]
+      },
+      "properties": {
+        "id": 1553659399,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "yes",
+        "check_date": "2026-08-30"
       }
     }
   ]

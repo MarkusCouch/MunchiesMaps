@@ -1,4 +1,175 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1484536,
+          38.2966015
+        ]
+      },
+      "properties": {
+        "id": 13925342990,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1484473,
+          38.2966302
+        ]
+      },
+      "properties": {
+        "id": 13925379424,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0330155,
+          38.5111914
+        ]
+      },
+      "properties": {
+        "id": 14192152033,
+        "osm_type": "node",
+        "vending": "drinks;food",
+        "operator": "Gökbil Otomat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0330214,
+          38.5111726
+        ]
+      },
+      "properties": {
+        "id": 14192152034,
+        "osm_type": "node",
+        "vending": "coffee",
+        "operator": "Gökbil Otomat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0330248,
+          38.5111574
+        ]
+      },
+      "properties": {
+        "id": 14192152035,
+        "osm_type": "node",
+        "vending": "drinks;food",
+        "operator": "Gökbil Otomat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0317011,
+          38.513689
+        ]
+      },
+      "properties": {
+        "id": 14192152036,
+        "osm_type": "node",
+        "vending": "drinks;food",
+        "operator": "Gökbil Otomat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0316336,
+          38.5136307
+        ]
+      },
+      "properties": {
+        "id": 14192152037,
+        "osm_type": "node",
+        "vending": "coffee",
+        "operator": "Gökbil Otomat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.150192,
+          38.2904625
+        ]
+      },
+      "properties": {
+        "id": 14322564175,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1505671,
+          38.2899779
+        ]
+      },
+      "properties": {
+        "id": 14322621743,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1501829,
+          38.2904878
+        ]
+      },
+      "properties": {
+        "id": 14322622613,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1505375,
+          38.2899732
+        ]
+      },
+      "properties": {
+        "id": 14322641074,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    }
+  ]
 }

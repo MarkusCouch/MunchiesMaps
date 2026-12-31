@@ -6,6 +6,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -6.8266652,
+          40.6073584
+        ]
+      },
+      "properties": {
+        "id": 2270029559,
+        "osm_type": "node",
+        "name": "Sical",
+        "cuisine": "regional;burger;sushi;coffee_shop;sandwich",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -7.4015072,
           40.6267115
         ]
@@ -32,6 +49,25 @@
         "name": "O Sole Mio",
         "cuisine": "pizza",
         "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.7059007,
+          40.4208782
+        ]
+      },
+      "properties": {
+        "id": 14483849967,
+        "osm_type": "node",
+        "name": "McDonald's",
+        "brand": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "cuisine": "burger",
+        "chain": "mcdonalds"
       }
     },
     {

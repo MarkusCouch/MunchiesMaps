@@ -663,8 +663,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.3330853,
-          41.2703521
+          36.3327703,
+          41.2704292
         ]
       },
       "properties": {
@@ -979,7 +979,7 @@
       "properties": {
         "id": 10034672750,
         "osm_type": "node",
-        "name": "5M Migros"
+        "name": "3M Migros"
       }
     },
     {
@@ -1248,22 +1248,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.2975121,
-          41.3281557
-        ]
-      },
-      "properties": {
-        "id": 10287038315,
-        "osm_type": "node",
-        "name": "Carrefour",
-        "brand": "Carrefour"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           36.3007119,
           41.3270084
         ]
@@ -1377,6 +1361,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          36.2966275,
+          41.3246831
+        ]
+      },
+      "properties": {
+        "id": 10561713600,
+        "osm_type": "node",
+        "name": "Limon Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           36.2953974,
           41.3238374
         ]
@@ -1418,6 +1417,7 @@
         "id": 10607597805,
         "osm_type": "node",
         "name": "A101",
+        "brand": "A101",
         "opening_hours": "Mo-Su 09:00-21:30"
       }
     },
@@ -1603,22 +1603,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.2912656,
-          41.3251282
-        ]
-      },
-      "properties": {
-        "id": 10655216702,
-        "osm_type": "node",
-        "name": "A101",
-        "opening_hours": "Mo-Su 09:00-21:30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           36.28143,
           41.334157
         ]
@@ -1787,7 +1771,8 @@
       "properties": {
         "id": 12066618568,
         "osm_type": "node",
-        "name": "Şok"
+        "name": "Şok",
+        "brand": "Şok"
       }
     },
     {
@@ -1938,6 +1923,1045 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          36.2264265,
+          41.3624491
+        ]
+      },
+      "properties": {
+        "id": 13569104275,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2263126,
+          41.3690635
+        ]
+      },
+      "properties": {
+        "id": 13956441651,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok",
+        "opening_hours": "Mo-Sa 09:00-21:00; Su 09:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2264904,
+          41.3685644
+        ]
+      },
+      "properties": {
+        "id": 13956443673,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6527015,
+          40.9775176
+        ]
+      },
+      "properties": {
+        "id": 14075396035,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3136115,
+          41.3106119
+        ]
+      },
+      "properties": {
+        "id": 14100306411,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3160456,
+          41.3137069
+        ]
+      },
+      "properties": {
+        "id": 14100306416,
+        "osm_type": "node",
+        "name": "File Market",
+        "brand": "File Market",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3181864,
+          41.3143215
+        ]
+      },
+      "properties": {
+        "id": 14100519517,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3188352,
+          41.3145268
+        ]
+      },
+      "properties": {
+        "id": 14104477779,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3300487,
+          41.3027711
+        ]
+      },
+      "properties": {
+        "id": 14104646768,
+        "osm_type": "node",
+        "name": "Çınar Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3347422,
+          41.3096044
+        ]
+      },
+      "properties": {
+        "id": 14104697214,
+        "osm_type": "node",
+        "name": "Aydın Süpermarket"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2646299,
+          41.3302603
+        ]
+      },
+      "properties": {
+        "id": 14106203502,
+        "osm_type": "node",
+        "name": "FİLE",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "check_date": "2026-08-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3101019,
+          41.2899198
+        ]
+      },
+      "properties": {
+        "id": 14127577896,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3092865,
+          41.2893393
+        ]
+      },
+      "properties": {
+        "id": 14127577897,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3082619,
+          41.2883195
+        ]
+      },
+      "properties": {
+        "id": 14127577898,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3080634,
+          41.287852
+        ]
+      },
+      "properties": {
+        "id": 14127577899,
+        "osm_type": "node",
+        "name": "Türkiye Tarım Kredi Kooperatif Market",
+        "brand": "Türkiye Tarım Kredi Kooperatif Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3322493,
+          41.3089525
+        ]
+      },
+      "properties": {
+        "id": 14127584789,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.325348,
+          41.3168988
+        ]
+      },
+      "properties": {
+        "id": 14127584794,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.318106,
+          41.3100239
+        ]
+      },
+      "properties": {
+        "id": 14127584795,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3147528,
+          41.3147548
+        ]
+      },
+      "properties": {
+        "id": 14127611018,
+        "osm_type": "node",
+        "name": "Migros",
+        "brand": "Migros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3150398,
+          41.3161872
+        ]
+      },
+      "properties": {
+        "id": 14127611022,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.324727,
+          41.2763374
+        ]
+      },
+      "properties": {
+        "id": 14127642545,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3259287,
+          41.2703361
+        ]
+      },
+      "properties": {
+        "id": 14127642546,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3330258,
+          41.2667093
+        ]
+      },
+      "properties": {
+        "id": 14127642547,
+        "osm_type": "node",
+        "name": "File Market",
+        "brand": "File Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3411301,
+          41.2711112
+        ]
+      },
+      "properties": {
+        "id": 14127642564,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3420581,
+          41.2722603
+        ]
+      },
+      "properties": {
+        "id": 14127642565,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3419562,
+          41.2721111
+        ]
+      },
+      "properties": {
+        "id": 14127642566,
+        "osm_type": "node",
+        "name": "Türkiye Tarım Kredi Kooperatif Market",
+        "brand": "Türkiye Tarım Kredi Kooperatif Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3518069,
+          41.270723
+        ]
+      },
+      "properties": {
+        "id": 14127644513,
+        "osm_type": "node",
+        "name": "Migros",
+        "brand": "Migros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3508359,
+          41.2692967
+        ]
+      },
+      "properties": {
+        "id": 14127644514,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3470744,
+          41.2666101
+        ]
+      },
+      "properties": {
+        "id": 14127644522,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.347297,
+          41.2666807
+        ]
+      },
+      "properties": {
+        "id": 14127644523,
+        "osm_type": "node",
+        "name": "Migros",
+        "brand": "Migros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3475276,
+          41.2667371
+        ]
+      },
+      "properties": {
+        "id": 14127644524,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2806929,
+          41.3007557
+        ]
+      },
+      "properties": {
+        "id": 14127654111,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2778003,
+          41.3067386
+        ]
+      },
+      "properties": {
+        "id": 14127654113,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.278546,
+          41.3056465
+        ]
+      },
+      "properties": {
+        "id": 14127654114,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2778459,
+          41.3089448
+        ]
+      },
+      "properties": {
+        "id": 14127654120,
+        "osm_type": "node",
+        "name": "Çınar Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2780605,
+          41.3085257
+        ]
+      },
+      "properties": {
+        "id": 14127654121,
+        "osm_type": "node",
+        "name": "Türkiye Tarım Kredi Kooperatif Market",
+        "brand": "Türkiye Tarım Kredi Kooperatif Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2762473,
+          41.3092752
+        ]
+      },
+      "properties": {
+        "id": 14127654122,
+        "osm_type": "node",
+        "name": "File Market",
+        "brand": "File Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2785151,
+          41.3116783
+        ]
+      },
+      "properties": {
+        "id": 14127654139,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2783689,
+          41.3116863
+        ]
+      },
+      "properties": {
+        "id": 14127654140,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2782482,
+          41.3116289
+        ]
+      },
+      "properties": {
+        "id": 14127654141,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2733485,
+          41.3108776
+        ]
+      },
+      "properties": {
+        "id": 14127654144,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2573901,
+          41.3283865
+        ]
+      },
+      "properties": {
+        "id": 14127654145,
+        "osm_type": "node",
+        "name": "File Market",
+        "brand": "File Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.33143,
+          41.3049547
+        ]
+      },
+      "properties": {
+        "id": 14141316936,
+        "osm_type": "node",
+        "name": "Türkiye Tarım Kredi Kooperatif Market",
+        "brand": "Türkiye Tarım Kredi Kooperatif Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3290128,
+          41.2960745
+        ]
+      },
+      "properties": {
+        "id": 14141370678,
+        "osm_type": "node",
+        "name": "Migros",
+        "brand": "Migros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3292731,
+          41.2981898
+        ]
+      },
+      "properties": {
+        "id": 14141370679,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3337283,
+          41.2839904
+        ]
+      },
+      "properties": {
+        "id": 14141370682,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3380814,
+          41.2827958
+        ]
+      },
+      "properties": {
+        "id": 14141370694,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3387912,
+          41.2826988
+        ]
+      },
+      "properties": {
+        "id": 14141370698,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3424227,
+          41.2800732
+        ]
+      },
+      "properties": {
+        "id": 14141397908,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3432082,
+          41.2796292
+        ]
+      },
+      "properties": {
+        "id": 14141397915,
+        "osm_type": "node",
+        "name": "Migros",
+        "brand": "Migros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3451499,
+          41.2774986
+        ]
+      },
+      "properties": {
+        "id": 14141397925,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3452555,
+          41.2771621
+        ]
+      },
+      "properties": {
+        "id": 14141397926,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3460202,
+          41.2784501
+        ]
+      },
+      "properties": {
+        "id": 14141397934,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3152522,
+          41.2863565
+        ]
+      },
+      "properties": {
+        "id": 14141404438,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3150575,
+          41.2866419
+        ]
+      },
+      "properties": {
+        "id": 14141404439,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2739895,
+          41.3310434
+        ]
+      },
+      "properties": {
+        "id": 14141423900,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3157139,
+          41.3074368
+        ]
+      },
+      "properties": {
+        "id": 14141431385,
+        "osm_type": "node",
+        "name": "Karatay Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3157375,
+          41.3073084
+        ]
+      },
+      "properties": {
+        "id": 14141431386,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3176962,
+          41.3083057
+        ]
+      },
+      "properties": {
+        "id": 14190954909,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3175674,
+          41.3080479
+        ]
+      },
+      "properties": {
+        "id": 14190954910,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2471902,
+          41.3493938
+        ]
+      },
+      "properties": {
+        "id": 14190954917,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2492796,
+          41.3461117
+        ]
+      },
+      "properties": {
+        "id": 14190954922,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2450672,
+          41.3440638
+        ]
+      },
+      "properties": {
+        "id": 14190954925,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4568403,
+          41.1381377
+        ]
+      },
+      "properties": {
+        "id": 14448257738,
+        "osm_type": "node",
+        "name": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3180344,
+          41.2630309
+        ]
+      },
+      "properties": {
+        "id": 14505314001,
+        "osm_type": "node",
+        "name": "Öz Murat Market",
+        "check_date": "2026-12-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           36.270491,
           41.3310508
         ]
@@ -1945,7 +2969,7 @@
       "properties": {
         "id": 181490221,
         "osm_type": "way",
-        "name": "MMM Migros",
+        "name": "Migros",
         "brand": "Migros"
       }
     },
@@ -1998,12 +3022,59 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          36.2771238,
+          41.330202
+        ]
+      },
+      "properties": {
+        "id": 1125042730,
+        "osm_type": "way",
+        "name": "Bizim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           36.0856864,
           41.4939401
         ]
       },
       "properties": {
         "id": 1188022662,
+        "osm_type": "way",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3489358,
+          41.2674014
+        ]
+      },
+      "properties": {
+        "id": 1552750525,
+        "osm_type": "way",
+        "name": "File Market",
+        "brand": "File Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2962494,
+          41.2853059
+        ]
+      },
+      "properties": {
+        "id": 1554389226,
         "osm_type": "way",
         "name": "Şok",
         "brand": "Şok"

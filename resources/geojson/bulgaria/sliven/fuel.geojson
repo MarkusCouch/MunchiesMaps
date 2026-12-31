@@ -166,23 +166,8 @@
         "id": 1852621930,
         "osm_type": "node",
         "name": "Shell",
-        "brand": "Shell"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.3100714,
-          42.6812251
-        ]
-      },
-      "properties": {
-        "id": 2342218267,
-        "osm_type": "node",
-        "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Shell",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -305,7 +290,8 @@
         "id": 4040925890,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 07:30-18:30"
       }
     },
     {
@@ -739,7 +725,8 @@
         "id": 194524330,
         "osm_type": "way",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 07:30-18:30"
       }
     },
     {
@@ -791,8 +778,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3011146,
-          42.6814433
+          26.3011294,
+          42.6814873
         ]
       },
       "properties": {
@@ -807,14 +794,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.319463,
-          42.6761573
+          26.319449,
+          42.6761444
         ]
       },
       "properties": {
         "id": 340827827,
         "osm_type": "way",
-        "name": "Еко"
+        "name": "EKO",
+        "brand": "EKO"
       }
     },
     {
@@ -822,13 +810,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3100552,
-          42.6812202
+          26.310031,
+          42.6812047
         ]
       },
       "properties": {
         "id": 340850570,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "Петрол",
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 06:00-22:00"
       }
     },
     {
@@ -888,20 +879,6 @@
       },
       "properties": {
         "id": 1394569320,
-        "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.4246186,
-          42.660217
-        ]
-      },
-      "properties": {
-        "id": 1394569325,
         "osm_type": "way"
       }
     },

@@ -399,8 +399,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.1812123,
-          41.6005859
+          24.1812338,
+          41.6005227
         ]
       },
       "properties": {
@@ -491,8 +491,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.161696,
-          41.6450942
+          24.1618945,
+          41.6450419
         ]
       },
       "properties": {
@@ -506,23 +506,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.1585323,
-          41.647393
-        ]
-      },
-      "properties": {
-        "id": 4441716990,
-        "osm_type": "node",
-        "name": "Зеленчуков магазин"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.0933406,
-          41.5592587
+          24.0935202,
+          41.5592547
         ]
       },
       "properties": {
@@ -535,8 +520,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.0909505,
-          41.5593027
+          24.0907855,
+          41.5593509
         ]
       },
       "properties": {
@@ -628,7 +613,7 @@
       "properties": {
         "id": 5316635133,
         "osm_type": "node",
-        "name": "Метро Черна"
+        "name": "Супермаркет Вини"
       }
     },
     {
@@ -810,14 +795,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.3771026,
-          41.600746
+          24.3771794,
+          41.6006235
         ]
       },
       "properties": {
         "id": 9129906665,
-        "osm_type": "node",
-        "name": "Mini Market"
+        "osm_type": "node"
       }
     },
     {
@@ -1113,12 +1097,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.3514056,
-          41.6343896
+          24.3518069,
+          41.6341635
         ]
       },
       "properties": {
-        "id": 13027078547,
+        "id": 13027078548,
+        "osm_type": "node",
+        "name": "Марти"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7833726,
+          41.5722223
+        ]
+      },
+      "properties": {
+        "id": 13786287219,
         "osm_type": "node"
       }
     },
@@ -1127,13 +1126,86 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.3518069,
-          41.6341635
+          24.8493548,
+          41.4849673
         ]
       },
       "properties": {
-        "id": 13027078548,
+        "id": 14050038225,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.091071,
+          41.5605309
+        ]
+      },
+      "properties": {
+        "id": 14150154316,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1603848,
+          41.6506947
+        ]
+      },
+      "properties": {
+        "id": 14162611074,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3788329,
+          41.5990396
+        ]
+      },
+      "properties": {
+        "id": 14189371387,
+        "osm_type": "node",
+        "opening_hours": "Mo-Sa 08:00-12:00,15:30-19:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3796824,
+          41.5989588
+        ]
+      },
+      "properties": {
+        "id": 14189373593,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6937108,
+          41.6533225
+        ]
+      },
+      "properties": {
+        "id": 14189400141,
+        "osm_type": "node",
+        "name": "Danmar",
+        "opening_hours": "08:00-22:00"
       }
     },
     {
@@ -1155,13 +1227,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.7834102,
-          41.5722792
+          24.4007099,
+          41.7422164
         ]
       },
       "properties": {
-        "id": 1098460415,
-        "osm_type": "way"
+        "id": 615614686,
+        "osm_type": "way",
+        "opening_hours": "Mo-Fr 08:30-18:00; Sa 09:00-14:00"
       }
     },
     {
@@ -1189,6 +1262,34 @@
       },
       "properties": {
         "id": 1109747593,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.4054094,
+          41.7416321
+        ]
+      },
+      "properties": {
+        "id": 1523944011,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0901148,
+          41.5608867
+        ]
+      },
+      "properties": {
+        "id": 1555324860,
         "osm_type": "way"
       }
     }

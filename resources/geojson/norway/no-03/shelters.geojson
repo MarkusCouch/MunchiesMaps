@@ -94,7 +94,8 @@
       "properties": {
         "id": 963551478,
         "osm_type": "node",
-        "shelter_type": "lean_to"
+        "shelter_type": "lean_to",
+        "check_date": "2026-07-10"
       }
     },
     {
@@ -286,21 +287,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.8809165,
-          59.8758922
-        ]
-      },
-      "properties": {
-        "id": 3310564096,
-        "osm_type": "node",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.8899471,
           59.8404175
         ]
@@ -310,22 +296,6 @@
         "osm_type": "node",
         "name": "Dølerud",
         "operator": "DNT Oslo og Omegn"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.7295303,
-          59.89794
-        ]
-      },
-      "properties": {
-        "id": 4539046965,
-        "osm_type": "node",
-        "name": "Tiern",
-        "operator": "Oslofjordens Friluftsråd"
       }
     },
     {
@@ -488,6 +458,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.7295995,
+          59.8979637
+        ]
+      },
+      "properties": {
+        "id": 106431696,
+        "osm_type": "way",
+        "name": "Tiern",
+        "operator": "Oslofjordens Friluftsråd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.8590377,
           59.962537
         ]
@@ -509,6 +495,21 @@
       },
       "properties": {
         "id": 1086969697,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8809068,
+          59.8758938
+        ]
+      },
+      "properties": {
+        "id": 1571757155,
         "osm_type": "way",
         "shelter_type": "lean_to"
       }

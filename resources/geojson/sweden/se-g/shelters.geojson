@@ -391,16 +391,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.4074,
-          56.7638
+          13.4074758,
+          56.7637891
         ]
       },
       "properties": {
         "id": 7125241093,
         "osm_type": "node",
         "name": "Årshultsmyren Vindskydd",
-        "shelter_type": "basic_hut",
-        "description": "Längs led: Ja utmed Rundslingor i natureservatet Ved: nej Grillplats: Ja Soptunnor: Nej Toa: Nej Dricksvatten: Nej Bänkar/Bord (platser): Ja bänkar runt lägereld Antal personer: 6 sovplatser Körbar väg ända fram."
+        "shelter_type": "lean_to",
+        "capacity": "2-3",
+        "description": "Längs led: Ja utmed Rundslingor i natureservatet Ved: nej Grillplats: Ja Soptunnor: Nej Toa: Nej Dricksvatten: Nej Bänkar/Bord (platser): Ja bänkar runt lägereld Antal personer: 6 sovplatser Körbar väg ända fram.",
+        "check_date": "2026-07-15"
       }
     },
     {
@@ -867,6 +869,69 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.9217851,
+          56.7308065
+        ]
+      },
+      "properties": {
+        "id": 14002911576,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7799924,
+          56.569116
+        ]
+      },
+      "properties": {
+        "id": 14110696759,
+        "osm_type": "node",
+        "name": "Fålaboda Jaktcamp",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4038359,
+          56.8113316
+        ]
+      },
+      "properties": {
+        "id": 14118600601,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.602091,
+          56.4579819
+        ]
+      },
+      "properties": {
+        "id": 14173599632,
+        "osm_type": "node",
+        "access": "yes",
+        "shelter_type": "lean_to",
+        "check_date": "2026-09-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.8822529,
           56.9277343
         ]
@@ -904,6 +969,69 @@
       "properties": {
         "id": 1199471327,
         "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7147785,
+          56.5154314
+        ]
+      },
+      "properties": {
+        "id": 1551682534,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7163615,
+          56.5089132
+        ]
+      },
+      "properties": {
+        "id": 1554582814,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7166835,
+          56.5088379
+        ]
+      },
+      "properties": {
+        "id": 1554582815,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7187189,
+          56.5119076
+        ]
+      },
+      "properties": {
+        "id": 1554582817,
+        "osm_type": "way",
+        "access": "customers",
+        "shelter_type": "lean_to"
       }
     }
   ]

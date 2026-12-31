@@ -43,6 +43,20 @@
         "osm_type": "node",
         "access": "yes"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.1313839,
+          39.5195545
+        ]
+      },
+      "properties": {
+        "id": 14109780301,
+        "osm_type": "node"
+      }
     }
   ]
 }

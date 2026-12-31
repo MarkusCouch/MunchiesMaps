@@ -13,10 +13,11 @@
       "properties": {
         "id": 2315572020,
         "osm_type": "node",
-        "name": "Domino's",
+        "name": "Kaufland GRILL",
         "brand": "Domino's",
         "brand:wikidata": "Q839466",
         "cuisine": "pizza",
+        "check_date": "2026-11-17",
         "chain": "unknown"
       }
     },
@@ -52,6 +53,9 @@
         "id": 9293150094,
         "osm_type": "node",
         "name": "Spartan",
+        "brand": "Spartan",
+        "brand:wikidata": "Q25467338",
+        "cuisine": "greek",
         "chain": "unknown"
       }
     },
@@ -60,8 +64,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.6829785,
-          46.2446153
+          27.6829488,
+          46.2446711
         ]
       },
       "properties": {
@@ -114,23 +118,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.0821597,
-          46.6721655
-        ]
-      },
-      "properties": {
-        "id": 11819708717,
-        "osm_type": "node",
-        "name": "Spartan",
-        "cuisine": "kebab",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.4669499,
           46.8421352
         ]
@@ -151,6 +138,159 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.7338021,
+          46.6393121
+        ]
+      },
+      "properties": {
+        "id": 13784607701,
+        "osm_type": "node",
+        "name": "Hercule",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "cuisine": "greek",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6831317,
+          46.2446464
+        ]
+      },
+      "properties": {
+        "id": 14384605042,
+        "osm_type": "node",
+        "name": "Mesopotamia",
+        "brand": "Mesopotamia",
+        "brand:wikidata": "Q130717694",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7283471,
+          46.6290915
+        ]
+      },
+      "properties": {
+        "id": 14387115501,
+        "osm_type": "node",
+        "name": "THE KING",
+        "check_date": "2026-11-17",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7270352,
+          46.6272726
+        ]
+      },
+      "properties": {
+        "id": 14387154901,
+        "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7281358,
+          46.6268723
+        ]
+      },
+      "properties": {
+        "id": 14387155003,
+        "osm_type": "node",
+        "name": "Shaormerie",
+        "cuisine": "kebab",
+        "check_date": "2026-11-17",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7281091,
+          46.6260434
+        ]
+      },
+      "properties": {
+        "id": 14387454601,
+        "osm_type": "node",
+        "name": "Micu lu BICU",
+        "check_date": "2026-11-17",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7320911,
+          46.6372115
+        ]
+      },
+      "properties": {
+        "id": 14387488301,
+        "osm_type": "node",
+        "name": "Cartuf",
+        "check_date": "2026-11-17",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0648224,
+          46.6741653
+        ]
+      },
+      "properties": {
+        "id": 14506018140,
+        "osm_type": "node",
+        "name": "Shaormeria Dava",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0591946,
+          46.6724681
+        ]
+      },
+      "properties": {
+        "id": 14506018146,
+        "osm_type": "node",
+        "name": "Leon gourmet bakery",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.7375713,
           46.6389848
         ]
@@ -159,6 +299,8 @@
         "id": 1250915718,
         "osm_type": "way",
         "name": "Fryday",
+        "brand": "Fryday",
+        "brand:wikidata": "Q141807354",
         "cuisine": "burger",
         "chain": "unknown"
       }
@@ -180,6 +322,22 @@
         "opening_hours": "Mo-We,Fr,Sa 09:00-20:00; Th 09:00-18:00; Su 10:00-18:00",
         "operator": "Kaufland Romania S.C.S.",
         "cuisine": "barbecue",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0615024,
+          46.6719204
+        ]
+      },
+      "properties": {
+        "id": 1482998411,
+        "osm_type": "way",
+        "name": "The King",
         "chain": "unknown"
       }
     }

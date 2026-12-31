@@ -1,4 +1,20 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.8575439,
+          56.6763915
+        ]
+      },
+      "properties": {
+        "id": 14492623709,
+        "osm_type": "node",
+        "vending": "pizza"
+      }
+    }
+  ]
 }

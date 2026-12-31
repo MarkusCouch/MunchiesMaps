@@ -581,6 +581,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.1840894,
+          46.472784
+        ]
+      },
+      "properties": {
+        "id": 13787608936,
+        "osm_type": "node",
+        "name": "WC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7937647,
+          46.3598222
+        ]
+      },
+      "properties": {
+        "id": 13955551149,
+        "osm_type": "node",
+        "access": "yes",
+        "check_date": "2026-06-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.5989643,
           46.7197777
         ]
@@ -711,8 +742,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.5460547,
-          46.216355
+          25.5459193,
+          46.2162681
         ]
       },
       "properties": {

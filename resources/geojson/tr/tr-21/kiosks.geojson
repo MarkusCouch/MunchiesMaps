@@ -565,7 +565,7 @@
         "id": 10654567587,
         "osm_type": "node",
         "name": "Yayıklı Mahallesi Market",
-        "opening_hours": "24 saat"
+        "opening_hours": "24/7"
       }
     },
     {
@@ -955,6 +955,79 @@
         "id": 13690545071,
         "osm_type": "node",
         "name": "Aram Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2025798,
+          38.1508467
+        ]
+      },
+      "properties": {
+        "id": 13992123982,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.152064,
+          37.9923791
+        ]
+      },
+      "properties": {
+        "id": 14008303122,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.1122464,
+          37.9094317
+        ]
+      },
+      "properties": {
+        "id": 14161937777,
+        "osm_type": "node",
+        "name": "Mavi Mini Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.1415781,
+          37.9078539
+        ]
+      },
+      "properties": {
+        "id": 14301590152,
+        "osm_type": "node",
+        "name": "Furkan Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.1572175,
+          37.9216048
+        ]
+      },
+      "properties": {
+        "id": 1589546688,
+        "osm_type": "way",
+        "name": "Çaykur Çay Satış Mağazası"
       }
     }
   ]

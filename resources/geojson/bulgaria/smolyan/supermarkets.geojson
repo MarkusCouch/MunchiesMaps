@@ -35,20 +35,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.1591408,
-          41.646423
-        ]
-      },
-      "properties": {
-        "id": 2994081528,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.3988652,
           41.7424902
         ]
@@ -214,8 +200,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.0327837,
-          41.5060792
+          25.0327207,
+          41.506032
         ]
       },
       "properties": {
@@ -319,14 +305,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.4170234,
-          41.7358078
+          24.4168232,
+          41.7358351
         ]
       },
       "properties": {
         "id": 10720936216,
         "osm_type": "node",
-        "name": "T-Market"
+        "name": "T-Market",
+        "brand": "Т-Маркет"
       }
     },
     {
@@ -358,7 +345,8 @@
         "id": 11685130820,
         "osm_type": "node",
         "name": "Billa",
-        "brand": "Billa"
+        "brand": "Billa",
+        "opening_hours": "Mo-Su 07:30-22:00"
       }
     },
     {
@@ -402,6 +390,67 @@
       "properties": {
         "id": 12581991030,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.782945,
+          41.5725816
+        ]
+      },
+      "properties": {
+        "id": 13786287209,
+        "osm_type": "node",
+        "name": "Чарита"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8529437,
+          41.4790003
+        ]
+      },
+      "properties": {
+        "id": 14050038222,
+        "osm_type": "node",
+        "name": "Супермаркет \"Фемили\""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1589022,
+          41.6468274
+        ]
+      },
+      "properties": {
+        "id": 14162611037,
+        "osm_type": "node",
+        "name": "Elit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6984442,
+          41.6582835
+        ]
+      },
+      "properties": {
+        "id": 14444839238,
+        "osm_type": "node",
+        "name": "Riva",
+        "opening_hours": "Mo-Su 08:00-24:00"
       }
     },
     {
@@ -474,14 +523,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.69581,
-          41.6571232
+          24.6957872,
+          41.6571462
         ]
       },
       "properties": {
         "id": 550309867,
         "osm_type": "way",
-        "name": "Alaska"
+        "name": "Alaska",
+        "opening_hours": "08:00-23:00"
       }
     }
   ]

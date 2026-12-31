@@ -234,22 +234,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.7799686,
-          61.6243767
-        ]
-      },
-      "properties": {
-        "id": 534951524,
-        "osm_type": "node",
-        "name": "Housusuon laavu",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           23.6103456,
           61.9678593
         ]
@@ -497,8 +481,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.5370336,
-          61.391894
+          24.5367177,
+          61.3919252
         ]
       },
       "properties": {
@@ -1828,23 +1812,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.5465162,
-          61.5460709
-        ]
-      },
-      "properties": {
-        "id": 8152227587,
-        "osm_type": "node",
-        "name": "Pikku-Ahveniston laavu",
-        "shelter_type": "lean_to",
-        "url": "https://www.visitylojarvi.fi/pikku-ahveniston-laavu/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           23.3878464,
           61.6162268
         ]
@@ -2043,7 +2010,7 @@
         "type": "Point",
         "coordinates": [
           24.0845193,
-          61.5001872
+          61.5003299
         ]
       },
       "properties": {
@@ -2102,24 +2069,6 @@
         "osm_type": "node",
         "name": "Laavu",
         "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          23.8873203,
-          61.4283072
-        ]
-      },
-      "properties": {
-        "id": 9106593221,
-        "osm_type": "node",
-        "name": "Viitastenperän laavu | Hervantajärven retkeilyalue",
-        "access": "yes",
-        "shelter_type": "lean_to",
-        "operator": "Tampereen kaupunki"
       }
     },
     {
@@ -2372,24 +2321,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.537304,
-          61.3922268
-        ]
-      },
-      "properties": {
-        "id": 10126218550,
-        "osm_type": "node",
-        "name": "Särkijärven laavu",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          23.0537581,
-          61.4004322
+          23.0542648,
+          61.4004691
         ]
       },
       "properties": {
@@ -2925,6 +2858,83 @@
         "osm_type": "node",
         "name": "Pukalajoen pärelaavu",
         "access": "yes",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6967355,
+          61.5460139
+        ]
+      },
+      "properties": {
+        "id": 13828418714,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.5760546,
+          62.060718
+        ]
+      },
+      "properties": {
+        "id": 13851729211,
+        "osm_type": "node",
+        "name": "Laavu",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6101816,
+          61.4480103
+        ]
+      },
+      "properties": {
+        "id": 14013973321,
+        "osm_type": "node",
+        "name": "Sikojoen laavu",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3563303,
+          61.3997819
+        ]
+      },
+      "properties": {
+        "id": 14409811480,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1115794,
+          61.7702362
+        ]
+      },
+      "properties": {
+        "id": 14412548443,
+        "osm_type": "node",
         "shelter_type": "lean_to"
       }
     },
@@ -3601,6 +3611,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.8715275,
+          61.4389317
+        ]
+      },
+      "properties": {
+        "id": 1476784535,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8713563,
+          61.4397628
+        ]
+      },
+      "properties": {
+        "id": 1476784537,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.8713567,
           61.4390444
         ]
@@ -3610,6 +3651,70 @@
         "osm_type": "way",
         "shelter_type": "weather_shelter",
         "bench": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9084688,
+          61.4044838
+        ]
+      },
+      "properties": {
+        "id": 1507580654,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8007823,
+          61.4294278
+        ]
+      },
+      "properties": {
+        "id": 1533024309,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5866714,
+          61.9104931
+        ]
+      },
+      "properties": {
+        "id": 1548270555,
+        "osm_type": "way",
+        "name": "Petäjäjärven laavu",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8873196,
+          61.4283154
+        ]
+      },
+      "properties": {
+        "id": 1553787400,
+        "osm_type": "way",
+        "name": "Viitastenperän laavu",
+        "access": "yes",
+        "shelter_type": "lean_to",
+        "operator": "Tampereen kaupunki"
       }
     }
   ]

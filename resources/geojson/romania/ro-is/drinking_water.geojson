@@ -101,7 +101,7 @@
       "properties": {
         "id": 2184400309,
         "osm_type": "node",
-        "name": "fîntînă"
+        "name": "Fântână"
       }
     },
     {
@@ -367,8 +367,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.5684519,
-          47.1790754
+          27.568378,
+          47.1790716
         ]
       },
       "properties": {
@@ -395,8 +395,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.5682789,
-          47.1793
+          27.5682436,
+          47.179246
         ]
       },
       "properties": {
@@ -451,6 +451,21 @@
         "fee": "no",
         "operator": "Nimeni",
         "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9431865,
+          46.9628057
+        ]
+      },
+      "properties": {
+        "id": 14481160433,
+        "osm_type": "node",
+        "name": "Izvor Apa Minerala"
       }
     }
   ]

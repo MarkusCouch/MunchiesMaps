@@ -15,7 +15,7 @@
         "osm_type": "node",
         "name": "Morhagen Fäbodhotell",
         "tourism": "motel",
-        "phone": "+46-240-91500",
+        "phone": "+46 240 915 00",
         "website": "http://morhagenhotell.se"
       }
     },
@@ -70,7 +70,7 @@
         "name": "Scandic Borlänge",
         "tourism": "hotel",
         "contact:phone": "+46 243 799 000",
-        "check_date": "2025-12-16"
+        "check_date": "2026-12-21"
       }
     },
     {
@@ -137,7 +137,7 @@
         "osm_type": "node",
         "name": "Scandic Lugnet Falun",
         "tourism": "hotel",
-        "phone": "+46-23-669 22 00",
+        "phone": "+46 23 669 22 00",
         "website": "https://www.scandichotels.se/hotell/sverige/falun/scandic-lugnet-falun"
       }
     },
@@ -190,25 +190,6 @@
         "name": "Högfjällshotellet",
         "tourism": "hotel",
         "check_date": "2025-08-09"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.2977379,
-          62.1070356
-        ]
-      },
-      "properties": {
-        "id": 297352972,
-        "osm_type": "node",
-        "name": "Sjöstugan",
-        "tourism": "camp_site",
-        "tents": "no",
-        "phone": "+46-253-23045",
-        "website": "http://www.sjostugan.se"
       }
     },
     {
@@ -274,7 +255,7 @@
         "osm_type": "node",
         "name": "X Hotell",
         "tourism": "hotel",
-        "phone": "+46 240-13690",
+        "phone": "+46 240 136 90",
         "website": "http://Bestwestern.se",
         "check_date": "2025-04-06"
       }
@@ -571,22 +552,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.26706,
-          61.15682
-        ]
-      },
-      "properties": {
-        "id": 476285149,
-        "osm_type": "node",
-        "name": "Med Självhushåll",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.511186,
           60.1579864
         ]
@@ -691,7 +656,7 @@
         "osm_type": "node",
         "name": "Villa Långbers",
         "tourism": "hotel",
-        "phone": "+46 247-50290",
+        "phone": "+46 247 502 90",
         "website": "https://www.villalangbers.se/"
       }
     },
@@ -709,7 +674,7 @@
         "osm_type": "node",
         "name": "Moskogen",
         "tourism": "hotel",
-        "phone": "0247-14600",
+        "phone": "+46 247 146 00",
         "website": "https://www.moskogen.com"
       }
     },
@@ -846,7 +811,7 @@
         "osm_type": "node",
         "name": "Harrsjöstugan",
         "tourism": "alpine_hut",
-        "phone": "+46 70 0929210, +46 70 0929290"
+        "phone": "+46 70 092 92 90"
       }
     },
     {
@@ -881,7 +846,7 @@
         "osm_type": "node",
         "name": "Camp Noppikoski",
         "tourism": "hostel",
-        "phone": "+46-250-83000"
+        "phone": "+46 250 830 00"
       }
     },
     {
@@ -932,8 +897,8 @@
         "osm_type": "node",
         "name": "Myckelbyns Gästgiveri och Spa",
         "tourism": "guest_house",
-        "phone": "+46-280-41093",
-        "website": "www.myckelbynsgastgiveri.se"
+        "phone": "+46 280 410 93",
+        "website": "https://www.myckelbynsgastgiveri.se/"
       }
     },
     {
@@ -950,6 +915,24 @@
         "osm_type": "node",
         "name": "Gustafs Bed & Breakfast",
         "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1337264,
+          61.158743
+        ]
+      },
+      "properties": {
+        "id": 1671469719,
+        "osm_type": "node",
+        "name": "Gammelgården Hotell & Restaurang",
+        "tourism": "hotel",
+        "phone": "+46 280 877 00",
+        "website": "https://www.gammelgarden.se"
       }
     },
     {
@@ -1148,7 +1131,7 @@
         "osm_type": "node",
         "name": "Sörens palats",
         "tourism": "chalet",
-        "phone": "+4624123484/+46705555519"
+        "phone": "+46 241 234 84; +46 70 555 55 19"
       }
     },
     {
@@ -1429,7 +1412,7 @@
         "osm_type": "node",
         "name": "Tyforsgården",
         "tourism": "guest_house",
-        "contact:phone": "+46-702553878",
+        "contact:phone": "+46 70 255 38 78",
         "contact:website": "www.tyforsgården.com"
       }
     },
@@ -1448,7 +1431,8 @@
         "name": "Best Western Gustaf Wasa Hotell",
         "tourism": "hotel",
         "phone": "+46 243 21 74 00",
-        "website": "https://www.gustafwasa.se/"
+        "website": "https://www.gustafwasa.se/",
+        "check_date": "2026-11-04"
       }
     },
     {
@@ -1557,21 +1541,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.2449455,
-          60.7112073
-        ]
-      },
-      "properties": {
-        "id": 2939561996,
-        "osm_type": "node",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.1049417,
           60.8608392
         ]
@@ -1662,7 +1631,7 @@
         "osm_type": "node",
         "name": "Sankt Olof",
         "tourism": "hotel",
-        "phone": "+46-280-550 60",
+        "phone": "+46 280 550 60",
         "website": "https://www.sankt-olof.se/"
       }
     },
@@ -1699,7 +1668,7 @@
         "osm_type": "node",
         "name": "Värdshuset Lugnet",
         "tourism": "hotel",
-        "website": "https://www.lugnethotel.com/"
+        "website": "https://www.lugnethotell.se/"
       }
     },
     {
@@ -1765,7 +1734,7 @@
         "osm_type": "node",
         "name": "Siknäs Fyrklöver",
         "tourism": "hostel",
-        "phone": "+46-72-2293720",
+        "phone": "+46 72 229 37 20",
         "website": "https://www.siknasfyrklover.se"
       }
     },
@@ -1801,7 +1770,7 @@
         "osm_type": "node",
         "name": "Vikarbyns Bed & Breakfast",
         "tourism": "guest_house",
-        "contact:phone": "+46 70-749 35 78;+46 70-750 57 55",
+        "contact:phone": "+46 70 749 35 78; +46 70 750 57 55",
         "website": "www.vikarbyn.com"
       }
     },
@@ -1950,7 +1919,7 @@
         "osm_type": "node",
         "name": "Säters vandrarhem",
         "tourism": "hostel",
-        "phone": "+46-225-50700",
+        "phone": "+46 225 507 00",
         "website": "http://www.skonbo.se"
       }
     },
@@ -1983,7 +1952,7 @@
         "osm_type": "node",
         "name": "Länsmansgården Vandrarhem",
         "tourism": "hostel",
-        "phone": "+46 (0) 70 388 62 66",
+        "phone": "+46 70 388 62 66",
         "website": "http://www.sarnavandrarhem.com"
       }
     },
@@ -2001,7 +1970,7 @@
         "osm_type": "node",
         "name": "Ingelsbo gård",
         "tourism": "hostel",
-        "phone": "+46-225-23023",
+        "phone": "+46 225 230 23",
         "website": "http://www.ingelsbogard.se"
       }
     },
@@ -2266,7 +2235,7 @@
         "osm_type": "node",
         "name": "Kajsas Värdshus",
         "tourism": "chalet",
-        "phone": "+46-248-20840",
+        "phone": "+46 248 208 40",
         "website": "http://www.kajsasvardshus.se",
         "check_date": "2024-07-07"
       }
@@ -2333,7 +2302,8 @@
         "osm_type": "node",
         "name": "Quality Hotel Galaxen",
         "tourism": "hotel",
-        "website": "https://galaxen.com/"
+        "website": "https://galaxen.com/",
+        "check_date": "2026-06-30"
       }
     },
     {
@@ -2509,7 +2479,7 @@
         "osm_type": "node",
         "name": "Trunna Vandrarhem",
         "tourism": "hostel",
-        "contact:phone": "+46 0250-41444",
+        "contact:phone": "+46 250 414 44",
         "contact:website": "http://www.trunna.se"
       }
     },
@@ -2592,7 +2562,7 @@
         "id": 6743527548,
         "osm_type": "node",
         "tourism": "camp_site",
-        "phone": "+46 70-313 06 41",
+        "phone": "+46 70 313 06 41",
         "website": "https://www.redwingsmoramc.se/"
       }
     },
@@ -2627,7 +2597,7 @@
         "osm_type": "node",
         "name": "Sifferbo Stugby och B&B",
         "tourism": "chalet",
-        "phone": "+46 (0)243-23 03 89",
+        "phone": "+46 243 23 03 89",
         "website": "https://sifferbostugby.se"
       }
     },
@@ -2694,8 +2664,9 @@
         "osm_type": "node",
         "name": "Polhem Bed and Breakfast",
         "tourism": "hostel",
-        "phone": "023-3811610",
-        "website": "https://polhembedandbreakfast.se/"
+        "phone": "+46 23 381 16 10",
+        "website": "https://polhembedandbreakfast.se/",
+        "check_date": "2026-10-29"
       }
     },
     {
@@ -2748,8 +2719,7 @@
         "name": "Kopparstugans B&B",
         "tourism": "guest_house",
         "phone": "+46 76 026 37 00",
-        "website": "http://kopparstugan.se",
-        "check_date": "2025-09-13"
+        "check_date": "2026-05-09"
       }
     },
     {
@@ -2820,7 +2790,7 @@
         "osm_type": "node",
         "name": "River Lodge Sweden",
         "tourism": "hostel",
-        "phone": "+ 46 73 0350075",
+        "phone": "+46 73 035 00 75",
         "website": "https://nordicdiscovery.se/riverlodgesweden/"
       }
     },
@@ -2953,7 +2923,7 @@
         "osm_type": "node",
         "name": "Näsets Marcusgård Furudal",
         "tourism": "hotel",
-        "phone": "+46 (0)258 10514",
+        "phone": "+46 258 105 14",
         "website": "https://www.nasets-marcusgard.se/",
         "check_date": "2025-01-26"
       }
@@ -3636,6 +3606,104 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.0267184,
+          60.5941543
+        ]
+      },
+      "properties": {
+        "id": 13833424762,
+        "osm_type": "node",
+        "name": "Wikgården Bädd & Frukost",
+        "tourism": "hotel",
+        "phone": "+46 73 812 81 13",
+        "website": "https://wikgarden.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2109824,
+          60.1293615
+        ]
+      },
+      "properties": {
+        "id": 13833850693,
+        "osm_type": "node",
+        "name": "Parkgatan villa",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9788894,
+          60.2830041
+        ]
+      },
+      "properties": {
+        "id": 13995268916,
+        "osm_type": "node",
+        "name": "Ställplats Hedemora Gammelgård",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6494309,
+          60.9622413
+        ]
+      },
+      "properties": {
+        "id": 14053743584,
+        "osm_type": "node",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.125992,
+          61.287402
+        ]
+      },
+      "properties": {
+        "id": 14098483202,
+        "osm_type": "node",
+        "name": "Hälla gård",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1298695,
+          60.2027968
+        ]
+      },
+      "properties": {
+        "id": 14409516910,
+        "osm_type": "node",
+        "name": "Brunnsvik Hotell & Konferens",
+        "tourism": "hotel",
+        "website": "https://www.hotellbrunnsvik.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.6343966,
           60.6119117
         ]
@@ -3748,7 +3816,7 @@
         "osm_type": "way",
         "name": "Orsa Stadshotell",
         "tourism": "hotel",
-        "phone": "+46 250-40940",
+        "phone": "+46 250 409 40",
         "website": "http://www.orsahotell.se"
       }
     },
@@ -3850,7 +3918,7 @@
         "osm_type": "way",
         "name": "Hotell Strandvillan",
         "tourism": "hotel",
-        "website": "http://www.strandvillan.com/"
+        "website": "https://strandvillan.com/"
       }
     },
     {
@@ -4036,7 +4104,7 @@
         "name": "First Camp Lugnet Falun",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46-23-65400",
+        "phone": "+46 23 654 00",
         "website": "https://firstcamp.se/destinationer/lugnet-falun",
         "check_date": "2025-08-06"
       }
@@ -4344,7 +4412,7 @@
         "osm_type": "way",
         "name": "Främby Udde Camping och Stugby",
         "tourism": "camp_site",
-        "phone": "+46 23-197 84",
+        "phone": "+46 23 197 84",
         "website": "http://www.frambyudde.com"
       }
     },
@@ -4451,7 +4519,7 @@
         "osm_type": "way",
         "name": "Siljansnäs hotell",
         "tourism": "hotel",
-        "phone": "+46 247-23300",
+        "phone": "+46 247 233 00",
         "website": "https://siljansnashotell.se/"
       }
     },
@@ -4486,7 +4554,7 @@
         "osm_type": "way",
         "name": "Nyhammars herrgård",
         "tourism": "guest_house",
-        "phone": "+46 240-641150",
+        "phone": "+46 240 64 11 50",
         "website": "http://www.nyhammarsherrgard.se"
       }
     },
@@ -4511,7 +4579,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.5415797,
+          14.5415798,
           61.0055885
         ]
       },
@@ -4569,6 +4637,22 @@
         "id": 252860461,
         "osm_type": "way",
         "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1641667,
+          60.370604
+        ]
+      },
+      "properties": {
+        "id": 253582291,
+        "osm_type": "way",
+        "name": "Handelsboden",
+        "tourism": "hotel"
       }
     },
     {
@@ -4662,7 +4746,7 @@
         "osm_type": "way",
         "name": "Fulufjällsgården",
         "tourism": "hostel",
-        "phone": "004625317003",
+        "phone": "+46 253 170 03",
         "website": "https://fulufjallsgarden.se"
       }
     },
@@ -5307,7 +5391,7 @@
         "osm_type": "way",
         "name": "Tre Björnar",
         "tourism": "hostel",
-        "phone": "+46251-10482"
+        "phone": "+46 251 104 82"
       }
     },
     {
@@ -5357,7 +5441,7 @@
         "osm_type": "way",
         "name": "Tällbergsgården",
         "tourism": "hotel",
-        "contact:phone": "+46 0247-50850",
+        "contact:phone": "+46 247 508 50",
         "contact:website": "http://tallbergsgarden.se"
       }
     },
@@ -5488,8 +5572,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.0394572,
-          60.4537458
+          16.0395646,
+          60.4536822
         ]
       },
       "properties": {
@@ -5515,7 +5599,7 @@
         "osm_type": "way",
         "name": "Gylle hotell",
         "tourism": "hotel",
-        "phone": "0243-229900",
+        "phone": "+46 243 22 99 00",
         "website": "https://www.gyllehotell.se"
       }
     },
@@ -5569,7 +5653,7 @@
         "osm_type": "way",
         "name": "Furudals Herrgård",
         "tourism": "hotel",
-        "website": "http://www.furudalsherrgard.com"
+        "website": "https://www.furudalsherrgard.com/"
       }
     },
     {
@@ -5605,7 +5689,7 @@
         "name": "Gullnäsgården",
         "tourism": "hostel",
         "opening_hours": "Mo-Su,PH 11:00-17:00",
-        "phone": "+46 23-10406",
+        "phone": "+46 23 104 06",
         "website": "https://gullnasgarden.se/"
       }
     },
@@ -5773,6 +5857,7 @@
         "osm_type": "way",
         "name": "Nornäs Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "website": "https://www.bygdegardarna.se/nornas/camping/"
       }
     },
@@ -5850,6 +5935,51 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.133756,
+          61.1587368
+        ]
+      },
+      "properties": {
+        "id": 557498998,
+        "osm_type": "way",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1342652,
+          61.1586448
+        ]
+      },
+      "properties": {
+        "id": 557498999,
+        "osm_type": "way",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1338551,
+          61.1584883
+        ]
+      },
+      "properties": {
+        "id": 557499005,
+        "osm_type": "way",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.7031826,
           60.6842149
         ]
@@ -5893,7 +6023,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+46 280 85011",
-        "website": "http://www.stoten-camping.se"
+        "website": "https://www.stoten-camping.se/"
       }
     },
     {
@@ -6144,6 +6274,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.9962919,
+          60.3915113
+        ]
+      },
+      "properties": {
+        "id": 832688124,
+        "osm_type": "way",
+        "name": "Husby Wärdshus",
+        "tourism": "guest_house",
+        "website": "https://husbywardshus.se"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.4850938,
           60.6884402
         ]
@@ -6202,6 +6349,21 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+46 240 350 98"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3334961,
+          61.0573286
+        ]
+      },
+      "properties": {
+        "id": 891453239,
+        "osm_type": "way",
+        "tourism": "chalet"
       }
     },
     {
@@ -6298,7 +6460,10 @@
         "id": 978710301,
         "osm_type": "way",
         "name": "Nya Malingsbo camping",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+46 240 350 98",
+        "website": "https://malingsbocamping.se/"
       }
     },
     {
@@ -6359,16 +6524,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.6942046,
-          61.852851
+          12.6944964,
+          61.8531
         ]
       },
       "properties": {
         "id": 990576270,
         "osm_type": "way",
-        "name": "Sörälvens fiske, camping & stugby",
+        "name": "Fox and Elk Camping",
         "tourism": "caravan_site",
-        "website": "https://www.soralven-camping.com/"
+        "tents": "yes",
+        "website": "https://www.foxandelkcamping-idre.com/"
       }
     },
     {
@@ -7721,8 +7887,10 @@
       "properties": {
         "id": 1347254043,
         "osm_type": "way",
-        "name": "Fulufjälls Camping",
-        "tourism": "camp_site"
+        "name": "Mörkrets Camping",
+        "tourism": "camp_site",
+        "phone": "+46705971351",
+        "check_date": "2026-07-13"
       }
     },
     {
@@ -7761,8 +7929,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.2092908,
-          61.1539767
+          13.209143,
+          61.15393
         ]
       },
       "properties": {
@@ -7957,74 +8125,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.2977272,
-          62.1065468
-        ]
-      },
-      "properties": {
-        "id": 1471697018,
-        "osm_type": "way",
-        "name": "Sjöstugan",
-        "tourism": "caravan_site",
-        "website": "https://www.sjostugan.nu/husvagnscamping"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.2986799,
-          62.1074373
-        ]
-      },
-      "properties": {
-        "id": 1471697019,
-        "osm_type": "way",
-        "name": "Sjöstugan",
-        "tourism": "caravan_site",
-        "website": "https://www.sjostugan.nu/husvagnscamping"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.2987847,
-          62.1071628
-        ]
-      },
-      "properties": {
-        "id": 1471697020,
-        "osm_type": "way",
-        "name": "Sjöstugan",
-        "tourism": "caravan_site",
-        "website": "https://www.sjostugan.nu/husvagnscamping"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.2974005,
-          62.107064
-        ]
-      },
-      "properties": {
-        "id": 1471697021,
-        "osm_type": "way",
-        "name": "Sjöstugan",
-        "tourism": "caravan_site",
-        "website": "https://www.sjostugan.nu/husvagnscamping"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.3171464,
           62.0591321
         ]
@@ -8158,6 +8258,189 @@
         "tourism": "caravan_site",
         "tents": "no",
         "website": "https://www.massarbäcksgården.se"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.821801,
+          60.5808682
+        ]
+      },
+      "properties": {
+        "id": 1537136693,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.822042,
+          60.5808253
+        ]
+      },
+      "properties": {
+        "id": 1537136694,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8222485,
+          60.5808085
+        ]
+      },
+      "properties": {
+        "id": 1537136695,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8224876,
+          60.5807916
+        ]
+      },
+      "properties": {
+        "id": 1537136696,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8209481,
+          60.5806356
+        ]
+      },
+      "properties": {
+        "id": 1537136697,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8209633,
+          60.5807718
+        ]
+      },
+      "properties": {
+        "id": 1537136698,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4172752,
+          60.304253
+        ]
+      },
+      "properties": {
+        "id": 1544889604,
+        "osm_type": "way",
+        "name": "Rossgården",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5108185,
+          60.1577082
+        ]
+      },
+      "properties": {
+        "id": 1546788745,
+        "osm_type": "way",
+        "name": "Barken Lodge",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2166399,
+          60.1022616
+        ]
+      },
+      "properties": {
+        "id": 1549267006,
+        "osm_type": "way",
+        "name": "Folkarbo Vandrarhem & Konferens",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.8628691,
+          61.2736053
+        ]
+      },
+      "properties": {
+        "id": 1595226362,
+        "osm_type": "way",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4138709,
+          60.480011
+        ]
+      },
+      "properties": {
+        "id": 1598050716,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4140919,
+          60.4799534
+        ]
+      },
+      "properties": {
+        "id": 1598112258,
+        "osm_type": "way",
+        "tourism": "caravan_site"
       }
     },
     {
@@ -8329,7 +8612,7 @@
         "name": "Åsengården Camping Stugby",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46 70-299 93 81",
+        "phone": "+46 70 299 93 81",
         "website": "https://asengarden.se/"
       }
     },
@@ -8454,6 +8737,25 @@
         "opening_hours": "May-Oct",
         "tents": "yes",
         "website": "https://www.alvdalen.se/uppleva-och-gora/idrott-motion-och-friluftsliv/lagerplatser.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2980537,
+          62.1069352
+        ]
+      },
+      "properties": {
+        "id": 21255848,
+        "osm_type": "relation",
+        "name": "Sjöstugan",
+        "tourism": "camp_site",
+        "tents": "no",
+        "phone": "+46 253 230 45",
+        "website": "http://www.sjostugan.se"
       }
     }
   ]

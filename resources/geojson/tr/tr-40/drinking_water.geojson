@@ -84,6 +84,21 @@
         "id": 10556503599,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.3340391,
+          38.9871966
+        ]
+      },
+      "properties": {
+        "id": 14210242580,
+        "osm_type": "node",
+        "fee": "no"
+      }
     }
   ]
 }

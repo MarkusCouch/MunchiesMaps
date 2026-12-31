@@ -6,15 +6,67 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.0398673,
-          53.1728891
+          23.1859661,
+          53.1298545
         ]
       },
       "properties": {
-        "id": 13340489211,
+        "id": 14145306191,
         "osm_type": "node",
-        "name": "Pizzomat24",
-        "vending": "pizza"
+        "name": "Wodomat",
+        "vending": "water",
+        "operator": "WODOMAT Sp. z o.o."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1868208,
+          53.137131
+        ]
+      },
+      "properties": {
+        "id": 14161008332,
+        "osm_type": "node",
+        "name": "Wodomat",
+        "vending": "water",
+        "operator": "WODOMAT Sp. z o.o."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1551762,
+          53.1265863
+        ]
+      },
+      "properties": {
+        "id": 14534969486,
+        "osm_type": "node",
+        "name": "Wodomat",
+        "vending": "water",
+        "operator": "WODOMAT Sp. z o.o."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1572999,
+          53.126629
+        ]
+      },
+      "properties": {
+        "id": 14534969487,
+        "osm_type": "node",
+        "name": "Wodomat",
+        "vending": "water",
+        "operator": "WODOMAT Sp. z o.o."
       }
     }
   ]

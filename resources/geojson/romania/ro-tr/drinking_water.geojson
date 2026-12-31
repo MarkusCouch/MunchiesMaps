@@ -242,6 +242,36 @@
         "osm_type": "node",
         "fee": "no"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9868004,
+          44.1139473
+        ]
+      },
+      "properties": {
+        "id": 14099244346,
+        "osm_type": "node",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9887811,
+          44.1141829
+        ]
+      },
+      "properties": {
+        "id": 14099244347,
+        "osm_type": "node",
+        "access": "yes"
+      }
     }
   ]
 }

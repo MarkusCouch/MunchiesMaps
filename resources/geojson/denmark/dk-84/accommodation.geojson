@@ -16,7 +16,8 @@
         "name": "Cabinn City",
         "tourism": "hotel",
         "phone": "+45 33461616",
-        "website": "https://www.cabinn.com/"
+        "website": "https://www.cabinn.com/",
+        "check_date": "2026-08-09"
       }
     },
     {
@@ -169,9 +170,11 @@
       "properties": {
         "id": 280103179,
         "osm_type": "node",
-        "name": "Hellerup Park Hotel",
+        "name": "Park Lane Copenhagen",
         "tourism": "hotel",
-        "website": "https://hellerupparkhotel.dk/"
+        "opening_hours": "24/7",
+        "website": "https://parklanecph.com/en/",
+        "check_date": "2026-10-05"
       }
     },
     {
@@ -493,7 +496,8 @@
         "name": "City Hotel Nebo",
         "tourism": "hotel",
         "phone": "+45 33211217",
-        "website": "http://www.nebo.dk/"
+        "website": "http://www.nebo.dk/",
+        "check_date": "2026-06-04"
       }
     },
     {
@@ -616,7 +620,7 @@
         "name": "Sleep in Heaven",
         "tourism": "hostel",
         "website": "https://www.sleepinheaven.com/",
-        "check_date": "2024-10-25"
+        "check_date": "2026-08-23"
       }
     },
     {
@@ -738,7 +742,8 @@
         "name": "Rønne Vandrerhjem",
         "tourism": "hostel",
         "phone": "+45 56 95 13 40",
-        "contact:website": "https://ronnevandrerhjem.dk"
+        "contact:website": "https://ronnevandrerhjem.dk",
+        "check_date": "2026-10-03"
       }
     },
     {
@@ -826,7 +831,8 @@
         "osm_type": "node",
         "name": "Hotel Bethel",
         "tourism": "hotel",
-        "website": "https://www.hotel-bethel.dk/"
+        "website": "https://www.hotel-bethel.dk/",
+        "check_date": "2026-08-28"
       }
     },
     {
@@ -859,9 +865,9 @@
       "properties": {
         "id": 783317723,
         "osm_type": "node",
-        "name": "Hotel City",
+        "name": "The Huxley Copenhagen",
         "tourism": "hotel",
-        "website": "https://www.hotelcity.dk/"
+        "website": "https://thehuxley.dk/"
       }
     },
     {
@@ -946,7 +952,9 @@
         "osm_type": "node",
         "name": "Nordly",
         "tourism": "hostel",
-        "phone": "+45 56480362"
+        "phone": "+45 56480362",
+        "website": "https://www.nordlybornholm.dk/",
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -954,8 +962,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9698678,
-          55.212974
+          14.9699283,
+          55.2129615
         ]
       },
       "properties": {
@@ -979,8 +987,10 @@
       "properties": {
         "id": 846358973,
         "osm_type": "node",
-        "name": "Danhostel Boderne (Rosengaarden)",
-        "tourism": "hostel"
+        "name": "Rosengaarden",
+        "tourism": "hostel",
+        "website": "https://www.rosengaarden.dk/",
+        "check_date": "2026-09-27"
       }
     },
     {
@@ -996,7 +1006,8 @@
         "id": 899219773,
         "osm_type": "node",
         "name": "Hotel Amager",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-27"
       }
     },
     {
@@ -1031,7 +1042,8 @@
         "osm_type": "node",
         "name": "Rosenvænge Ferielejligheder",
         "tourism": "guest_house",
-        "phone": "+45 56951330"
+        "phone": "+45 56951330",
+        "check_date": "2026-12-11"
       }
     },
     {
@@ -1160,8 +1172,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.711135,
-          55.1430481
+          14.7110042,
+          55.1430217
         ]
       },
       "properties": {
@@ -1186,7 +1198,8 @@
         "osm_type": "node",
         "name": "Rent a Room",
         "tourism": "hotel",
-        "phone": "+45 26274132"
+        "phone": "+45 26274132",
+        "check_date": "2026-10-21"
       }
     },
     {
@@ -1204,7 +1217,7 @@
         "name": "Charlottenlund Fort Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+45 68 54 74 123",
+        "phone": "+45 44 22 00 65",
         "website": "https://campingcopenhagen.dk/"
       }
     },
@@ -1231,15 +1244,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.5732927,
-          56.003072
+          12.5730183,
+          56.0033635
         ]
       },
       "properties": {
         "id": 1676581535,
         "osm_type": "node",
-        "name": "Naturlejrplads",
-        "tourism": "camp_site"
+        "name": "Overnatningspladsen i Egebæks Vang",
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -1358,7 +1372,8 @@
         "osm_type": "node",
         "name": "Gudhjem Hotel",
         "tourism": "hotel",
-        "website": "https://www.hotelgudhjem.dk/"
+        "website": "https://www.hotelgudhjem.dk/",
+        "check_date": "2026-10-05"
       }
     },
     {
@@ -1373,7 +1388,8 @@
       "properties": {
         "id": 2048947653,
         "osm_type": "node",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -1489,7 +1505,7 @@
         "osm_type": "node",
         "name": "Bed and Birds",
         "tourism": "guest_house",
-        "website": "http://www.bedandbirds.dk/"
+        "website": "https://bedandbirds.dk/"
       }
     },
     {
@@ -1912,25 +1928,7 @@
         "tourism": "hotel",
         "contact:phone": "+45 4468 1000",
         "website": "https://lautruppark.dk/",
-        "check_date": "2024-11-11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.5836686,
-          55.6707189
-        ]
-      },
-      "properties": {
-        "id": 3450199593,
-        "osm_type": "node",
-        "name": "Ejendomsmægler København",
-        "tourism": "guest_house",
-        "phone": "+45 70224044",
-        "website": "http://www.nem-ejendomsmaegler.dk"
+        "check_date": "2026-11-29"
       }
     },
     {
@@ -1999,7 +1997,8 @@
         "osm_type": "node",
         "name": "Rungstedgaard",
         "tourism": "hotel",
-        "contact:website": "http://www.rungstedgaard.dk/hotel"
+        "phone": "+45 45 86 44 22",
+        "contact:website": "http://www.rungstedgaard.dk"
       }
     },
     {
@@ -2049,7 +2048,8 @@
         "name": "Liseleje Badehotel",
         "tourism": "guest_house",
         "phone": "+45 21268540",
-        "website": "https://liselejebadehotel.dk/"
+        "website": "https://liselejebadehotel.dk/",
+        "check_date": "2026-07-08"
       }
     },
     {
@@ -2066,7 +2066,7 @@
         "osm_type": "node",
         "name": "Church of Scientology Hotel",
         "tourism": "hotel",
-        "check_date": "2024-05-08"
+        "check_date": "2026-12-16"
       }
     },
     {
@@ -2467,7 +2467,7 @@
       "properties": {
         "id": 4309550582,
         "osm_type": "node",
-        "name": "Restaturant & Hotel KokkenBerg",
+        "name": "Hotel KokkenBerg",
         "tourism": "guest_house",
         "phone": "+45 56 48 00 05",
         "website": "https://www.kokkenberg.dk/"
@@ -2586,6 +2586,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.1054394,
+          55.0383577
+        ]
+      },
+      "properties": {
+        "id": 4309970533,
+        "osm_type": "node",
+        "name": "Hotel Balka Søbad",
+        "tourism": "hotel",
+        "phone": "+45 56492225",
+        "website": "https://www.hotel-balkasoebad.dk/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.7843965,
           55.2870477
         ]
@@ -2685,7 +2703,7 @@
         "name": "Four Points Flex by Sheraton Ballerup",
         "tourism": "hotel",
         "website": "https://www.marriott.com/en-us/hotels/cphbf-four-points-flex-ballerup",
-        "check_date": "2024-11-05"
+        "check_date": "2026-12-23"
       }
     },
     {
@@ -2719,7 +2737,8 @@
         "name": "Absalon Hotel",
         "tourism": "hotel",
         "phone": "+45 33314344",
-        "website": "https://www.absalon-hotel.dk/"
+        "website": "https://www.absalon-hotel.dk/",
+        "check_date": "2026-07-02"
       }
     },
     {
@@ -2864,21 +2883,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8011551,
-          55.2776312
-        ]
-      },
-      "properties": {
-        "id": 4363146677,
-        "osm_type": "node",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.3560097,
           55.6140351
         ]
@@ -3012,8 +3016,8 @@
         "osm_type": "node",
         "name": "Woodah Boutique Hostel",
         "tourism": "hostel",
-        "phone": "+45 2390 5563",
-        "website": "https://www.nakka.dk/woodahboutiquehostel"
+        "phone": "+45 351 50774",
+        "website": "https://www.capsulehotel.ch/locations/copenhagen/"
       }
     },
     {
@@ -3100,7 +3104,7 @@
         "tourism": "hotel",
         "phone": "+45 33 12 60 00",
         "website": "https://www.ascot-hotel.dk/",
-        "check_date": "2024-06-09"
+        "check_date": "2026-09-18"
       }
     },
     {
@@ -3145,8 +3149,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.801352,
-          55.277843
+          14.8011435,
+          55.2775563
         ]
       },
       "properties": {
@@ -3154,7 +3158,8 @@
         "osm_type": "node",
         "name": "Grønbechs Hotel",
         "tourism": "hotel",
-        "website": "https://groenbechshotel.dk/"
+        "website": "https://groenbechshotel.dk/",
+        "check_date": "2026-06-29"
       }
     },
     {
@@ -3373,7 +3378,7 @@
       "properties": {
         "id": 5025347358,
         "osm_type": "node",
-        "name": "A Hotels",
+        "name": "A Hotels Glostrup",
         "tourism": "hotel",
         "phone": "+45 43202222"
       }
@@ -3393,7 +3398,8 @@
         "name": "Steel House",
         "tourism": "hostel",
         "phone": "+45 33177110",
-        "website": "https://www.steelhousecopenhagen.com/"
+        "website": "https://www.steelhousecopenhagen.com/",
+        "check_date": "2026-10-19"
       }
     },
     {
@@ -3460,7 +3466,9 @@
       "properties": {
         "id": 5377962606,
         "osm_type": "node",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://udinaturen.dk/facilitet/primitiv-overnatningsplads/?id=0a9f96f5-eb8e-43f2-ba7f-6c7873b0ed4f"
       }
     },
     {
@@ -3528,7 +3536,8 @@
         "id": 5873250785,
         "osm_type": "node",
         "name": "Søskoven, Graverhus",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -3699,7 +3708,8 @@
         "id": 6754266536,
         "osm_type": "node",
         "name": "Wakeup Bernstorffsgade",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-09-15"
       }
     },
     {
@@ -3751,7 +3761,8 @@
         "name": "Annex Copenhagen",
         "tourism": "hotel",
         "phone": "+4533314344",
-        "website": "https://annexcopenhagen.dk/"
+        "website": "https://annexcopenhagen.dk/",
+        "check_date": "2026-07-02"
       }
     },
     {
@@ -3800,7 +3811,8 @@
         "osm_type": "node",
         "name": "Urban Camper",
         "tourism": "hostel",
-        "website": "https://www.urbancamper.dk/"
+        "website": "https://www.urbancamper.dk/",
+        "check_date": "2026-08-29"
       }
     },
     {
@@ -3849,7 +3861,8 @@
         "osm_type": "node",
         "name": "Villa Copenhagen",
         "tourism": "hotel",
-        "website": "https://villacopenhagen.com/"
+        "website": "https://villacopenhagen.com/",
+        "check_date": "2026-09-17"
       }
     },
     {
@@ -3884,7 +3897,9 @@
         "osm_type": "node",
         "name": "Kanalhuset",
         "tourism": "hotel",
-        "website": "https://kanalhusetcph.com/"
+        "phone": "+45 28 14 15 30",
+        "website": "https://kanalhusetcph.com/",
+        "check_date": "2026-05-16"
       }
     },
     {
@@ -4650,24 +4665,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.7304562,
-          55.2421979
-        ]
-      },
-      "properties": {
-        "id": 9942397517,
-        "osm_type": "node",
-        "name": "Ringebakkerne",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "website": "https://udinaturen.dk/shelter/123778"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.3645388,
           55.7578414
         ]
@@ -4694,7 +4691,8 @@
         "id": 9994884496,
         "osm_type": "node",
         "name": "CPH Village",
-        "tourism": "apartment"
+        "tourism": "apartment",
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -4709,7 +4707,8 @@
       "properties": {
         "id": 10016092490,
         "osm_type": "node",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -4750,23 +4749,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.6526051,
-          55.6302757
-        ]
-      },
-      "properties": {
-        "id": 10175112617,
-        "osm_type": "node",
-        "name": "Comfort Hotel Copenhavn Airport",
-        "tourism": "hotel",
-        "check_date": "2025-08-27"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.5754536,
           55.6823105
         ]
@@ -4795,24 +4777,6 @@
         "name": "Dragør Lystbådehavn - Autocampere",
         "tourism": "caravan_site",
         "phone": "+45 32891570"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.3980445,
-          55.6139356
-        ]
-      },
-      "properties": {
-        "id": 10581879810,
-        "osm_type": "node",
-        "name": "Vallensbæk Havn",
-        "tourism": "caravan_site",
-        "tents": "no",
-        "website": "https://vhkb.dk/gaestesejlere/"
       }
     },
     {
@@ -5230,7 +5194,8 @@
         "name": "Brik Apartment Hotel",
         "tourism": "hotel",
         "phone": "+45 71 99 03 71",
-        "website": "https://nordcollection.dk/en/hotels/brik-hotel/"
+        "website": "https://nordcollection.dk/en/hotels/brik-hotel/",
+        "check_date": "2026-08-05"
       }
     },
     {
@@ -5391,7 +5356,8 @@
         "id": 11880797233,
         "osm_type": "node",
         "name": "Hotel Bethel",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-08-28"
       }
     },
     {
@@ -5578,7 +5544,8 @@
         "name": "Hotel Bella Grande",
         "tourism": "hotel",
         "phone": "+45 7060 1021",
-        "website": "https://hotelbellagrande.com/"
+        "website": "https://hotelbellagrande.com/",
+        "check_date": "2026-09-18"
       }
     },
     {
@@ -6635,23 +6602,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.806225,
-          55.051204
-        ]
-      },
-      "properties": {
-        "id": 12912465783,
-        "osm_type": "node",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "website": "https://udinaturen.dk/facilitet/primitiv-overnatningsplads/?id=865418FC-867C-45D7-91B8-B3D49B26F272"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.9948969,
           55.0349779
         ]
@@ -6790,8 +6740,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.3883209,
-          55.8918296
+          12.3882865,
+          55.8918971
         ]
       },
       "properties": {
@@ -6816,21 +6766,6 @@
         "osm_type": "node",
         "tourism": "camp_site",
         "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.3960399,
-          55.613351
-        ]
-      },
-      "properties": {
-        "id": 13050035683,
-        "osm_type": "node",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -6930,7 +6865,7 @@
         "osm_type": "node",
         "name": "Studio 1A Hotel Apartments",
         "tourism": "apartment",
-        "website": "http://www.studio1a.dk"
+        "website": "https://www.studio1a.dk/"
       }
     },
     {
@@ -6948,6 +6883,345 @@
         "tourism": "camp_site",
         "tents": "yes",
         "website": "https://udinaturen.dk/facilitet/shelter-p%C3%A5-primitiv-overnatningsplads/?id=6a163ba6-b771-46d0-8fa5-d13f92e974aa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4673804,
+          55.836246
+        ]
+      },
+      "properties": {
+        "id": 13800980788,
+        "osm_type": "node",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://udinaturen.dk/facilitet/shelter-p%C3%A5-primitiv-overnatningsplads/?id=4e7c9cfd-64f1-494b-84d3-5ca9cfb7e9e1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4638099,
+          55.8433476
+        ]
+      },
+      "properties": {
+        "id": 13800998992,
+        "osm_type": "node",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://udinaturen.dk/facilitet/shelter-p%C3%A5-primitiv-overnatningsplads/?id=2a717ad5-3eed-4c7a-aecc-8ca39c9c343c"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5678114,
+          55.8270575
+        ]
+      },
+      "properties": {
+        "id": 13800999967,
+        "osm_type": "node",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://udinaturen.dk/facilitet/primitiv-overnatningsplads/?id=2969efa1-a194-444e-b1f2-9e254645ead1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3482738,
+          56.0053347
+        ]
+      },
+      "properties": {
+        "id": 13817189492,
+        "osm_type": "node",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://udinaturen.dk/facilitet/shelter-p%C3%A5-primitiv-overnatningsplads/?id=1D7BC060-7868-430E-9808-5E4262828EBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1179309,
+          55.0631274
+        ]
+      },
+      "properties": {
+        "id": 13929604499,
+        "osm_type": "node",
+        "name": "Nexø Hotel Hostel Bornholm",
+        "tourism": "hotel",
+        "website": "https://www.nexohostel.dk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8565381,
+          55.2088717
+        ]
+      },
+      "properties": {
+        "id": 13929656282,
+        "osm_type": "node",
+        "name": "Birkelund bornholm",
+        "tourism": "apartment",
+        "website": "https://www.birkelund-bornholm.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9918642,
+          55.0316728
+        ]
+      },
+      "properties": {
+        "id": 13929713426,
+        "osm_type": "node",
+        "name": "Groland Bornholm",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9698519,
+          55.2130144
+        ]
+      },
+      "properties": {
+        "id": 13971993336,
+        "osm_type": "node",
+        "name": "Klippen",
+        "tourism": "hotel",
+        "website": "https://www.hotelklippen.com/",
+        "check_date": "2026-06-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5970712,
+          55.7082347
+        ]
+      },
+      "properties": {
+        "id": 14095321647,
+        "osm_type": "node",
+        "name": "Canvas Student Nordhavn",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5655166,
+          55.6769207
+        ]
+      },
+      "properties": {
+        "id": 14141747801,
+        "osm_type": "node",
+        "name": "Henrik's Hotel",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6996624,
+          55.1044415
+        ]
+      },
+      "properties": {
+        "id": 14156243573,
+        "osm_type": "node",
+        "name": "Hotel Sniva",
+        "tourism": "hotel",
+        "website": "https://www.razapaz.dk/side/bb-hotel/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5397159,
+          55.6548692
+        ]
+      },
+      "properties": {
+        "id": 14288034438,
+        "osm_type": "node",
+        "name": "Camperparking.dk",
+        "tourism": "caravan_site",
+        "tents": "no",
+        "website": "http://camperparkering.dk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8380274,
+          55.2029052
+        ]
+      },
+      "properties": {
+        "id": 14335754601,
+        "osm_type": "node",
+        "name": "Feriestedet Skovly",
+        "tourism": "apartment",
+        "phone": "+45 22 85 73 77",
+        "website": "https://www.feriestedetskovly.dk/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7759279,
+          55.2872756
+        ]
+      },
+      "properties": {
+        "id": 14473171717,
+        "osm_type": "node",
+        "name": "Turisthotellet",
+        "tourism": "guest_house",
+        "website": "https://www.sandvigcamping.dk/turisthotellet.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5927365,
+          55.7069083
+        ]
+      },
+      "properties": {
+        "id": 14475232364,
+        "osm_type": "node",
+        "name": "Hotel Frihavnen",
+        "tourism": "hotel",
+        "website": "https://www.hotelfrihavnen.dk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5144327,
+          55.6664879
+        ]
+      },
+      "properties": {
+        "id": 14475239396,
+        "osm_type": "node",
+        "name": "Hotel Fy & Bi",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5407378,
+          55.6487001
+        ]
+      },
+      "properties": {
+        "id": 14475305940,
+        "osm_type": "node",
+        "name": "Mekano Apartment Hotel",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4565468,
+          56.0923747
+        ]
+      },
+      "properties": {
+        "id": 14476176264,
+        "osm_type": "node",
+        "name": "CORI Hornbæk Hotel",
+        "tourism": "hotel",
+        "website": "https://corihotel.dk/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5326163,
+          55.9578578
+        ]
+      },
+      "properties": {
+        "id": 14524222732,
+        "osm_type": "node",
+        "name": "Villa Humlebæk",
+        "tourism": "guest_house",
+        "phone": "+45 29 25 29 11",
+        "website": "https://xn--villa-humlebk-fgb.dk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6046298,
+          55.6629466
+        ]
+      },
+      "properties": {
+        "id": 14530363366,
+        "osm_type": "node",
+        "name": "Hotel Capsule inn",
+        "tourism": "hostel",
+        "website": "https://hotelcapsuleinn.com/"
       }
     },
     {
@@ -6973,13 +7247,13 @@
         "type": "Point",
         "coordinates": [
           12.5328459,
-          55.6797621
+          55.6797582
         ]
       },
       "properties": {
         "id": 25478355,
         "osm_type": "way",
-        "name": "Scandic Falconer Hotel & Conference Center",
+        "name": "Scandic Falkoner",
         "tourism": "hotel",
         "phone": "+4572425500",
         "website": "https://www.scandichotels.dk/hoteller/danmark/kobenhavn/scandic-falkoner"
@@ -7053,7 +7327,8 @@
         "osm_type": "way",
         "name": "Sinatur Hotel Frederiksdal",
         "tourism": "hotel",
-        "website": "https://www.sinatur.dk/frederiksdal/"
+        "website": "https://www.sinatur.dk/frederiksdal/",
+        "check_date": "2026-08-02"
       }
     },
     {
@@ -7166,26 +7441,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.1375482,
-          56.073048
-        ]
-      },
-      "properties": {
-        "id": 26437411,
-        "osm_type": "way",
-        "name": "Vejby Strand Camping",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "website": "https://www.tisvildelejecamping.dk/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.5664399,
-          55.6735445
+          55.6735259
         ]
       },
       "properties": {
@@ -7211,8 +7468,7 @@
         "osm_type": "way",
         "name": "Rågeleje Camping",
         "tourism": "camp_site",
-        "tents": "yes",
-        "website": "http://www.camping-raageleje.dk/"
+        "tents": "yes"
       }
     },
     {
@@ -7276,7 +7532,7 @@
         "type": "Point",
         "coordinates": [
           12.2963737,
-          55.9241468
+          55.9241867
         ]
       },
       "properties": {
@@ -7535,7 +7791,8 @@
         "name": "Hotel Copenhagen",
         "tourism": "hotel",
         "phone": "+45 32 96 27 27",
-        "website": "http://www.hotelcopenhagen.dk/"
+        "website": "http://www.hotelcopenhagen.dk/",
+        "check_date": "2026-09-06"
       }
     },
     {
@@ -7732,8 +7989,10 @@
       "properties": {
         "id": 117969479,
         "osm_type": "way",
-        "name": "Villa Brinkly",
-        "tourism": "motel"
+        "name": "Hotel Villa Brinkly",
+        "tourism": "hotel",
+        "phone": "+45 50 72 88 88",
+        "website": "https://brinkly.dk/"
       }
     },
     {
@@ -7741,7 +8000,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.7035493,
+          14.7035279,
           55.1190268
         ]
       },
@@ -7820,7 +8079,8 @@
         "osm_type": "way",
         "name": "Nobis Hotel Copenhagen",
         "tourism": "hotel",
-        "website": "https://nobishotel.dk/"
+        "website": "https://nobishotel.dk/",
+        "check_date": "2026-08-22"
       }
     },
     {
@@ -7837,7 +8097,7 @@
         "osm_type": "way",
         "name": "Hotel Danmark",
         "tourism": "hotel",
-        "check_date": "2024-09-02"
+        "check_date": "2026-10-21"
       }
     },
     {
@@ -7948,23 +8208,6 @@
         "phone": "+45 5694 5300",
         "website": "http://www.hasle-camping.dk/",
         "check_date": "2023-09-27"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.1011362,
-          55.0078969
-        ]
-      },
-      "properties": {
-        "id": 137483227,
-        "osm_type": "way",
-        "name": "Dueodde Ferieby",
-        "tourism": "chalet",
-        "website": "https://www.dueodde-ferieby.dk/"
       }
     },
     {
@@ -8178,21 +8421,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.366107,
-          55.6447578
-        ]
-      },
-      "properties": {
-        "id": 159539437,
-        "osm_type": "way",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.3049797,
           55.6867599
         ]
@@ -8359,8 +8587,11 @@
         "osm_type": "way",
         "name": "Aakirkeby Camping",
         "tourism": "camp_site",
+        "opening_hours": "May-Sep",
         "tents": "yes",
-        "website": "https://www.acamp.dk"
+        "phone": "+45 56975551",
+        "website": "https://www.acamp.dk",
+        "check_date": "2026-10-06"
       }
     },
     {
@@ -8396,7 +8627,8 @@
         "name": "AC Hotel Bella Sky Copenhagen",
         "tourism": "hotel",
         "phone": "+45 32473000",
-        "website": "https://www.marriott.com/hotels/travel/cphac-ac-hotel-bella-sky-copenhagen"
+        "website": "https://www.marriott.com/hotels/travel/cphac-ac-hotel-bella-sky-copenhagen",
+        "check_date": "2026-05-04"
       }
     },
     {
@@ -8423,7 +8655,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.4078878,
+          12.4078875,
           55.9690983
         ]
       },
@@ -8434,22 +8666,6 @@
         "tourism": "hotel",
         "phone": "+45 48480002",
         "website": "https://asminderoedkro.dk/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.1151472,
-          56.0108797
-        ]
-      },
-      "properties": {
-        "id": 199990719,
-        "osm_type": "way",
-        "name": "Ramløse Spejderhytte",
-        "tourism": "chalet"
       }
     },
     {
@@ -8605,7 +8821,7 @@
         "name": "Fredensborg Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+45 49 19 44",
+        "phone": "+45 49 19 44 48",
         "website": "https://www.fredensborgcamping.dk/"
       }
     },
@@ -8667,17 +8883,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.8484914,
-          55.9650992
+          12.563134,
+          55.7121607
         ]
       },
       "properties": {
-        "id": 240221875,
+        "id": 246506186,
         "osm_type": "way",
-        "name": "Hundested Havnehytter",
-        "tourism": "chalet",
-        "website": "https://hundestedinn.dk/havnehytter/",
-        "check_date": "2024-03-29"
+        "name": "Patienthotellet Torshavn",
+        "tourism": "hotel",
+        "phone": "+45 77336464",
+        "website": "http://www.hoteltorshavn.dk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5629154,
+          55.711797
+        ]
+      },
+      "properties": {
+        "id": 246506188,
+        "osm_type": "way",
+        "name": "Det Grønlandske Patienthjem",
+        "tourism": "hotel",
+        "phone": "+45 38 26 46 00",
+        "website": "https://grl-rep.dk/gl/pas/patienthjem",
+        "check_date": "2026-11-09"
       }
     },
     {
@@ -9282,8 +9517,8 @@
       "properties": {
         "id": 428485496,
         "osm_type": "way",
-        "name": "Eagles Nest.",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -9365,8 +9600,7 @@
         "id": 436515353,
         "osm_type": "way",
         "name": "Lingsted Høj",
-        "tourism": "camp_site",
-        "website": "https://udinaturen.dk/shelter/4725"
+        "tourism": "camp_site"
       }
     },
     {
@@ -9445,23 +9679,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.7787583,
-          55.0540477
-        ]
-      },
-      "properties": {
-        "id": 473108979,
-        "osm_type": "way",
-        "name": "Arnager badehotel",
-        "tourism": "hotel",
-        "website": "http://www.arnager-badehotel.dk/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.8051533,
           55.2699295
         ]
@@ -9503,7 +9720,8 @@
         "id": 512511037,
         "osm_type": "way",
         "name": "Harbour Sleep",
-        "tourism": "motel"
+        "tourism": "motel",
+        "website": "https://www.harboursleep.dk"
       }
     },
     {
@@ -9691,7 +9909,8 @@
       "properties": {
         "id": 557653712,
         "osm_type": "way",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -10461,8 +10680,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1098809,
-          55.0412498
+          15.1098375,
+          55.0412932
         ]
       },
       "properties": {
@@ -10799,7 +11018,9 @@
         "id": 903641380,
         "osm_type": "way",
         "name": "Scandic Glostrup",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "website": "https://www.scandichotels.com/en/hotels/scandic-glostrup",
+        "check_date": "2026-12-20"
       }
     },
     {
@@ -10932,25 +11153,6 @@
         "id": 1074595246,
         "osm_type": "way",
         "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.6240838,
-          55.6704895
-        ]
-      },
-      "properties": {
-        "id": 1079605467,
-        "osm_type": "way",
-        "name": "Citycamp cph",
-        "tourism": "caravan_site",
-        "opening_hours": "Jun-Aug",
-        "tents": "no",
-        "website": "https://www.citycamp.dk/"
       }
     },
     {
@@ -11172,7 +11374,8 @@
         "id": 1427070536,
         "osm_type": "way",
         "name": "Tisvildeleje Strand",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -11191,6 +11394,125 @@
         "tourism": "camp_site",
         "tents": "yes",
         "website": "https://udinaturen.dk/facilitet/primitiv-overnatningsplads/?id=E0597DA3-A2D9-45A7-AE2C-D6E52CA64DC9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7303815,
+          55.2421771
+        ]
+      },
+      "properties": {
+        "id": 1535022930,
+        "osm_type": "way",
+        "name": "Ringebakkerne",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://udinaturen.dk/shelter/123778"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8069669,
+          55.0512124
+        ]
+      },
+      "properties": {
+        "id": 1535087184,
+        "osm_type": "way",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://udinaturen.dk/facilitet/primitiv-overnatningsplads/?id=865418FC-867C-45D7-91B8-B3D49B26F272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8659109,
+          55.1391473
+        ]
+      },
+      "properties": {
+        "id": 1547152680,
+        "osm_type": "way",
+        "name": "Spejdercentret Rømeregård",
+        "tourism": "camp_site",
+        "website": "https://roemeregaard.dk/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5301741,
+          56.0678839
+        ]
+      },
+      "properties": {
+        "id": 1562480269,
+        "osm_type": "way",
+        "name": "Edens Have",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3959953,
+          55.6133384
+        ]
+      },
+      "properties": {
+        "id": 1566737425,
+        "osm_type": "way",
+        "name": "Vallensbæk Havn",
+        "tourism": "caravan_site",
+        "tents": "no",
+        "website": "https://vhkb.dk/gaestesejlere/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.933409,
+          55.9536345
+        ]
+      },
+      "properties": {
+        "id": 1592915735,
+        "osm_type": "way",
+        "name": "Campingområde under TimeWinder",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4925834,
+          55.8408507
+        ]
+      },
+      "properties": {
+        "id": 1593675629,
+        "osm_type": "way",
+        "name": "Høje Sandbjerg lejren",
+        "tourism": "chalet"
       }
     },
     {
@@ -11293,7 +11615,7 @@
         "name": "Cabinn Hotel",
         "tourism": "hotel",
         "phone": "+45 3329 1900",
-        "website": "https://www.cabinn.com/hoteller-danmark/cabinn-copenhagen/"
+        "website": "https://www.cabinn.com/hotel/cabinn-copenhagen"
       }
     },
     {

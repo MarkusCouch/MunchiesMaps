@@ -21,21 +21,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.7290325,
-          46.6319043
-        ]
-      },
-      "properties": {
-        "id": 3913956931,
-        "osm_type": "node",
-        "name": "Magazin mixt"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           28.015308,
           46.2389025
         ]
@@ -102,7 +87,7 @@
       "properties": {
         "id": 5387627715,
         "osm_type": "node",
-        "name": "Cash Convert Bârlad"
+        "name": "Chilipir Shop Bârlad"
       }
     },
     {
@@ -328,7 +313,7 @@
       "properties": {
         "id": 12092542723,
         "osm_type": "node",
-        "name": "La Doi Pași Unirii",
+        "name": "La Doi Pași",
         "brand": "La Doi Pași",
         "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:00-14:00"
       }
@@ -347,6 +332,361 @@
         "osm_type": "node",
         "name": "La Doi Pași",
         "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7284607,
+          46.6292955
+        ]
+      },
+      "properties": {
+        "id": 14386377901,
+        "osm_type": "node",
+        "name": "Aurocor gară",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "check_date": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7280771,
+          46.6280543
+        ]
+      },
+      "properties": {
+        "id": 14387062902,
+        "osm_type": "node",
+        "name": "Elduti",
+        "check_date": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7273538,
+          46.6284645
+        ]
+      },
+      "properties": {
+        "id": 14387064901,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7275248,
+          46.6284766
+        ]
+      },
+      "properties": {
+        "id": 14387065001,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7285548,
+          46.6264155
+        ]
+      },
+      "properties": {
+        "id": 14387124701,
+        "osm_type": "node",
+        "name": "Los Amigos",
+        "check_date": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7280482,
+          46.6269645
+        ]
+      },
+      "properties": {
+        "id": 14387154702,
+        "osm_type": "node",
+        "name": "Cleopatra",
+        "check_date": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7284441,
+          46.6265545
+        ]
+      },
+      "properties": {
+        "id": 14387155101,
+        "osm_type": "node",
+        "name": "Taviany",
+        "check_date": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7299014,
+          46.6275448
+        ]
+      },
+      "properties": {
+        "id": 14387271101,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7251091,
+          46.6319587
+        ]
+      },
+      "properties": {
+        "id": 14387530103,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7279425,
+          46.6313401
+        ]
+      },
+      "properties": {
+        "id": 14387532104,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7311491,
+          46.6312382
+        ]
+      },
+      "properties": {
+        "id": 14387532402,
+        "osm_type": "node",
+        "name": "Magazin TYMBARK",
+        "check_date": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7261102,
+          46.6311553
+        ]
+      },
+      "properties": {
+        "id": 14387532404,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7296562,
+          46.6279112
+        ]
+      },
+      "properties": {
+        "id": 14387532603,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7302716,
+          46.6304112
+        ]
+      },
+      "properties": {
+        "id": 14387697203,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7260815,
+          46.6291384
+        ]
+      },
+      "properties": {
+        "id": 14388718206,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7232062,
+          46.6307218
+        ]
+      },
+      "properties": {
+        "id": 14388718207,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7195961,
+          46.6429885
+        ]
+      },
+      "properties": {
+        "id": 14388718210,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7346809,
+          46.6319883
+        ]
+      },
+      "properties": {
+        "id": 14388718601,
+        "osm_type": "node",
+        "check_date": "2026-11-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.732308,
+          46.636311
+        ]
+      },
+      "properties": {
+        "id": 14388718702,
+        "osm_type": "node",
+        "name": "Vascar",
+        "check_date": "2026-11-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7252209,
+          46.6303978
+        ]
+      },
+      "properties": {
+        "id": 14388718708,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7329485,
+          46.6377384
+        ]
+      },
+      "properties": {
+        "id": 14388718801,
+        "osm_type": "node",
+        "name": "Bravo",
+        "check_date": "2026-11-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7251808,
+          46.6305064
+        ]
+      },
+      "properties": {
+        "id": 14388719203,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7256931,
+          46.6362824
+        ]
+      },
+      "properties": {
+        "id": 14502306242,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0847885,
+          46.6713264
+        ]
+      },
+      "properties": {
+        "id": 14506018138,
+        "osm_type": "node",
+        "name": "Red Box"
       }
     },
     {

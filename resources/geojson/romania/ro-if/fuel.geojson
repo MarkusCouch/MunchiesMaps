@@ -134,7 +134,7 @@
         "type": "Point",
         "coordinates": [
           26.0063509,
-          44.5226452
+          44.5226426
         ]
       },
       "properties": {
@@ -236,7 +236,8 @@
         "id": 3334249801,
         "osm_type": "node",
         "name": "OMV",
-        "brand": "OMV"
+        "brand": "OMV",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -391,22 +392,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9601167,
-          44.4377816
-        ]
-      },
-      "properties": {
-        "id": 7080689117,
-        "osm_type": "node",
-        "name": "Carrefour",
-        "brand": "Carrefour"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.008206,
           44.5099785
         ]
@@ -499,8 +484,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.942406,
-          44.377724
+          25.9424733,
+          44.3777604
         ]
       },
       "properties": {
@@ -516,8 +501,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.1321755,
-          44.288796
+          26.1321986,
+          44.2887585
         ]
       },
       "properties": {
@@ -610,21 +595,6 @@
         "osm_type": "node",
         "name": "silvicom",
         "opening_hours": "24/7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.2218207,
-          44.4496236
-        ]
-      },
-      "properties": {
-        "id": 9986399917,
-        "osm_type": "node",
-        "name": "CNG GAZ 202208 mam alimentat"
       }
     },
     {
@@ -1048,6 +1018,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.3500699,
+          44.4648788
+        ]
+      },
+      "properties": {
+        "id": 14226266984,
+        "osm_type": "node",
+        "name": "TSV"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.0229245,
+          44.3914831
+        ]
+      },
+      "properties": {
+        "id": 14487346936,
+        "osm_type": "node",
+        "name": "Rompetrol Partener",
+        "opening_hours": "Mo-Su 00:00-24:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.2111748,
           44.4479122
         ]
@@ -1120,7 +1121,8 @@
         "id": 231811751,
         "osm_type": "way",
         "name": "Lukoil",
-        "brand": "Lukoil"
+        "brand": "Lukoil",
+        "opening_hours": "Mo-Su 08:15-22:45"
       }
     },
     {
@@ -1234,7 +1236,8 @@
         "id": 260131473,
         "osm_type": "way",
         "name": "OMV",
-        "brand": "OMV"
+        "brand": "OMV",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -1697,8 +1700,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9716817,
-          44.4130837
+          25.9717121,
+          44.4131016
         ]
       },
       "properties": {

@@ -529,6 +529,51 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.2404201,
+          59.5533453
+        ]
+      },
+      "properties": {
+        "id": 14248689845,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2395081,
+          59.5531573
+        ]
+      },
+      "properties": {
+        "id": 14248689847,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4016107,
+          59.9133023
+        ]
+      },
+      "properties": {
+        "id": 14252986208,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.2712779,
           59.7480469
         ]
@@ -585,7 +630,11 @@
       },
       "properties": {
         "id": 954444405,
-        "osm_type": "way"
+        "osm_type": "way",
+        "access": "yes",
+        "capacity": "4-8",
+        "fee": "no",
+        "check_date": "2026-09-02"
       }
     }
   ]

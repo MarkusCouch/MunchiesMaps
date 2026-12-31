@@ -326,8 +326,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.2298605,
-          45.4412483
+          15.2299255,
+          45.4411519
         ]
       },
       "properties": {
@@ -690,8 +690,10 @@
       "properties": {
         "id": 12089269275,
         "osm_type": "node",
+        "name": "Camping Pri Slapu",
         "tourism": "camp_site",
-        "tents": "yes"
+        "tents": "yes",
+        "check_date": "2026-10-27"
       }
     },
     {
@@ -847,23 +849,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1585638,
-          45.8441623
-        ]
-      },
-      "properties": {
-        "id": 13011268857,
-        "osm_type": "node",
-        "name": "Dolenjc",
-        "tourism": "hotel",
-        "website": "https://www.hotel-dolenjc.si/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.1403164,
           45.5297199
         ]
@@ -887,9 +872,12 @@
       "properties": {
         "id": 180809481,
         "osm_type": "way",
-        "name": "PZA camping POLJE",
-        "tourism": "caravan_site",
-        "website": "https://kamp-polje.si/"
+        "name": "Kamp Polje",
+        "tourism": "camp_site",
+        "opening_hours": "Apr-Sep",
+        "tents": "yes",
+        "website": "https://kamp-polje.si/",
+        "check_date": "2026-10-20"
       }
     },
     {
@@ -1082,8 +1070,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9280123,
-          45.831517
+          14.9279979,
+          45.831525
         ]
       },
       "properties": {
@@ -1331,8 +1319,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8591999,
-          45.6400773
+          14.8591958,
+          45.6400871
         ]
       },
       "properties": {
@@ -1373,8 +1361,10 @@
         "osm_type": "way",
         "name": "Bela krajina",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+3867 30 69 572",
-        "website": "https://www.kamp-podzemelj.si/en/"
+        "website": "https://www.kamp-podzemelj.si/en/",
+        "check_date": "2026-06-26"
       }
     },
     {
@@ -1448,8 +1438,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.2545819,
-          45.460849
+          15.2545861,
+          45.4608518
         ]
       },
       "properties": {
@@ -1625,24 +1615,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1876663,
-          45.4328333
-        ]
-      },
-      "properties": {
-        "id": 943362010,
-        "osm_type": "way",
-        "name": "Šotorišče Damelj",
-        "tourism": "camp_site",
-        "phone": "+38659 98 88 22",
-        "website": "http://td-damelj.si/kamp-v-damlju-dobro-obiskan.html"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.0551834,
           45.494742
         ]
@@ -1731,14 +1703,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.0987026,
-          45.9273963
+          15.0986937,
+          45.927383
         ]
       },
       "properties": {
         "id": 1019935393,
         "osm_type": "way",
-        "name": "Koča Debenec",
+        "name": "Koča \"Plaz\" Debenec",
         "tourism": "alpine_hut"
       }
     },
@@ -1785,7 +1757,9 @@
       "properties": {
         "id": 1083475610,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "Camp Jezero Kočevsko",
+        "tourism": "caravan_site",
+        "check_date": "2026-10-26"
       }
     },
     {
@@ -1817,7 +1791,9 @@
       "properties": {
         "id": 1112577713,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "PZA Portoval",
+        "tourism": "caravan_site",
+        "check_date": "2026-10-20"
       }
     },
     {
@@ -1881,7 +1857,10 @@
       "properties": {
         "id": 1288943483,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "PZA MTB trail center Kocevje",
+        "tourism": "caravan_site",
+        "website": "https://www.kocevsko.com/en/poi/mtb-trail-center-kocevje",
+        "check_date": "2026-10-26"
       }
     },
     {
@@ -1889,7 +1868,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.852713,
+          14.8527119,
           45.6450612
         ]
       },
@@ -2017,6 +1996,41 @@
         "tourism": "chalet",
         "phone": "+386 70 442 309",
         "website": "https://www.kocevsko.com/sl/poi/koca-na-somovi-gori"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0587343,
+          45.9535723
+        ]
+      },
+      "properties": {
+        "id": 1519930270,
+        "osm_type": "way",
+        "name": "PZA Mirna",
+        "tourism": "caravan_site",
+        "tents": "no",
+        "check_date": "2026-10-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.15845,
+          45.844192
+        ]
+      },
+      "properties": {
+        "id": 1535560913,
+        "osm_type": "way",
+        "name": "Hotel Dolenjc",
+        "tourism": "hotel",
+        "website": "https://www.hotel-dolenjc.si/"
       }
     }
   ]

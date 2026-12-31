@@ -33,7 +33,8 @@
         "osm_type": "node",
         "name": "Reima Country Center",
         "tourism": "hotel",
-        "website": "http://jamikeskus.fi/majoitus/hotellireimacountrycenter"
+        "website": "http://jamikeskus.fi/majoitus/hotellireimacountrycenter",
+        "check_date": "2026-07-07"
       }
     },
     {
@@ -170,7 +171,7 @@
         "osm_type": "node",
         "name": "Honkahovi Hotelli ja Ravintola",
         "tourism": "hotel",
-        "phone": "0504136120",
+        "phone": "+358 50 4136120",
         "website": "www.facebook.com/RAVINTOLAHONKAHOVI"
       }
     },
@@ -389,7 +390,7 @@
         "osm_type": "node",
         "name": "Majakkahotelli",
         "tourism": "hotel",
-        "phone": "+358-045-175 0619",
+        "phone": "+358 45 1750619",
         "website": "https://www.kylmapihlaja.com/majakkahotelli.php"
       }
     },
@@ -690,7 +691,7 @@
         "osm_type": "node",
         "name": "Rauhanlaakson Jokimökit",
         "tourism": "apartment",
-        "phone": "0400318398",
+        "phone": "+358 40 0318398",
         "website": "https://rauhanlaakso.johku.com/fi_FI/jokimokit"
       }
     },
@@ -725,7 +726,7 @@
         "osm_type": "node",
         "name": "Yyterin mummula",
         "tourism": "guest_house",
-        "phone": "+358 040 7391007",
+        "phone": "+358 40 7391007",
         "website": "https://www.yyterinmummula.fi/index.html"
       }
     },
@@ -761,7 +762,7 @@
         "osm_type": "node",
         "name": "Purolomat",
         "tourism": "apartment",
-        "phone": "+ 358 414666774",
+        "phone": "+358 41 4666774",
         "website": "https://www.purolomat.net/"
       }
     },
@@ -829,7 +830,7 @@
         "osm_type": "node",
         "name": "Hotelli Lumiainen",
         "tourism": "hotel",
-        "phone": "02 578 8240",
+        "phone": "+358 2 5788240",
         "website": "https://lumiainen.fi/"
       }
     },
@@ -907,6 +908,59 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          21.6518148,
+          61.6699129
+        ]
+      },
+      "properties": {
+        "id": 13971840580,
+        "osm_type": "node",
+        "name": "Lokinpesä majoitus ja leirintäalue",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8737233,
+          61.7871626
+        ]
+      },
+      "properties": {
+        "id": 14270716001,
+        "osm_type": "node",
+        "name": "Maalaistalo Lind",
+        "tourism": "guest_house",
+        "phone": "+35840726 9712",
+        "website": "http://maalaistalolind.fi",
+        "check_date": "2026-10-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1571689,
+          61.1117796
+        ]
+      },
+      "properties": {
+        "id": 14488938678,
+        "osm_type": "node",
+        "name": "Jokisauna",
+        "tourism": "guest_house",
+        "phone": "+358 40 7153505",
+        "website": "https://www.kauttuanjokisauna.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.4724217,
           61.1348447
         ]
@@ -916,7 +970,8 @@
         "osm_type": "way",
         "name": "Poroholman lomakeskus",
         "tourism": "camp_site",
-        "tents": "yes"
+        "tents": "yes",
+        "website": "https://www.poroholma.fi/"
       }
     },
     {
@@ -1038,7 +1093,7 @@
         "name": "Virkistyshotelli Yyteri",
         "tourism": "hotel",
         "opening_hours": "closed",
-        "phone": "(02) 628 5300"
+        "phone": "+358 2 6285300"
       }
     },
     {
@@ -1055,6 +1110,39 @@
         "osm_type": "way",
         "name": "Reposaaren Majoitus",
         "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4703766,
+          61.1354483
+        ]
+      },
+      "properties": {
+        "id": 294740449,
+        "osm_type": "way",
+        "name": "Augustin majatalo",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4707121,
+          61.1339217
+        ]
+      },
+      "properties": {
+        "id": 294740453,
+        "osm_type": "way",
+        "name": "Blomqvistin Taverna",
+        "tourism": "chalet",
+        "website": "https://www.poroholma.fi/"
       }
     },
     {
@@ -1105,6 +1193,7 @@
       "properties": {
         "id": 482280250,
         "osm_type": "way",
+        "name": "Leirintämökki 16",
         "tourism": "chalet"
       }
     },
@@ -1120,6 +1209,7 @@
       "properties": {
         "id": 482280252,
         "osm_type": "way",
+        "name": "Leirintämökki 15",
         "tourism": "chalet"
       }
     },
@@ -1150,6 +1240,7 @@
       "properties": {
         "id": 482280257,
         "osm_type": "way",
+        "name": "Leirintämökki 12",
         "tourism": "chalet"
       }
     },
@@ -1165,6 +1256,7 @@
       "properties": {
         "id": 482280258,
         "osm_type": "way",
+        "name": "Leirintämökki 13",
         "tourism": "chalet"
       }
     },
@@ -1195,6 +1287,7 @@
       "properties": {
         "id": 482280263,
         "osm_type": "way",
+        "name": "Leirintämökki 17",
         "tourism": "chalet"
       }
     },
@@ -1210,6 +1303,7 @@
       "properties": {
         "id": 482280265,
         "osm_type": "way",
+        "name": "Leirintämökki 14",
         "tourism": "chalet"
       }
     },
@@ -1325,8 +1419,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6720992,
-          61.5748979
+          21.6721005,
+          61.5748715
         ]
       },
       "properties": {
@@ -1340,8 +1434,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6668714,
-          61.5736199
+          21.6669171,
+          61.5735988
         ]
       },
       "properties": {
@@ -1355,8 +1449,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6600432,
-          61.5745595
+          21.6600593,
+          61.5745382
         ]
       },
       "properties": {
@@ -1370,8 +1464,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6644913,
-          61.5759238
+          21.6645001,
+          61.5758961
         ]
       },
       "properties": {
@@ -1385,8 +1479,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6632841,
-          61.5721567
+          21.663293,
+          61.5721433
         ]
       },
       "properties": {
@@ -1400,8 +1494,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6614197,
-          61.5720444
+          21.6614196,
+          61.5720179
         ]
       },
       "properties": {
@@ -1415,8 +1509,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6594015,
-          61.5787568
+          21.659431,
+          61.5787361
         ]
       },
       "properties": {
@@ -1430,8 +1524,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6570396,
-          61.5793809
+          21.6570551,
+          61.5793567
         ]
       },
       "properties": {
@@ -1445,8 +1539,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6547823,
-          61.5801703
+          21.6547951,
+          61.5801453
         ]
       },
       "properties": {
@@ -1970,6 +2064,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.1104043,
+          61.3365197
+        ]
+      },
+      "properties": {
+        "id": 1077045033,
+        "osm_type": "way",
+        "name": "Pato",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.7989443,
           61.8900589
         ]
@@ -2074,8 +2184,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.5921215,
-          62.1713994
+          22.5921045,
+          62.1713929
         ]
       },
       "properties": {
@@ -2186,8 +2296,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.4261558,
-          62.0263058
+          22.4261554,
+          62.0262332
         ]
       },
       "properties": {
@@ -2292,7 +2402,7 @@
         "name": "Kirjurin Leirintä",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "0406788277",
+        "phone": "+358 40 6788277",
         "website": "https://www.kirjurinleirinta.fi/fi"
       }
     },
@@ -2334,6 +2444,579 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          21.4727908,
+          61.13396
+        ]
+      },
+      "properties": {
+        "id": 1534076442,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4721016,
+          61.1341201
+        ]
+      },
+      "properties": {
+        "id": 1534076443,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4717707,
+          61.1341327
+        ]
+      },
+      "properties": {
+        "id": 1534076444,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4731729,
+          61.1338559
+        ]
+      },
+      "properties": {
+        "id": 1534076445,
+        "osm_type": "way",
+        "name": "Rivitalo",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4735737,
+          61.1339049
+        ]
+      },
+      "properties": {
+        "id": 1534076446,
+        "osm_type": "way",
+        "name": "Hirsitalo",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5317932,
+          61.5614543
+        ]
+      },
+      "properties": {
+        "id": 1555658632,
+        "osm_type": "way",
+        "name": "Keisarinpankki 1",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5314822,
+          61.5611855
+        ]
+      },
+      "properties": {
+        "id": 1555658667,
+        "osm_type": "way",
+        "name": "Keisarinpankki 3",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5321975,
+          61.5611837
+        ]
+      },
+      "properties": {
+        "id": 1555658670,
+        "osm_type": "way",
+        "name": "Keisarinpankki 2",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5316707,
+          61.5609312
+        ]
+      },
+      "properties": {
+        "id": 1555658702,
+        "osm_type": "way",
+        "name": "Keisarinpankki 4",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5320198,
+          61.5606997
+        ]
+      },
+      "properties": {
+        "id": 1555658727,
+        "osm_type": "way",
+        "name": "Keisarinpankki 5",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5331563,
+          61.5606242
+        ]
+      },
+      "properties": {
+        "id": 1555658745,
+        "osm_type": "way",
+        "name": "Hiekkalinna 20",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5323182,
+          61.5605089
+        ]
+      },
+      "properties": {
+        "id": 1555658752,
+        "osm_type": "way",
+        "name": "Hiekkalinna 6",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.533444,
+          61.560402
+        ]
+      },
+      "properties": {
+        "id": 1555658767,
+        "osm_type": "way",
+        "name": "Hiekkalinna 21",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5329067,
+          61.5604227
+        ]
+      },
+      "properties": {
+        "id": 1555658785,
+        "osm_type": "way",
+        "name": "Perinnemökki 9",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5326854,
+          61.559999
+        ]
+      },
+      "properties": {
+        "id": 1555658810,
+        "osm_type": "way",
+        "name": "Hiekkalinna 8",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5328214,
+          61.5597137
+        ]
+      },
+      "properties": {
+        "id": 1555658845,
+        "osm_type": "way",
+        "name": "Hiekkalinna 10",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5331219,
+          61.5594123
+        ]
+      },
+      "properties": {
+        "id": 1555658897,
+        "osm_type": "way",
+        "name": "Hiekkalinna 11",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.533715,
+          61.559361
+        ]
+      },
+      "properties": {
+        "id": 1555658909,
+        "osm_type": "way",
+        "name": "Hiekkalinna 12",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5332751,
+          61.5591753
+        ]
+      },
+      "properties": {
+        "id": 1555658940,
+        "osm_type": "way",
+        "name": "Hiekkalinna 13",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5358954,
+          61.5591064
+        ]
+      },
+      "properties": {
+        "id": 1555658967,
+        "osm_type": "way",
+        "name": "Havulinna 22",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5353338,
+          61.5590735
+        ]
+      },
+      "properties": {
+        "id": 1555658968,
+        "osm_type": "way",
+        "name": "Havulinna 26",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5336862,
+          61.5590005
+        ]
+      },
+      "properties": {
+        "id": 1555658969,
+        "osm_type": "way",
+        "name": "Hiekkalinna 14",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5327155,
+          61.5587321
+        ]
+      },
+      "properties": {
+        "id": 1555658998,
+        "osm_type": "way",
+        "name": "Hiekkalinna 16",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5361432,
+          61.5588342
+        ]
+      },
+      "properties": {
+        "id": 1555659005,
+        "osm_type": "way",
+        "name": "Havulinna 23",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5355525,
+          61.5587556
+        ]
+      },
+      "properties": {
+        "id": 1555659018,
+        "osm_type": "way",
+        "name": "Havulinna 27",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5324795,
+          61.5585365
+        ]
+      },
+      "properties": {
+        "id": 1555659031,
+        "osm_type": "way",
+        "name": "Hiekkalinna 17",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5362562,
+          61.5585954
+        ]
+      },
+      "properties": {
+        "id": 1555659044,
+        "osm_type": "way",
+        "name": "Havulinna 24",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5357475,
+          61.5585274
+        ]
+      },
+      "properties": {
+        "id": 1555659055,
+        "osm_type": "way",
+        "name": "Havulinna 28",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5366074,
+          61.5583731
+        ]
+      },
+      "properties": {
+        "id": 1555659079,
+        "osm_type": "way",
+        "name": "Havulinna 25",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5325682,
+          61.5582009
+        ]
+      },
+      "properties": {
+        "id": 1555659081,
+        "osm_type": "way",
+        "name": "Keisarinpankki 18",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5331335,
+          61.5581742
+        ]
+      },
+      "properties": {
+        "id": 1555659088,
+        "osm_type": "way",
+        "name": "Keisarinpankki 15",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5345572,
+          61.5581845
+        ]
+      },
+      "properties": {
+        "id": 1555659095,
+        "osm_type": "way",
+        "name": "Villa Hygge",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5358794,
+          61.5582292
+        ]
+      },
+      "properties": {
+        "id": 1555659097,
+        "osm_type": "way",
+        "name": "Havulinna 29",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5334925,
+          61.5580646
+        ]
+      },
+      "properties": {
+        "id": 1555659114,
+        "osm_type": "way",
+        "name": "Keisarinpankki 19",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5325914,
+          61.5602437
+        ]
+      },
+      "properties": {
+        "id": 1567616886,
+        "osm_type": "way",
+        "name": "Perinnemökki 7",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5282358,
+          61.5597201
+        ]
+      },
+      "properties": {
+        "id": 1567617340,
+        "osm_type": "way",
+        "name": "Villa Meriheinä",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.2342418,
           60.9913154
         ]
@@ -2341,7 +3024,7 @@
       "properties": {
         "id": 7524432,
         "osm_type": "relation",
-        "name": "Sierravuori Caravan",
+        "name": "Sieravuori Caravan",
         "tourism": "caravan_site"
       }
     }

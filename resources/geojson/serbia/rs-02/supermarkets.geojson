@@ -196,8 +196,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.389747,
-          45.3606059
+          20.3897229,
+          45.3607077
         ]
       },
       "properties": {
@@ -230,8 +230,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.4005223,
-          45.3706193
+          20.4003771,
+          45.3705715
         ]
       },
       "properties": {
@@ -272,7 +272,8 @@
         "id": 12118446055,
         "osm_type": "node",
         "name": "Maxi",
-        "brand": "Maxi"
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-15:00"
       }
     },
     {
@@ -280,8 +281,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.3826271,
-          45.3836275
+          20.3827128,
+          45.3837458
         ]
       },
       "properties": {
@@ -290,6 +291,101 @@
         "name": "Maxi",
         "brand": "Maxi",
         "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1338538,
+          45.5959997
+        ]
+      },
+      "properties": {
+        "id": 13811375660,
+        "osm_type": "node",
+        "name": "IDEA",
+        "brand": "IDEA",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1331812,
+          45.5974813
+        ]
+      },
+      "properties": {
+        "id": 13811375662,
+        "osm_type": "node",
+        "name": "Univerexport",
+        "brand": "Univerexport",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3746764,
+          45.2087374
+        ]
+      },
+      "properties": {
+        "id": 14145451701,
+        "osm_type": "node",
+        "name": "PerSu",
+        "opening_hours": "Mo-Su 06:30-21:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.550805,
+          45.4849534
+        ]
+      },
+      "properties": {
+        "id": 14415522979,
+        "osm_type": "node",
+        "name": "PerSu supermarket"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5490609,
+          45.4862767
+        ]
+      },
+      "properties": {
+        "id": 14415626019,
+        "osm_type": "node",
+        "name": "Poljоprivredna prodavnica \"Agrosučević\""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5492565,
+          45.4857621
+        ]
+      },
+      "properties": {
+        "id": 14415626663,
+        "osm_type": "node",
+        "name": "Gomex supermarket"
       }
     },
     {

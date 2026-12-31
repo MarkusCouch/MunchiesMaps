@@ -22,8 +22,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9285363,
-          46.5103923
+          26.9283335,
+          46.5103654
         ]
       },
       "properties": {
@@ -256,8 +256,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.8965337,
-          46.565437
+          26.8965458,
+          46.5654259
         ]
       },
       "properties": {
@@ -287,7 +287,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9126921,
+          26.9127386,
           46.5620023
         ]
       },
@@ -303,7 +303,7 @@
         "type": "Point",
         "coordinates": [
           26.9171415,
-          46.5651255
+          46.5651474
         ]
       },
       "properties": {
@@ -335,7 +335,7 @@
         "type": "Point",
         "coordinates": [
           26.9124443,
-          46.5638705
+          46.5638601
         ]
       },
       "properties": {
@@ -350,8 +350,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9124268,
-          46.5646573
+          26.9124573,
+          46.5646586
         ]
       },
       "properties": {
@@ -365,14 +365,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9189931,
-          46.5349584
+          26.9190275,
+          46.5349611
         ]
       },
       "properties": {
         "id": 10607650199,
         "osm_type": "node",
-        "name": "Inan patiserie"
+        "name": "Inan Republicii",
+        "opening_hours": "Mo-Fr 07:00-19:00; Sa 07:00-15:00; Su 08:00-14:00"
       }
     },
     {
@@ -398,8 +399,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.6190313,
-          46.2067663
+          26.6188543,
+          46.2067774
         ]
       },
       "properties": {
@@ -567,7 +568,8 @@
       "properties": {
         "id": 13057907490,
         "osm_type": "node",
-        "name": "Inan"
+        "name": "Inan Piață 2",
+        "opening_hours": "Mo-Fr 06:00-18:00; Sa 07:00-15:00, Su 08:00-13:00"
       }
     },
     {
@@ -632,6 +634,382 @@
         "name": "Luca",
         "brand": "Luca",
         "opening_hours": "Mo-Fr 06:30-20:00; Sa-Su 07:30-19:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7751253,
+          46.2557124
+        ]
+      },
+      "properties": {
+        "id": 13906651084,
+        "osm_type": "node",
+        "name": "Fornetti",
+        "brand": "Fornetti"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6104038,
+          46.2800246
+        ]
+      },
+      "properties": {
+        "id": 14105647747,
+        "osm_type": "node",
+        "name": "Unique Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6077629,
+          46.2809052
+        ]
+      },
+      "properties": {
+        "id": 14107267147,
+        "osm_type": "node",
+        "name": "Selm Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.608681,
+          46.2805667
+        ]
+      },
+      "properties": {
+        "id": 14107280770,
+        "osm_type": "node",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6101281,
+          46.2803695
+        ]
+      },
+      "properties": {
+        "id": 14107317047,
+        "osm_type": "node",
+        "name": "La Covrigi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6100684,
+          46.2802524
+        ]
+      },
+      "properties": {
+        "id": 14115686601,
+        "osm_type": "node",
+        "name": "Panimon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9226035,
+          46.5626414
+        ]
+      },
+      "properties": {
+        "id": 14214113925,
+        "osm_type": "node",
+        "name": "Le Premier",
+        "brand": "Le Premier",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9283428,
+          46.5100515
+        ]
+      },
+      "properties": {
+        "id": 14214449001,
+        "osm_type": "node",
+        "name": "BRU Urban Coffee",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9151274,
+          46.5679104
+        ]
+      },
+      "properties": {
+        "id": 14214649625,
+        "osm_type": "node",
+        "name": "Inan Piață 3",
+        "opening_hours": "Mo-Fr 06:00-18:00; Sa 06:00-15:00, Su 07:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9165135,
+          46.5702506
+        ]
+      },
+      "properties": {
+        "id": 14214649626,
+        "osm_type": "node",
+        "name": "Inan Unirii"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9126146,
+          46.5882467
+        ]
+      },
+      "properties": {
+        "id": 14214649627,
+        "osm_type": "node",
+        "name": "Inan Supermarket",
+        "opening_hours": "Mo-Su 07:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9094564,
+          46.5827766
+        ]
+      },
+      "properties": {
+        "id": 14214649630,
+        "osm_type": "node",
+        "name": "Inan Nord",
+        "opening_hours": "Mo-Th 06:00-20:00; Sa 06:00-19:00; Su 08:00-18:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9110383,
+          46.5521779
+        ]
+      },
+      "properties": {
+        "id": 14214649635,
+        "osm_type": "node",
+        "name": "Inan Carpați",
+        "opening_hours": "Mo-Fr 07:00-19:00; Sa 07:00-17:00, Su 08:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9173954,
+          46.5398014
+        ]
+      },
+      "properties": {
+        "id": 14214649640,
+        "osm_type": "node",
+        "name": "Inan Narcisa",
+        "opening_hours": "Mo-Fr 07:00-18:00; Sa 07:00-14:00; Su 08:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9179265,
+          46.5641703
+        ]
+      },
+      "properties": {
+        "id": 14235943547,
+        "osm_type": "node",
+        "name": "MAU Cafe",
+        "opening_hours": "Mo-Fr 07:00-17:00; Sa 07:00- 14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9125228,
+          46.5636144
+        ]
+      },
+      "properties": {
+        "id": 14372208947,
+        "osm_type": "node",
+        "name": "Lot"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9226144,
+          46.5625957
+        ]
+      },
+      "properties": {
+        "id": 14401743107,
+        "osm_type": "node",
+        "name": "Fornetti",
+        "brand": "Fornetti"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9084698,
+          46.5679922
+        ]
+      },
+      "properties": {
+        "id": 14401824802,
+        "osm_type": "node",
+        "name": "ritual coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8957998,
+          46.5662702
+        ]
+      },
+      "properties": {
+        "id": 14401877901,
+        "osm_type": "node",
+        "name": "RURU Coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8951062,
+          46.5660711
+        ]
+      },
+      "properties": {
+        "id": 14401909701,
+        "osm_type": "node",
+        "name": "Express Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8950068,
+          46.5661799
+        ]
+      },
+      "properties": {
+        "id": 14401918501,
+        "osm_type": "node",
+        "name": "La Strada Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8957261,
+          46.5654819
+        ]
+      },
+      "properties": {
+        "id": 14401929701,
+        "osm_type": "node",
+        "name": "La Strada Simigerie"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.911683,
+          46.5553055
+        ]
+      },
+      "properties": {
+        "id": 14411900532,
+        "osm_type": "node",
+        "name": "Luca",
+        "brand": "Luca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9111932,
+          46.5556468
+        ]
+      },
+      "properties": {
+        "id": 14411900544,
+        "osm_type": "node",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes"
       }
     },
     {

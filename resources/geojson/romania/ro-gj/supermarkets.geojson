@@ -428,8 +428,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.3962917,
-          44.8848554
+          23.396147,
+          44.8849534
         ]
       },
       "properties": {
@@ -437,7 +437,7 @@
         "osm_type": "node",
         "name": "Profi",
         "brand": "Profi",
-        "opening_hours": "Mo-Sa 07:00-22:00; Su 08:00-21:00"
+        "opening_hours": "Mo-Sa 07:00-22:00; Su 07:00-21:00"
       }
     },
     {
@@ -581,8 +581,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.3819854,
-          45.1780381
+          23.3819251,
+          45.1779577
         ]
       },
       "properties": {
@@ -765,6 +765,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.5980163,
+          45.0189308
+        ]
+      },
+      "properties": {
+        "id": 13905029952,
+        "osm_type": "node",
+        "name": "Profi Loco",
+        "brand": "Profi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2928466,
+          44.7977295
+        ]
+      },
+      "properties": {
+        "id": 13906752246,
+        "osm_type": "node",
+        "name": "Profi Loco",
+        "brand": "Profi",
+        "opening_hours": "Mo-Sa 07:00-22:00; Su 08:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.2647952,
           45.0269834
         ]
@@ -842,14 +875,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.9713681,
-          44.8067277
+          22.9713205,
+          44.8066994
         ]
       },
       "properties": {
         "id": 581153666,
         "osm_type": "way",
-        "name": "Supermarket PENNY"
+        "name": "Penny",
+        "brand": "Penny"
       }
     },
     {
@@ -864,7 +898,7 @@
       "properties": {
         "id": 1091697024,
         "osm_type": "way",
-        "name": "PENNY",
+        "name": "Penny",
         "brand": "Penny"
       }
     },

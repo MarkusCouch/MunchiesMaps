@@ -73,15 +73,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3510345,
-          44.5644743
+          27.3564231,
+          44.5607745
         ]
       },
       "properties": {
-        "id": 8445712117,
+        "id": 14342717989,
         "osm_type": "node",
-        "name": "MATACHE",
-        "cuisine": "regional",
         "chain": "unknown"
       }
     },
@@ -90,16 +88,68 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3597864,
-          44.5666338
+          27.3557128,
+          44.560333
         ]
       },
       "properties": {
-        "id": 254256272,
-        "osm_type": "way",
-        "name": "Soviet Union",
-        "cuisine": "russian",
+        "id": 14342717991,
+        "osm_type": "node",
+        "name": "Istanbul Fast Food",
         "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.358446,
+          44.567147
+        ]
+      },
+      "properties": {
+        "id": 14345469031,
+        "osm_type": "node",
+        "name": "GudFoodTime",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3583587,
+          44.5668907
+        ]
+      },
+      "properties": {
+        "id": 14345469032,
+        "osm_type": "node",
+        "name": "M&V FAST FOOD",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3849235,
+          44.5668983
+        ]
+      },
+      "properties": {
+        "id": 254236976,
+        "osm_type": "way",
+        "name": "Burger King",
+        "brand": "Burger King",
+        "opening_hours": "Mo-Su 10:00-23:00",
+        "website": "https://burgerking.ro/",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
+        "chain": "burger_king"
       }
     },
     {
@@ -140,6 +190,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.3589681,
+          44.5613725
+        ]
+      },
+      "properties": {
+        "id": 1136041336,
+        "osm_type": "way",
+        "name": "Burgero",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.3493518,
           44.5614763
         ]
@@ -151,6 +217,22 @@
         "brand": "KFC",
         "brand:wikidata": "Q524757",
         "cuisine": "chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3581039,
+          44.5618132
+        ]
+      },
+      "properties": {
+        "id": 1574811335,
+        "osm_type": "way",
+        "name": "Burgero",
         "chain": "unknown"
       }
     }

@@ -13,9 +13,9 @@
       "properties": {
         "id": 198297973,
         "osm_type": "node",
-        "name": "Clarion Collection Grimstad",
+        "name": "Home Hotel Grimstad",
         "tourism": "hotel",
-        "website": "https://www.strawberryhotels.com/hotels/norway/grimstad/clarion-collection-hotel-grimstad/",
+        "website": "https://www.strawberryhotels.com/hotels/norway/grimstad/home-hotel-grimstad/",
         "check_date": "2024-07-26"
       }
     },
@@ -196,15 +196,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.9472604,
-          58.9579125
+          6.947362,
+          58.9578957
         ]
       },
       "properties": {
         "id": 667115944,
         "osm_type": "node",
         "name": "Sirdal Høyfjellshotell",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "phone": "+47 38 37 74 00",
+        "website": "https://hotelsirdal.no/"
       }
     },
     {
@@ -423,7 +425,7 @@
         "osm_type": "node",
         "name": "Ljosland Fjellstove",
         "tourism": "alpine_hut",
-        "phone": "004797658000",
+        "phone": "+47 97 65 80 00",
         "website": "http://www.facebook.com/Fjellstova"
       }
     },
@@ -459,7 +461,8 @@
         "id": 1363069719,
         "osm_type": "node",
         "name": "Rederiet Hotell",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-27"
       }
     },
     {
@@ -643,7 +646,7 @@
         "osm_type": "node",
         "name": "Lycke Gård",
         "tourism": "chalet",
-        "website": "http://www.lyckegard.no/"
+        "website": "https://lyckegard.no/"
       }
     },
     {
@@ -892,6 +895,7 @@
         "osm_type": "node",
         "name": "Bornes Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+47 38 15 35 98",
         "website": "https://www.bornescamping.no/"
       }
@@ -966,25 +970,6 @@
         "tourism": "camp_site",
         "phone": "+47 37 93 01 63",
         "website": "https://www.evjetun.no/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.775991,
-          58.575184
-        ]
-      },
-      "properties": {
-        "id": 3663314618,
-        "osm_type": "node",
-        "name": "Fennefoss Camping og Hytteutleie",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "phone": "+47 417 39 992",
-        "website": "https://www.fennefosscamping.com/"
       }
     },
     {
@@ -1185,7 +1170,7 @@
         "name": "Lyngdal Campingpark",
         "tourism": "camp_site",
         "phone": "+47 922 95 707;+47 38 34 30 30",
-        "website": "http://www.lyngdalcamp.no"
+        "website": "https://www.lyngdalcamp.no/"
       }
     },
     {
@@ -1574,8 +1559,8 @@
         "id": 4350050883,
         "osm_type": "node",
         "name": "Mones Feriesenter",
-        "tourism": "apartment",
-        "phone": "38264900",
+        "tourism": "chalet",
+        "phone": "+47 38 26 49 00",
         "website": "https://www.mones-feriesenter.no/"
       }
     },
@@ -1694,21 +1679,6 @@
         "name": "Hovdestøylen",
         "tourism": "hotel",
         "website": "https://hovdestoylen.com"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.8234987,
-          58.0747668
-        ]
-      },
-      "properties": {
-        "id": 4787897595,
-        "osm_type": "node",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -1963,7 +1933,7 @@
         "osm_type": "node",
         "name": "HI Åpta",
         "tourism": "hostel",
-        "phone": "40415165",
+        "phone": "+47 40 41 51 65",
         "website": "https://www.hihostels.no/no/hostels/hi-apta"
       }
     },
@@ -2118,8 +2088,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.8455284,
-          58.4419385
+          8.8467677,
+          58.4425482
         ]
       },
       "properties": {
@@ -2232,22 +2202,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.2323859,
-          58.7211072
-        ]
-      },
-      "properties": {
-        "id": 6695813219,
-        "osm_type": "node",
-        "name": "Det Lille Hotel Risør",
-        "tourism": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.2657188,
           58.7571738
         ]
@@ -2273,7 +2227,7 @@
         "osm_type": "node",
         "name": "Grimstad Vertshus",
         "tourism": "guest_house",
-        "website": "http://www.grimstad-vertshus.no"
+        "website": "https://www.grimstad-vertshus.no/"
       }
     },
     {
@@ -2777,7 +2731,8 @@
         "id": 6697969904,
         "osm_type": "node",
         "name": "Grønningen fyr",
-        "tourism": "chalet"
+        "tourism": "chalet",
+        "check_date": "2026-08-01"
       }
     },
     {
@@ -3534,6 +3489,122 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.1692864,
+          59.0022269
+        ]
+      },
+      "properties": {
+        "id": 13910099320,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3755283,
+          58.2533183
+        ]
+      },
+      "properties": {
+        "id": 13936403101,
+        "osm_type": "node",
+        "name": "Dovre Parkering",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0722445,
+          58.1324389
+        ]
+      },
+      "properties": {
+        "id": 14019556301,
+        "osm_type": "node",
+        "name": "Sherpahytta",
+        "tourism": "alpine_hut",
+        "opening_hours": "24/7",
+        "website": "https://eragder.no/finn-hytte/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.9948335,
+          58.143975
+        ]
+      },
+      "properties": {
+        "id": 14020831601,
+        "osm_type": "node",
+        "name": "Thon Hotel Norge",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3776639,
+          58.2500542
+        ]
+      },
+      "properties": {
+        "id": 14090204601,
+        "osm_type": "node",
+        "name": "Bakerigården Hotel",
+        "tourism": "hotel",
+        "phone": "+4722120145",
+        "website": "http://www.bakerigaarden.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5739386,
+          58.3382041
+        ]
+      },
+      "properties": {
+        "id": 14211229615,
+        "osm_type": "node",
+        "name": "Comfort Hotel Grimstad",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2317535,
+          58.719966
+        ]
+      },
+      "properties": {
+        "id": 14345098344,
+        "osm_type": "node",
+        "name": "Kragsgate Suitene - Det Lille Hotel",
+        "tourism": "hotel",
+        "website": "https://www.detlillehotel.no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.5802072,
           58.2211386
         ]
@@ -3727,8 +3798,9 @@
       "properties": {
         "id": 142848002,
         "osm_type": "way",
-        "name": "Tollboden - Det Lille Hotel",
+        "name": "Det Lille Hotel - Tollboden",
         "tourism": "hotel",
+        "phone": "+4737151495",
         "website": "https://detlillehotel.no/"
       }
     },
@@ -3755,8 +3827,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.4891581,
-          58.263199
+          8.4892458,
+          58.2629594
         ]
       },
       "properties": {
@@ -3764,6 +3836,7 @@
         "osm_type": "way",
         "name": "Breivik Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+47 37 04 84 18"
       }
     },
@@ -3844,7 +3917,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.0682452,
+          9.0681712,
           58.7262369
         ]
       },
@@ -3871,6 +3944,7 @@
         "osm_type": "way",
         "name": "Lomsesanden Familiecamping",
         "tourism": "camp_site",
+        "tents": "yes",
         "contact:phone": "+47 404 07 330",
         "website": "https://lomsesanden.no/"
       }
@@ -3958,7 +4032,8 @@
         "name": "Korshamn Rorbuer",
         "tourism": "apartment",
         "phone": "+4792228215",
-        "website": "https://korshamn.com/korshamn-rorbuer"
+        "website": "https://korshamn.com/korshamn-rorbuer",
+        "check_date": "2026-09-11"
       }
     },
     {
@@ -4383,7 +4458,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+47 919 19 307",
-        "website": "http://www.oddencamping.no",
+        "website": "https://oddencamping.no/",
         "check_date": "2024-08-18"
       }
     },
@@ -4644,7 +4719,7 @@
         "tourism": "caravan_site",
         "tents": "yes",
         "phone": "+47 37 04 74 67",
-        "website": "http://www.bagatell-camping.no"
+        "website": "https://www.bagatell-camping.no/"
       }
     },
     {
@@ -4964,7 +5039,7 @@
         "name": "Dølen Hotel",
         "tourism": "hotel",
         "website": "https://dolenhotel.no",
-        "check_date": "2024-07-08"
+        "check_date": "2026-07-24"
       }
     },
     {
@@ -4979,7 +5054,11 @@
       "properties": {
         "id": 662530484,
         "osm_type": "way",
-        "tourism": "camp_site"
+        "name": "Fennefoss Camping og Hytteutleie",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+47 417 39 992",
+        "website": "https://www.fennefosscamping.com/"
       }
     },
     {
@@ -5089,6 +5168,38 @@
         "id": 715887269,
         "osm_type": "way",
         "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.355768,
+          58.7892755
+        ]
+      },
+      "properties": {
+        "id": 732639043,
+        "osm_type": "way",
+        "name": "Ljosland Fjellstove",
+        "tourism": "hotel",
+        "website": "https://fjellstova.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.0002303,
+          58.1564859
+        ]
+      },
+      "properties": {
+        "id": 769731468,
+        "osm_type": "way",
+        "tourism": "apartment"
       }
     },
     {
@@ -6037,8 +6148,9 @@
       "properties": {
         "id": 918391914,
         "osm_type": "way",
-        "name": "Konsulatet - Det Lille Hotel",
-        "tourism": "chalet"
+        "name": "Konsulatet",
+        "tourism": "chalet",
+        "phone": "+4795108219"
       }
     },
     {
@@ -6250,6 +6362,7 @@
         "osm_type": "way",
         "name": "Egenes Camping, Ferie og Fritidssenter",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+47 38 32 0148",
         "website": "http://www.egenescamping.no/"
       }
@@ -6350,7 +6463,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          7.1516372,
+          7.1516373,
           58.039811
         ]
       },
@@ -6359,7 +6472,7 @@
         "osm_type": "relation",
         "name": "Lindesnes Havhotell",
         "tourism": "hotel",
-        "phone": "38600800"
+        "phone": "+47 38 60 08 00"
       }
     },
     {

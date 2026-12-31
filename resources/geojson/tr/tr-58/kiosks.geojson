@@ -542,8 +542,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.9803823,
-          39.7601206
+          36.9804056,
+          39.7601538
         ]
       },
       "properties": {
@@ -730,6 +730,21 @@
         "id": 13448051170,
         "osm_type": "node",
         "name": "Bim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.9813531,
+          39.7609418
+        ]
+      },
+      "properties": {
+        "id": 14247994634,
+        "osm_type": "node",
+        "name": "Hizmet Market"
       }
     },
     {

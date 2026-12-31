@@ -382,7 +382,7 @@
       "properties": {
         "id": 9798172015,
         "osm_type": "node",
-        "name": "(unavailable off-season)"
+        "seasonal": "yes"
       }
     },
     {
@@ -999,6 +999,35 @@
       },
       "properties": {
         "id": 12330438467,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7250242,
+          37.3215688
+        ]
+      },
+      "properties": {
+        "id": 14025324728,
+        "osm_type": "node",
+        "name": "Barutlu Su Mehmet Erkal Çeşmesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5244073,
+          37.6598732
+        ]
+      },
+      "properties": {
+        "id": 14405431922,
         "osm_type": "node"
       }
     }

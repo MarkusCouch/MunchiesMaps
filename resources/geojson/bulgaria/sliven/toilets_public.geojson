@@ -91,6 +91,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.9959743,
+          42.5445928
+        ]
+      },
+      "properties": {
+        "id": 14073408678,
+        "osm_type": "node",
+        "name": "WC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.8967655,
           42.700846
         ]
@@ -105,12 +120,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3063288,
-          42.6810894
+          26.3081035,
+          42.6812111
         ]
       },
       "properties": {
-        "id": 630273411,
+        "id": 1364985570,
         "osm_type": "way",
         "access": "yes"
       }

@@ -29,7 +29,8 @@
         "id": 6733402238,
         "osm_type": "node",
         "name": "Καταφύγιο ΕΟΣ Κοζάνης",
-        "shelter_type": "weather_shelter"
+        "shelter_type": "weather_shelter",
+        "capacity": "39"
       }
     },
     {
@@ -312,7 +313,26 @@
         "id": 13424538366,
         "osm_type": "node",
         "name": "Καταφύγιο Ορειβατικού Συλλόγου Βελβεντού",
-        "shelter_type": "weather_shelter"
+        "shelter_type": "weather_shelter",
+        "capacity": "40"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.87376,
+          40.4594082
+        ]
+      },
+      "properties": {
+        "id": 918440753,
+        "osm_type": "way",
+        "name": "Κιόσκι Ξενώνα",
+        "access": "yes",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
       }
     },
     {

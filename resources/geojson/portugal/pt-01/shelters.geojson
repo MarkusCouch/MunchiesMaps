@@ -47,37 +47,6 @@
         "osm_type": "way",
         "shelter_type": "weather_shelter"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.288991,
-          40.9542969
-        ]
-      },
-      "properties": {
-        "id": 836823600,
-        "osm_type": "way",
-        "name": "Coreto de São Mamede",
-        "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.2744138,
-          40.867683
-        ]
-      },
-      "properties": {
-        "id": 849474306,
-        "osm_type": "way",
-        "shelter_type": "weather_shelter"
-      }
     }
   ]
 }

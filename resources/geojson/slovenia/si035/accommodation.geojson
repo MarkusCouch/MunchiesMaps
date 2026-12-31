@@ -14,7 +14,8 @@
         "id": 4290472592,
         "osm_type": "node",
         "name": "Domačija Paternoster",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "phone": "+386 41 218 457"
       }
     },
     {
@@ -328,6 +329,23 @@
         "osm_type": "way",
         "name": "Gostišče Prenočišča Kimovec",
         "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1399769,
+          46.1227969
+        ]
+      },
+      "properties": {
+        "id": 1508905317,
+        "osm_type": "way",
+        "name": "Chalet Zasavka",
+        "tourism": "chalet",
+        "website": "https://www.chalet-zasavka.com/"
       }
     }
   ]

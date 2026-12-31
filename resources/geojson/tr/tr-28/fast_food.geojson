@@ -64,6 +64,24 @@
         "osm_type": "node",
         "chain": "unknown"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3897839,
+          40.9178642
+        ]
+      },
+      "properties": {
+        "id": 14244099733,
+        "osm_type": "node",
+        "name": "Türkişi Döner",
+        "phone": "+905462869628",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
     }
   ]
 }

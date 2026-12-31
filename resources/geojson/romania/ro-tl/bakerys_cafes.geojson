@@ -6,8 +6,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.2341012,
-          45.1896458
+          28.2341604,
+          45.1897306
         ]
       },
       "properties": {
@@ -15,7 +15,7 @@
         "osm_type": "node",
         "name": "Angelo",
         "opening_hours": "Mo-Sa 06:30-21:00",
-        "outdoor_seating": "no"
+        "outdoor_seating": "yes"
       }
     },
     {
@@ -30,22 +30,6 @@
       "properties": {
         "id": 3078964790,
         "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          29.5904841,
-          44.8954949
-        ]
-      },
-      "properties": {
-        "id": 6592825205,
-        "osm_type": "node",
-        "name": "Brutărie",
-        "opening_hours": "Mo-Sa 07:00-16:00;Su 07:00-13:00"
       }
     },
     {
@@ -191,8 +175,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.8015611,
-          45.1797103
+          28.8015343,
+          45.1796054
         ]
       },
       "properties": {
@@ -200,22 +184,6 @@
         "osm_type": "node",
         "name": "Casel",
         "opening_hours": "Mo-Su 08:00-00:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          29.5944319,
-          44.8979827
-        ]
-      },
-      "properties": {
-        "id": 13539934440,
-        "osm_type": "node",
-        "name": "Todi Cari",
-        "opening_hours": "Mo-Su 08:00-22:00"
       }
     },
     {
@@ -231,6 +199,23 @@
         "id": 13539934493,
         "osm_type": "node",
         "name": "Delta Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.5906202,
+          44.895478
+        ]
+      },
+      "properties": {
+        "id": 344095241,
+        "osm_type": "way",
+        "name": "Brutăria Sfântu Gheorghe",
+        "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-16:00; Su 08:00-13:00",
+        "outdoor_seating": "yes"
       }
     },
     {

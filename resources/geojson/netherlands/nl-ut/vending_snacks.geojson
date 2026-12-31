@@ -378,6 +378,71 @@
         "osm_type": "node",
         "vending": "ice_cream"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.1054427,
+          51.9000985
+        ]
+      },
+      "properties": {
+        "id": 13849578815,
+        "osm_type": "node",
+        "name": "Quiosk",
+        "opening_hours": "24/7",
+        "vending": "food",
+        "brand": "Quiosk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.1820499,
+          52.0569229
+        ]
+      },
+      "properties": {
+        "id": 14096068035,
+        "osm_type": "node",
+        "opening_hours": "Mo-Su 07:00-22:00",
+        "vending": "food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8674128,
+          52.2038599
+        ]
+      },
+      "properties": {
+        "id": 14244146668,
+        "osm_type": "node",
+        "vending": "drinks;sweets"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5953312,
+          51.9936143
+        ]
+      },
+      "properties": {
+        "id": 14277458811,
+        "osm_type": "node",
+        "vending": "geitenvlees;ice_cream;geitenkaas",
+        "operator": "geitenboerderij de rimboe"
+      }
     }
   ]
 }

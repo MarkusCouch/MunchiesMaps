@@ -377,22 +377,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.9758057,
-          58.9858829
-        ]
-      },
-      "properties": {
-        "id": 1404491039,
-        "osm_type": "node",
-        "name": "Stretere Camping",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.9697117,
           58.985905
         ]
@@ -498,7 +482,7 @@
         "osm_type": "node",
         "name": "Active Hotel",
         "tourism": "hotel",
-        "phone": "33345910",
+        "phone": "+47 33 34 59 10",
         "website": "https://www.activehotel.no/"
       }
     },
@@ -734,25 +718,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.262225,
-          59.079083
-        ]
-      },
-      "properties": {
-        "id": 3663315549,
-        "osm_type": "node",
-        "name": "Langeby",
-        "tourism": "camp_site",
-        "phone": "+47 33 47 37 58",
-        "website": "https://www.langeby.no/",
-        "check_date": "2026-04-18"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.965245,
           58.982211
         ]
@@ -826,24 +791,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.476359,
-          59.397659
-        ]
-      },
-      "properties": {
-        "id": 3663316217,
-        "osm_type": "node",
-        "name": "Rørestrand Camping",
-        "tourism": "camp_site",
-        "phone": "+47 33 07 33 40",
-        "website": "https://www.rorestrandcamping.no/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.260405,
           59.086336
         ]
@@ -898,24 +845,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.975156,
-          58.98559
-        ]
-      },
-      "properties": {
-        "id": 3663316813,
-        "osm_type": "node",
-        "name": "Stretere Camping AS",
-        "tourism": "camp_site",
-        "phone": "+47 33 19 56 01",
-        "website": "https://www.stretere.no/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.381906,
           59.134382
         ]
@@ -962,25 +891,7 @@
         "name": "Vindfjelltunet Gjestegaard",
         "tourism": "camp_site",
         "phone": "+47 33 12 93 23",
-        "website": "http://www.vindfjell.no"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.259755,
-          59.07129
-        ]
-      },
-      "properties": {
-        "id": 3663317803,
-        "osm_type": "node",
-        "name": "Vøra Camping og Badeplass",
-        "tourism": "camp_site",
-        "phone": "+47 33 47 37 70",
-        "website": "http://www.xn--vracamping-0cb.no"
+        "website": "https://www.vindfjell.no/"
       }
     },
     {
@@ -1338,7 +1249,11 @@
         "osm_type": "node",
         "name": "Hakan Bobilhavn",
         "tourism": "caravan_site",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "tents": "no",
+        "phone": "+47 47 65 34 56",
+        "website": "https://holmestrand.kommune.no/innbyggerhjelpen/naring-transport-og-samfunn/parkering-vei-og-havn/havn-og-bobil/bobilparkering/",
+        "check_date": "2026-09-08"
       }
     },
     {
@@ -1388,7 +1303,8 @@
         "id": 9833704334,
         "osm_type": "node",
         "name": "Langgrunn",
-        "tourism": "chalet"
+        "tourism": "chalet",
+        "website": "https://friluftsliv.oslofjorden.org/hytteoversikt/langgrunn"
       }
     },
     {
@@ -1404,7 +1320,8 @@
         "id": 9833704341,
         "osm_type": "node",
         "name": "Heisetra",
-        "tourism": "chalet"
+        "tourism": "chalet",
+        "website": "https://ut.no/hytte/101138"
       }
     },
     {
@@ -1510,6 +1427,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.2352138,
+          59.557175
+        ]
+      },
+      "properties": {
+        "id": 14071461496,
+        "osm_type": "node",
+        "name": "Aannestad Motel",
+        "tourism": "motel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4991793,
+          59.291019
+        ]
+      },
+      "properties": {
+        "id": 14092796401,
+        "osm_type": "node",
+        "name": "Skallevold Free camping on beach",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.2405099,
           59.5565343
         ]
@@ -1518,7 +1467,8 @@
         "id": 51570650,
         "osm_type": "way",
         "name": "Holmsåsen Camping",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "check_date": "2026-08-11"
       }
     },
     {
@@ -1587,6 +1537,7 @@
         "osm_type": "way",
         "name": "Øra Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+47 33 38 33 03"
       }
     },
@@ -1651,7 +1602,10 @@
       "properties": {
         "id": 126777810,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "Stretere Camping AS",
+        "tourism": "camp_site",
+        "phone": "+47 33 19 56 01",
+        "website": "https://www.stretere.no/"
       }
     },
     {
@@ -1867,7 +1821,11 @@
       "properties": {
         "id": 207356928,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "Langeby",
+        "tourism": "camp_site",
+        "phone": "+47 33 47 37 58",
+        "website": "https://www.langeby.no/",
+        "check_date": "2026-04-18"
       }
     },
     {
@@ -1882,7 +1840,10 @@
       "properties": {
         "id": 207358042,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "Vøra Camping",
+        "tourism": "camp_site",
+        "phone": "+47 909 60 142",
+        "website": "https://voracamping.no"
       }
     },
     {
@@ -1917,22 +1878,6 @@
         "id": 219077956,
         "osm_type": "way",
         "name": "Hotel Kong Carl",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.22429,
-          59.1330515
-        ]
-      },
-      "properties": {
-        "id": 219409889,
-        "osm_type": "way",
-        "name": "Clarion Collection Hotel Atlantic",
         "tourism": "hotel"
       }
     },
@@ -2382,6 +2327,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.9018882,
+          58.9718741
+        ]
+      },
+      "properties": {
+        "id": 1559400456,
+        "osm_type": "way",
+        "name": "Sjørosen familiecamping",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.019985,
           59.0494625
         ]
@@ -2406,7 +2367,9 @@
         "id": 8046628,
         "osm_type": "relation",
         "name": "Rørestrand Camping",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "phone": "+47 33 07 33 40",
+        "website": "https://www.rorestrandcamping.no/"
       }
     },
     {
@@ -2457,7 +2420,9 @@
         "osm_type": "relation",
         "name": "Holm Brygge",
         "tourism": "camp_site",
-        "phone": "+47 99 70 80 68"
+        "phone": "+47 99 70 80 68",
+        "website": "https://www.holmbrygge.no/",
+        "check_date": "2026-08-11"
       }
     }
   ]

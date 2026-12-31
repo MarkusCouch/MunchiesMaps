@@ -144,7 +144,8 @@
       "properties": {
         "id": 7119316144,
         "osm_type": "node",
-        "operator": "Ilgaz Suyu Tatlı Su Çeşmesi"
+        "access": "yes",
+        "operator": "Olukbaşı Faruk Nuhoğlu Çeşmesi"
       }
     },
     {
@@ -434,6 +435,149 @@
       },
       "properties": {
         "id": 11219480937,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.1426648,
+          41.6327595
+        ]
+      },
+      "properties": {
+        "id": 14081625601,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.142643,
+          41.6332303
+        ]
+      },
+      "properties": {
+        "id": 14081625602,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.1426477,
+          41.6329487
+        ]
+      },
+      "properties": {
+        "id": 14081625701,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7173281,
+          41.8998526
+        ]
+      },
+      "properties": {
+        "id": 14085310901,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.1752897,
+          41.7332194
+        ]
+      },
+      "properties": {
+        "id": 14253720636,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.1773081,
+          41.6960349
+        ]
+      },
+      "properties": {
+        "id": 14253720742,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.1641572,
+          41.6836356
+        ]
+      },
+      "properties": {
+        "id": 14253720778,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.1629073,
+          41.6556946
+        ]
+      },
+      "properties": {
+        "id": 14253720783,
+        "osm_type": "node",
+        "name": "Orm. Bölge Şefi Cuma Beyin Hayratı"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.4573402,
+          41.6280462
+        ]
+      },
+      "properties": {
+        "id": 14318111541,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.8970157,
+          41.0661611
+        ]
+      },
+      "properties": {
+        "id": 14433021416,
         "osm_type": "node"
       }
     }

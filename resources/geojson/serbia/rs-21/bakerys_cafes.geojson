@@ -53,21 +53,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.5798238,
-          43.2273262
-        ]
-      },
-      "properties": {
-        "id": 4529062489,
-        "osm_type": "node",
-        "name": "Савићевац Хисар"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           21.5873285,
           43.2339575
         ]
@@ -440,8 +425,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.2702482,
-          43.137663
+          21.2702348,
+          43.1376476
         ]
       },
       "properties": {
@@ -493,6 +478,21 @@
       "properties": {
         "id": 12831796373,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2882853,
+          43.2958281
+        ]
+      },
+      "properties": {
+        "id": 14092600928,
+        "osm_type": "node",
+        "name": "IN Coffee"
       }
     },
     {

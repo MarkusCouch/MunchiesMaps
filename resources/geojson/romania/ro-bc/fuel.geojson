@@ -260,8 +260,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9153094,
-          46.5774661
+          26.9153923,
+          46.577545
         ]
       },
       "properties": {
@@ -405,8 +405,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.1147578,
-          46.1983228
+          27.1149381,
+          46.1983125
         ]
       },
       "properties": {
@@ -526,7 +526,7 @@
       "properties": {
         "id": 9396798614,
         "osm_type": "node",
-        "name": "Rompetrol",
+        "name": "Petrom",
         "opening_hours": "24/7"
       }
     },
@@ -629,6 +629,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.9211793,
+          46.5692366
+        ]
+      },
+      "properties": {
+        "id": 14019317591,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1076715,
+          46.2095592
+        ]
+      },
+      "properties": {
+        "id": 14349286931,
+        "osm_type": "node",
+        "name": "Rompetrol",
+        "brand": "Rompetrol"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9012045,
+          46.5743851
+        ]
+      },
+      "properties": {
+        "id": 14504462701,
+        "osm_type": "node",
+        "name": "OMV Petrom"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9012011,
+          46.5743868
+        ]
+      },
+      "properties": {
+        "id": 14504462801,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.9119398,
           46.558088
         ]
@@ -661,8 +720,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9115991,
-          46.5916872
+          26.9115998,
+          46.5916817
         ]
       },
       "properties": {
@@ -725,22 +784,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.1148269,
-          46.1982604
-        ]
-      },
-      "properties": {
-        "id": 713299098,
-        "osm_type": "way",
-        "name": "Lukoil",
-        "brand": "Lukoil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.7677943,
           46.260088
         ]
@@ -774,8 +817,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9244331,
-          46.5561586
+          26.9244091,
+          46.5561275
         ]
       },
       "properties": {
@@ -905,6 +948,38 @@
         "osm_type": "way",
         "name": "SOCAR",
         "brand": "SOCAR"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1076686,
+          46.2095501
+        ]
+      },
+      "properties": {
+        "id": 1575462980,
+        "osm_type": "way",
+        "name": "Rompetrol",
+        "brand": "Rompetrol"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7409031,
+          46.236094
+        ]
+      },
+      "properties": {
+        "id": 1590451729,
+        "osm_type": "way",
+        "name": "Lukoil",
+        "brand": "Lukoil"
       }
     }
   ]

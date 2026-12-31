@@ -194,21 +194,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9474689,
-          47.5444719
-        ]
-      },
-      "properties": {
-        "id": 1619960503,
-        "osm_type": "node",
-        "name": "Romtranspetrol"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.8590183,
           47.5452045
         ]
@@ -281,7 +266,7 @@
         "osm_type": "node",
         "name": "OMV",
         "brand": "OMV",
-        "opening_hours": "Mo-Su 00:00-00:00"
+        "opening_hours": "24/7"
       }
     },
     {
@@ -437,7 +422,7 @@
       "properties": {
         "id": 2898802796,
         "osm_type": "node",
-        "name": "Stație de Carburanți"
+        "name": "Martisorul Energy"
       }
     },
     {
@@ -541,7 +526,9 @@
       "properties": {
         "id": 4659811893,
         "osm_type": "node",
-        "name": "Petrom"
+        "name": "Petrom",
+        "brand": "Petrom",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -868,8 +855,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.292477,
-          47.82988
+          26.2923659,
+          47.8299339
         ]
       },
       "properties": {
@@ -1036,8 +1023,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.2725862,
-          47.4686197
+          26.2726533,
+          47.4682172
         ]
       },
       "properties": {
@@ -1194,6 +1181,112 @@
         "osm_type": "node",
         "name": "SOCAR",
         "brand": "SOCAR"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.947296,
+          47.5446248
+        ]
+      },
+      "properties": {
+        "id": 13957297084,
+        "osm_type": "node",
+        "name": "RM Energy",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2303134,
+          47.630402
+        ]
+      },
+      "properties": {
+        "id": 13997333901,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8479303,
+          47.6920985
+        ]
+      },
+      "properties": {
+        "id": 14110800238,
+        "osm_type": "node",
+        "name": "Pecopan Solca",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8388424,
+          47.5424147
+        ]
+      },
+      "properties": {
+        "id": 14110856602,
+        "osm_type": "node",
+        "name": "Pecopan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.1873937,
+          47.4596402
+        ]
+      },
+      "properties": {
+        "id": 14339609121,
+        "osm_type": "node",
+        "brand": "Socar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.1624491,
+          47.4624455
+        ]
+      },
+      "properties": {
+        "id": 14339609122,
+        "osm_type": "node",
+        "brand": "RO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3267586,
+          47.3723146
+        ]
+      },
+      "properties": {
+        "id": 14339609123,
+        "osm_type": "node",
+        "brand": "Group Oil"
       }
     },
     {
@@ -1495,21 +1588,6 @@
         "osm_type": "way",
         "name": "Petrom",
         "brand": "Petrom"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.32644,
-          47.3757968
-        ]
-      },
-      "properties": {
-        "id": 1442295060,
-        "osm_type": "way",
-        "name": "Socar"
       }
     },
     {

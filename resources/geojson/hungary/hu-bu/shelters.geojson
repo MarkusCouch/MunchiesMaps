@@ -21,6 +21,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.1921947,
+          47.5281589
+        ]
+      },
+      "properties": {
+        "id": 4216837546,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "bench": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2109578,
+          47.517902
+        ]
+      },
+      "properties": {
+        "id": 4342501791,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.071054,
           47.4725031
         ]
@@ -29,6 +61,36 @@
         "id": 5711449092,
         "osm_type": "node",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0121426,
+          47.5020883
+        ]
+      },
+      "properties": {
+        "id": 7348306128,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9860274,
+          47.5402796
+        ]
+      },
+      "properties": {
+        "id": 8663985639,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
       }
     },
     {
@@ -120,6 +182,38 @@
       "properties": {
         "id": 13272968838,
         "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2345209,
+          47.4784481
+        ]
+      },
+      "properties": {
+        "id": 13995863475,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1982773,
+          47.5243708
+        ]
+      },
+      "properties": {
+        "id": 514345238,
+        "osm_type": "way",
         "shelter_type": "weather_shelter",
         "bench": "yes"
       }

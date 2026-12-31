@@ -65,8 +65,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.8081579,
-          44.4011485
+          20.8081039,
+          44.4011658
         ]
       },
       "properties": {
@@ -547,6 +547,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.9364266,
+          44.6578966
+        ]
+      },
+      "properties": {
+        "id": 13426794301,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.9324503,
           44.662089
         ]
@@ -620,7 +637,8 @@
         "id": 504516276,
         "osm_type": "way",
         "name": "Аман",
-        "brand": "Аман"
+        "brand": "Аман",
+        "opening_hours": "Mo-Su 07:00-21:00"
       }
     },
     {

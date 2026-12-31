@@ -6,15 +6,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.4850316,
-          37.8707233
+          32.485191,
+          37.8706748
         ]
       },
       "properties": {
         "id": 1865595512,
         "osm_type": "node",
         "name": "Iconium Pizza",
-        "website": "iconiumpizza.com",
         "cuisine": "pizza",
         "chain": "unknown"
       }
@@ -202,8 +201,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.4682721,
-          37.8684751
+          32.4685086,
+          37.8684929
         ]
       },
       "properties": {
@@ -271,8 +270,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.4686553,
-          37.8685686
+          32.4686884,
+          37.8685393
         ]
       },
       "properties": {
@@ -287,8 +286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.4681692,
-          37.868462
+          32.4683024,
+          37.8684442
         ]
       },
       "properties": {
@@ -306,8 +305,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.4685333,
-          37.8685506
+          32.4686009,
+          37.8685171
         ]
       },
       "properties": {
@@ -323,14 +322,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.4683916,
-          37.8685408
+          32.4684128,
+          37.8684707
         ]
       },
       "properties": {
         "id": 13076491116,
         "osm_type": "node",
-        "name": "Vav wings",
+        "name": "Vav Wings",
         "chain": "unknown"
       }
     },
@@ -339,8 +338,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.4684407,
-          37.8686726
+          32.4686721,
+          37.8685831
         ]
       },
       "properties": {
@@ -422,6 +421,110 @@
         "osm_type": "node",
         "name": "Kazimaga",
         "cuisine": "turkish",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.5003054,
+          37.8706433
+        ]
+      },
+      "properties": {
+        "id": 13801915601,
+        "osm_type": "node",
+        "name": "Tostçu Yusuf",
+        "phone": "+90 506 683 74 28",
+        "cuisine": "local",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.4624624,
+          37.8834087
+        ]
+      },
+      "properties": {
+        "id": 13819497173,
+        "osm_type": "node",
+        "name": "Komagene",
+        "brand": "Komagene",
+        "brand:wikidata": "Q108919263",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.4907426,
+          37.9132338
+        ]
+      },
+      "properties": {
+        "id": 14080277963,
+        "osm_type": "node",
+        "name": "Günaydın Döner",
+        "cuisine": "turkish",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.4621209,
+          37.8833517
+        ]
+      },
+      "properties": {
+        "id": 14124695443,
+        "osm_type": "node",
+        "name": "Mr. Chef Döner Şeker Merkez Şube",
+        "cuisine": "burger",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.4622133,
+          37.8833046
+        ]
+      },
+      "properties": {
+        "id": 14124695444,
+        "osm_type": "node",
+        "name": "Oses Çiğ Köfte",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.4620435,
+          37.8834081
+        ]
+      },
+      "properties": {
+        "id": 14124695445,
+        "osm_type": "node",
+        "name": "Rüzgar Döner",
+        "cuisine": "burger",
         "chain": "unknown"
       }
     },

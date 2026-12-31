@@ -208,22 +208,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.5788087,
-          40.7403991
-        ]
-      },
-      "properties": {
-        "id": 5644640531,
-        "osm_type": "node",
-        "name": "Migros Jet",
-        "brand": "Migros Jet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           31.5803307,
           40.7398
         ]
@@ -279,7 +263,8 @@
       "properties": {
         "id": 5646579386,
         "osm_type": "node",
-        "name": "CarrefourSA"
+        "name": "CarrefourSA",
+        "brand": "CarrefourSA"
       }
     },
     {
@@ -309,7 +294,8 @@
       "properties": {
         "id": 5646579388,
         "osm_type": "node",
-        "name": "CarrefourSA Süper",
+        "name": "CarrefourSA",
+        "brand": "CarrefourSA",
         "opening_hours": "09:00-22:00"
       }
     },
@@ -421,6 +407,7 @@
         "id": 6434080085,
         "osm_type": "node",
         "name": "File Market",
+        "brand": "File Market",
         "opening_hours": "Mo-Su 09:00-22:00"
       }
     },
@@ -553,7 +540,8 @@
         "osm_type": "node",
         "name": "BİM",
         "brand": "BİM",
-        "opening_hours": "Mo-Su 09:00-21:00"
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "check_date": "2026-09-13"
       }
     },
     {
@@ -568,7 +556,8 @@
       "properties": {
         "id": 8810943711,
         "osm_type": "node",
-        "name": "Yılmaz Market"
+        "name": "Yılmaz Market",
+        "check_date": "2026-09-13"
       }
     },
     {
@@ -730,6 +719,7 @@
         "id": 11393445803,
         "osm_type": "node",
         "name": "BİM",
+        "brand": "BİM",
         "opening_hours": "Mo-Su 09:00-21:00"
       }
     },
@@ -911,6 +901,151 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.6121733,
+          40.7488328
+        ]
+      },
+      "properties": {
+        "id": 13997656869,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6198768,
+          40.7488002
+        ]
+      },
+      "properties": {
+        "id": 14228236101,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6238854,
+          40.7484457
+        ]
+      },
+      "properties": {
+        "id": 14228236102,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6284328,
+          40.7494829
+        ]
+      },
+      "properties": {
+        "id": 14228236202,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6108071,
+          40.7306456
+        ]
+      },
+      "properties": {
+        "id": 14263412602,
+        "osm_type": "node",
+        "name": "Türkiye Tarım Kredi Kooperatif Market",
+        "brand": "Türkiye Tarım Kredi Kooperatif Market",
+        "opening_hours": "Mo-Su 09:00-21:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6097968,
+          40.7307243
+        ]
+      },
+      "properties": {
+        "id": 14263428602,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6075463,
+          40.7328799
+        ]
+      },
+      "properties": {
+        "id": 14272754203,
+        "osm_type": "node",
+        "name": "Migros",
+        "brand": "Migros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6177848,
+          40.732118
+        ]
+      },
+      "properties": {
+        "id": 14303164301,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.4527819,
+          40.7210345
+        ]
+      },
+      "properties": {
+        "id": 14524804405,
+        "osm_type": "node",
+        "name": "Opet Elmalık Ultramarket",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           31.6036873,
           40.7271989
         ]
@@ -927,6 +1062,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.5625335,
+          40.740092
+        ]
+      },
+      "properties": {
+        "id": 609274372,
+        "osm_type": "way",
+        "name": "Seç Market Uğur Gıda",
+        "opening_hours": "08:00-12:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           31.006786,
           40.570777
         ]
@@ -935,6 +1086,20 @@
         "id": 1223311488,
         "osm_type": "way",
         "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.4647083,
+          40.7200659
+        ]
+      },
+      "properties": {
+        "id": 1597844728,
+        "osm_type": "way"
       }
     }
   ]

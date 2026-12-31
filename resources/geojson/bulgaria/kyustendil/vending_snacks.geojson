@@ -120,6 +120,22 @@
         "osm_type": "node",
         "vending": "food"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.340632,
+          42.1341811
+        ]
+      },
+      "properties": {
+        "id": 14409591898,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-11-23"
+      }
     }
   ]
 }

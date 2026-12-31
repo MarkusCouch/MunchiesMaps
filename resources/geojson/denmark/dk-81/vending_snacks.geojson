@@ -30,6 +30,38 @@
         "osm_type": "node",
         "vending": "drinks"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9977801,
+          57.0088248
+        ]
+      },
+      "properties": {
+        "id": 14334530631,
+        "osm_type": "node",
+        "name": "7-Eleven Go",
+        "vending": "food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9978423,
+          57.0091413
+        ]
+      },
+      "properties": {
+        "id": 14334542913,
+        "osm_type": "node",
+        "name": "7-Eleven Go",
+        "vending": "food"
+      }
     }
   ]
 }

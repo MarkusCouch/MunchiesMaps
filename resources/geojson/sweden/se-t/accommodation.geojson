@@ -205,7 +205,7 @@
         "osm_type": "node",
         "name": "Wilderness Lodge",
         "tourism": "hostel",
-        "phone": "+ 46 73 0350075",
+        "phone": "+46 73 035 00 75",
         "website": "http://www.wildernesslodge.se/"
       }
     },
@@ -290,7 +290,7 @@
         "osm_type": "node",
         "name": "Äventyrslogi Boda Borg",
         "tourism": "hostel",
-        "phone": "+46-586-771130",
+        "phone": "+46 586 77 11 30",
         "website": "https://bodaborg.se"
       }
     },
@@ -309,6 +309,7 @@
         "name": "Hotell Montagne",
         "tourism": "hotel",
         "opening_hours": "We-Sa 18:00+",
+        "phone": "+46 583 70 30 80",
         "website": "https://hotelmontagne.com/"
       }
     },
@@ -411,7 +412,7 @@
         "osm_type": "node",
         "name": "Hagastrand 10",
         "tourism": "hostel",
-        "phone": "+46 0709360411",
+        "phone": "+46 70 936 04 11",
         "website": "www.hagastrand10.se"
       }
     },
@@ -532,7 +533,7 @@
         "name": "Clarion Hotel",
         "tourism": "hotel",
         "phone": "+46 19 670 67 00",
-        "website": "http://www.clarionorebro.se",
+        "website": "https://clarionorebro.se/",
         "check_date": "2025-03-27"
       }
     },
@@ -920,21 +921,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.513579,
-          59.8720733
-        ]
-      },
-      "properties": {
-        "id": 5004288203,
-        "osm_type": "node",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.5603073,
           58.7265897
         ]
@@ -959,7 +945,7 @@
         "osm_type": "node",
         "name": "Aktivera Ösjönäs",
         "tourism": "guest_house",
-        "phone": "+46-505-25022",
+        "phone": "+46 505 250 22",
         "website": "https://www.osjonas.se/"
       }
     },
@@ -976,7 +962,8 @@
         "id": 5133712627,
         "osm_type": "node",
         "name": "Lindesbergs Citycamping",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -1063,38 +1050,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8021299,
-          58.8597839
-        ]
-      },
-      "properties": {
-        "id": 6597480057,
-        "osm_type": "node",
-        "name": "Dohnafors vandrarhem",
-        "tourism": "hostel",
-        "website": "https://dohnaforsvandrarhem.se/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.9740819,
-          58.7839004
-        ]
-      },
-      "properties": {
-        "id": 6708246941,
-        "osm_type": "node",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.0139975,
           59.6037882
         ]
@@ -1173,7 +1128,7 @@
         "osm_type": "node",
         "name": "Wilderness Cottage",
         "tourism": "hostel",
-        "phone": "+ 46 73 0350075",
+        "phone": "+46 73 035 00 75",
         "website": "www.wildernesscottage.se"
       }
     },
@@ -1241,7 +1196,7 @@
         "osm_type": "node",
         "name": "Hotell Norra Vättern",
         "tourism": "hotel",
-        "phone": "+46 583-120 10",
+        "phone": "+46 583 120 10",
         "website": "https://www.norravattern.se/",
         "check_date": "2025-11-07"
       }
@@ -1261,7 +1216,7 @@
         "name": "Härbärget Gnistan",
         "tourism": "hostel",
         "opening_hours": "Mo-Su 15:00-17:00",
-        "phone": "019212443"
+        "phone": "+46 19 21 24 43"
       }
     },
     {
@@ -1279,7 +1234,7 @@
         "name": "Porten: Örebro Stadsmission",
         "tourism": "guest_house",
         "opening_hours": "Mo-Fr 09:00-12:00",
-        "phone": "019313100",
+        "phone": "+46 19 31 31 00",
         "website": "https://www.orebrostadsmission.se/",
         "check_date": "2026-03-12"
       }
@@ -1432,8 +1387,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.21429,
-          59.28024
+          15.2142925,
+          59.2802387
         ]
       },
       "properties": {
@@ -1575,6 +1530,73 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.9539204,
+          59.4095493
+        ]
+      },
+      "properties": {
+        "id": 13888110958,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0054436,
+          59.8807893
+        ]
+      },
+      "properties": {
+        "id": 13956080008,
+        "osm_type": "node",
+        "name": "Lillebrew",
+        "tourism": "guest_house",
+        "check_date": "2026-06-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5361103,
+          59.8810425
+        ]
+      },
+      "properties": {
+        "id": 14058566501,
+        "osm_type": "node",
+        "name": "Sävenfors Lodge & Vineri",
+        "tourism": "hotel",
+        "website": "https://www.savenforslodge.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0914579,
+          59.0683096
+        ]
+      },
+      "properties": {
+        "id": 14504445605,
+        "osm_type": "node",
+        "name": "Vandrarhem Berget",
+        "tourism": "hostel",
+        "phone": "+46 76 664 45 04",
+        "website": "https://vandrarhemberget.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.5424871,
           59.328627
         ]
@@ -1600,7 +1622,8 @@
         "id": 151867251,
         "osm_type": "way",
         "name": "Karlskoga Hotell",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-10-08"
       }
     },
     {
@@ -1752,7 +1775,7 @@
         "osm_type": "way",
         "name": "Nyberget vandrarhem",
         "tourism": "hostel",
-        "phone": "+46 70-579 86 96; +46 581-415 11",
+        "phone": "+46 70 579 86 96; +46 581 415 11",
         "website": "http://www.nybergsbyn.se/vandrarhem.html"
       }
     },
@@ -1837,7 +1860,7 @@
         "osm_type": "way",
         "name": "Good Morning Örebro",
         "tourism": "hotel",
-        "website": "http://www.goodmorninghotels.se"
+        "website": "https://goodmorninghotels.se/"
       }
     },
     {
@@ -1916,7 +1939,7 @@
         "osm_type": "way",
         "name": "Lindesbergs Stadshotell",
         "tourism": "hotel",
-        "phone": "0581-124 50",
+        "phone": "+46 581 124 50",
         "website": "https://lindesbergsstadshotell.se/",
         "check_date": "2025-08-24"
       }
@@ -2002,7 +2025,6 @@
       "properties": {
         "id": 365887462,
         "osm_type": "way",
-        "name": "Tivedstorp",
         "tourism": "caravan_site"
       }
     },
@@ -2036,8 +2058,9 @@
         "osm_type": "way",
         "name": "Bångbro herrgård",
         "tourism": "hotel",
-        "phone": "+46(0)580-120 00",
-        "website": "https://www.bangbro.se/"
+        "phone": "+46 580 120 00",
+        "website": "https://www.bangbro.se/",
+        "check_date": "2026-06-28"
       }
     },
     {
@@ -2172,7 +2195,7 @@
         "osm_type": "way",
         "name": "Harge Bad & Camping",
         "tourism": "camp_site",
-        "contact:phone": "+46 583-77 01 23",
+        "contact:phone": "+46 583 77 01 23",
         "contact:website": "https://www.hargefritid.se/"
       }
     },
@@ -2418,7 +2441,7 @@
         "osm_type": "way",
         "name": "B&B Hotel",
         "tourism": "hotel",
-        "phone": "+46-584-101-69",
+        "phone": "+46 584 101 69",
         "website": "https://www.herrgardshotellet.eu/"
       }
     },
@@ -2712,6 +2735,53 @@
         "name": "Metesjön",
         "tourism": "camp_site",
         "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4407726,
+          59.225195
+        ]
+      },
+      "properties": {
+        "id": 1533442933,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2378917,
+          59.5858691
+        ]
+      },
+      "properties": {
+        "id": 1546936976,
+        "osm_type": "way",
+        "name": "Lindesbergs citycamping",
+        "tourism": "camp_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6199407,
+          58.782825
+        ]
+      },
+      "properties": {
+        "id": 1565491018,
+        "osm_type": "way",
+        "tourism": "caravan_site"
       }
     },
     {

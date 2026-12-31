@@ -92,6 +92,9 @@
         "id": 9744115924,
         "osm_type": "node",
         "name": "Komagene",
+        "brand": "Komagene",
+        "brand:wikidata": "Q108919263",
+        "cuisine": "kebab",
         "chain": "unknown"
       }
     },
@@ -116,12 +119,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          33.7670416,
-          41.3639909
+          33.7666691,
+          41.3637864
         ]
       },
       "properties": {
-        "id": 10126682808,
+        "id": 10126682810,
+        "osm_type": "node",
+        "name": "Sbarro",
+        "brand": "Sbarro",
+        "brand:wikidata": "Q2589409",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7666523,
+          41.3638625
+        ]
+      },
+      "properties": {
+        "id": 14157320449,
         "osm_type": "node",
         "name": "Burger King",
         "brand": "Burger King",
@@ -135,17 +157,169 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          33.7666691,
-          41.3637864
+          33.7666589,
+          41.3639229
         ]
       },
       "properties": {
-        "id": 10126682810,
+        "id": 14157320450,
         "osm_type": "node",
-        "name": "Sbarro",
-        "brand": "Sbarro",
-        "brand:wikidata": "Q2589409",
-        "cuisine": "pizza",
+        "name": "Popeyes",
+        "brand": "Popeyes",
+        "brand:wikidata": "Q1330910",
+        "cuisine": "chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7667503,
+          41.3640289
+        ]
+      },
+      "properties": {
+        "id": 14157320451,
+        "osm_type": "node",
+        "name": "Usta Dönerci",
+        "brand": "Usta Dönerci",
+        "brand:wikidata": "Q126723224",
+        "cuisine": "turkish",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7668527,
+          41.3640795
+        ]
+      },
+      "properties": {
+        "id": 14157320452,
+        "osm_type": "node",
+        "name": "Usta Pideci",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7664782,
+          41.3641435
+        ]
+      },
+      "properties": {
+        "id": 14157320477,
+        "osm_type": "node",
+        "name": "Kumpir Box",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7805166,
+          41.3818568
+        ]
+      },
+      "properties": {
+        "id": 14166430954,
+        "osm_type": "node",
+        "name": "Burger King",
+        "brand": "Burger King",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
+        "chain": "burger_king"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7792899,
+          41.3818815
+        ]
+      },
+      "properties": {
+        "id": 14166430956,
+        "osm_type": "node",
+        "name": "Çiftlik Döner",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.792868,
+          41.4289826
+        ]
+      },
+      "properties": {
+        "id": 14166431115,
+        "osm_type": "node",
+        "name": "Kantin",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.775419,
+          41.3783042
+        ]
+      },
+      "properties": {
+        "id": 14210271861,
+        "osm_type": "node",
+        "name": "Dönerci Necati",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.779772,
+          41.3844905
+        ]
+      },
+      "properties": {
+        "id": 14299339452,
+        "osm_type": "node",
+        "name": "Dois",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7848787,
+          41.38553
+        ]
+      },
+      "properties": {
+        "id": 1561758913,
+        "osm_type": "way",
         "chain": "unknown"
       }
     }

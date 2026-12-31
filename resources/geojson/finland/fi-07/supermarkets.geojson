@@ -64,7 +64,7 @@
       "properties": {
         "id": 5312335931,
         "osm_type": "node",
-        "name": "Prisma",
+        "name": "Prisma Kokkola",
         "brand": "Prisma",
         "opening_hours": "Mo-Sa 07:00-23:00; Su 09:00-23:00"
       }
@@ -285,7 +285,9 @@
         "id": 1490543825,
         "osm_type": "way",
         "name": "S-market",
-        "brand": "S-market"
+        "brand": "S-market",
+        "opening_hours": "Mo-Sa 07:00-22:00; Su 09:00-22:00",
+        "check_date": "2026-08-19"
       }
     }
   ]

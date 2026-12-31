@@ -1281,24 +1281,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.5849829,
-          45.1067465
-        ]
-      },
-      "properties": {
-        "id": 7453232219,
-        "osm_type": "node",
-        "name": "Autocamp Puškarić",
-        "tourism": "caravan_site",
-        "phone": "+38547777034",
-        "website": "https://familypuskaric.weebly.com"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.5621438,
           45.4639257
         ]
@@ -1738,6 +1720,90 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.4822432,
+          45.4197729
+        ]
+      },
+      "properties": {
+        "id": 13876715365,
+        "osm_type": "node",
+        "name": "Camping Brig",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5464288,
+          45.5116812
+        ]
+      },
+      "properties": {
+        "id": 13885408912,
+        "osm_type": "node",
+        "name": "Europa",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6310544,
+          44.9411961
+        ]
+      },
+      "properties": {
+        "id": 13955778499,
+        "osm_type": "node",
+        "tourism": "guest_house",
+        "check_date": "2026-06-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6434933,
+          44.9666294
+        ]
+      },
+      "properties": {
+        "id": 14107433003,
+        "osm_type": "node",
+        "name": "Apartment Kristic",
+        "tourism": "guest_house",
+        "phone": "+385 99 243 9669",
+        "website": "https://kristic.traveleto.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2359346,
+          45.3706563
+        ]
+      },
+      "properties": {
+        "id": 14427419152,
+        "osm_type": "node",
+        "name": "Resort Stribor",
+        "tourism": "hotel",
+        "phone": "+385 99 543 26 34",
+        "website": "https://annitempora.com/udahni/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.6425671,
           44.9483163
         ]
@@ -1767,7 +1833,8 @@
         "name": "Camp Slapić",
         "tourism": "camp_site",
         "tents": "yes",
-        "website": "https://www.campslapic.hr/"
+        "website": "https://www.campslapic.hr/",
+        "check_date": "2026-05-25"
       }
     },
     {
@@ -1839,7 +1906,7 @@
         "osm_type": "way",
         "name": "Apartman Slap",
         "tourism": "apartment",
-        "website": "http://www.apartman-slap.com",
+        "website": "https://apartman-slap.com",
         "check_date": "2024-08-20"
       }
     },
@@ -1892,22 +1959,6 @@
         "tents": "yes",
         "phone": "+385 47 777444",
         "website": "http://www.slunjcica.hr"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.5467027,
-          45.5119823
-        ]
-      },
-      "properties": {
-        "id": 206438602,
-        "osm_type": "way",
-        "name": "Europa",
-        "tourism": "hotel"
       }
     },
     {
@@ -2002,11 +2053,12 @@
       "properties": {
         "id": 356975881,
         "osm_type": "way",
-        "name": "Kamp odmorište Sabljaci",
+        "name": "Kamp Odmorište Sabljaci",
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+385 98 9023 085",
-        "website": "https://www.kamp-odmoriste-sabljaci.hr/"
+        "website": "https://www.kamp-odmoriste-sabljaci.hr/",
+        "check_date": "2026-05-24"
       }
     },
     {
@@ -2281,24 +2333,6 @@
         "tents": "yes",
         "contact:phone": "+385 98 190 7092",
         "website": "http://www.camp-radonja.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.4904393,
-          45.3437922
-        ]
-      },
-      "properties": {
-        "id": 888859253,
-        "osm_type": "way",
-        "name": "Robinzon kamp Lučica",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "website": "https://www.robinzonlucica.hr/"
       }
     },
     {
@@ -2846,7 +2880,7 @@
         "name": "Destination Korana",
         "tourism": "camp_site",
         "tents": "yes",
-        "contact:phone": "+385 98 313 593;+385 97 77 77 155",
+        "contact:phone": "+385 98 313 593;+385 97 777 7155",
         "website": "https://destinacija-korana.com"
       }
     },
@@ -2886,8 +2920,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.5504171,
-          45.2423941
+          15.5504343,
+          45.2423886
         ]
       },
       "properties": {
@@ -3122,6 +3156,92 @@
         "osm_type": "way",
         "tourism": "camp_site",
         "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6894211,
+          44.9744028
+        ]
+      },
+      "properties": {
+        "id": 1515694877,
+        "osm_type": "way",
+        "name": "B&B Villa Dolina Plitvice",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6921746,
+          44.9718187
+        ]
+      },
+      "properties": {
+        "id": 1543058687,
+        "osm_type": "way",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6918304,
+          44.9719734
+        ]
+      },
+      "properties": {
+        "id": 1543058688,
+        "osm_type": "way",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5860597,
+          45.104519
+        ]
+      },
+      "properties": {
+        "id": 1546597116,
+        "osm_type": "way",
+        "name": "Camp Rastoke",
+        "tourism": "camp_site",
+        "opening_hours": "Jan 01-Dec 31: Mo-Su, PH 07:00-23:00",
+        "tents": "yes",
+        "phone": "+385 95 901 7428",
+        "website": "https://camp-rastoke.net/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5850226,
+          45.1067492
+        ]
+      },
+      "properties": {
+        "id": 1546599588,
+        "osm_type": "way",
+        "name": "Camping Puskaric",
+        "tourism": "camp_site",
+        "opening_hours": "Apr 01-Oct 31",
+        "tents": "yes",
+        "phone": "+38547777034",
+        "website": "https://familypuskaric.weebly.com"
       }
     }
   ]

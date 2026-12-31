@@ -39,8 +39,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.81872,
-          56.20025
+          14.816002,
+          56.1960316
         ]
       },
       "properties": {
@@ -96,7 +96,8 @@
         "id": 247134960,
         "osm_type": "node",
         "name": "Preem",
-        "brand": "Preem"
+        "brand": "Preem",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -137,22 +138,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8506085,
-          56.1832338
-        ]
-      },
-      "properties": {
-        "id": 247134982,
-        "osm_type": "node",
-        "name": "Preem",
-        "brand": "Preem"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.2117953,
           56.2212433
         ]
@@ -177,22 +162,6 @@
         "id": 247135131,
         "osm_type": "node",
         "name": "Oljeshejkerna Johnsson Mörrum"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.8159666,
-          56.1960632
-        ]
-      },
-      "properties": {
-        "id": 247135397,
-        "osm_type": "node",
-        "name": "Preem Asarum",
-        "brand": "Preem"
       }
     },
     {
@@ -319,7 +288,8 @@
         "id": 247135813,
         "osm_type": "node",
         "name": "Karlskrona Gullbernavägen (Tanka)",
-        "brand": "Tanka"
+        "brand": "Tanka",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -443,8 +413,8 @@
       "properties": {
         "id": 833769847,
         "osm_type": "node",
-        "name": "Shell",
-        "brand": "Shell"
+        "name": "St1 Listerby",
+        "brand": "St1"
       }
     },
     {
@@ -580,8 +550,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.9498671,
-          56.2605096
+          15.9497384,
+          56.2605871
         ]
       },
       "properties": {
@@ -712,7 +682,8 @@
         "id": 4208897868,
         "osm_type": "node",
         "name": "OKQ8, Blåportsgatan",
-        "brand": "OKQ8"
+        "brand": "OKQ8",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -727,7 +698,8 @@
       "properties": {
         "id": 4498522512,
         "osm_type": "node",
-        "name": "HVO Diesel"
+        "name": "HVO Diesel",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -758,8 +730,9 @@
       "properties": {
         "id": 8088819914,
         "osm_type": "node",
-        "name": "Shell Välkommen In-Karlskrona",
-        "brand": "Shell"
+        "name": "St1 Karlskrona Vedeby gata",
+        "brand": "St1",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -900,8 +873,7 @@
       "properties": {
         "id": 12350637506,
         "osm_type": "node",
-        "name": "Std Karlskrona, Kaliumvägen",
-        "brand": "Shell"
+        "name": "Std Karlskrona, Kaliumvägen"
       }
     },
     {
@@ -1013,7 +985,8 @@
       "properties": {
         "id": 13022824763,
         "osm_type": "node",
-        "name": "Circle K Karlskrona"
+        "name": "Circle K Karlskrona",
+        "brand": "Circle K"
       }
     },
     {
@@ -1043,7 +1016,8 @@
       "properties": {
         "id": 13022824767,
         "osm_type": "node",
-        "name": "Preem 46531 Karlskrona"
+        "name": "Preem 46531 Karlskrona",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -1104,8 +1078,9 @@
       "properties": {
         "id": 13031145667,
         "osm_type": "node",
-        "name": "Tankstation Karlshamn, Munkahusvägen",
-        "brand": "Shell"
+        "name": "St1 Truck Karlshamn",
+        "brand": "St1",
+        "opening_hours": "24/7"
       }
     },
     {

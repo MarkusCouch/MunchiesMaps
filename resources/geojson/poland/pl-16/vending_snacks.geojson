@@ -76,6 +76,22 @@
         "osm_type": "node",
         "vending": "coffee"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.574146,
+          50.3158158
+        ]
+      },
+      "properties": {
+        "id": 14407589278,
+        "osm_type": "node",
+        "name": "Jajomat",
+        "vending": "food"
+      }
     }
   ]
 }

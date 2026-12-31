@@ -6,22 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6528785,
-          44.6283649
-        ]
-      },
-      "properties": {
-        "id": 2587147944,
-        "osm_type": "node",
-        "name": "Carrefour Market",
-        "brand": "Carrefour Market"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.7116973,
           44.9488099
         ]
@@ -44,22 +28,6 @@
         "id": 3091579570,
         "osm_type": "node",
         "name": "Magazin Alimentar"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.6727961,
-          44.6328742
-        ]
-      },
-      "properties": {
-        "id": 3122618027,
-        "osm_type": "node",
-        "name": "Carrefour Market",
-        "brand": "Carrefour Market"
       }
     },
     {
@@ -184,22 +152,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6456689,
-          44.6308483
-        ]
-      },
-      "properties": {
-        "id": 8892351952,
-        "osm_type": "node",
-        "name": "La Doi Pași",
-        "brand": "La Doi Pași"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.5383623,
           44.8236867
         ]
@@ -214,8 +166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.2522466,
-          44.61161
+          22.2523423,
+          44.611595
         ]
       },
       "properties": {
@@ -339,6 +291,194 @@
       },
       "properties": {
         "id": 12169596800,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7206887,
+          44.6415906
+        ]
+      },
+      "properties": {
+        "id": 13909894026,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1935371,
+          44.6219427
+        ]
+      },
+      "properties": {
+        "id": 13909894037,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7089401,
+          44.6397511
+        ]
+      },
+      "properties": {
+        "id": 13910617848,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7181494,
+          44.6416128
+        ]
+      },
+      "properties": {
+        "id": 13910617857,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8930804,
+          44.656388
+        ]
+      },
+      "properties": {
+        "id": 13910617868,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6488798,
+          44.6414165
+        ]
+      },
+      "properties": {
+        "id": 13912986148,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6450771,
+          44.6399068
+        ]
+      },
+      "properties": {
+        "id": 13912986168,
+        "osm_type": "node",
+        "name": "Tai Pan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6521715,
+          44.6423659
+        ]
+      },
+      "properties": {
+        "id": 13912986169,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6312838,
+          44.6241408
+        ]
+      },
+      "properties": {
+        "id": 13914070386,
+        "osm_type": "node",
+        "name": "My Auchan",
+        "brand": "My Auchan",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.4969697,
+          44.7760597
+        ]
+      },
+      "properties": {
+        "id": 14017997266,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6879231,
+          45.0210218
+        ]
+      },
+      "properties": {
+        "id": 14109301401,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.537935,
+          44.8239967
+        ]
+      },
+      "properties": {
+        "id": 14114605401,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6317162,
+          44.7860762
+        ]
+      },
+      "properties": {
+        "id": 14115111301,
         "osm_type": "node"
       }
     },
@@ -497,21 +637,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.2554143,
-          44.6193694
-        ]
-      },
-      "properties": {
-        "id": 274070159,
-        "osm_type": "way",
-        "name": "Cazare Dubova"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.6610337,
           44.6365812
         ]
@@ -534,22 +659,6 @@
         "id": 288291957,
         "osm_type": "way",
         "name": "Aurora"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.6552243,
-          44.6385533
-        ]
-      },
-      "properties": {
-        "id": 288943537,
-        "osm_type": "way",
-        "name": "Carrefour Market",
-        "brand": "Carrefour Market"
       }
     },
     {
@@ -601,8 +710,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.3622149,
-          44.6992549
+          22.3623018,
+          44.6992632
         ]
       },
       "properties": {

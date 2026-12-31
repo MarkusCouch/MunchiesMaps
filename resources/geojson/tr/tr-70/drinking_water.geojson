@@ -184,6 +184,36 @@
         "id": 13015209502,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6091586,
+          36.6885389
+        ]
+      },
+      "properties": {
+        "id": 13478897601,
+        "osm_type": "node",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.608815,
+          36.684705
+        ]
+      },
+      "properties": {
+        "id": 13993852701,
+        "osm_type": "node",
+        "operator": "Sarıveliler belediyesi"
+      }
     }
   ]
 }

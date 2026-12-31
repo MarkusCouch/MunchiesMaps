@@ -215,13 +215,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.3474512,
-          41.7537381
+          25.3474122,
+          41.7536547
         ]
       },
       "properties": {
         "id": 10204025499,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Twins BBQ House",
+        "opening_hours": "Mo-Su 09:00-21:00"
       }
     },
     {
@@ -280,7 +282,7 @@
       "properties": {
         "id": 10965364900,
         "osm_type": "node",
-        "name": "Хранителен Магазин Александровата Къща"
+        "name": "Х��анителен Магазин Александровата Къща"
       }
     },
     {
@@ -392,8 +394,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.3814433,
-          41.5858619
+          25.3814671,
+          41.5858497
         ]
       },
       "properties": {
@@ -414,7 +416,7 @@
       "properties": {
         "id": 247420497,
         "osm_type": "way",
-        "name": "Билла",
+        "name": "Billa",
         "brand": "Billa",
         "opening_hours": "Mo-Su 07:30-22:00"
       }
@@ -441,8 +443,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.0689715,
-          41.5374343
+          25.0689627,
+          41.5374301
         ]
       },
       "properties": {
@@ -464,7 +466,7 @@
         "osm_type": "way",
         "name": "Kaufland",
         "brand": "Kaufland",
-        "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-21:00"
+        "opening_hours": "Mo-Sa 07:00-21:30; Su 08:00-21:00"
       }
     }
   ]

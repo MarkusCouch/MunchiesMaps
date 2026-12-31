@@ -86,21 +86,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.2022098,
-          46.6083484
-        ]
-      },
-      "properties": {
-        "id": 1493028446,
-        "osm_type": "node",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.2071506,
           46.5060061
         ]
@@ -322,6 +307,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.2029894,
+          46.6087158
+        ]
+      },
+      "properties": {
+        "id": 14305700219,
+        "osm_type": "node",
+        "name": "PZA Vodni park",
+        "tourism": "caravan_site",
+        "website": "https://www.greenresort.si/si/avtodomi",
+        "check_date": "2026-10-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.9325649,
           46.54459
         ]
@@ -349,6 +352,22 @@
         "osm_type": "way",
         "name": "Ecohotel Koroš",
         "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3519985,
+          46.6536968
+        ]
+      },
+      "properties": {
+        "id": 292046743,
+        "osm_type": "way",
+        "name": "Jajo & Pajo",
+        "tourism": "chalet"
       }
     },
     {
@@ -520,8 +539,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.2103256,
-          46.5027572
+          15.2104494,
+          46.5028228
         ]
       },
       "properties": {
@@ -665,8 +684,10 @@
       "properties": {
         "id": 606399566,
         "osm_type": "way",
-        "tourism": "camp_site",
-        "website": "https://bikenomad.com/en/camper-stop/"
+        "name": "Camper Van Spot Jamnica",
+        "tourism": "caravan_site",
+        "website": "https://bikenomad.com/en/campervan-spot-2/",
+        "check_date": "2026-10-26"
       }
     },
     {
@@ -674,8 +695,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.937503,
-          46.4864198
+          14.9375053,
+          46.4864149
         ]
       },
       "properties": {
@@ -692,8 +713,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9650333,
-          46.4847245
+          14.965032,
+          46.4847362
         ]
       },
       "properties": {
@@ -726,8 +747,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8366988,
-          46.4885981
+          14.8367125,
+          46.488611
         ]
       },
       "properties": {
@@ -811,24 +832,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.0077063,
-          46.4500958
-        ]
-      },
-      "properties": {
-        "id": 1062805825,
-        "osm_type": "way",
-        "name": "Gostilna Pečolar",
-        "tourism": "guest_house",
-        "opening_hours": "\"by appointment\"",
-        "phone": "+386 41 818 929"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.1391846,
           46.4899016
         ]
@@ -878,8 +881,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.7556498,
-          46.4553617
+          14.7556559,
+          46.4553388
         ]
       },
       "properties": {

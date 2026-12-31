@@ -833,8 +833,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.5286806,
-          41.0221212
+          37.528665,
+          41.0220515
         ]
       },
       "properties": {
@@ -1136,6 +1136,54 @@
         "osm_type": "node",
         "name": "Migros",
         "brand": "Migros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.500358,
+          41.0267824
+        ]
+      },
+      "properties": {
+        "id": 13809338901,
+        "osm_type": "node",
+        "name": "Ankamar Ekonomi Marketleri",
+        "opening_hours": "Mo-Su 08:00-22:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.918035,
+          40.9785059
+        ]
+      },
+      "properties": {
+        "id": 14464412201,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5374619,
+          41.0205796
+        ]
+      },
+      "properties": {
+        "id": 14533639649,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
       }
     },
     {

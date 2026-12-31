@@ -38,25 +38,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.1796107,
-          47.9228693
-        ]
-      },
-      "properties": {
-        "id": 842385599,
-        "osm_type": "node",
-        "name": "Tó Wellness Hotel",
-        "tourism": "hotel",
-        "contact:phone": "+36 35 342 309",
-        "contact:website": "https://www.towellnesshotel.hu/",
-        "check_date": "2019-02-04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.7453031,
           47.9471129
         ]
@@ -328,22 +309,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.720096,
-          47.930562
-        ]
-      },
-      "properties": {
-        "id": 3446873448,
-        "osm_type": "node",
-        "name": "Anna vendégház",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.490135,
           47.748817
         ]
@@ -352,38 +317,6 @@
         "id": 3446885084,
         "osm_type": "node",
         "name": "Vendégház",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.7332,
-          47.931633
-        ]
-      },
-      "properties": {
-        "id": 3446891225,
-        "osm_type": "node",
-        "name": "Kövicses-parti vendégház",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.736033,
-          47.931817
-        ]
-      },
-      "properties": {
-        "id": 3446891234,
-        "osm_type": "node",
-        "name": "Marika vendégház",
         "tourism": "guest_house"
       }
     },
@@ -440,15 +373,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.8549429,
-          48.1443631
+          19.8549778,
+          48.1443076
         ]
       },
       "properties": {
         "id": 3454467243,
         "osm_type": "node",
         "name": "Vörösfenyő Apartmanház",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "contact:phone": "+36 20 423 4132; +36 30 219 6675",
+        "check_date": "2026-07-07"
       }
     },
     {
@@ -687,22 +622,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.85415,
-          48.053033
-        ]
-      },
-      "properties": {
-        "id": 3458236620,
-        "osm_type": "node",
-        "name": "Malomkalács panzió",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.40895,
           47.92625
         ]
@@ -904,8 +823,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.963356,
-          48.146255
+          19.9633435,
+          48.1460912
         ]
       },
       "properties": {
@@ -1120,8 +1039,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.5933804,
-          47.9497633
+          19.5934723,
+          47.9498882
         ]
       },
       "properties": {
@@ -1152,8 +1071,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.5093276,
-          48.0018184
+          19.5093356,
+          48.0017897
         ]
       },
       "properties": {
@@ -1212,6 +1131,23 @@
         "tourism": "hostel",
         "phone": "+36 70 552 3869",
         "website": "http://www.turistahazdiosjeno.hu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9674081,
+          47.9219771
+        ]
+      },
+      "properties": {
+        "id": 4165953389,
+        "osm_type": "node",
+        "name": "Szénpataki kulcsosház",
+        "tourism": "chalet",
+        "contact:website": "http://www.erdeihazak.hu/bakancsszallasok/szenpataki-kulcsoshaz"
       }
     },
     {
@@ -1336,39 +1272,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.802286,
-          48.1018904
-        ]
-      },
-      "properties": {
-        "id": 5292046467,
-        "osm_type": "node",
-        "name": "Kulacs Szálloda",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.6955215,
-          47.8641293
-        ]
-      },
-      "properties": {
-        "id": 5300798670,
-        "osm_type": "node",
-        "name": "Bianka vendégház",
-        "tourism": "guest_house",
-        "phone": "+36 70 337 1682"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.7636238,
           48.0015329
         ]
@@ -1378,7 +1281,8 @@
         "osm_type": "node",
         "name": "Zarándokszállás",
         "tourism": "guest_house",
-        "website": "https://szentkut.hu/"
+        "website": "https://szentkut.hu/",
+        "check_date": "2026-10-29"
       }
     },
     {
@@ -1669,23 +1573,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.7006938,
-          47.8470968
-        ]
-      },
-      "properties": {
-        "id": 10218738667,
-        "osm_type": "node",
-        "name": "Anna Liget",
-        "tourism": "hostel",
-        "website": "http://annaliget.hupont.hu/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.8064747,
           47.9850262
         ]
@@ -1957,6 +1844,163 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.8461162,
+          48.1147018
+        ]
+      },
+      "properties": {
+        "id": 13891504874,
+        "osm_type": "node",
+        "name": "Liliom Vendégház",
+        "tourism": "guest_house",
+        "phone": "+36 70 340 0994",
+        "check_date": "2026-05-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8182002,
+          48.0095731
+        ]
+      },
+      "properties": {
+        "id": 13938283970,
+        "osm_type": "node",
+        "name": "Szekér Vendégház",
+        "tourism": "motel",
+        "contact:phone": "+36 20 290 6166",
+        "contact:website": "https://szekerfogado.hu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8555411,
+          48.0506616
+        ]
+      },
+      "properties": {
+        "id": 13987612912,
+        "osm_type": "node",
+        "name": "Szabó István Ifjúsági Szálláshely",
+        "tourism": "hostel",
+        "website": "https://kazar.hu/szallashelyek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8539264,
+          48.0524568
+        ]
+      },
+      "properties": {
+        "id": 13987612913,
+        "osm_type": "node",
+        "name": "Malomkalács Vendégház",
+        "tourism": "guest_house",
+        "website": "http://www.malomkalacs.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8590317,
+          48.1434684
+        ]
+      },
+      "properties": {
+        "id": 13994515272,
+        "osm_type": "node",
+        "name": "Deák Vendégház",
+        "tourism": "guest_house",
+        "check_date": "2026-07-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8567013,
+          48.1437516
+        ]
+      },
+      "properties": {
+        "id": 13994515274,
+        "osm_type": "node",
+        "name": "Salgóbányai Kulcsosház",
+        "tourism": "alpine_hut",
+        "contact:phone": "+36 20 247 1390; +36 20 468 7092; +36 32 430 940",
+        "check_date": "2026-07-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8068422,
+          48.0578429
+        ]
+      },
+      "properties": {
+        "id": 14321653805,
+        "osm_type": "node",
+        "name": "Nimród Vadfarm",
+        "tourism": "guest_house",
+        "website": "https://www.nimrodvadfarm.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8189028,
+          47.893601
+        ]
+      },
+      "properties": {
+        "id": 14338895907,
+        "osm_type": "node",
+        "name": "Saslás Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 30 899 2988;+36 70 547 7064",
+        "check_date": "2026-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8119337,
+          48.0899427
+        ]
+      },
+      "properties": {
+        "id": 14486813400,
+        "osm_type": "node",
+        "name": "Juhar Vendégház",
+        "tourism": "apartment",
+        "check_date": "2026-12-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.5843094,
           47.9995622
         ]
@@ -2016,7 +2060,7 @@
         "osm_type": "way",
         "name": "Kemencés Vendégház",
         "tourism": "guest_house",
-        "website": "http://www.cserhatvendeghazak.hu/szallashely_holloko_kemences_vendeghaz.htm"
+        "website": "https://www.cserhatvendeghazak.hu/szallashely_holloko_kemences_vendeghaz.htm"
       }
     },
     {
@@ -2394,17 +2438,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.8150752,
-          47.9016079
+          19.808305,
+          47.904195
         ]
       },
       "properties": {
-        "id": 361974985,
+        "id": 361964516,
         "osm_type": "way",
-        "name": "Mátrakeresztesi Ifjúsági Tábor",
-        "tourism": "hostel",
-        "phone": "+36-30-162-4738",
-        "website": "http://www.tabor.matrakeresztes.hu"
+        "name": "Fakanalas Csárda és Fogadó",
+        "tourism": "apartment",
+        "contact:phone": "+36 20 379 4888;+36 30 165 3276",
+        "contact:website": "https://www.fakanalasfogado.hu/hu/",
+        "check_date": "2026-10-30"
       }
     },
     {
@@ -2412,15 +2457,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.8208524,
-          47.8973452
+          19.8094445,
+          47.903842
         ]
       },
       "properties": {
-        "id": 361979865,
+        "id": 361975001,
         "osm_type": "way",
-        "name": "Pataklak",
-        "tourism": "guest_house"
+        "name": "Báránykő Apartman",
+        "tourism": "apartment",
+        "contact:phone": "+36 70 374 3138",
+        "check_date": "2026-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8234711,
+          47.8966956
+        ]
+      },
+      "properties": {
+        "id": 361979839,
+        "osm_type": "way",
+        "name": "Benkócs Haus Aranyszarvas Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 30 717 0286",
+        "check_date": "2026-11-01"
       }
     },
     {
@@ -2437,8 +2502,9 @@
         "osm_type": "way",
         "name": "Boróka Vendégház",
         "tourism": "guest_house",
-        "phone": "+36-30-375-1909",
-        "website": "http://www.verzso.hu/"
+        "contact:phone": "+36 30 375 1909; +36 32 462 111",
+        "contact:website": "http://www.verzso.hu/",
+        "check_date": "2026-11-01"
       }
     },
     {
@@ -2456,7 +2522,8 @@
         "name": "Templomvölgy Butik Hotel & Étterem",
         "tourism": "hotel",
         "contact:phone": "+36 32 460 460",
-        "contact:website": "https://templomvolgy.hu/"
+        "contact:website": "https://templomvolgy.hu/",
+        "check_date": "2026-11-01"
       }
     },
     {
@@ -2464,16 +2531,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.8112158,
-          47.9060927
+          19.8184781,
+          47.8971276
         ]
       },
       "properties": {
-        "id": 361981209,
+        "id": 361979915,
+        "osm_type": "way",
+        "name": "Skyhaven",
+        "tourism": "guest_house",
+        "contact:phone": "+36 20 399 6340",
+        "contact:website": "https://skyhavenmatra.hu/",
+        "check_date": "2026-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8114462,
+          47.9062486
+        ]
+      },
+      "properties": {
+        "id": 361981204,
         "osm_type": "way",
         "name": "Óvár Vendégház",
         "tourism": "apartment",
-        "phone": "+36-30-303-9476"
+        "contact:phone": "+36 30 303 9476",
+        "check_date": "2026-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.81069,
+          47.9076851
+        ]
+      },
+      "properties": {
+        "id": 361982101,
+        "osm_type": "way",
+        "tourism": "guest_house",
+        "contact:phone": "+36 30 490 0818",
+        "contact:website": "https://www.matra-csillaga.hu/szallas/matra-csillaga-vendeghaz/",
+        "check_date": "2026-11-02"
       }
     },
     {
@@ -2566,8 +2671,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.126202,
-          47.8910812
+          19.1261769,
+          47.8910853
         ]
       },
       "properties": {
@@ -2627,7 +2732,8 @@
         "name": "Szekeres vendégház",
         "tourism": "guest_house",
         "phone": "+36 30 242 7733",
-        "website": "http://www.szekeres-vendeghaz.hu/"
+        "website": "http://www.szekeres-vendeghaz.hu/",
+        "contact:website": "http://www.szekeres-vendeghaz.hu/"
       }
     },
     {
@@ -2932,7 +3038,8 @@
         "name": "Zarándokház",
         "tourism": "hotel",
         "contact:phone": "+36 32 471 559",
-        "contact:website": "https://szentkut.hu/"
+        "contact:website": "https://szentkut.hu/",
+        "check_date": "2026-10-29"
       }
     },
     {
@@ -3024,8 +3131,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.8545805,
-          48.171207
+          19.8546006,
+          48.1712088
         ]
       },
       "properties": {
@@ -3042,8 +3149,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.8553203,
-          48.1710982
+          19.8553582,
+          48.1710884
         ]
       },
       "properties": {
@@ -3086,6 +3193,7 @@
         "osm_type": "way",
         "name": "Tilia Ház",
         "tourism": "apartment",
+        "contact:phone": "+36(20)425-2116 ,+36(20)462-7728",
         "contact:website": "https://www.tiliahaz.hu/"
       }
     },
@@ -3145,8 +3253,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.697648,
-          47.9196259
+          19.6976323,
+          47.9196153
         ]
       },
       "properties": {
@@ -3188,6 +3296,24 @@
         "id": 659400038,
         "osm_type": "way",
         "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1792996,
+          47.9230059
+        ]
+      },
+      "properties": {
+        "id": 668361733,
+        "osm_type": "way",
+        "name": "Tó Wellness Hotel",
+        "tourism": "hotel",
+        "phone": "+36 35 342-309",
+        "website": "https://www.towellnesshotel.hu/"
       }
     },
     {
@@ -3459,7 +3585,8 @@
         "id": 904743494,
         "osm_type": "way",
         "name": "Csend háza",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-10-31"
       }
     },
     {
@@ -3491,7 +3618,8 @@
         "id": 940351296,
         "osm_type": "way",
         "name": "Kulcsosház",
-        "tourism": "chalet"
+        "tourism": "hostel",
+        "website": "https://kazar.hu/szallashelyek"
       }
     },
     {
@@ -3599,8 +3727,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.8577632,
-          48.1440242
+          19.85779,
+          48.1439596
         ]
       },
       "properties": {
@@ -3617,8 +3745,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.8580537,
-          48.1442904
+          19.8580687,
+          48.1442411
         ]
       },
       "properties": {
@@ -3628,23 +3756,6 @@
         "tourism": "guest_house",
         "contact:phone": "+36 20 460 7160",
         "contact:website": "http://www.varlakvendeghaz.hu/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.8589261,
-          48.1437275
-        ]
-      },
-      "properties": {
-        "id": 973489942,
-        "osm_type": "way",
-        "name": "Ágnes vendégház",
-        "tourism": "guest_house",
-        "contact:phone": "+36 20 275 3993"
       }
     },
     {
@@ -3910,7 +4021,8 @@
         "name": "Ezüstfenyő Vendégház",
         "tourism": "guest_house",
         "contact:phone": "+36 70 372 8200",
-        "website": "https://szallaskeres.hu/ezustfenyo"
+        "contact:website": "https://efenyo.hu/",
+        "check_date": "2026-11-04"
       }
     },
     {
@@ -3934,6 +4046,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.7379266,
+          47.9320848
+        ]
+      },
+      "properties": {
+        "id": 1013045360,
+        "osm_type": "way",
+        "name": "Mátravölgye Apartmanház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 70 940 2690",
+        "contact:website": "https://www.matravolgyapartmanhaz.hu/hu/",
+        "check_date": "2026-11-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.733224,
+          47.9315252
+        ]
+      },
+      "properties": {
+        "id": 1013045391,
+        "osm_type": "way",
+        "name": "Kövicsesparti Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 32 460 635; +36 30 398 8890",
+        "contact:website": "https://sites.google.com/view/kovicsesparti-vendghaz/home",
+        "check_date": "2026-11-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.7289034,
           47.9312915
         ]
@@ -3943,8 +4093,9 @@
         "osm_type": "way",
         "name": "Verzsó Vendégház",
         "tourism": "guest_house",
-        "phone": "+36-30-968-9115",
-        "website": "https://verzso.hu/"
+        "contact:phone": "+36 30 968 9115",
+        "contact:website": "https://verzso.hu/",
+        "check_date": "2026-11-04"
       }
     },
     {
@@ -4234,6 +4385,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.8489601,
+          48.1138201
+        ]
+      },
+      "properties": {
+        "id": 1119133917,
+        "osm_type": "way",
+        "name": "Fenyőliget Vendégház",
+        "tourism": "guest_house",
+        "check_date": "2026-05-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.6980062,
           47.9308188
         ]
@@ -4243,8 +4411,9 @@
         "osm_type": "way",
         "name": "Öregbánya panzió",
         "tourism": "guest_house",
-        "phone": "+36-20-530-0161",
-        "website": "http://www.oregbanyapanzio.hu/"
+        "contact:phone": "+36 20 530 0161",
+        "contact:website": "http://www.oregbanyapanzio.hu/",
+        "check_date": "2026-10-30"
       }
     },
     {
@@ -4261,8 +4430,66 @@
         "osm_type": "way",
         "name": "Fenyővölgy",
         "tourism": "apartment",
-        "phone": "+36-20-251-4715",
-        "website": "https://fenyovolgy.hu/"
+        "contact:phone": "+36 20 251 4715",
+        "contact:website": "https://fenyovolgy.hu/",
+        "check_date": "2026-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7382233,
+          47.8969399
+        ]
+      },
+      "properties": {
+        "id": 1172657620,
+        "osm_type": "way",
+        "name": "Háromvölgy Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 20 214 4398",
+        "contact:website": "https://www.haromvolgy.hu/",
+        "check_date": "2026-11-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7355142,
+          47.8976053
+        ]
+      },
+      "properties": {
+        "id": 1172667172,
+        "osm_type": "way",
+        "name": "Panorámás Házikó",
+        "tourism": "apartment",
+        "contact:phone": "+36 70 306 9193",
+        "contact:website": "https://panoramashaziko.hu/",
+        "check_date": "2026-11-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7373082,
+          47.8975409
+        ]
+      },
+      "properties": {
+        "id": 1172667187,
+        "osm_type": "way",
+        "name": "Flowra Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 20 214 4398",
+        "contact:website": "https://flowra.hu/flowra-vendeghaz",
+        "check_date": "2026-11-08"
       }
     },
     {
@@ -4405,6 +4632,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.7239372,
+          47.9051805
+        ]
+      },
+      "properties": {
+        "id": 1368477026,
+        "osm_type": "way",
+        "name": "Sofia Szeretet Farm Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 70 701 6196",
+        "contact:website": "https://www.sofiaszeretetfarm.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.735563,
           47.8911377
         ]
@@ -4512,6 +4757,226 @@
         "id": 1473317135,
         "osm_type": "way",
         "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.81284,
+          47.8988794
+        ]
+      },
+      "properties": {
+        "id": 1574287413,
+        "osm_type": "way",
+        "name": "Mátrázó",
+        "tourism": "apartment",
+        "contact:phone": "+36 20 933 3987",
+        "check_date": "2026-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8206603,
+          47.8973819
+        ]
+      },
+      "properties": {
+        "id": 1574287419,
+        "osm_type": "way",
+        "name": "Pataklak",
+        "tourism": "guest_house",
+        "check_date": "2026-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8171504,
+          47.8961197
+        ]
+      },
+      "properties": {
+        "id": 1574287425,
+        "osm_type": "way",
+        "name": "Redwood Resort",
+        "tourism": "apartment",
+        "contact:phone": "+36 70 628 3539",
+        "contact:website": "https://redwoodresort.hu/",
+        "check_date": "2026-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8166109,
+          47.8974068
+        ]
+      },
+      "properties": {
+        "id": 1574287433,
+        "osm_type": "way",
+        "name": "Fenyőhegy",
+        "tourism": "apartment",
+        "contact:phone": "+36 20 251 4715",
+        "contact:website": "https://fenyohegy.hu/",
+        "check_date": "2026-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8200433,
+          47.8974891
+        ]
+      },
+      "properties": {
+        "id": 1574287435,
+        "osm_type": "way",
+        "name": "Al Rablo Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 30 537 5148",
+        "contact:website": "https://alrablovendeghaz.hu/",
+        "check_date": "2026-11-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.809298,
+          47.9029697
+        ]
+      },
+      "properties": {
+        "id": 1574814886,
+        "osm_type": "way",
+        "name": "Perem",
+        "tourism": "apartment",
+        "contact:phone": "+36 30 443 3818",
+        "contact:website": "https://perem.hu/",
+        "check_date": "2026-11-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8086936,
+          47.9091028
+        ]
+      },
+      "properties": {
+        "id": 1574814889,
+        "osm_type": "way",
+        "name": "Kabinka Zöld",
+        "tourism": "apartment",
+        "contact:website": "https://kabinka.hu/",
+        "check_date": "2026-11-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8087237,
+          47.9093905
+        ]
+      },
+      "properties": {
+        "id": 1574814891,
+        "osm_type": "way",
+        "name": "Kabinka Lila",
+        "tourism": "apartment",
+        "contact:website": "https://kabinka.hu/",
+        "check_date": "2026-11-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8083027,
+          47.9094808
+        ]
+      },
+      "properties": {
+        "id": 1574814892,
+        "osm_type": "way",
+        "name": "Kabinka Bordó",
+        "tourism": "apartment",
+        "contact:website": "https://kabinka.hu/",
+        "check_date": "2026-11-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8082232,
+          47.9093498
+        ]
+      },
+      "properties": {
+        "id": 1574814893,
+        "osm_type": "way",
+        "name": "Kabinka Kék",
+        "tourism": "apartment",
+        "contact:website": "https://kabinka.hu/",
+        "check_date": "2026-11-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8079488,
+          47.9089944
+        ]
+      },
+      "properties": {
+        "id": 1574814894,
+        "osm_type": "way",
+        "name": "MyMátra Vendégház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 70 638 1866",
+        "contact:website": "https://mymatravendeghaz.hu/",
+        "check_date": "2026-11-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8080705,
+          47.9090835
+        ]
+      },
+      "properties": {
+        "id": 1574814895,
+        "osm_type": "way",
+        "name": "Kabinka Sárga",
+        "tourism": "apartment",
+        "contact:website": "https://kabinka.hu/",
+        "check_date": "2026-11-02"
       }
     },
     {

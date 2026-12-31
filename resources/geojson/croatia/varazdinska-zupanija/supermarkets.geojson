@@ -6,30 +6,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.3149428,
-          46.3186501
+          16.3152018,
+          46.3186513
         ]
       },
       "properties": {
         "id": 482711193,
         "osm_type": "node",
         "name": "Branka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.3278469,
-          46.2973279
-        ]
-      },
-      "properties": {
-        "id": 577509934,
-        "osm_type": "node",
-        "name": "Konzum",
-        "brand": "Konzum"
       }
     },
     {
@@ -266,6 +250,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.3493888,
+          46.3016731
+        ]
+      },
+      "properties": {
+        "id": 13788935154,
+        "osm_type": "node",
+        "name": "Konzum",
+        "brand": "Konzum",
+        "opening_hours": "Mo-Sa 07:00-20:00; Su,PH off"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3482947,
+          46.3014016
+        ]
+      },
+      "properties": {
+        "id": 13788935156,
+        "osm_type": "node",
+        "name": "Vindija",
+        "opening_hours": "Mo-Fr 06:30-20:00; Sa 07:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.3430986,
           46.2974998
         ]
@@ -290,7 +307,8 @@
       "properties": {
         "id": 194938144,
         "osm_type": "way",
-        "name": "Maxi Konzum",
+        "name": "Konzum",
+        "brand": "Konzum",
         "opening_hours": "Mo-Sa 07:00-21:00; Su,PH 07:00-14:00"
       }
     },
@@ -440,8 +458,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.3542887,
-          46.2929278
+          16.354287,
+          46.2929105
         ]
       },
       "properties": {
@@ -449,7 +467,7 @@
         "osm_type": "way",
         "name": "Plodine",
         "brand": "Plodine",
-        "opening_hours": "Mo-Su 07:00-21:00"
+        "opening_hours": "Mo-Sa 07:00-21:00"
       }
     },
     {
@@ -474,8 +492,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.4051737,
-          46.2926975
+          16.4051502,
+          46.2926824
         ]
       },
       "properties": {
@@ -483,7 +501,8 @@
         "osm_type": "way",
         "name": "Konzum",
         "brand": "Konzum",
-        "opening_hours": "Mo-Sa 07:00-20:00; Su 07:00-13:00"
+        "opening_hours": "Mo-Sa 07:00-20:00; Su 07:00-13:00",
+        "check_date": "2026-07-08"
       }
     },
     {
@@ -491,14 +510,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.3661507,
-          46.2944993
+          16.3661558,
+          46.2946454
         ]
       },
       "properties": {
         "id": 297870904,
         "osm_type": "way",
         "name": "Ria Export-Import d.o.o."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3278188,
+          46.2972881
+        ]
+      },
+      "properties": {
+        "id": 297914187,
+        "osm_type": "way",
+        "name": "Konzum",
+        "brand": "Konzum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3592276,
+          46.3089964
+        ]
+      },
+      "properties": {
+        "id": 298029511,
+        "osm_type": "way",
+        "name": "NTL",
+        "brand": "NTL",
+        "opening_hours": "Mo-Sa 06:30-20:00",
+        "check_date": "2026-08-25"
       }
     },
     {

@@ -420,7 +420,8 @@
       },
       "properties": {
         "id": 11816905123,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Kanyon"
       }
     },
     {
@@ -435,7 +436,7 @@
       "properties": {
         "id": 12255815089,
         "osm_type": "node",
-        "name": "TheStock",
+        "name": "Rövanş",
         "opening_hours": "Mo-Su 09:00-23:00",
         "outdoor_seating": "yes"
       }
@@ -453,6 +454,21 @@
         "id": 12646660849,
         "osm_type": "node",
         "name": "Chocolabs Kastamonu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0040543,
+          41.8917399
+        ]
+      },
+      "properties": {
+        "id": 13383490556,
+        "osm_type": "node",
+        "name": "Han Bahçe"
       }
     },
     {
@@ -496,6 +512,85 @@
       "properties": {
         "id": 13410981897,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0729634,
+          41.7130961
+        ]
+      },
+      "properties": {
+        "id": 14080380301,
+        "osm_type": "node",
+        "name": "Erol'un Yeri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7669629,
+          41.3640255
+        ]
+      },
+      "properties": {
+        "id": 14157320446,
+        "osm_type": "node",
+        "name": "Mado",
+        "brand": "Mado",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7668922,
+          41.363901
+        ]
+      },
+      "properties": {
+        "id": 14157320453,
+        "osm_type": "node",
+        "name": "Arabica",
+        "brand": "Arabica",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.779959,
+          41.3825809
+        ]
+      },
+      "properties": {
+        "id": 14166430939,
+        "osm_type": "node",
+        "name": "Kahveci Hacıbaba"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7790321,
+          41.3837874
+        ]
+      },
+      "properties": {
+        "id": 14299339449,
+        "osm_type": "node",
+        "name": "Kocatepe 1919"
       }
     },
     {
@@ -547,8 +642,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          33.7822365,
-          41.3822449
+          33.7822661,
+          41.3822333
         ]
       },
       "properties": {
@@ -614,6 +709,50 @@
         "osm_type": "way",
         "name": "Cafe Mola",
         "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7673595,
+          41.3782879
+        ]
+      },
+      "properties": {
+        "id": 1555068466,
+        "osm_type": "way",
+        "name": "Seyrangah Kafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7788211,
+          41.3885159
+        ]
+      },
+      "properties": {
+        "id": 1556556541,
+        "osm_type": "way",
+        "name": "Canoğlu Kafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0036556,
+          41.8923648
+        ]
+      },
+      "properties": {
+        "id": 1564903444,
+        "osm_type": "way"
       }
     }
   ]

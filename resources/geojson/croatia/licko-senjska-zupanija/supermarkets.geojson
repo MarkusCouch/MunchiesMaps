@@ -12,7 +12,8 @@
       },
       "properties": {
         "id": 557205839,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Izbor Jandrić"
       }
     },
     {
@@ -107,21 +108,6 @@
         "name": "Lidl",
         "brand": "Lidl",
         "opening_hours": "Mo-Sa 08:00-21:00, Su 08:00-18:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.2652182,
-          44.3775032
-        ]
-      },
-      "properties": {
-        "id": 1900314250,
-        "osm_type": "node",
-        "name": "Market Zaneta"
       }
     },
     {
@@ -352,14 +338,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6284689,
-          44.8741999
+          15.3500333,
+          44.5398328
         ]
       },
       "properties": {
-        "id": 130194428,
-        "osm_type": "way",
-        "name": "Robni centar"
+        "id": 14053422714,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6284265,
+          44.8741726
+        ]
+      },
+      "properties": {
+        "id": 14246284624,
+        "osm_type": "node",
+        "name": "Market Mukinje",
+        "opening_hours": "Mo-Sa 07:00-20:00; Su,PH 07:00-14:00"
       }
     },
     {
@@ -487,7 +488,8 @@
         "id": 1314467998,
         "osm_type": "way",
         "name": "Plodine",
-        "brand": "Plodine"
+        "brand": "Plodine",
+        "opening_hours": "Mo-Sa 07:00-21:00"
       }
     },
     {

@@ -402,7 +402,8 @@
       },
       "properties": {
         "id": 5715373321,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Aldi Market"
       }
     },
     {
@@ -606,8 +607,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.2478157,
-          37.7301378
+          27.247804,
+          37.7306632
         ]
       },
       "properties": {
@@ -1204,22 +1205,8 @@
       "properties": {
         "id": 13014612505,
         "osm_type": "node",
-        "name": "Bim"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.8235912,
-          37.8564052
-        ]
-      },
-      "properties": {
-        "id": 13014612506,
-        "osm_type": "node",
-        "name": "Şok"
+        "name": "BİM",
+        "brand": "BİM"
       }
     },
     {
@@ -1235,21 +1222,6 @@
         "id": 13014615670,
         "osm_type": "node",
         "name": "Başdaş"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.8237322,
-          37.8574386
-        ]
-      },
-      "properties": {
-        "id": 13014615671,
-        "osm_type": "node",
-        "name": "Migros"
       }
     },
     {
@@ -1341,6 +1313,66 @@
         "id": 13474984827,
         "osm_type": "node",
         "name": "Denizköy Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2335925,
+          37.3457607
+        ]
+      },
+      "properties": {
+        "id": 14031263416,
+        "osm_type": "node",
+        "name": "Amphi Popcorn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.233537,
+          37.3457847
+        ]
+      },
+      "properties": {
+        "id": 14031263417,
+        "osm_type": "node",
+        "name": "Amphibar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2531113,
+          37.8287914
+        ]
+      },
+      "properties": {
+        "id": 14109845501,
+        "osm_type": "node",
+        "name": "A101",
+        "check_date": "2026-08-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0998156,
+          38.0302742
+        ]
+      },
+      "properties": {
+        "id": 14298688997,
+        "osm_type": "node"
       }
     },
     {
@@ -1650,6 +1682,21 @@
         "id": 1205260201,
         "osm_type": "way",
         "name": "Nokta Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2064286,
+          37.7080014
+        ]
+      },
+      "properties": {
+        "id": 1207422094,
+        "osm_type": "way",
+        "name": "Serkan Market"
       }
     },
     {

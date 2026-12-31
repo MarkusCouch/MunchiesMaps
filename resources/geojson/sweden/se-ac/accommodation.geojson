@@ -67,7 +67,7 @@
         "osm_type": "node",
         "name": "Hotell Dragonen",
         "tourism": "hotel",
-        "phone": "+46 (0) 90-125800",
+        "phone": "+46 90 12 58 00",
         "website": "https://www.firsthotels.com/hotels/sweden/umea/first-hotel-dragonen/"
       }
     },
@@ -137,7 +137,7 @@
         "name": "Norrland YMCA Hostel",
         "tourism": "hostel",
         "website": "https://www.ny-hostel.se/",
-        "check_date": "2022-07-24"
+        "check_date": "2026-08-05"
       }
     },
     {
@@ -305,7 +305,7 @@
         "osm_type": "node",
         "name": "Hotell Toppen",
         "tourism": "hotel",
-        "phone": "+46 951-777 00",
+        "phone": "+46 951 777 00",
         "website": "https://www.hotelltoppen.se/"
       }
     },
@@ -367,22 +367,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.93985,
-          63.9404
-        ]
-      },
-      "properties": {
-        "id": 431824548,
-        "osm_type": "node",
-        "name": "Angsjöns Camping, Fiske o Vildmark",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.2390443,
           63.8287063
         ]
@@ -437,9 +421,9 @@
       "properties": {
         "id": 622931444,
         "osm_type": "node",
-        "name": "Skellefteå Stadshotell",
+        "name": "Comfort Hotel Skellefteå",
         "tourism": "hotel",
-        "website": "http://www.skellefteastadshotell.se/"
+        "website": "https://www.strawberry.se/hotell/sverige/skelleftea/comfort-hotel-skelleftea/"
       }
     },
     {
@@ -490,7 +474,7 @@
         "osm_type": "node",
         "name": "Saxnäsgården",
         "tourism": "hotel",
-        "phone": "+46 940-377 00",
+        "phone": "+46 940 377 00",
         "website": "https://www.saxnas.se/"
       }
     },
@@ -539,7 +523,7 @@
         "osm_type": "node",
         "name": "Hotell Wilhelmina",
         "tourism": "hotel",
-        "phone": "+46 940-554 20",
+        "phone": "+46 940 554 20",
         "website": "https://hotellwilhelmina.se/"
       }
     },
@@ -845,22 +829,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.9404869,
-          63.9397571
-        ]
-      },
-      "properties": {
-        "id": 1808631179,
-        "osm_type": "node",
-        "name": "Angsjöns kamping",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.3065433,
           64.2474323
         ]
@@ -869,7 +837,8 @@
         "id": 1822846823,
         "osm_type": "node",
         "name": "Granö Beckasin",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "yes"
       }
     },
     {
@@ -1053,7 +1022,7 @@
         "osm_type": "node",
         "name": "Park Hotell",
         "tourism": "hotel",
-        "phone": "+46-950-66180",
+        "phone": "+46 950 661 80",
         "check_date": "2025-07-26"
       }
     },
@@ -1102,7 +1071,7 @@
         "osm_type": "node",
         "name": "Hotel Aveny",
         "tourism": "hotel",
-        "phone": "+46 90-134100",
+        "phone": "+46 90 13 41 00",
         "website": "http://www.profilhotels.se/hotelaveny/",
         "check_date": "2025-06-14"
       }
@@ -1121,7 +1090,7 @@
         "osm_type": "node",
         "name": "Dalkarlså Folkhögskola",
         "tourism": "hostel",
-        "phone": "+46-934-304 95",
+        "phone": "+46 934 304 95",
         "website": "https://dalkarlsa.se/turism/"
       }
     },
@@ -1139,7 +1108,7 @@
         "osm_type": "node",
         "name": "Boliden Brukshotell",
         "tourism": "hotel",
-        "phone": "0910774002"
+        "phone": "+46 910 77 40 02"
       }
     },
     {
@@ -1157,7 +1126,7 @@
         "name": "Ammarnäs Wärdshus",
         "tourism": "hostel",
         "phone": "+46 952 602 00",
-        "website": "http://ammarnaswardshus.se"
+        "website": "https://ammarnaswardshus.se/"
       }
     },
     {
@@ -1173,24 +1142,6 @@
         "id": 2063724917,
         "osm_type": "node",
         "tourism": "alpine_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          20.1168371,
-          63.6725447
-        ]
-      },
-      "properties": {
-        "id": 2129346008,
-        "osm_type": "node",
-        "name": "Norrmjöle Campingplats",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "website": "https://norrmjole.com/norrmjole-camping/"
       }
     },
     {
@@ -1842,6 +1793,7 @@
       "properties": {
         "id": 7830347265,
         "osm_type": "node",
+        "name": "Lillängets vildmarkscamping",
         "tourism": "camp_site"
       }
     },
@@ -1894,7 +1846,7 @@
         "osm_type": "node",
         "name": "Hotell Annexet",
         "tourism": "hotel",
-        "phone": "0737257725",
+        "phone": "+46 73 725 77 25",
         "website": "https://hotell-annexet.business.site/",
         "check_date": "2025-07-24"
       }
@@ -2294,8 +2246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.9055891,
-          64.3561925
+          17.905667,
+          64.3562951
         ]
       },
       "properties": {
@@ -2433,6 +2385,148 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.850852,
+          64.9714713
+        ]
+      },
+      "properties": {
+        "id": 13980206457,
+        "osm_type": "node",
+        "name": "naturgården Udden",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://www.naturgarden-udden.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2567774,
+          63.825677
+        ]
+      },
+      "properties": {
+        "id": 14010842510,
+        "osm_type": "node",
+        "name": "Clarion hotell Umeå",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.104994,
+          65.865079
+        ]
+      },
+      "properties": {
+        "id": 14099373203,
+        "osm_type": "node",
+        "name": "Campsite",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.117712,
+          66.0945329
+        ]
+      },
+      "properties": {
+        "id": 14099373302,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1190236,
+          66.0952601
+        ]
+      },
+      "properties": {
+        "id": 14099373303,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3191191,
+          65.8685858
+        ]
+      },
+      "properties": {
+        "id": 14099374601,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.471319,
+          65.9111205
+        ]
+      },
+      "properties": {
+        "id": 14099374701,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1066259,
+          65.8651872
+        ]
+      },
+      "properties": {
+        "id": 14204041943,
+        "osm_type": "node",
+        "name": "Campsite",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4901966,
+          65.9776803
+        ]
+      },
+      "properties": {
+        "id": 14204046681,
+        "osm_type": "node",
+        "name": "Campsite",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.2985915,
           63.8198615
         ]
@@ -2555,21 +2649,7 @@
       "properties": {
         "id": 169699108,
         "osm_type": "way",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          20.8685041,
-          63.802615
-        ]
-      },
-      "properties": {
-        "id": 170330243,
-        "osm_type": "way",
+        "name": "Angsjöns Camping, Fiske o Vildmark",
         "tourism": "camp_site"
       }
     },
@@ -2578,8 +2658,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.0248161,
-          65.0273035
+          19.0249234,
+          65.0273103
         ]
       },
       "properties": {
@@ -2761,7 +2841,7 @@
         "name": "Sikeå havscamping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46-706774112",
+        "phone": "+46 70 677 41 12",
         "website": "https://legdeasikea.se/campingen.html"
       }
     },
@@ -2919,7 +2999,7 @@
         "osm_type": "way",
         "name": "Dorotea Logi B&B",
         "tourism": "hotel",
-        "phone": "0942-400 10"
+        "phone": "+46 942 400 10"
       }
     },
     {
@@ -2937,7 +3017,7 @@
         "name": "Bureå Camping",
         "tourism": "camp_site",
         "opening_hours": "May 01-Oct 31 PH,Mo-Su 00:00-24:00 open",
-        "phone": "+46 73-818 48 46"
+        "phone": "+46 73 818 48 46"
       }
     },
     {
@@ -2955,6 +3035,24 @@
         "name": "Lövånger Kyrkstad",
         "tourism": "hotel",
         "website": "https://www.lovangerkyrkstad.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1052769,
+          64.8366531
+        ]
+      },
+      "properties": {
+        "id": 295490743,
+        "osm_type": "way",
+        "name": "Borgaporten Camping",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://borgaporten.se/camping/"
       }
     },
     {
@@ -3335,8 +3433,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.500521,
-          65.6500662
+          17.5004025,
+          65.6500377
         ]
       },
       "properties": {
@@ -3344,7 +3442,7 @@
         "osm_type": "way",
         "name": "Nalovardo stugby",
         "tourism": "caravan_site",
-        "phone": "+46 952 55220",
+        "phone": "+46 952 552 20",
         "website": "https://lapplandskatan.nu/bo-pa-nalovardo-stugby/"
       }
     },
@@ -3379,8 +3477,9 @@
         "osm_type": "way",
         "name": "Vindelns Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+46 933 10833",
-        "website": "http://www.vindelnscamping.se/"
+        "website": "https://www.vindelnscamping.se/"
       }
     },
     {
@@ -3563,7 +3662,7 @@
         "type": "Point",
         "coordinates": [
           16.8006737,
-          64.7937331
+          64.7937518
         ]
       },
       "properties": {
@@ -4839,8 +4938,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.8668837,
-          63.7929488
+          20.8668234,
+          63.7929419
         ]
       },
       "properties": {
@@ -4879,7 +4978,8 @@
         "id": 701825021,
         "osm_type": "way",
         "name": "Stekenjokk",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "yes"
       }
     },
     {
@@ -5034,7 +5134,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.3419653,
+          19.3420665,
           63.5880075
         ]
       },
@@ -5304,7 +5404,6 @@
       "properties": {
         "id": 1327809197,
         "osm_type": "way",
-        "name": "Stugan",
         "tourism": "chalet"
       }
     },
@@ -5340,6 +5439,22 @@
         "tourism": "camp_site",
         "tents": "yes",
         "check_date": "2025-07-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5567998,
+          65.0351766
+        ]
+      },
+      "properties": {
+        "id": 1424468700,
+        "osm_type": "way",
+        "name": "STF Pite-Rönnskär Kuststuga",
+        "tourism": "hostel"
       }
     },
     {
@@ -5405,8 +5520,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.7550372,
-          65.1826571
+          18.7547457,
+          65.1829445
         ]
       },
       "properties": {
@@ -5463,9 +5578,56 @@
       "properties": {
         "id": 1489575531,
         "osm_type": "way",
-        "name": "Norrmjöle camping",
+        "name": "Norrmjöle Campingplats",
         "tourism": "camp_site",
+        "tents": "yes",
         "website": "https://norrmjole.com/norrmjole-camping/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.497766,
+          65.4384793
+        ]
+      },
+      "properties": {
+        "id": 1540851462,
+        "osm_type": "way",
+        "tourism": "caravan_site",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0226344,
+          64.8342127
+        ]
+      },
+      "properties": {
+        "id": 1543322818,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6967647,
+          64.5988338
+        ]
+      },
+      "properties": {
+        "id": 1563431267,
+        "osm_type": "way",
+        "tourism": "camp_site"
       }
     },
     {

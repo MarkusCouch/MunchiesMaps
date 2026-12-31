@@ -21,14 +21,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.0236788,
-          44.6496585
+          15.023662,
+          44.6496603
         ]
       },
       "properties": {
         "id": 498407121,
         "osm_type": "node",
-        "name": "Ograđenica"
+        "name": "Ograđenica",
+        "shelter_type": "basic_hut"
       }
     },
     {
@@ -129,34 +130,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.0491637,
-          44.7089072
-        ]
-      },
-      "properties": {
-        "id": 13140594814,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.0704974,
-          44.6221877
-        ]
-      },
-      "properties": {
-        "id": 13140599665,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.1096669,
           44.5794059
         ]
@@ -180,7 +153,7 @@
       "properties": {
         "id": 13172496821,
         "osm_type": "node",
-        "name": "(N) Planinarska kuća Ana 862m"
+        "name": "Planinarska kuća Ana 862m"
       }
     },
     {
@@ -259,25 +232,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.3009768,
-          44.4377479
-        ]
-      },
-      "properties": {
-        "id": 630269550,
-        "osm_type": "way",
-        "name": "Jelova Ruja",
-        "shelter_type": "desolated",
-        "bench": "no"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.0704088,
-          44.6221744
+          15.0704379,
+          44.6221748
         ]
       },
       "properties": {

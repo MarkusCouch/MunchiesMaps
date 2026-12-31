@@ -123,6 +123,22 @@
         "osm_type": "node",
         "shelter_type": "weather_shelter"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7145447,
+          47.9997014
+        ]
+      },
+      "properties": {
+        "id": 14162768757,
+        "osm_type": "node",
+        "shelter_type": "basic_hut",
+        "bench": "yes"
+      }
     }
   ]
 }

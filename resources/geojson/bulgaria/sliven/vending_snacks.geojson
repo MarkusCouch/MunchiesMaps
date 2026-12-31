@@ -30,6 +30,66 @@
         "osm_type": "node",
         "vending": "coffee"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3242743,
+          42.6757973
+        ]
+      },
+      "properties": {
+        "id": 14403374254,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3242809,
+          42.6758036
+        ]
+      },
+      "properties": {
+        "id": 14403374255,
+        "osm_type": "node",
+        "vending": "food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3073602,
+          42.6823713
+        ]
+      },
+      "properties": {
+        "id": 14411995987,
+        "osm_type": "node",
+        "vending": "food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3073675,
+          42.6823685
+        ]
+      },
+      "properties": {
+        "id": 14411995988,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
     }
   ]
 }

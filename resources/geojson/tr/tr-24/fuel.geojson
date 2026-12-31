@@ -198,7 +198,7 @@
         "id": 2290882181,
         "osm_type": "node",
         "name": "Total",
-        "brand": "Total"
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -353,8 +353,8 @@
       "properties": {
         "id": 4699019970,
         "osm_type": "node",
-        "name": "Opet Erzincan Merkez",
-        "brand": "Opet"
+        "name": "Shell Erzincan Merkez",
+        "brand": "Shell"
       }
     },
     {
@@ -443,8 +443,8 @@
       "properties": {
         "id": 4711620519,
         "osm_type": "node",
-        "name": "BP",
-        "brand": "BP"
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi"
       }
     },
     {
@@ -528,7 +528,9 @@
       },
       "properties": {
         "id": 5051013750,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Sunpet",
+        "brand": "Sunpet"
       }
     },
     {
@@ -571,7 +573,9 @@
       },
       "properties": {
         "id": 5730649252,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Lukoil",
+        "brand": "Lukoil"
       }
     },
     {
@@ -613,7 +617,9 @@
       },
       "properties": {
         "id": 7053866245,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Aytemiz Zorlular Petrol",
+        "brand": "Aytemiz"
       }
     },
     {
@@ -627,7 +633,9 @@
       },
       "properties": {
         "id": 7053866268,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi"
       }
     },
     {

@@ -95,7 +95,8 @@
         "id": 414640988,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 07:00-19:00"
       }
     },
     {
@@ -280,15 +281,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.6854176,
-          42.5562968
+          26.6851038,
+          42.5563269
         ]
       },
       "properties": {
         "id": 2780879736,
         "osm_type": "node",
         "name": "Лукойл",
-        "brand": "Лукойл"
+        "brand": "Лукойл",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -313,15 +315,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.6853585,
-          42.557235
+          26.6853183,
+          42.5572246
         ]
       },
       "properties": {
         "id": 4307731891,
         "osm_type": "node",
         "name": "Лукойл",
-        "brand": "Лукойл"
+        "brand": "Лукойл",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -485,7 +488,8 @@
         "id": 5347644839,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 06:00-22:00"
       }
     },
     {

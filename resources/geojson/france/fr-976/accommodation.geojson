@@ -168,7 +168,8 @@
         "osm_type": "node",
         "name": "Ma Chambre En Ville",
         "tourism": "guest_house",
-        "website": "https://www.mcv-mayotte.fr/"
+        "website": "https://www.mcv-mayotte.fr/",
+        "check_date": "2026-05-08"
       }
     },
     {
@@ -687,7 +688,7 @@
         "osm_type": "node",
         "name": "Momoni gîte chambre d'hôtes",
         "tourism": "guest_house",
-        "website": "https://www.airbnb.fr/rooms/41920604?source_impression_id=p3_1672290633_OqTwkfSqS3vFlb78"
+        "website": "https://www.airbnb.fr/rooms/41920604"
       }
     },
     {
@@ -721,9 +722,10 @@
       "properties": {
         "id": 10313245974,
         "osm_type": "node",
-        "name": "L'Horizon chambres d'hôtes",
+        "name": "L'Horizon",
         "tourism": "guest_house",
-        "website": "https://www.mayotte-hebergements.fr/"
+        "website": "https://www.mayotte-hebergements.fr/",
+        "check_date": "2026-05-04"
       }
     },
     {
@@ -1041,7 +1043,7 @@
         "osm_type": "node",
         "name": "La baie de Tsingoni",
         "tourism": "guest_house",
-        "website": "https://www.airbnb.fr/rooms/926830381324515051?source_impression_id=p3_1769962160_P3HjDHZUV00sZysu"
+        "website": "https://www.airbnb.fr/rooms/926830381324515051"
       }
     },
     {
@@ -1130,8 +1132,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          45.2333284,
-          -12.7811937
+          45.2333402,
+          -12.781177
         ]
       },
       "properties": {

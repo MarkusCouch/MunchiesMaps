@@ -6,6 +6,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          28.2346619,
+          38.3138908
+        ]
+      },
+      "properties": {
+        "id": 14269989688,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.6307472,
           38.3217904
         ]
@@ -17,6 +32,51 @@
         "capacity": "6",
         "fee": "no",
         "operator": "iyte"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1841649,
+          38.3643396
+        ]
+      },
+      "properties": {
+        "id": 1528992493,
+        "osm_type": "way",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.4008719,
+          38.260716
+        ]
+      },
+      "properties": {
+        "id": 1575316547,
+        "osm_type": "way",
+        "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2359061,
+          38.3204724
+        ]
+      },
+      "properties": {
+        "id": 1575347176,
+        "osm_type": "way",
+        "shelter_type": "basic_hut"
       }
     }
   ]

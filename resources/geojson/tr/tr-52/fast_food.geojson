@@ -102,7 +102,7 @@
         "osm_type": "node",
         "name": "Domino's",
         "brand": "Domino's",
-        "phone": "+90 4443322",
+        "phone": "4443322",
         "brand:wikidata": "Q839466",
         "cuisine": "pizza",
         "chain": "unknown"
@@ -481,7 +481,7 @@
         "osm_type": "node",
         "name": "Dominos Pizza",
         "opening_hours": "Mo-Su 12:00-01:00",
-        "phone": "(0452) 423 33 66",
+        "phone": "+90 452 423 33 66",
         "cuisine": "italian_pizza;pizza",
         "chain": "unknown"
       }
@@ -502,6 +502,41 @@
         "opening_hours": "Mo-Su 09:00-21:00",
         "cuisine": "burger",
         "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4997175,
+          41.0314805
+        ]
+      },
+      "properties": {
+        "id": 13809336704,
+        "osm_type": "node",
+        "name": "Zülal Döner",
+        "opening_hours": "Mo-Su 07:00-22:00",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4983211,
+          41.0327506
+        ]
+      },
+      "properties": {
+        "id": 13839583503,
+        "osm_type": "node",
+        "name": "Burger King",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "cuisine": "burger",
+        "chain": "burger_king"
       }
     },
     {

@@ -297,21 +297,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.5600036,
-          46.9722423
-        ]
-      },
-      "properties": {
-        "id": 5839451776,
-        "osm_type": "node",
-        "name": "LaDoiPași"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.4962902,
           46.701503
         ]
@@ -568,6 +553,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.3662524,
+          46.3897109
+        ]
+      },
+      "properties": {
+        "id": 12051768830,
+        "osm_type": "node",
+        "name": "Perfekt",
+        "opening_hours": "Mo-Fr 06:00-21:00; Sa 07:00-20:00; Su 08:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.1780305,
           46.4739785
         ]
@@ -577,6 +578,22 @@
         "osm_type": "node",
         "name": "Merkur",
         "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-15:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8163758,
+          46.3533537
+        ]
+      },
+      "properties": {
+        "id": 14499093724,
+        "osm_type": "node",
+        "name": "Penny",
+        "brand": "Penny"
       }
     },
     {
@@ -779,7 +796,7 @@
         "osm_type": "way",
         "name": "PENNY",
         "brand": "Penny",
-        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00–19:00"
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-19:00"
       }
     },
     {
@@ -1017,7 +1034,24 @@
         "osm_type": "way",
         "name": "Profi",
         "brand": "Profi",
-        "opening_hours": "Mo-Su 07:00-24:00"
+        "opening_hours": "Mo-Su 07:00-24:00",
+        "check_date": "2026-06-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.816258,
+          46.3531653
+        ]
+      },
+      "properties": {
+        "id": 1562205197,
+        "osm_type": "way",
+        "name": "Penny",
+        "brand": "Penny"
       }
     }
   ]

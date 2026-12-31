@@ -13,7 +13,8 @@
       "properties": {
         "id": 1313283028,
         "osm_type": "node",
-        "name": "Penny"
+        "name": "Penny",
+        "brand": "Penny"
       }
     },
     {
@@ -160,7 +161,8 @@
       "properties": {
         "id": 3202497642,
         "osm_type": "node",
-        "name": "Penny"
+        "name": "Penny",
+        "brand": "Penny"
       }
     },
     {
@@ -376,7 +378,7 @@
       "properties": {
         "id": 8727848670,
         "osm_type": "node",
-        "name": "Profi",
+        "name": "Profi Loco",
         "brand": "Profi",
         "opening_hours": "Mo-Sa 07:00-22:00; Su 07:00-21:00"
       }
@@ -641,8 +643,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.5462921,
-          44.1479945
+          25.5463878,
+          44.1479897
         ]
       },
       "properties": {
@@ -785,23 +787,6 @@
         "id": 9790270239,
         "osm_type": "node",
         "name": "SC Șansa COM SRL"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.13843,
-          43.8701859
-        ]
-      },
-      "properties": {
-        "id": 9990636580,
-        "osm_type": "node",
-        "name": "Profi",
-        "brand": "Profi",
-        "opening_hours": "Mo-Su 07:00-24:00"
       }
     },
     {
@@ -988,21 +973,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.9832765,
-          44.1184199
-        ]
-      },
-      "properties": {
-        "id": 11727060811,
-        "osm_type": "node",
-        "name": "Mara"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.3829073,
           44.1812922
         ]
@@ -1106,7 +1076,7 @@
         "id": 1001113157,
         "osm_type": "way",
         "name": "PENNY",
-        "brand": "PENNY"
+        "brand": "Penny"
       }
     },
     {

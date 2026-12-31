@@ -29,6 +29,51 @@
         "osm_type": "way",
         "shelter_type": "lean_to"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9090083,
+          40.233171
+        ]
+      },
+      "properties": {
+        "id": 1543249413,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9091158,
+          40.2333115
+        ]
+      },
+      "properties": {
+        "id": 1543249415,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9579334,
+          40.212349
+        ]
+      },
+      "properties": {
+        "id": 1551779276,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
     }
   ]
 }

@@ -40,7 +40,8 @@
       },
       "properties": {
         "id": 1212979660,
-        "osm_type": "node"
+        "osm_type": "node",
+        "check_date": "2026-07-11"
       }
     },
     {
@@ -76,8 +77,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.6192816,
-          45.2819055
+          25.6192688,
+          45.2819085
         ]
       },
       "properties": {
@@ -310,20 +311,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.5424074,
-          45.3599498
-        ]
-      },
-      "properties": {
-        "id": 11884562177,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.050778,
           45.221205
         ]
@@ -510,14 +497,72 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.5510237,
-          45.3536186
+          25.5509914,
+          45.3536247
         ]
       },
       "properties": {
         "id": 13630630001,
         "osm_type": "node",
         "name": "Cișmea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.1371742,
+          45.3189076
+        ]
+      },
+      "properties": {
+        "id": 13912603501,
+        "osm_type": "node",
+        "name": "Ciusmea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6830504,
+          45.2605505
+        ]
+      },
+      "properties": {
+        "id": 14162934901,
+        "osm_type": "node",
+        "name": "sa.izvor.stana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6891839,
+          45.2577742
+        ]
+      },
+      "properties": {
+        "id": 14162934902,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2914807,
+          44.9418575
+        ]
+      },
+      "properties": {
+        "id": 14481864144,
+        "osm_type": "node"
       }
     }
   ]

@@ -527,6 +527,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.0652963,
+          45.8455974
+        ]
+      },
+      "properties": {
+        "id": 14122911414,
+        "osm_type": "node",
+        "name": "Globus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0628599,
+          45.848064
+        ]
+      },
+      "properties": {
+        "id": 14122911419,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.1745148,
           45.6728743
         ]
@@ -660,6 +689,20 @@
         "osm_type": "way",
         "name": "MOL",
         "brand": "MOL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8229082,
+          46.0019348
+        ]
+      },
+      "properties": {
+        "id": 1574246684,
+        "osm_type": "way"
       }
     }
   ]

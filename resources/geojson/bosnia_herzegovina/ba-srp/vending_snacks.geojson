@@ -6,14 +6,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.163168,
-          44.7432604
+          17.1592902,
+          44.7494056
         ]
       },
       "properties": {
-        "id": 3889058779,
+        "id": 14138737979,
         "osm_type": "node",
-        "vending": "drinks;coffee;sweets"
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1851234,
+          44.7616772
+        ]
+      },
+      "properties": {
+        "id": 14331422142,
+        "osm_type": "node",
+        "vending": "drinks;food"
       }
     }
   ]

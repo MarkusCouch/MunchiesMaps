@@ -98,6 +98,21 @@
         "fee": "no",
         "operator": "Planinarsko društvo Babulj"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4824747,
+          44.3458824
+        ]
+      },
+      "properties": {
+        "id": 832250593,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
     }
   ]
 }

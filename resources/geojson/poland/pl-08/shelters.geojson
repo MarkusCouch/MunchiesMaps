@@ -6,8 +6,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.3233777,
-          52.3833415
+          15.3233751,
+          52.3833377
         ]
       },
       "properties": {
@@ -453,6 +453,37 @@
         "id": 12734719705,
         "osm_type": "node",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6359083,
+          52.3525035
+        ]
+      },
+      "properties": {
+        "id": 13884437081,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3233559,
+          52.3833279
+        ]
+      },
+      "properties": {
+        "id": 14133051969,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "covered": "yes"
       }
     },
     {
@@ -982,8 +1013,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8257089,
-          52.834009
+          15.8257137,
+          52.8340065
         ]
       },
       "properties": {

@@ -23,14 +23,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.1139178,
-          41.7742639
+          25.7089703,
+          41.3124394
         ]
       },
       "properties": {
-        "id": 7469070185,
-        "osm_type": "node",
-        "shelter_type": "lean_to"
+        "id": 14399805406,
+        "osm_type": "node"
       }
     },
     {
@@ -46,6 +45,21 @@
         "id": 1217705089,
         "osm_type": "way",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1139308,
+          41.7742485
+        ]
+      },
+      "properties": {
+        "id": 1578734412,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
       }
     }
   ]

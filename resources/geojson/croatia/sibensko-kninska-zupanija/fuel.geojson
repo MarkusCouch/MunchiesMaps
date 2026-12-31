@@ -63,7 +63,7 @@
         "id": 497502731,
         "osm_type": "node",
         "name": "INA",
-        "opening_hours": "6:00-22:00"
+        "opening_hours": "06:00-22:00"
       }
     },
     {
@@ -161,7 +161,7 @@
         "id": 2094174900,
         "osm_type": "node",
         "name": "Flash",
-        "opening_hours": "Mo-Su 8:00-20:00"
+        "opening_hours": "Mo-Su 08:00-20:00"
       }
     },
     {
@@ -176,8 +176,7 @@
       "properties": {
         "id": 2094226086,
         "osm_type": "node",
-        "name": "Lukoil",
-        "brand": "Lukoil",
+        "name": "Adria Oil",
         "opening_hours": "24/7"
       }
     },
@@ -207,8 +206,7 @@
       "properties": {
         "id": 9011049755,
         "osm_type": "node",
-        "name": "Lukoil",
-        "brand": "Lukoil",
+        "name": "Adrie Oil",
         "opening_hours": "24/7"
       }
     },
@@ -246,8 +244,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.1639817,
-          43.8607116
+          16.1639703,
+          43.86068
         ]
       },
       "properties": {
@@ -364,23 +362,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.9128759,
-          43.7106986
-        ]
-      },
-      "properties": {
-        "id": 335899219,
-        "osm_type": "way",
-        "name": "INA Šibenik-Ražine-istok",
-        "brand": "INA",
-        "opening_hours": "24/7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.8646339,
           43.7604937
         ]
@@ -415,8 +396,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.9717736,
-          43.9846595
+          15.971711,
+          43.9846527
         ]
       },
       "properties": {

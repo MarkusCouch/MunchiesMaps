@@ -586,6 +586,49 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          33.0122169,
+          40.4831762
+        ]
+      },
+      "properties": {
+        "id": 13235600185,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0159548,
+          40.4902127
+        ]
+      },
+      "properties": {
+        "id": 13235600485,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0308828,
+          40.6408864
+        ]
+      },
+      "properties": {
+        "id": 14025326419,
+        "osm_type": "node",
+        "name": "Feyza Acısu Çeşmesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           33.1487341,
           40.5286316
         ]

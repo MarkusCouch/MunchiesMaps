@@ -110,6 +110,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.4009255,
+          46.7045809
+        ]
+      },
+      "properties": {
+        "id": 13810213443,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3280499,
+          46.6525652
+        ]
+      },
+      "properties": {
+        "id": 13810213467,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.7958104,
           46.3293501
         ]

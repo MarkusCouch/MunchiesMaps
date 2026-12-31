@@ -129,7 +129,7 @@
         "osm_type": "node",
         "name": "Hotel & Restaurant Samantta",
         "tourism": "hotel",
-        "phone": "+358 (0)8 343 424",
+        "phone": "+358 8 343424",
         "website": "https://www.samantta.fi/#"
       }
     },
@@ -479,7 +479,7 @@
         "osm_type": "node",
         "name": "Törmälän Tila",
         "tourism": "guest_house",
-        "phone": "+358 (0)50 599 2058",
+        "phone": "+358 50 5992058",
         "website": "https://www.tormalantila.fi/"
       }
     },
@@ -571,14 +571,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.3580813,
-          64.1330395
+          25.357863,
+          64.1329925
         ]
       },
       "properties": {
         "id": 5901310359,
         "osm_type": "node",
-        "name": "Kylpyläsaari Camping",
         "tourism": "camp_site",
         "phone": "+358 45 8028602"
       }
@@ -685,23 +684,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.1212426,
-          66.1650896
-        ]
-      },
-      "properties": {
-        "id": 6684233066,
-        "osm_type": "node",
-        "name": "Rukako Oy",
-        "tourism": "apartment",
-        "website": "https://www.rukako.fi/en/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           29.1581764,
           66.1586144
         ]
@@ -776,9 +758,8 @@
       "properties": {
         "id": 7807385067,
         "osm_type": "node",
-        "name": "Susiraja Camp",
+        "name": "Kolmiloukon leirintämökit",
         "tourism": "camp_site",
-        "tents": "yes",
         "phone": "+358 44 975 9714"
       }
     },
@@ -1123,7 +1104,7 @@
         "osm_type": "node",
         "name": "Kuukkelisalmi",
         "tourism": "chalet",
-        "phone": "0400906369",
+        "phone": "+358 40 0906369",
         "website": "https://rhh.fi/"
       }
     },
@@ -1141,7 +1122,7 @@
         "osm_type": "node",
         "name": "Villa Marja",
         "tourism": "chalet",
-        "phone": "0400906369",
+        "phone": "+358 40 0906369",
         "website": "https://rhh.fi"
       }
     },
@@ -1159,7 +1140,7 @@
         "osm_type": "node",
         "name": "Villa Jalosalmi",
         "tourism": "chalet",
-        "phone": "0400906369",
+        "phone": "+358 40 0906369",
         "website": "https://rhh.fi/"
       }
     },
@@ -1177,7 +1158,7 @@
         "osm_type": "node",
         "name": "Villa Loimukettu",
         "tourism": "chalet",
-        "phone": "0400906369",
+        "phone": "+358 40 0906369",
         "website": "https://rhh.fi/"
       }
     },
@@ -1195,7 +1176,7 @@
         "osm_type": "node",
         "name": "Villa Vesikko",
         "tourism": "chalet",
-        "phone": "0400906369",
+        "phone": "+358 40 0906369",
         "website": "https://rhh.fi/"
       }
     },
@@ -1213,7 +1194,7 @@
         "osm_type": "node",
         "name": "Hyvätuuli",
         "tourism": "chalet",
-        "phone": "0400906369",
+        "phone": "+358 40 0906369",
         "website": "https://rhh.fi/"
       }
     },
@@ -1231,7 +1212,7 @@
         "osm_type": "node",
         "name": "Teerenkieppi",
         "tourism": "chalet",
-        "phone": "0400906369",
+        "phone": "+358 40 0906369",
         "website": "https://rhh.fi/"
       }
     },
@@ -1249,7 +1230,7 @@
         "osm_type": "node",
         "name": "Riekonkieppi",
         "tourism": "chalet",
-        "phone": "0400906369",
+        "phone": "+358 40 0906369",
         "website": "https://rhh.fi/"
       }
     },
@@ -1267,7 +1248,7 @@
         "osm_type": "node",
         "name": "Hotelli Keskipiste",
         "tourism": "hotel",
-        "phone": "0400832044",
+        "phone": "+358 40 0832044",
         "website": "https://www.hotellikeskipiste.fi"
       }
     },
@@ -1351,7 +1332,7 @@
         "osm_type": "node",
         "name": "B&B Rosenberg Aamiaismajoitus",
         "tourism": "guest_house",
-        "phone": "050 3848 751 (klo 9-21)",
+        "phone": "+358 50 3848751 (klo 9-21)",
         "website": "https://www.rosenbergbandb.com/"
       }
     },
@@ -1562,6 +1543,55 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.8094723,
+          64.4302051
+        ]
+      },
+      "properties": {
+        "id": 13372539754,
+        "osm_type": "node",
+        "name": "Korpitaival",
+        "tourism": "chalet",
+        "website": "https://korpitaival.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8110478,
+          64.8885951
+        ]
+      },
+      "properties": {
+        "id": 14021644675,
+        "osm_type": "node",
+        "tourism": "caravan_site",
+        "website": "https://www.matkaparkki.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6229221,
+          65.61905
+        ]
+      },
+      "properties": {
+        "id": 14092964080,
+        "osm_type": "node",
+        "name": "Villa Laki",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.1349289,
           64.4083502
         ]
@@ -1589,8 +1619,9 @@
         "osm_type": "way",
         "name": "Scandic Oulu City",
         "tourism": "hotel",
-        "phone": "+358 30 030 8464",
-        "website": "https://www.scandichotels.com/hotels/finland/oulu/scandic-oulu-city"
+        "opening_hours": "24/7",
+        "phone": "+358 8 543 8100",
+        "website": "https://www.scandichotels.fi/hotellit/suomi/oulu/scandic-oulu-city"
       }
     },
     {
@@ -1607,7 +1638,8 @@
         "osm_type": "way",
         "name": "Holiday Club Kuusamon Tropiikki",
         "tourism": "hotel",
-        "website": "https://www.holidayclubresorts.com/fi/kohteet/kuusamon-tropiikki/"
+        "website": "https://www.holidayclubresorts.com/fi/kohteet/kuusamon-tropiikki/",
+        "check_date": "2026-12-09"
       }
     },
     {
@@ -1744,9 +1776,164 @@
       "properties": {
         "id": 92396485,
         "osm_type": "way",
-        "name": "De Gamlas Hem",
+        "name": "De Gamlas Hotel",
         "tourism": "hotel",
+        "opening_hours": "24/7",
+        "phone": "+358 75 3257600",
         "website": "https://degamlashotel.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6078894,
+          65.6244532
+        ]
+      },
+      "properties": {
+        "id": 119957337,
+        "osm_type": "way",
+        "name": "Tunturimökki 1 A&B",
+        "tourism": "chalet",
+        "website": "https://hilltophotelisosyote.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6082576,
+          65.6239107
+        ]
+      },
+      "properties": {
+        "id": 119957338,
+        "osm_type": "way",
+        "name": "Tunturimökki 9 B&A",
+        "tourism": "chalet",
+        "website": "https://hilltophotelisosyote.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6074747,
+          65.6239819
+        ]
+      },
+      "properties": {
+        "id": 119957342,
+        "osm_type": "way",
+        "name": "Tunturimökki 7 B&A",
+        "tourism": "chalet",
+        "website": "https://hilltophotelisosyote.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6066484,
+          65.6243873
+        ]
+      },
+      "properties": {
+        "id": 119957353,
+        "osm_type": "way",
+        "name": "Tunturimökki 4 A&B",
+        "tourism": "chalet",
+        "website": "https://hilltophotelisosyote.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6070448,
+          65.6244159
+        ]
+      },
+      "properties": {
+        "id": 119957359,
+        "osm_type": "way",
+        "name": "Tunturimökki 3 A&B",
+        "tourism": "chalet",
+        "website": "https://hilltophotelisosyote.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6074334,
+          65.6244425
+        ]
+      },
+      "properties": {
+        "id": 119957362,
+        "osm_type": "way",
+        "name": "Tunturimökki 2 A&B",
+        "tourism": "chalet",
+        "website": "https://hilltophotelisosyote.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.60694,
+          65.6239727
+        ]
+      },
+      "properties": {
+        "id": 119957376,
+        "osm_type": "way",
+        "name": "Tunturimökki 6 B&A",
+        "tourism": "chalet",
+        "website": "https://hilltophotelisosyote.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6065554,
+          65.6241621
+        ]
+      },
+      "properties": {
+        "id": 119957378,
+        "osm_type": "way",
+        "name": "Tunturimökki 5 A&B",
+        "tourism": "chalet",
+        "website": "https://hilltophotelisosyote.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.60787,
+          65.6239996
+        ]
+      },
+      "properties": {
+        "id": 119957381,
+        "osm_type": "way",
+        "name": "Tunturimökki 8 B&A",
+        "tourism": "chalet",
+        "website": "https://hilltophotelisosyote.fi/"
       }
     },
     {
@@ -1815,7 +2002,8 @@
         "id": 152962477,
         "osm_type": "way",
         "name": "Hotel Restaurant Lokkilinna",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-09"
       }
     },
     {
@@ -1899,7 +2087,7 @@
         "osm_type": "way",
         "name": "Hotelli Haapakannel",
         "tourism": "hotel",
-        "phone": "+358 8 452 370​",
+        "phone": "+358 8 452370",
         "website": "https://www.haapakannel.com/"
       }
     },
@@ -1969,8 +2157,10 @@
         "osm_type": "way",
         "name": "Sautinkarin matkailukeskus",
         "tourism": "camp_site",
+        "opening_hours": "Mo-Su 09:00-21:00",
         "tents": "yes",
-        "website": "http://www.sautinkari.net/"
+        "phone": "+358 40 162 0357",
+        "website": "https://www.sautinkari.info"
       }
     },
     {
@@ -1987,7 +2177,7 @@
         "osm_type": "way",
         "name": "Spa Hotel Sani",
         "tourism": "hotel",
-        "check_date": "2024-04-25"
+        "check_date": "2026-07-26"
       }
     },
     {
@@ -2037,8 +2227,8 @@
         "osm_type": "way",
         "name": "Scandic Rukahovi",
         "tourism": "hotel",
-        "phone": "+358300308465;+358 8 85910",
-        "website": "https://www.scandichotels.fi/hotellit/suomi/ruka-kuusamo/scandic-rukahovi;https://www.rantasipi.fi/"
+        "contact:phone": "+358 300 308 465",
+        "contact:website": "https://www.scandichotels.com/fi/hotellit/scandic-rukahovi"
       }
     },
     {
@@ -2197,7 +2387,7 @@
         "name": "Radisson Blu",
         "tourism": "hotel",
         "opening_hours": "24/7",
-        "phone": "+358 (0)20 1234 730",
+        "phone": "+358 20 1234730",
         "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-oulu"
       }
     },
@@ -2231,7 +2421,7 @@
         "osm_type": "way",
         "name": "Hotelli Huiskankorpi/Aseman majatalo",
         "tourism": "hotel",
-        "phone": "044 - 7703435",
+        "phone": "+358 44 7703435",
         "website": "https://www.asemanmajatalo.fi/"
       }
     },
@@ -2272,8 +2462,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.4441151,
-          65.032945
+          25.4441152,
+          65.0329471
         ]
       },
       "properties": {
@@ -2296,7 +2486,7 @@
       "properties": {
         "id": 366803404,
         "osm_type": "way",
-        "name": "Kielosaaren Lomat Camping",
+        "name": "Kielo Camp",
         "tourism": "camp_site",
         "tents": "yes"
       }
@@ -2406,8 +2596,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.258484,
-          65.5239316
+          25.2584382,
+          65.5238664
         ]
       },
       "properties": {
@@ -2417,7 +2607,8 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+358 40 0695876",
-        "website": "https://www.camping-merihelmi.fi/"
+        "website": "https://www.camping-merihelmi.fi/",
+        "check_date": "2025-07-17"
       }
     },
     {
@@ -2437,6 +2628,21 @@
         "tents": "yes",
         "phone": "+358 40 7063837",
         "website": "https://www.nuttulinna.com/suomela-camping/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4919441,
+          64.6047352
+        ]
+      },
+      "properties": {
+        "id": 539290955,
+        "osm_type": "way",
+        "tourism": "caravan_site"
       }
     },
     {
@@ -2582,6 +2788,7 @@
         "osm_type": "way",
         "name": "SF-Caravan Lohenpyrstö",
         "tourism": "caravan_site",
+        "tents": "yes",
         "website": "https://lohenpyrsto.fi"
       }
     },
@@ -2599,8 +2806,9 @@
         "osm_type": "way",
         "name": "Juuma Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+358 44 272 78 72",
-        "website": "https://www.juumanleirintaalue.fi/"
+        "website": "https://juumanleirintaalue.com/"
       }
     },
     {
@@ -2732,6 +2940,278 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.0895315,
+          64.3413667
+        ]
+      },
+      "properties": {
+        "id": 574726634,
+        "osm_type": "way",
+        "name": "Mökki 18",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0897454,
+          64.3413268
+        ]
+      },
+      "properties": {
+        "id": 574726635,
+        "osm_type": "way",
+        "name": "Mökki 17",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0899683,
+          64.3412853
+        ]
+      },
+      "properties": {
+        "id": 574726636,
+        "osm_type": "way",
+        "name": "Mökki 16",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0901913,
+          64.3412455
+        ]
+      },
+      "properties": {
+        "id": 574726637,
+        "osm_type": "way",
+        "name": "Mökki 15",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0904037,
+          64.3412072
+        ]
+      },
+      "properties": {
+        "id": 574726638,
+        "osm_type": "way",
+        "name": "Mökki 14",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0908514,
+          64.3411979
+        ]
+      },
+      "properties": {
+        "id": 574726640,
+        "osm_type": "way",
+        "name": "Mökki 13",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0916519,
+          64.341057
+        ]
+      },
+      "properties": {
+        "id": 574726644,
+        "osm_type": "way",
+        "name": "Mökki 1",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0927306,
+          64.3415433
+        ]
+      },
+      "properties": {
+        "id": 574726645,
+        "osm_type": "way",
+        "name": "Mökki 2",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0928828,
+          64.3416225
+        ]
+      },
+      "properties": {
+        "id": 574726646,
+        "osm_type": "way",
+        "name": "Mökki 3",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0930332,
+          64.3416891
+        ]
+      },
+      "properties": {
+        "id": 574726647,
+        "osm_type": "way",
+        "name": "Mökki 4",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0931904,
+          64.3417601
+        ]
+      },
+      "properties": {
+        "id": 574726648,
+        "osm_type": "way",
+        "name": "Mökki 5",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0913356,
+          64.3412704
+        ]
+      },
+      "properties": {
+        "id": 574726649,
+        "osm_type": "way",
+        "name": "Mökki 11",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0911086,
+          64.3411352
+        ]
+      },
+      "properties": {
+        "id": 574726650,
+        "osm_type": "way",
+        "name": "Mökki 12",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0918093,
+          64.3420888
+        ]
+      },
+      "properties": {
+        "id": 574726651,
+        "osm_type": "way",
+        "name": "Mökki 9",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.091594,
+          64.342034
+        ]
+      },
+      "properties": {
+        "id": 574726652,
+        "osm_type": "way",
+        "name": "Mökki 8",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0933731,
+          64.3418373
+        ]
+      },
+      "properties": {
+        "id": 574726654,
+        "osm_type": "way",
+        "name": "Mökki 6",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0915357,
+          64.341369
+        ]
+      },
+      "properties": {
+        "id": 574726658,
+        "osm_type": "way",
+        "name": "Mökki 10",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.2937327,
           66.3716664
         ]
@@ -2794,7 +3274,26 @@
         "id": 656733938,
         "osm_type": "way",
         "name": "Hotelli Iso-Syöte",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "website": "https://hilltophotelisosyote.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3947147,
+          65.3191195
+        ]
+      },
+      "properties": {
+        "id": 684523333,
+        "osm_type": "way",
+        "name": "Villa Kauppila",
+        "tourism": "guest_house",
+        "phone": "+358 44 2414797",
+        "website": "https://villakauppila.fi/"
       }
     },
     {
@@ -2830,7 +3329,7 @@
         "osm_type": "way",
         "name": "Jokihovi",
         "tourism": "guest_house",
-        "phone": "+358-44 4262 455",
+        "phone": "+358 44 4262455",
         "website": "https://www.jokihovi.fi/"
       }
     },
@@ -2934,8 +3433,25 @@
         "name": "Emolahti Camping Pyhäjärvi",
         "tourism": "caravan_site",
         "tents": "yes",
-        "phone": "+35808783443",
+        "phone": "+358 8 783443",
         "website": "https://www.camping.fi/kohdesivu.asp?sua=5&lang=1&s=1353"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1329618,
+          66.1783434
+        ]
+      },
+      "properties": {
+        "id": 817330738,
+        "osm_type": "way",
+        "name": "Ruka Tupa",
+        "tourism": "guest_house",
+        "opening_hours": "08:00-22:00"
       }
     },
     {
@@ -3053,7 +3569,7 @@
         "osm_type": "way",
         "name": "Restaurant Dyyni",
         "tourism": "hotel",
-        "check_date": "2024-04-25"
+        "check_date": "2026-07-09"
       }
     },
     {
@@ -3133,6 +3649,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          29.3671404,
+          65.5215249
+        ]
+      },
+      "properties": {
+        "id": 980369003,
+        "osm_type": "way",
+        "name": "Ölkky-eräkämppä",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.8517126,
           63.8473053
         ]
@@ -3177,11 +3709,11 @@
       "properties": {
         "id": 1068757365,
         "osm_type": "way",
-        "name": "Montta Active Camping",
+        "name": "Nature Dream Days",
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+358 103225100",
-        "website": "https://montta-activecamping.fi/"
+        "website": "https://naturedreamdays.com/"
       }
     },
     {
@@ -4521,6 +5053,361 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          29.0673676,
+          66.1575635
+        ]
+      },
+      "properties": {
+        "id": 1518300094,
+        "osm_type": "way",
+        "name": "Piilola nr 1 ja nr 2",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3009177,
+          66.1974209
+        ]
+      },
+      "properties": {
+        "id": 1518318802,
+        "osm_type": "way",
+        "name": "Revontuli",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.482542,
+          64.6054661
+        ]
+      },
+      "properties": {
+        "id": 1530983197,
+        "osm_type": "way",
+        "tourism": "caravan_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2326279,
+          64.4991355
+        ]
+      },
+      "properties": {
+        "id": 1531257861,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2327515,
+          64.4992417
+        ]
+      },
+      "properties": {
+        "id": 1531257862,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2317919,
+          64.4991774
+        ]
+      },
+      "properties": {
+        "id": 1531257864,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2320215,
+          64.4992377
+        ]
+      },
+      "properties": {
+        "id": 1531257865,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2320882,
+          64.4989777
+        ]
+      },
+      "properties": {
+        "id": 1531257867,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2317849,
+          64.498952
+        ]
+      },
+      "properties": {
+        "id": 1531257868,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2325761,
+          64.4989061
+        ]
+      },
+      "properties": {
+        "id": 1531257869,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2328809,
+          64.4989588
+        ]
+      },
+      "properties": {
+        "id": 1531257870,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2330369,
+          64.4988273
+        ]
+      },
+      "properties": {
+        "id": 1531257871,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.233162,
+          64.4986715
+        ]
+      },
+      "properties": {
+        "id": 1531257872,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2333809,
+          64.4988587
+        ]
+      },
+      "properties": {
+        "id": 1531257873,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2324513,
+          64.4988065
+        ]
+      },
+      "properties": {
+        "id": 1531257874,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2318157,
+          64.4987622
+        ]
+      },
+      "properties": {
+        "id": 1531257875,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.231363,
+          64.498779
+        ]
+      },
+      "properties": {
+        "id": 1531257876,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2347479,
+          64.4987426
+        ]
+      },
+      "properties": {
+        "id": 1531257877,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2851655,
+          65.9433143
+        ]
+      },
+      "properties": {
+        "id": 1544414165,
+        "osm_type": "way",
+        "name": "Villa Ilonanranta",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5967919,
+          65.5860729
+        ]
+      },
+      "properties": {
+        "id": 1544467926,
+        "osm_type": "way",
+        "name": "Hanka-mökki",
+        "tourism": "chalet",
+        "website": "https://www.theview.fi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0938362,
+          64.3420081
+        ]
+      },
+      "properties": {
+        "id": 1555254602,
+        "osm_type": "way",
+        "name": "Mökki 7",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3594652,
+          64.1299485
+        ]
+      },
+      "properties": {
+        "id": 1596020037,
+        "osm_type": "way",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.358372,
+          64.1330696
+        ]
+      },
+      "properties": {
+        "id": 1596020039,
+        "osm_type": "way",
+        "name": "Kylpyläsaaren Lomakylä",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+358 40 5511 830"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           28.2158804,
           65.5634934
         ]
@@ -4582,6 +5469,21 @@
         "tents": "yes",
         "phone": "+358 44 7031353",
         "website": "https://nallikari.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.357863,
+          64.1329925
+        ]
+      },
+      "properties": {
+        "id": 23138711,
+        "osm_type": "relation",
+        "tourism": "camp_site"
       }
     }
   ]

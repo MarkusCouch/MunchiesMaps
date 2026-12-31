@@ -769,7 +769,8 @@
       "properties": {
         "id": 6009465231,
         "osm_type": "node",
-        "name": "Çeşme"
+        "name": "Çeşme",
+        "check_date": "2026-10-03"
       }
     },
     {
@@ -979,7 +980,8 @@
       "properties": {
         "id": 6009665355,
         "osm_type": "node",
-        "name": "Kuzucular Hayratı"
+        "name": "Kuzucular Hayratı",
+        "check_date": "2026-10-03"
       }
     },
     {
@@ -1039,7 +1041,8 @@
       "properties": {
         "id": 6009672736,
         "osm_type": "node",
-        "name": "Mürüvvet Tekiner Hayratı"
+        "name": "Mürüvvet Tekiner Hayratı",
+        "check_date": "2026-10-03"
       }
     },
     {
@@ -3780,21 +3783,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.5434176,
-          38.6984478
-        ]
-      },
-      "properties": {
-        "id": 10074916650,
-        "osm_type": "node",
-        "name": "Çesme"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           35.5429505,
           38.6992822
         ]
@@ -4017,20 +4005,6 @@
       },
       "properties": {
         "id": 11977465784,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          35.487252,
-          38.7231335
-        ]
-      },
-      "properties": {
-        "id": 12012960222,
         "osm_type": "node"
       }
     },

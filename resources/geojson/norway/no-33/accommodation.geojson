@@ -123,8 +123,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.55965,
-          60.6297078
+          8.5594381,
+          60.6296052
         ]
       },
       "properties": {
@@ -301,8 +301,8 @@
         "osm_type": "node",
         "name": "Krøderen Kro & Motell",
         "tourism": "motel",
-        "website": "http://www.kroderenkro.no",
-        "check_date": "2023-02-12"
+        "website": "https://www.kroderenkro.no/",
+        "check_date": "2026-07-21"
       }
     },
     {
@@ -456,23 +456,6 @@
         "osm_type": "node",
         "name": "Solheimstulen Turisthytte",
         "tourism": "alpine_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.4084487,
-          60.2704414
-        ]
-      },
-      "properties": {
-        "id": 1288244562,
-        "osm_type": "node",
-        "name": "Tempelseter høyfjellshotell",
-        "tourism": "hotel",
-        "website": "https://www.tempelseter.no/"
       }
     },
     {
@@ -1007,7 +990,7 @@
         "name": "Brekko Camping",
         "tourism": "camp_site",
         "phone": "+47 901 54 446",
-        "website": "http://www.brekkocamping.no"
+        "website": "https://www.brekkocamping.no/"
       }
     },
     {
@@ -1112,7 +1095,7 @@
         "opening_hours": "24/7",
         "tents": "yes",
         "phone": "+47 971 59 653",
-        "website": "http://www.fjordglott.net",
+        "website": "https://sites.google.com/view/fjordglott-camping?pli=1&authuser=0",
         "check_date": "2025-08-20"
       }
     },
@@ -1298,23 +1281,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.314485,
-          60.448281
-        ]
-      },
-      "properties": {
-        "id": 3663315406,
-        "osm_type": "node",
-        "name": "Kolsrud Camping",
-        "tourism": "camp_site",
-        "phone": "+47 32 05 25 93"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.0481042,
           60.784007
         ]
@@ -1414,7 +1380,7 @@
         "name": "Moen Hytter & Camping",
         "tourism": "camp_site",
         "phone": "+47 32 06 01 36",
-        "website": "http://www.moencamping.com"
+        "website": "https://www.moencamping.com/"
       }
     },
     {
@@ -1512,41 +1478,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.184906,
-          60.094843
-        ]
-      },
-      "properties": {
-        "id": 3663316129,
-        "osm_type": "node",
-        "name": "Odin Camping AS",
-        "tourism": "camp_site",
-        "website": "https://www.odincamping.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.180659,
-          60.09427
-        ]
-      },
-      "properties": {
-        "id": 3663316149,
-        "osm_type": "node",
-        "name": "Onsakervika Camping",
-        "tourism": "camp_site",
-        "phone": "+47 32 15 73 33",
-        "website": "http://www.onsakervika.no"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           8.466709,
           60.87822
         ]
@@ -1607,7 +1538,8 @@
         "osm_type": "node",
         "name": "Sataslåtten Camping",
         "tourism": "camp_site",
-        "website": "https://sataslaaten.webs.com/"
+        "website": "https://sataslatten.no/",
+        "check_date": "2026-08-12"
       }
     },
     {
@@ -1686,25 +1618,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.328735,
-          60.427858
-        ]
-      },
-      "properties": {
-        "id": 3663316771,
-        "osm_type": "node",
-        "name": "Stavn Campingsenter",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "phone": "+47 32 05 25 30;+47 480 94 114;+47 948 08 350",
-        "website": "https://www.stavncamping.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.079924,
           60.598714
         ]
@@ -1759,23 +1672,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          9.413482,
-          59.797247
-        ]
-      },
-      "properties": {
-        "id": 3663317731,
-        "osm_type": "node",
-        "name": "Utsikten Borge Camping",
-        "tourism": "camp_site",
-        "phone": "+47 997 02 821"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.262818,
           60.029567
         ]
@@ -1805,24 +1701,6 @@
         "name": "Valdresporten Camping",
         "tourism": "camp_site",
         "phone": "+47 32 13 76 69"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.700177,
-          60.659663
-        ]
-      },
-      "properties": {
-        "id": 3663317804,
-        "osm_type": "node",
-        "name": "Wangen Familiecamping",
-        "tourism": "camp_site",
-        "phone": "+47 909 90465",
-        "website": "http://www.wangencamping.no"
       }
     },
     {
@@ -2157,24 +2035,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.3214058,
-          60.0468237
-        ]
-      },
-      "properties": {
-        "id": 7436771560,
-        "osm_type": "node",
-        "name": "Kleivstua",
-        "tourism": "hotel",
-        "phone": "+47 32 16 14 00",
-        "website": "https://www.kleivstua.no/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           9.897768,
           59.68434
         ]
@@ -2252,7 +2112,8 @@
         "id": 8919820018,
         "osm_type": "node",
         "name": "Haugen",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "yes"
       }
     },
     {
@@ -2652,7 +2513,7 @@
         "name": "Oiygardsgrend",
         "tourism": "hostel",
         "opening_hours": "Mo-Th 09:00-18:00; Fr 09:00-20:00; Sa 09:00-16:00",
-        "phone": "32744160"
+        "phone": "+47 32 74 41 60"
       }
     },
     {
@@ -2877,7 +2738,7 @@
       "properties": {
         "id": 13042509101,
         "osm_type": "node",
-        "name": "Am Sägewerk",
+        "name": "Saga Gulsvik AS",
         "tourism": "caravan_site"
       }
     },
@@ -2896,7 +2757,8 @@
         "name": "Jønndalen Høyfjellseter",
         "tourism": "chalet",
         "phone": "+47 90178921",
-        "website": "https://www.jonndalen.com/"
+        "website": "https://www.jonndalen.com/",
+        "check_date": "2026-11-01"
       }
     },
     {
@@ -2955,6 +2817,92 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.5987428,
+          59.6285633
+        ]
+      },
+      "properties": {
+        "id": 14065978170,
+        "osm_type": "node",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3502658,
+          59.9238917
+        ]
+      },
+      "properties": {
+        "id": 14083552101,
+        "osm_type": "node",
+        "name": "Fossanåsen Hotell",
+        "tourism": "hotel",
+        "website": "https://fossanasen.no/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5005329,
+          60.8814267
+        ]
+      },
+      "properties": {
+        "id": 14103490997,
+        "osm_type": "node",
+        "name": "Hemsedal Fjellcamp",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7105355,
+          60.165057
+        ]
+      },
+      "properties": {
+        "id": 14172583746,
+        "osm_type": "node",
+        "name": "Krøderen Camping",
+        "tourism": "camp_site",
+        "opening_hours": "24/7",
+        "tents": "yes",
+        "contact:phone": "+47 400 05 735",
+        "contact:website": "https://kroderencamping.no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2004484,
+          59.739604
+        ]
+      },
+      "properties": {
+        "id": 14197741612,
+        "osm_type": "node",
+        "name": "Globus Hotel",
+        "tourism": "hotel",
+        "website": "https://www.bestwestern.no/hotell/best-western-plus-globus-hotel-98242"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.4055875,
           59.6001362
         ]
@@ -2992,23 +2940,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.200316,
-          59.739611
-        ]
-      },
-      "properties": {
-        "id": 111633158,
-        "osm_type": "way",
-        "name": "Globus Hotel",
-        "tourism": "hotel",
-        "website": "https://www.drammen.no/oppforinger/globus-hotel/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.1352853,
           59.7504258
         ]
@@ -3037,6 +2968,24 @@
         "name": "Geilo Apartment",
         "tourism": "hotel",
         "website": "www.geilo-apartment.no/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3214745,
+          60.0467795
+        ]
+      },
+      "properties": {
+        "id": 153309337,
+        "osm_type": "way",
+        "name": "Kleivstua",
+        "tourism": "hotel",
+        "phone": "+47 32 16 14 00",
+        "website": "https://www.kleivstua.no/"
       }
     },
     {
@@ -3157,7 +3106,7 @@
         "osm_type": "way",
         "name": "Rødberg Hotell",
         "tourism": "hotel",
-        "website": "http://www.rodberg.no/"
+        "website": "https://www.rodberg.no/"
       }
     },
     {
@@ -3358,7 +3307,8 @@
         "id": 296679957,
         "osm_type": "way",
         "name": "Lampeland Hotell",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-05-22"
       }
     },
     {
@@ -3376,7 +3326,7 @@
         "name": "Comfort Hotel Union Brygge",
         "tourism": "hotel",
         "phone": "+47 32217000",
-        "check_date": "2023-11-15"
+        "check_date": "2026-09-25"
       }
     },
     {
@@ -3410,7 +3360,7 @@
         "osm_type": "way",
         "name": "Ringerike gjestegård",
         "tourism": "hotel",
-        "phone": "32 12 74 20",
+        "phone": "+47 32 12 74 20",
         "website": "http://www.ringerike-gjestegaard.no/"
       }
     },
@@ -3563,7 +3513,8 @@
         "name": "Bardøla Høyfjellshotell",
         "tourism": "hotel",
         "phone": "+47 32 09 41 00",
-        "website": "https://bardola.no/"
+        "website": "https://bardola.no/",
+        "check_date": "2026-10-04"
       }
     },
     {
@@ -3614,6 +3565,7 @@
         "osm_type": "way",
         "name": "Geilo Hytter og Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+47 41610102",
         "website": "https://www.campinggeilo.no"
       }
@@ -3711,14 +3663,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.184751,
-          60.0964266
+          10.1843154,
+          60.0963173
         ]
       },
       "properties": {
         "id": 612311647,
         "osm_type": "way",
-        "name": "Odin Camping",
+        "name": "Odin Camping AS",
         "tourism": "camp_site",
         "website": "https://www.odincamping.com/"
       }
@@ -3798,7 +3750,9 @@
       "properties": {
         "id": 683997139,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "Utsikten Borge Camping",
+        "tourism": "camp_site",
+        "phone": "+47 997 02 821"
       }
     },
     {
@@ -4186,6 +4140,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.646555,
+          60.2406535
+        ]
+      },
+      "properties": {
+        "id": 923778995,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1722868,
+          59.9806649
+        ]
+      },
+      "properties": {
+        "id": 934353048,
+        "osm_type": "way",
+        "name": "Kroktjernhytta",
+        "tourism": "chalet",
+        "website": "https://www.inatur.no/hytte/642690d3185b783a9ce580f5/kroktjernhytta-ligger-nydelig-usjenert-til-pa-toppen-av-finnemarka#"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           9.6537356,
           59.6695668
         ]
@@ -4241,7 +4227,7 @@
         "type": "Point",
         "coordinates": [
           9.9116445,
-          59.7746615
+          59.7746549
         ]
       },
       "properties": {
@@ -4295,21 +4281,6 @@
       },
       "properties": {
         "id": 1145847207,
-        "osm_type": "way",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.1902216,
-          60.4884711
-        ]
-      },
-      "properties": {
-        "id": 1145847226,
         "osm_type": "way",
         "tourism": "camp_site"
       }
@@ -4507,6 +4478,70 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.5267502,
+          59.8836145
+        ]
+      },
+      "properties": {
+        "id": 1530980598,
+        "osm_type": "way",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5140416,
+          59.9049919
+        ]
+      },
+      "properties": {
+        "id": 1531029084,
+        "osm_type": "way",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2331293,
+          59.7431021
+        ]
+      },
+      "properties": {
+        "id": 1535060417,
+        "osm_type": "way",
+        "name": "Thon",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1816864,
+          60.0939557
+        ]
+      },
+      "properties": {
+        "id": 1564373430,
+        "osm_type": "way",
+        "name": "Onsakervika Camping",
+        "tourism": "camp_site",
+        "phone": "+47 32 15 73 33",
+        "website": "http://www.onsakervika.no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.210418,
           59.7369535
         ]
@@ -4514,8 +4549,9 @@
       "properties": {
         "id": 4440334,
         "osm_type": "relation",
-        "name": "Clarion Collection Hotel Tollboden",
-        "tourism": "hotel"
+        "name": "Home Hotel Tollboden",
+        "tourism": "hotel",
+        "website": "https://www.strawberry.no/hotell/norge/drammen/home-hotel-tollboden/"
       }
     },
     {

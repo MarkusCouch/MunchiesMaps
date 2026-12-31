@@ -53,13 +53,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.8981383,
-          42.5535769
+          21.8981006,
+          42.5536364
         ]
       },
       "properties": {
         "id": 5333891822,
         "osm_type": "node",
+        "name": "Роштиљ код дуде",
+        "phone": "+381 66 69000066",
+        "cuisine": "kebab",
         "chain": "unknown"
       }
     },
@@ -108,6 +111,190 @@
       "properties": {
         "id": 12559452680,
         "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9032262,
+          42.5524891
+        ]
+      },
+      "properties": {
+        "id": 13943933934,
+        "osm_type": "node",
+        "name": "Pizza Giardino",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9041938,
+          42.5525345
+        ]
+      },
+      "properties": {
+        "id": 13943933957,
+        "osm_type": "node",
+        "name": "Здравковић",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8994938,
+          42.5538084
+        ]
+      },
+      "properties": {
+        "id": 13943933964,
+        "osm_type": "node",
+        "name": "Giros kod Teču",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9046904,
+          42.5523869
+        ]
+      },
+      "properties": {
+        "id": 13943933975,
+        "osm_type": "node",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7670785,
+          42.459452
+        ]
+      },
+      "properties": {
+        "id": 13947954191,
+        "osm_type": "node",
+        "name": "Express Pizza",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7663366,
+          42.4598761
+        ]
+      },
+      "properties": {
+        "id": 13947954196,
+        "osm_type": "node",
+        "name": "Pizza Napoli",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7685256,
+          42.4559711
+        ]
+      },
+      "properties": {
+        "id": 13947963306,
+        "osm_type": "node",
+        "name": "Ama",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6499856,
+          42.3060924
+        ]
+      },
+      "properties": {
+        "id": 13948380233,
+        "osm_type": "node",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6494799,
+          42.3090378
+        ]
+      },
+      "properties": {
+        "id": 13948380237,
+        "osm_type": "node",
+        "name": "Plus",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6466838,
+          42.3100979
+        ]
+      },
+      "properties": {
+        "id": 13949980367,
+        "osm_type": "node",
+        "name": "Nini's Pasta",
+        "cuisine": "pasta",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6466263,
+          42.310221
+        ]
+      },
+      "properties": {
+        "id": 13949980368,
+        "osm_type": "node",
+        "name": "Agora",
+        "cuisine": "burger",
         "chain": "unknown"
       }
     }

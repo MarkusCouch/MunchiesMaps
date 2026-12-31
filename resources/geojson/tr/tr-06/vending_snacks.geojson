@@ -120,6 +120,160 @@
         "osm_type": "node",
         "vending": "drinks"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7125826,
+          39.9670077
+        ]
+      },
+      "properties": {
+        "id": 13967799864,
+        "osm_type": "node",
+        "name": "Tostmatik",
+        "vending": "food",
+        "operator": "Ankara Büyükşehir Belediyesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7125772,
+          39.9669988
+        ]
+      },
+      "properties": {
+        "id": 13967807478,
+        "osm_type": "node",
+        "vending": "food",
+        "operator": "Ankara Büyükşehir Belediyesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7125877,
+          39.9670185
+        ]
+      },
+      "properties": {
+        "id": 13967831378,
+        "osm_type": "node",
+        "vending": "drinks",
+        "operator": "Ankara Büyükşehir Belediyesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9932328,
+          40.1155575
+        ]
+      },
+      "properties": {
+        "id": 14263750165,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9930881,
+          40.1149378
+        ]
+      },
+      "properties": {
+        "id": 14263817053,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9930627,
+          40.1149296
+        ]
+      },
+      "properties": {
+        "id": 14263819532,
+        "osm_type": "node",
+        "vending": "food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9932451,
+          40.1155606
+        ]
+      },
+      "properties": {
+        "id": 14263824169,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9931114,
+          40.1149435
+        ]
+      },
+      "properties": {
+        "id": 14263835640,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7498047,
+          39.8662764
+        ]
+      },
+      "properties": {
+        "id": 14433383097,
+        "osm_type": "node",
+        "vending": "drinks;coffee;food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8171453,
+          39.9570651
+        ]
+      },
+      "properties": {
+        "id": 14518831992,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
     }
   ]
 }

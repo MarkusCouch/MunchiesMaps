@@ -51,7 +51,7 @@
         "name": "Elite Stadshotellet",
         "tourism": "hotel",
         "phone": "+46 21 102800",
-        "website": "https://www.elite.se/hotell/vasteras/elite-stadshotellet-vasteras/?utm_content=elite-stadshotellet-vasteras",
+        "website": "https://www.elite.se/hotell/vasteras/elite-stadshotellet-vasteras/",
         "check_date": "2025-12-17"
       }
     },
@@ -101,7 +101,9 @@
         "id": 431825744,
         "osm_type": "node",
         "name": "Eskilns Bad & Camping",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://eskilnscamping.se/"
       }
     },
     {
@@ -167,7 +169,8 @@
         "id": 817677613,
         "osm_type": "node",
         "name": "Vandrarhem Tre Knektar Köping",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-08-25"
       }
     },
     {
@@ -175,8 +178,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.0110338,
-          59.9579383
+          16.0108956,
+          59.9580655
         ]
       },
       "properties": {
@@ -268,7 +271,7 @@
         "osm_type": "node",
         "name": "Sätra Brunn",
         "tourism": "hotel",
-        "phone": "0224-54600",
+        "phone": "+46 224 546 00",
         "website": "https://satrabrunn.se"
       }
     },
@@ -434,8 +437,8 @@
         "osm_type": "node",
         "name": "Home Hotel Etage",
         "tourism": "hotel",
-        "phone": "021-15 12 20",
-        "website": "https://www.strawberry.se/hotell/sverige/vasteras/home-hotel-etage/?utm_campaign=gmb-listing&utm_medium=organic&utm_source=google",
+        "phone": "+46 21 15 12 20",
+        "website": "https://www.strawberry.se/hotell/sverige/vasteras/home-hotel-etage/",
         "check_date": "2025-10-04"
       }
     },
@@ -669,7 +672,9 @@
       "properties": {
         "id": 11576334936,
         "osm_type": "node",
-        "tourism": "camp_site"
+        "name": "Hällarnas Camping",
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -751,7 +756,25 @@
         "tourism": "hotel",
         "phone": "+46 221 21 29 0",
         "website": "https://www.gilletkoping.se",
-        "check_date": "2025-12-19"
+        "check_date": "2026-07-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0041777,
+          59.5070531
+        ]
+      },
+      "properties": {
+        "id": 14020111656,
+        "osm_type": "node",
+        "name": "Stationshusets hotell",
+        "tourism": "hotel",
+        "website": "https://www.stationshusetshotell.se/",
+        "check_date": "2026-07-16"
       }
     },
     {
@@ -946,7 +969,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8373304,
+          15.8373313,
           59.3942036
         ]
       },
@@ -1266,6 +1289,69 @@
         "name": "Gammelgården",
         "tourism": "caravan_site",
         "contact:website": "https://www.vasterfarnebo.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0110695,
+          59.9579217
+        ]
+      },
+      "properties": {
+        "id": 1541295914,
+        "osm_type": "way",
+        "name": "Vandrarhemmet Tallbacka Ängelsberg",
+        "tourism": "hostel",
+        "phone": "+46709455557",
+        "website": "https://www.tallbacka.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0108099,
+          59.9581872
+        ]
+      },
+      "properties": {
+        "id": 1541297942,
+        "osm_type": "way",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0111265,
+          59.9581083
+        ]
+      },
+      "properties": {
+        "id": 1541297943,
+        "osm_type": "way",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5083119,
+          59.565078
+        ]
+      },
+      "properties": {
+        "id": 1597238747,
+        "osm_type": "way",
+        "tourism": "camp_site"
       }
     },
     {

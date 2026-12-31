@@ -22,8 +22,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.7969173,
-          42.3386896
+          -1.7969312,
+          42.3386985
         ]
       },
       "properties": {
@@ -174,7 +174,7 @@
         "name": "Iru Bide",
         "tourism": "hotel",
         "phone": "+34 948 88 04 35",
-        "website": "http://www.hotelirubide.com/"
+        "website": "https://www.hotelirubide.com/"
       }
     },
     {
@@ -207,24 +207,6 @@
         "osm_type": "node",
         "name": "Beola",
         "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.283728,
-          42.5736159
-        ]
-      },
-      "properties": {
-        "id": 522018200,
-        "osm_type": "node",
-        "name": "Albergue de Peregrinos de Sangüesa",
-        "tourism": "hostel",
-        "opening_hours": "12:00-18:00",
-        "contact:phone": "+34 659068769"
       }
     },
     {
@@ -366,6 +348,21 @@
         "name": "Pierresena I y II",
         "tourism": "chalet",
         "website": "https://www.pierresena.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5899651,
+          42.1713666
+        ]
+      },
+      "properties": {
+        "id": 1104621472,
+        "osm_type": "node",
+        "tourism": "caravan_site"
       }
     },
     {
@@ -597,8 +594,7 @@
         "name": "Albergue Casa Alberdi",
         "tourism": "hostel",
         "opening_hours": "14:00-23:00",
-        "contact:phone": "+34 948640764; +34 650965250",
-        "website": "https://www.alberguecasaalberdi.com",
+        "contact:phone": "+34 650 965 250",
         "contact:website": "https://www.alberguecasaalberdi.com"
       }
     },
@@ -653,7 +649,8 @@
         "name": "Albergue la Fuente - Casa Austria",
         "tourism": "hostel",
         "opening_hours": "Feb-Dec 12:30-22:30",
-        "contact:phone": "+34 948640797; +34 636018348"
+        "contact:phone": "+34 636 018 348;+34 622 184 325",
+        "contact:website": "https://www.lafuentecasadeaustria.com"
       }
     },
     {
@@ -707,7 +704,8 @@
         "id": 1432131866,
         "osm_type": "node",
         "name": "Hostal Izaga",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-11-06"
       }
     },
     {
@@ -766,24 +764,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.2751679,
-          42.5758117
-        ]
-      },
-      "properties": {
-        "id": 1631893762,
-        "osm_type": "node",
-        "name": "Yamaguchi",
-        "tourism": "hotel",
-        "phone": "+34 948 87 01 27",
-        "website": "https://www.hotelyamaguchi.com"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.9240197,
           42.8608373
         ]
@@ -812,24 +792,6 @@
         "tourism": "hotel",
         "phone": "+34 948 88 40 35",
         "website": "https://www.hotelmeson.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.6637969,
-          42.8117125
-        ]
-      },
-      "properties": {
-        "id": 1714897517,
-        "osm_type": "node",
-        "name": "Hotel NH Iruña Park",
-        "tourism": "hotel",
-        "contact:phone": "+34 913984661",
-        "website": "https://www.nh-hotels.com/es/hotel/nh-pamplona-iruna-park"
       }
     },
     {
@@ -898,23 +860,6 @@
         "opening_hours": "Mar-Oct: 13:00-22:00",
         "phone": "+34 948 76 00 00",
         "website": "https://alberguederoncesvalles.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.2838019,
-          42.568984
-        ]
-      },
-      "properties": {
-        "id": 1910743602,
-        "osm_type": "node",
-        "name": "Albergue del Camping",
-        "tourism": "hostel",
-        "contact:phone": "+34 948430449"
       }
     },
     {
@@ -1408,7 +1353,7 @@
         "name": "Luzaideko aterpea",
         "tourism": "hostel",
         "opening_hours": "12:00+",
-        "contact:phone": "+34 948 79 01 17",
+        "contact:phone": "+34 948 790 117",
         "contact:website": "https://luzaide-valcarlos.net/es/turismo/albergue-municipal-valcarlos/"
       }
     },
@@ -1426,7 +1371,7 @@
         "osm_type": "node",
         "name": "Hostal Haizea",
         "tourism": "hostel",
-        "opening_hours": "8:00-23:00",
+        "opening_hours": "08:00-23:00",
         "contact:phone": "+34 948760379",
         "contact:website": "http://hostalhaizea.com/"
       }
@@ -1524,8 +1469,8 @@
         "name": "Albergue Parroquial de Zabaldika",
         "tourism": "hostel",
         "opening_hours": "Apr 15-Oct 15 14:30-22:00",
-        "contact:phone": "+34 619 436 863; +34 948 33 09 18",
-        "contact:website": "http://www.rscj.es/contenido/Casas/Zabaldika/2013_04_zabaldika.pdf"
+        "contact:phone": "+34 619 436 863;+34 948 33 09 18",
+        "contact:website": "https://www.facebook.com/ZabaldikaCaminoSantiago/"
       }
     },
     {
@@ -1674,7 +1619,8 @@
         "name": "Albergue parroquial San Miguel",
         "tourism": "hostel",
         "opening_hours": "Apr-Oct 13:00-22:00",
-        "contact:phone": "+34 948550431; +34 630506805"
+        "contact:phone": "+34 948550431;+34 630506805",
+        "website": "https://www.estella-lizarra.com/eu/albergue-de-la-parroquia-de-san-miguel/"
       }
     },
     {
@@ -1712,7 +1658,7 @@
         "name": "Albergue Casa de la Abuela",
         "tourism": "hostel",
         "opening_hours": "Mar 15-Oct 31: 12:00-22:00",
-        "contact:phone": "+34 948640250; +34 630610721",
+        "contact:phone": "+34 630 610 721",
         "contact:website": "http://www.casadelaabuela.com/"
       }
     },
@@ -1749,7 +1695,7 @@
         "name": "Albergue Casa Mariela",
         "tourism": "hostel",
         "opening_hours": "10:00-22:00",
-        "contact:phone": "+34 948648251; +34 697269381"
+        "contact:phone": "+34 697 269 381"
       }
     },
     {
@@ -1784,7 +1730,7 @@
         "osm_type": "node",
         "name": "Goikoa",
         "tourism": "guest_house",
-        "opening_hours": "8:00-22:00",
+        "opening_hours": "08:00-22:00",
         "contact:phone": "+34 638847974;+34 679622310"
       }
     },
@@ -1820,7 +1766,7 @@
         "osm_type": "node",
         "name": "Aloha Hostel",
         "tourism": "hostel",
-        "opening_hours": "8:00-22:00",
+        "opening_hours": "08:00-22:00",
         "contact:phone": "+34 648 289 403",
         "contact:website": "http://www.alohahostel.es/?lang=en"
       }
@@ -1839,7 +1785,7 @@
         "osm_type": "node",
         "name": "Albergue Xarma Hostel Aterpea",
         "tourism": "hostel",
-        "opening_hours": "8:00-23:00",
+        "opening_hours": "08:00-23:00",
         "contact:phone": "+34 948046449",
         "contact:website": "http://xarmahostel.com/"
       }
@@ -1980,11 +1926,11 @@
       "properties": {
         "id": 2966254168,
         "osm_type": "node",
-        "name": "Albergue Deshojando El Camino",
+        "name": "Albergue Sansol",
         "tourism": "hostel",
         "opening_hours": "Mar-Oct",
-        "contact:phone": "+34 948648473; +34 609203206",
-        "contact:website": "http://www.deshojandoelcamino.com/"
+        "contact:phone": "+34 948 648 473",
+        "contact:website": "https://alberguesansol.com/"
       }
     },
     {
@@ -2035,7 +1981,7 @@
         "osm_type": "node",
         "name": "Rio Arga Ibaia",
         "tourism": "hostel",
-        "contact:phone": "+34 948 304 243"
+        "contact:phone": "+34 948 30 42 43"
       }
     },
     {
@@ -2339,7 +2285,6 @@
         "tourism": "hostel",
         "opening_hours": "11:00+",
         "contact:phone": "+34 948 550 549",
-        "website": "http://www.alberguescapuchinos.org/",
         "contact:website": "http://www.alberguescapuchinos.org/"
       }
     },
@@ -2637,7 +2582,7 @@
         "name": "Hotel Santamaría",
         "tourism": "hotel",
         "phone": "+349488212 00",
-        "website": "http://hotelsantamaria.net/",
+        "website": "https://www.hotelsantamaria.net/",
         "check_date": "2025-07-16"
       }
     },
@@ -2690,7 +2635,7 @@
         "name": "Albergue Casa Baztán",
         "tourism": "hostel",
         "opening_hours": "09:00+",
-        "contact:phone": "+34 689 35 75 50"
+        "contact:phone": "+34 689 357 550"
       }
     },
     {
@@ -2708,8 +2653,7 @@
         "name": "Acá y Allá",
         "tourism": "hostel",
         "contact:phone": "+34 615 257 666",
-        "website": "https://www.alojamientosacayalla.com/",
-        "contact:website": "http://alojamientosacayalla.com"
+        "contact:website": "http://alojamientosacayalla.com/"
       }
     },
     {
@@ -2817,18 +2761,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.6050381,
-          42.0616181
+          -1.6052703,
+          42.0615115
         ]
       },
       "properties": {
         "id": 4078433703,
         "osm_type": "node",
-        "name": "Hostal Remigio",
+        "name": "Hotel Remigio",
         "tourism": "hotel",
         "phone": "+34 948 82 08 50",
         "website": "https://hostalremigio.com/",
-        "check_date": "2025-03-31"
+        "check_date": "2026-10-12"
       }
     },
     {
@@ -2888,15 +2832,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.4098903,
-          42.5229835
+          -1.4097794,
+          42.5228768
         ]
       },
       "properties": {
         "id": 4148739103,
         "osm_type": "node",
-        "name": "Heredad Beragu",
+        "name": "Heredad Beragu Boutique & Nature Retreat",
         "tourism": "hotel",
+        "phone": "+34948050109",
         "website": "https://www.heredadberaguhotel.com/"
       }
     },
@@ -2950,7 +2895,7 @@
         "name": "Hotel Torre Monreal",
         "tourism": "hotel",
         "phone": "+34 948 40 26 82",
-        "website": "http://www.torremonreal.com/"
+        "website": "https://www.torremonreal.com/"
       }
     },
     {
@@ -3373,24 +3318,8 @@
         "osm_type": "node",
         "name": "Hostal Tafalla",
         "tourism": "hotel",
+        "phone": "+34 948 700 300",
         "website": "https://www.hostaltafalla.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.478708,
-          43.201757
-        ]
-      },
-      "properties": {
-        "id": 4823857864,
-        "osm_type": "node",
-        "name": "Goiz-Argi",
-        "tourism": "chalet",
-        "website": "https://www.goizargile.com/"
       }
     },
     {
@@ -3601,23 +3530,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.3910222,
-          42.9209514
-        ]
-      },
-      "properties": {
-        "id": 4975766602,
-        "osm_type": "node",
-        "name": "Monaut",
-        "tourism": "chalet",
-        "website": "https://www.casamonaut.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -2.2665934,
           42.5552349
         ]
@@ -3663,7 +3575,8 @@
         "osm_type": "node",
         "name": "Ágora Hostel",
         "tourism": "hostel",
-        "contact:phone": "+34 681 346 882"
+        "contact:phone": "+34 681 346 882;+34 948 546 574",
+        "contact:website": "https://www.agora-hostel.com"
       }
     },
     {
@@ -3855,7 +3768,7 @@
       "properties": {
         "id": 5323735581,
         "osm_type": "node",
-        "name": "Urdazubiko erromesen Aterpetxea",
+        "name": "Urdazubiko erromesen aterpetxea",
         "tourism": "hostel",
         "contact:phone": "+34 646 73 21 95"
       }
@@ -4308,8 +4221,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.0979539,
-          42.6122211
+          -2.0980478,
+          42.6122334
         ]
       },
       "properties": {
@@ -4334,7 +4247,8 @@
         "name": "Hotel A Pamplona",
         "tourism": "hotel",
         "phone": "+34 948 272 975",
-        "website": "https://hotelapamplona.es"
+        "website": "https://hotelapamplona.es",
+        "check_date": "2026-05-19"
       }
     },
     {
@@ -4589,24 +4503,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.2872555,
-          42.5776789
-        ]
-      },
-      "properties": {
-        "id": 6725178696,
-        "osm_type": "node",
-        "name": "Hostal JP",
-        "tourism": "hostel",
-        "phone": "+34 948 871 693",
-        "website": "https://hostalruraljp.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.9778796,
           42.7584711
         ]
@@ -4652,7 +4548,7 @@
         "name": "Zazpiate",
         "tourism": "chalet",
         "phone": "+34 638 11 92 48",
-        "website": "http://www.zazpiate.com"
+        "website": "https://www.zazpiate.com/"
       }
     },
     {
@@ -4776,22 +4672,6 @@
         "tourism": "hotel",
         "phone": "+34 948 08 81 00",
         "website": "https://www.sendaviva.com"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.642796,
-          42.6033558
-        ]
-      },
-      "properties": {
-        "id": 7093419731,
-        "osm_type": "node",
-        "name": "Casa El Herrero - Casa Rural",
-        "tourism": "hotel"
       }
     },
     {
@@ -5511,7 +5391,7 @@
       "properties": {
         "id": 7148787404,
         "osm_type": "node",
-        "name": "Orbela aterpetxea",
+        "name": "Beintzako ostatua",
         "tourism": "hostel"
       }
     },
@@ -5888,7 +5768,8 @@
         "id": 7183168753,
         "osm_type": "node",
         "name": "Iriondoa landetxea",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-08-13"
       }
     },
     {
@@ -5904,7 +5785,8 @@
         "id": 7183168754,
         "osm_type": "node",
         "name": "Mokorrea landetxea",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-08-13"
       }
     },
     {
@@ -5936,7 +5818,8 @@
         "id": 7184012997,
         "osm_type": "node",
         "name": "Aldalurberea",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-08-13"
       }
     },
     {
@@ -5984,7 +5867,8 @@
         "id": 7184013000,
         "osm_type": "node",
         "name": "Juanpericenea landetxea",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-08-13"
       }
     },
     {
@@ -6108,14 +5992,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.4791091,
-          43.2016415
+          -1.479079,
+          43.201599
         ]
       },
       "properties": {
         "id": 7203558102,
         "osm_type": "node",
-        "name": "Datxipia II",
+        "name": "Datxipia landetxea",
         "tourism": "chalet",
         "website": "https://www.datxipia2.com/"
       }
@@ -6125,16 +6009,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.4785726,
-          43.2031509
+          -1.478527,
+          43.2031167
         ]
       },
       "properties": {
         "id": 7203558123,
         "osm_type": "node",
-        "name": "Hotel Palacio Borda",
+        "name": "Jauregi Borda Hotela",
         "tourism": "hotel",
-        "check_date": "2025-03-27"
+        "opening_hours": "Fr 14:30-20:59; Sa-Su 08:00-20:00",
+        "phone": "+34 679 438 358;+34 639 793 645",
+        "check_date": "2026-12-13"
       }
     },
     {
@@ -6142,8 +6028,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.4786156,
-          43.2033543
+          -1.4785874,
+          43.2033445
         ]
       },
       "properties": {
@@ -6222,7 +6108,8 @@
         "name": "Etxebeltzea",
         "tourism": "chalet",
         "contact:phone": "+34 948 45 31 57",
-        "website": "https://www.etxebeltzea-baztan.com/"
+        "website": "https://www.etxebeltzea-baztan.com/",
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -6883,22 +6770,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.5767573,
-          42.61691
-        ]
-      },
-      "properties": {
-        "id": 7305725513,
-        "osm_type": "node",
-        "name": "Casa del Arco",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -2.1978997,
           42.8762034
         ]
@@ -6915,32 +6786,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.6037548,
-          42.6002723
-        ]
-      },
-      "properties": {
-        "id": 7329286579,
-        "osm_type": "node",
-        "name": "El Pajar",
-        "tourism": "hotel",
-        "website": "http://www.tucasaruralconencanto.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.2460548,
-          42.7753959
+          -1.2460529,
+          42.7753952
         ]
       },
       "properties": {
         "id": 7409261482,
         "osm_type": "node",
         "name": "Hospedería de Santa Fe",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "website": "http://www.hospederiasantafe.com"
       }
     },
     {
@@ -7399,7 +7254,7 @@
         "tourism": "apartment",
         "contact:phone": "+34 656 93 37 60",
         "website": "https://www.kastonea.com/",
-        "check_date": "2025-04-05"
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -7704,6 +7559,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.8839403,
+          42.9015752
+        ]
+      },
+      "properties": {
+        "id": 7888121294,
+        "osm_type": "node",
+        "name": "Asolaze aterpetxea",
+        "tourism": "hostel",
+        "check_date": "2026-08-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.9808931,
           43.0244939
         ]
@@ -7938,7 +7810,8 @@
         "id": 8225197724,
         "osm_type": "node",
         "name": "Juanbarterena",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "phone": "+34 948 32 80 51"
       }
     },
     {
@@ -8121,7 +7994,7 @@
       "properties": {
         "id": 9146510087,
         "osm_type": "node",
-        "name": "Sercotel",
+        "name": "Hotel Leyre",
         "tourism": "hotel",
         "contact:phone": "+34 948228500",
         "contact:website": "http://www.hotel-leyre.com/"
@@ -8221,7 +8094,8 @@
         "id": 9719265984,
         "osm_type": "node",
         "name": "Mikelenea landetxea",
-        "tourism": "chalet"
+        "tourism": "chalet",
+        "website": "https://mikelenea.com/"
       }
     },
     {
@@ -8237,7 +8111,9 @@
         "id": 9719265985,
         "osm_type": "node",
         "name": "Juansarenea landetxea",
-        "tourism": "chalet"
+        "tourism": "chalet",
+        "phone": "+34 649 26 89 29",
+        "website": "https://juansarenea.com/"
       }
     },
     {
@@ -8864,7 +8740,8 @@
         "name": "Casa Lizarrosta en nacedero del Urederra",
         "tourism": "guest_house",
         "phone": "+34 616537765",
-        "website": "https://www.casalizarrosta.com/"
+        "website": "https://www.casalizarrosta.com/",
+        "check_date": "2026-08-25"
       }
     },
     {
@@ -8963,6 +8840,7 @@
         "osm_type": "node",
         "name": "Albergue Diocesano Betania",
         "tourism": "hostel",
+        "opening_hours": "Apr 01-Oct31 Mo-Su 13:00-21:00",
         "contact:phone": "+34 948 598 442"
       }
     },
@@ -8989,22 +8867,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.532554,
-          42.0337882
-        ]
-      },
-      "properties": {
-        "id": 12240490394,
-        "osm_type": "node",
-        "name": "Area de autocaravanas de Cabanillas",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.9915165,
           43.0145928
         ]
@@ -9022,8 +8884,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.65524,
-          42.8260313
+          -1.655216,
+          42.8259798
         ]
       },
       "properties": {
@@ -9453,6 +9315,271 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.638153,
+          42.8020331
+        ]
+      },
+      "properties": {
+        "id": 13929371403,
+        "osm_type": "node",
+        "name": "Hotel Iriguibel Arrosadia",
+        "tourism": "hotel",
+        "website": "https://hoteliriguibelarrosadia.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.0313413,
+          42.5928935
+        ]
+      },
+      "properties": {
+        "id": 13931824401,
+        "osm_type": "node",
+        "name": "Área de Autocaravanas",
+        "tourism": "caravan_site",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5033789,
+          43.2661793
+        ]
+      },
+      "properties": {
+        "id": 13965613922,
+        "osm_type": "node",
+        "name": "Erromesen aterpetxea / Albergue de peregrinos",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4786595,
+          43.2015647
+        ]
+      },
+      "properties": {
+        "id": 13966831896,
+        "osm_type": "node",
+        "name": "Amaiurko aterpetxea",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.478847,
+          43.2019246
+        ]
+      },
+      "properties": {
+        "id": 13966831900,
+        "osm_type": "node",
+        "name": "Miguelenea",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.478454,
+          43.2027739
+        ]
+      },
+      "properties": {
+        "id": 13966839001,
+        "osm_type": "node",
+        "name": "Bordaberea",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4795728,
+          43.2012128
+        ]
+      },
+      "properties": {
+        "id": 13979195973,
+        "osm_type": "node",
+        "name": "Agotxenea apartamentuak",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4790831,
+          43.2011478
+        ]
+      },
+      "properties": {
+        "id": 13979195986,
+        "osm_type": "node",
+        "name": "Goiz-Argi",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5043415,
+          42.9294074
+        ]
+      },
+      "properties": {
+        "id": 14028338402,
+        "osm_type": "node",
+        "name": "Hotel Txantxorena",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0979357,
+          42.8878436
+        ]
+      },
+      "properties": {
+        "id": 14109831677,
+        "osm_type": "node",
+        "name": "Hostal Casa Otsoa",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0917599,
+          42.9059428
+        ]
+      },
+      "properties": {
+        "id": 14109847225,
+        "osm_type": "node",
+        "name": "Hotel Silken Puerta de Irati",
+        "tourism": "hotel",
+        "phone": "+34 848 64 00 89",
+        "website": "https://www.hoteles-silken.com/es/hotel-puerta-irati/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1335192,
+          42.8869929
+        ]
+      },
+      "properties": {
+        "id": 14109875994,
+        "osm_type": "node",
+        "name": "Hotel Irati",
+        "tourism": "hotel",
+        "website": "https://www.hotelruralirati.com/",
+        "check_date": "2026-08-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1342241,
+          42.8864393
+        ]
+      },
+      "properties": {
+        "id": 14109875995,
+        "osm_type": "node",
+        "name": "Hotel Rural Eseverry",
+        "tourism": "hotel",
+        "website": "http://www.hotelruraleseverry.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4514691,
+          43.1803992
+        ]
+      },
+      "properties": {
+        "id": 14152955396,
+        "osm_type": "node",
+        "name": "Camping Baztan",
+        "tourism": "apartment",
+        "check_date": "2026-09-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2836403,
+          42.5768871
+        ]
+      },
+      "properties": {
+        "id": 14206995252,
+        "osm_type": "node",
+        "name": "Estudios La Galería",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8622916,
+          42.9959328
+        ]
+      },
+      "properties": {
+        "id": 14231264968,
+        "osm_type": "node",
+        "name": "Haizea landetxea",
+        "tourism": "chalet",
+        "website": "https://haizealandetxea.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.0807945,
           42.9127074
         ]
@@ -9471,8 +9598,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.6754703,
-          42.4807719
+          -1.6744608,
+          42.4807773
         ]
       },
       "properties": {
@@ -9627,7 +9754,7 @@
         "name": "Refugio Itzandegia",
         "tourism": "hostel",
         "opening_hours": "13:00-22:00",
-        "contact:phone": "+34 948760000;+34 948760029"
+        "contact:phone": "+34 948 76 00 00"
       }
     },
     {
@@ -9654,6 +9781,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.767613,
+          42.9685628
+        ]
+      },
+      "properties": {
+        "id": 90193370,
+        "osm_type": "way",
+        "name": "Refugio Piedra San Martin",
+        "tourism": "alpine_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.6404521,
           42.8071947
         ]
@@ -9663,7 +9806,7 @@
         "osm_type": "way",
         "name": "Residencia Juvenil Fuerte del Príncipe",
         "tourism": "hostel",
-        "opening_hours": "Jul 15-Sep 15: 00:00-7:00",
+        "opening_hours": "Jul 15-Sep 15: 00:00-07:00",
         "contact:phone": "+34 948291206",
         "contact:website": "http://www.navarra.es/home_es/Temas/Juventud/Entidades/Albergues/Residencia+juvenil+Fuerte+del+Principe.htm"
       }
@@ -9814,9 +9957,8 @@
         "name": "Albergue Jakue",
         "tourism": "hostel",
         "opening_hours": "Mar-Nov: 12:00-20:00",
-        "contact:phone": "+34 638 498 313",
-        "website": "http://www.jakue.com/",
-        "contact:website": "http://www.jakue.com/"
+        "contact:phone": "+34 638 498 313;+34 948 341 017",
+        "contact:website": "https://hotelalberguejakue.com"
       }
     },
     {
@@ -9853,6 +9995,7 @@
         "name": "Osate Kanpina",
         "tourism": "camp_site",
         "tents": "yes",
+        "phone": "+34 948 89 01 84",
         "website": "https://www.campingosate.net/",
         "check_date": "2022-10-30"
       }
@@ -9904,7 +10047,8 @@
         "name": "Hôtel Plazaola",
         "tourism": "hotel",
         "phone": "+34 948 50 63 13",
-        "website": "https://hotelplazaola.es/"
+        "website": "https://hotelplazaola.es/",
+        "check_date": "2026-07-04"
       }
     },
     {
@@ -9971,8 +10115,8 @@
         "name": "Baztan Camping",
         "tourism": "camp_site",
         "contact:phone": "+34 948 45 31 33",
-        "website": "http://www.campingbaztan.com/",
-        "check_date": "2025-04-05"
+        "website": "https://www.campingbaztan.com/",
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -10059,7 +10203,7 @@
         "name": "Albergue Camino del Perdón",
         "tourism": "hostel",
         "opening_hours": "Mar 01- Nov 01: 08:30-21:30",
-        "contact:phone": "+34 948344598;+34 690841980",
+        "contact:phone": "+34 690 841 980",
         "contact:website": "http://www.caminodelperdon.es/"
       }
     },
@@ -10671,7 +10815,7 @@
       "properties": {
         "id": 252865552,
         "osm_type": "way",
-        "name": "Venta Udabe",
+        "name": "Udabeko Benta / Venta Udabe",
         "tourism": "hotel"
       }
     },
@@ -10794,7 +10938,8 @@
         "osm_type": "way",
         "name": "Camping Aritzaleku",
         "tourism": "camp_site",
-        "tents": "yes"
+        "tents": "yes",
+        "website": "https://aritzaleku.com/"
       }
     },
     {
@@ -10814,22 +10959,6 @@
         "contact:phone": "+34 948361190",
         "contact:website": "http://www.hoteliriguibel.com/",
         "check_date": "2023-09-18"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.2459492,
-          42.7754328
-        ]
-      },
-      "properties": {
-        "id": 300602537,
-        "osm_type": "way",
-        "tourism": "hotel",
-        "website": "http://www.hospederiasantafe.com"
       }
     },
     {
@@ -10892,6 +11021,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.5603809,
+          42.1683126
+        ]
+      },
+      "properties": {
+        "id": 312219478,
+        "osm_type": "way",
+        "name": "Casa Rural Cantos Rodados",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.037584,
           42.9120068
         ]
@@ -10915,9 +11060,10 @@
       "properties": {
         "id": 315294487,
         "osm_type": "way",
-        "name": "Gindal Errota landetxea",
+        "name": "Gindal Errota Casa Rural",
         "tourism": "chalet",
-        "website": "https://www.gindalerrota.com/"
+        "phone": "+34682479023",
+        "website": "https://gindalerrotacasarural.com/"
       }
     },
     {
@@ -11083,7 +11229,7 @@
         "name": "Zubiriko erromesen aterpetxea",
         "tourism": "hostel",
         "opening_hours": "Mar-Oct: 13:00-22:00",
-        "contact:phone": "+34 628324186"
+        "contact:phone": "+34 628 324 186"
       }
     },
     {
@@ -11118,7 +11264,8 @@
         "osm_type": "way",
         "name": "Arbizu",
         "tourism": "camp_site",
-        "check_date": "2023-04-02"
+        "tents": "yes",
+        "check_date": "2026-08-17"
       }
     },
     {
@@ -11126,8 +11273,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.6046567,
-          42.6015597
+          -1.6046812,
+          42.6016422
         ]
       },
       "properties": {
@@ -11287,7 +11434,7 @@
       "properties": {
         "id": 400958864,
         "osm_type": "way",
-        "name": "Etxeberri",
+        "name": "Etxeberriko borda",
         "tourism": "chalet"
       }
     },
@@ -11304,7 +11451,8 @@
         "id": 410601544,
         "osm_type": "way",
         "name": "Aparcamiento de Caravanas de Arrotxapea",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -11509,22 +11657,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.5918206,
-          42.1738558
-        ]
-      },
-      "properties": {
-        "id": 435180236,
-        "osm_type": "way",
-        "name": "Área autocaravanas Sendaviva en Arguedas",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.9737986,
           43.0205885
         ]
@@ -11550,6 +11682,24 @@
         "osm_type": "way",
         "name": "Exkanda Etxea",
         "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2751233,
+          42.5758611
+        ]
+      },
+      "properties": {
+        "id": 450674530,
+        "osm_type": "way",
+        "name": "Hotel Restaurante Yamaguchi",
+        "tourism": "hotel",
+        "phone": "+34 948 87 01 27",
+        "website": "https://www.hotelyamaguchi.com"
       }
     },
     {
@@ -11860,6 +12010,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.437623,
+          43.1770347
+        ]
+      },
+      "properties": {
+        "id": 459654013,
+        "osm_type": "way",
+        "name": "Indakoborda",
+        "tourism": "chalet",
+        "phone": "+34 646 46 15 43",
+        "website": "https://www.indakoborda.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.4987113,
           43.2332864
         ]
@@ -11877,14 +12045,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.0929022,
-          42.4612196
+          -1.0929026,
+          42.4611761
         ]
       },
       "properties": {
         "id": 472584188,
         "osm_type": "way",
-        "name": "Ramón y Cajal",
+        "name": "Hostal Santiago Ramón y Cajal",
         "tourism": "guest_house",
         "phone": "+34 948925060;+34 639301962"
       }
@@ -11965,8 +12133,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.5419099,
-          42.901111
+          -1.5419161,
+          42.9011274
         ]
       },
       "properties": {
@@ -12063,7 +12231,26 @@
         "id": 498599832,
         "osm_type": "way",
         "name": "Iratiko Kabiak",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "phone": "+34948203090",
+        "website": "http://www.iratikokabiak.com/",
+        "check_date": "2026-10-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3780531,
+          42.9218328
+        ]
+      },
+      "properties": {
+        "id": 498807617,
+        "osm_type": "way",
+        "name": "Arrietako Benta",
+        "tourism": "chalet"
       }
     },
     {
@@ -12114,6 +12301,23 @@
         "tourism": "hotel",
         "contact:phone": "+34 948 33 24 86",
         "website": "http://www.hostallorentxo.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3910045,
+          42.920935
+        ]
+      },
+      "properties": {
+        "id": 508238301,
+        "osm_type": "way",
+        "name": "Monaut Landa etxea",
+        "tourism": "chalet",
+        "website": "https://www.casamonaut.com/"
       }
     },
     {
@@ -12473,7 +12677,7 @@
         "id": 626247373,
         "osm_type": "way",
         "tourism": "chalet",
-        "check_date": "2024-03-23"
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -12489,7 +12693,7 @@
         "id": 626247374,
         "osm_type": "way",
         "tourism": "chalet",
-        "check_date": "2024-03-23"
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -12505,7 +12709,7 @@
         "id": 626247375,
         "osm_type": "way",
         "tourism": "chalet",
-        "check_date": "2024-03-23"
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -12521,7 +12725,7 @@
         "id": 626247376,
         "osm_type": "way",
         "tourism": "chalet",
-        "check_date": "2024-03-23"
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -12537,7 +12741,7 @@
         "id": 626247377,
         "osm_type": "way",
         "tourism": "chalet",
-        "check_date": "2024-03-23"
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -12553,7 +12757,7 @@
         "id": 626247378,
         "osm_type": "way",
         "tourism": "chalet",
-        "check_date": "2024-03-23"
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -12569,7 +12773,7 @@
         "id": 626247379,
         "osm_type": "way",
         "tourism": "chalet",
-        "check_date": "2024-03-23"
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -12585,7 +12789,7 @@
         "id": 626247380,
         "osm_type": "way",
         "tourism": "chalet",
-        "check_date": "2024-03-23"
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -12601,7 +12805,7 @@
         "id": 626247381,
         "osm_type": "way",
         "tourism": "chalet",
-        "check_date": "2024-03-23"
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -12617,7 +12821,7 @@
         "id": 626247382,
         "osm_type": "way",
         "tourism": "chalet",
-        "check_date": "2024-03-23"
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -12809,8 +13013,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.6462025,
-          42.6036777
+          -1.6461402,
+          42.6036857
         ]
       },
       "properties": {
@@ -12938,8 +13142,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.5966816,
-          42.5662698
+          -1.5966989,
+          42.5663453
         ]
       },
       "properties": {
@@ -12948,6 +13152,22 @@
         "name": "Valdorba",
         "tourism": "hotel",
         "website": "https://www.hotelvaldorba.com/hotel-turismo-navarra/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5767571,
+          42.6168854
+        ]
+      },
+      "properties": {
+        "id": 782372018,
+        "osm_type": "way",
+        "name": "Casa del Arco",
+        "tourism": "guest_house"
       }
     },
     {
@@ -13038,14 +13258,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.6448704,
-          43.1331627
+          -1.6448593,
+          43.1331653
         ]
       },
       "properties": {
         "id": 806866493,
         "osm_type": "way",
-        "name": "Lakoizketa Landaetxea",
+        "name": "Lakoizketa landaetxea",
         "tourism": "chalet"
       }
     },
@@ -13080,7 +13300,7 @@
       "properties": {
         "id": 817232497,
         "osm_type": "way",
-        "name": "Casa rural Casa Monasterio Landetxea",
+        "name": "Casa Monasterio",
         "tourism": "chalet",
         "contact:phone": "+34 948 59 90 27",
         "website": "https://www.casamonasterio.es/"
@@ -13153,9 +13373,9 @@
         "name": "Asolaze kanpina",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+34 948 89 32 34",
-        "website": "https://asolazecamping.com/",
-        "check_date": "2024-08-06"
+        "phone": "+34 621 25 24 50",
+        "website": "https://campingasolaze.net/",
+        "check_date": "2026-08-17"
       }
     },
     {
@@ -13171,7 +13391,10 @@
         "id": 846170670,
         "osm_type": "way",
         "name": "Izarpe Camping",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+34848681400",
+        "website": "https://campingizarpe.com"
       }
     },
     {
@@ -13255,7 +13478,8 @@
         "id": 905101619,
         "osm_type": "way",
         "name": "Camping Artaza-Urederra",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "website": "https://www.campingartazaurederra.com/"
       }
     },
     {
@@ -13399,12 +13623,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.2040669,
-          42.6204729
+          -1.2041521,
+          42.620612
         ]
       },
       "properties": {
-        "id": 970625511,
+        "id": 970625512,
         "osm_type": "way",
         "name": "Albergue Sierra de Leyre",
         "tourism": "hostel"
@@ -13423,7 +13647,8 @@
         "id": 970625625,
         "osm_type": "way",
         "name": "Hostal Restaurante Arangoiti",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-06-14"
       }
     },
     {
@@ -13496,6 +13721,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.4801678,
+          43.1996352
+        ]
+      },
+      "properties": {
+        "id": 1042220107,
+        "osm_type": "way",
+        "tourism": "caravan_site",
+        "opening_hours": "20:00-08:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.663846,
+          42.8115841
+        ]
+      },
+      "properties": {
+        "id": 1046270096,
+        "osm_type": "way",
+        "name": "NH Pamplona Iruña Park",
+        "tourism": "hotel",
+        "opening_hours": "24/7",
+        "contact:phone": "+34 948 197 119",
+        "website": "https://www.nh-hotels.com/es/hotel/nh-pamplona-iruna-park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.8241444,
           42.4834117
         ]
@@ -13519,7 +13779,8 @@
         "id": 1054359520,
         "osm_type": "way",
         "name": "Área de autocaravanas público",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -13560,23 +13821,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.092108,
-          42.9002653
-        ]
-      },
-      "properties": {
-        "id": 1096108655,
-        "osm_type": "way",
-        "name": "Osate",
-        "tourism": "hostel",
-        "check_date": "2022-10-30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.6673315,
           43.1316898
         ]
@@ -13607,7 +13851,8 @@
         "opening_hours": "24/7",
         "tents": "no",
         "phone": "+34 948 50 00 51",
-        "website": "www.irurtzun.eus"
+        "website": "https://www.irurtzun.eus/",
+        "check_date": "2026-06-14"
       }
     },
     {
@@ -13641,7 +13886,9 @@
         "id": 1133505455,
         "osm_type": "way",
         "name": "Murkuzuria",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "phone": "+34621287551",
+        "website": "https://campingmurkuzuria.es/"
       }
     },
     {
@@ -13810,23 +14057,7 @@
       "properties": {
         "id": 1290611560,
         "osm_type": "way",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.8533534,
-          42.9290036
-        ]
-      },
-      "properties": {
-        "id": 1296617260,
-        "osm_type": "way",
-        "name": "Albergue Txamantxoia",
-        "tourism": "camp_site",
+        "tourism": "caravan_site",
         "tents": "no"
       }
     },
@@ -14097,25 +14328,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.0917362,
-          42.906062
-        ]
-      },
-      "properties": {
-        "id": 1374687733,
-        "osm_type": "way",
-        "name": "Hotel Silken Puerta de Irati",
-        "tourism": "hotel",
-        "phone": "+34 848 64 00 89",
-        "website": "https://www.hoteles-silken.com/es/hotel-puerta-irati/",
-        "check_date": "2026-03-07"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.6439401,
           42.8179888
         ]
@@ -14177,6 +14389,7 @@
       "properties": {
         "id": 1426810994,
         "osm_type": "way",
+        "name": "Area de autocaravanas de Cabanillas",
         "tourism": "caravan_site"
       }
     },
@@ -14412,6 +14625,7 @@
         "osm_type": "way",
         "name": "Camping Nature",
         "tourism": "camp_site",
+        "tents": "yes",
         "website": "https://thelisresa.webcamp.fr/?camping=tudela&PHPSESSID=a3l4rhiuu99nptufsd49fg63t3"
       }
     },
@@ -14565,6 +14779,186 @@
         "name": "Casa Rural Isabel",
         "tourism": "guest_house",
         "contact:phone": "+34 948340283"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6038024,
+          42.6002916
+        ]
+      },
+      "properties": {
+        "id": 1519527223,
+        "osm_type": "way",
+        "name": "El Pajar",
+        "tourism": "hostel",
+        "website": "http://www.tucasaruralconencanto.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6427544,
+          42.6033901
+        ]
+      },
+      "properties": {
+        "id": 1532023864,
+        "osm_type": "way",
+        "name": "Casa El Herrero - Casa Rural",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4530475,
+          43.1799745
+        ]
+      },
+      "properties": {
+        "id": 1556700401,
+        "osm_type": "way",
+        "tourism": "chalet",
+        "check_date": "2026-09-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4529266,
+          43.1800063
+        ]
+      },
+      "properties": {
+        "id": 1556700402,
+        "osm_type": "way",
+        "tourism": "chalet",
+        "check_date": "2026-09-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.452805,
+          43.1800316
+        ]
+      },
+      "properties": {
+        "id": 1556700403,
+        "osm_type": "way",
+        "tourism": "chalet",
+        "check_date": "2026-09-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.452687,
+          43.180065
+        ]
+      },
+      "properties": {
+        "id": 1556700404,
+        "osm_type": "way",
+        "tourism": "chalet",
+        "check_date": "2026-09-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4525717,
+          43.1800956
+        ]
+      },
+      "properties": {
+        "id": 1556700405,
+        "osm_type": "way",
+        "tourism": "chalet",
+        "check_date": "2026-09-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2872244,
+          42.5774294
+        ]
+      },
+      "properties": {
+        "id": 1560135828,
+        "osm_type": "way",
+        "name": "Hostal JP",
+        "tourism": "hostel",
+        "phone": "+34 948 871 693",
+        "website": "https://hostalruraljp.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.283753,
+          42.57361
+        ]
+      },
+      "properties": {
+        "id": 1583929555,
+        "osm_type": "way",
+        "name": "Albergue de Peregrinos de Sangüesa",
+        "tourism": "hostel",
+        "opening_hours": "12:00-18:00",
+        "contact:phone": "+34 659068769"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5906243,
+          42.1727333
+        ]
+      },
+      "properties": {
+        "id": 1590238293,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5896242,
+          42.1722758
+        ]
+      },
+      "properties": {
+        "id": 1590238294,
+        "osm_type": "way",
+        "name": "Área autocaravanas Sendaviva en Arguedas",
+        "tourism": "caravan_site"
       }
     },
     {

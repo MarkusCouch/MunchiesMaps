@@ -200,7 +200,7 @@
         "osm_type": "node",
         "name": "Mercure Hotel Székesfehérvár Magyar Király",
         "tourism": "hotel",
-        "check_date": "2024-03-15"
+        "check_date": "2026-08-28"
       }
     },
     {
@@ -380,7 +380,7 @@
         "name": "Lovas Zugoly",
         "tourism": "motel",
         "phone": "+36 70 221 0831",
-        "website": "http://www.lovaszugoly.hu/"
+        "website": "https://www.lovaszugoly.hu/"
       }
     },
     {
@@ -489,21 +489,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.6357771,
-          47.2410952
-        ]
-      },
-      "properties": {
-        "id": 2974330451,
-        "osm_type": "node",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.9308492,
           47.0518057
         ]
@@ -593,7 +578,7 @@
         "osm_type": "node",
         "name": "Vértes Tábor",
         "tourism": "guest_house",
-        "website": "http://vertestabor.hu/"
+        "website": "https://vertestabor.hu/"
       }
     },
     {
@@ -695,7 +680,8 @@
         "id": 3465129586,
         "osm_type": "node",
         "name": "Taviparti Palota th.",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "contact:website": "https://nagylok.hu/nagylok-turizmusa/tavipalota-turistahaz/"
       }
     },
     {
@@ -770,8 +756,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.252933,
-          47.334817
+          18.252768,
+          47.3350525
         ]
       },
       "properties": {
@@ -2177,6 +2163,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.5248613,
+          47.217856
+        ]
+      },
+      "properties": {
+        "id": 13992899601,
+        "osm_type": "node",
+        "name": "Wild camping spot",
+        "tourism": "camp_site",
+        "opening_hours": "Mo-Su 22:00-05:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.6186985,
           47.2060008
         ]
@@ -2287,7 +2290,7 @@
         "name": "Jancsár Hotel",
         "tourism": "hotel",
         "phone": "+36 22 514 524",
-        "website": "http://jancsarhotel.hu",
+        "website": "https://jancsarhotel.hu/",
         "check_date": "2025-03-23"
       }
     },
@@ -2735,6 +2738,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.7953459,
+          47.32042
+        ]
+      },
+      "properties": {
+        "id": 351186468,
+        "osm_type": "way",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.2504956,
           47.2793251
         ]
@@ -2798,8 +2816,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.4621933,
-          47.392542
+          18.4621392,
+          47.3925328
         ]
       },
       "properties": {
@@ -2823,6 +2841,23 @@
         "osm_type": "way",
         "name": "Dohányos-ház Pusztai Fogadó",
         "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6441534,
+          47.2395366
+        ]
+      },
+      "properties": {
+        "id": 361862879,
+        "osm_type": "way",
+        "name": "Timóteus Ház",
+        "tourism": "guest_house",
+        "contact:phone": "+36 30 483 6544"
       }
     },
     {
@@ -2874,6 +2909,22 @@
         "name": "Motel 1",
         "tourism": "apartment",
         "contact:website": "https://www.motel1.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6622124,
+          47.2298773
+        ]
+      },
+      "properties": {
+        "id": 407536246,
+        "osm_type": "way",
+        "name": "IFI szálló Host",
+        "tourism": "guest_house"
       }
     },
     {
@@ -3298,7 +3349,7 @@
         "name": "Nagy Vendégház (Örspuszta)",
         "tourism": "guest_house",
         "phone": "+36 30 380 6522",
-        "website": "http://retimajor.hu"
+        "website": "https://www.retimajor.hu/"
       }
     },
     {
@@ -4174,21 +4225,6 @@
         "name": "Atrium Agárd",
         "tourism": "hotel",
         "website": "http://www.atriumagard.hu/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.9055269,
-          47.0466597
-        ]
-      },
-      "properties": {
-        "id": 1450450190,
-        "osm_type": "way",
-        "tourism": "hotel"
       }
     },
     {

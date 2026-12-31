@@ -65,7 +65,8 @@
         "osm_type": "node",
         "name": "Original Sokos Hotel Vaakuna",
         "tourism": "hotel",
-        "website": "https://www.sokoshotels.fi/en/joensuu/sokos-hotel-vaakuna"
+        "website": "https://www.sokoshotels.fi/en/joensuu/sokos-hotel-vaakuna",
+        "check_date": "2026-08-26"
       }
     },
     {
@@ -148,7 +149,7 @@
         "name": "Summerhotel Joensuun Elli",
         "tourism": "hotel",
         "contact:phone": "+358 10 421 5600",
-        "website": "http://www.summerhotelelli.fi/"
+        "website": "https://www.summerhotelelli.fi/"
       }
     },
     {
@@ -165,7 +166,7 @@
         "osm_type": "node",
         "name": "Koskelon lomamökit",
         "tourism": "hostel",
-        "phone": "0500 679532"
+        "phone": "+358 50 0679532"
       }
     },
     {
@@ -182,7 +183,7 @@
         "osm_type": "node",
         "name": "Topin tuvat",
         "tourism": "hostel",
-        "phone": "0400 802734",
+        "phone": "+358 40 0802734",
         "website": "https://topintuvat.com/"
       }
     },
@@ -393,8 +394,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.0146886,
-          62.7262676
+          29.0146035,
+          62.7262307
         ]
       },
       "properties": {
@@ -404,7 +405,7 @@
         "tourism": "hotel",
         "phone": "+358503395561",
         "website": "https://hotellikumpu.fi/",
-        "check_date": "2022-05-04"
+        "check_date": "2026-12-24"
       }
     },
     {
@@ -507,7 +508,7 @@
         "osm_type": "node",
         "name": "Hyvärilä Kartanohotelli",
         "tourism": "hotel",
-        "opening_hours": "Mo-Fr 8:00-21:00, Sa 8:00-16:00, Su 8:00-15:00",
+        "opening_hours": "Mo-Fr 08:00-21:00, Sa 08:00-16:00, Su 08:00-15:00",
         "phone": "+358 401045960",
         "website": "https://hyvarila.fi/"
       }
@@ -525,10 +526,10 @@
         "id": 2340214502,
         "osm_type": "node",
         "name": "Kolmikannan leirikeskus",
-        "tourism": "camp_site",
-        "opening_hours": "Avoinna 1.6.-31.8. klo 8-14 muulloin ryhmille ennakkovarauksella 1.1.-31.5. ja 1.9.-31.12.2026",
-        "tents": "no",
-        "phone": "+358 40 236 598"
+        "tourism": "hostel",
+        "opening_hours": "Jun-Aug 08:00-14:00; Jan-May,Sep-Dec \"ennakkovarauksella ryhmille\"",
+        "phone": "+358 400 236 598",
+        "website": "https://wildkarelia.fi/"
       }
     },
     {
@@ -658,7 +659,7 @@
         "name": "Majatalo Puukarin Pysäkki",
         "tourism": "guest_house",
         "phone": "+35813454002",
-        "website": "http://www.puukarinpysakki.fi"
+        "website": "https://www.puukarinpysakki.fi/"
       }
     },
     {
@@ -740,7 +741,7 @@
         "osm_type": "node",
         "name": "Pajarinhovi",
         "tourism": "hotel",
-        "phone": "+358(0)207 425 770",
+        "phone": "+358 20 7425770",
         "website": "https://pajarinhovi.fi/"
       }
     },
@@ -894,7 +895,8 @@
         "id": 4416615889,
         "osm_type": "node",
         "name": "Sokos Hotel Koli",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-06"
       }
     },
     {
@@ -912,7 +914,7 @@
         "name": "Active Carelia",
         "tourism": "guest_house",
         "phone": "+358400320180",
-        "website": "http://www.aktiv-urlaub.ch"
+        "website": "https://www.aktiv-urlaub.ch/"
       }
     },
     {
@@ -1001,7 +1003,7 @@
         "osm_type": "node",
         "name": "Hyvärilä Matkailu- ja nuorisokeskus",
         "tourism": "hostel",
-        "opening_hours": "Mo-Fr 8:00-21:00, Sa 8:00-16:00, Su 8:00-15:00",
+        "opening_hours": "Mo-Fr 08:00-21:00, Sa 08:00-16:00, Su 08:00-15:00",
         "phone": "+358 401045960",
         "website": "https://hyvarila.fi/"
       }
@@ -1132,7 +1134,7 @@
         "osm_type": "node",
         "name": "Pärnätupa",
         "tourism": "hotel",
-        "phone": "040 5267683",
+        "phone": "+358 40 5267683",
         "website": "https://parnatupa.com/"
       }
     },
@@ -1183,8 +1185,9 @@
       "properties": {
         "id": 7525479323,
         "osm_type": "node",
-        "name": "Motelli Kontio",
-        "tourism": "hotel"
+        "name": "Hotelli Kontio",
+        "tourism": "hotel",
+        "website": "http://www.hotellikontio.fi/"
       }
     },
     {
@@ -1235,22 +1238,6 @@
         "tourism": "guest_house",
         "phone": "+358458804070",
         "website": "https://www.lammu.fi/peti/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.0258366,
-          63.3056763
-        ]
-      },
-      "properties": {
-        "id": 7720462130,
-        "osm_type": "node",
-        "name": "Timitra Hostel",
-        "tourism": "hostel"
       }
     },
     {
@@ -1412,7 +1399,9 @@
       "properties": {
         "id": 8517756230,
         "osm_type": "node",
-        "tourism": "camp_site"
+        "name": "Karjalan Kievari",
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -1474,10 +1463,11 @@
       "properties": {
         "id": 9703067864,
         "osm_type": "node",
-        "name": "Kolmikannan leirintäalue - Kolmikanta Camping",
+        "name": "Kolmikannan leirintäalue",
         "tourism": "camp_site",
-        "opening_hours": "1.5.-30.9.2026 Ma-Su",
+        "opening_hours": "May 1-Sep 30",
         "tents": "yes",
+        "phone": "+358 400 236 598",
         "website": "https://wildkarelia.fi/",
         "check_date": "2025-11-11"
       }
@@ -1751,7 +1741,7 @@
       "properties": {
         "id": 12160181537,
         "osm_type": "node",
-        "name": "Aadan kosio",
+        "name": "Omena hotel",
         "tourism": "motel"
       }
     },
@@ -1786,6 +1776,24 @@
         "name": "Jänisjoen Tuvat",
         "tourism": "guest_house",
         "website": "https://janisjoentuvat.com/yhteystiedot/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.0175659,
+          63.3180418
+        ]
+      },
+      "properties": {
+        "id": 14183526048,
+        "osm_type": "node",
+        "name": "Matkaparkki Lieksa",
+        "tourism": "caravan_site",
+        "phone": "+358 3645781",
+        "website": "https://app.matkaparkki.com/matkaparkit/LIGeHs7zIOg7PSOCB8aG"
       }
     },
     {
@@ -1922,7 +1930,7 @@
         "osm_type": "way",
         "name": "Original Sokos Hotel Kimmel",
         "tourism": "hotel",
-        "phone": "+358 020 1234 663",
+        "phone": "+358 20 1234663",
         "website": "https://www.sokoshotels.fi/en/joensuu/sokos-hotel-kimmel"
       }
     },
@@ -1940,7 +1948,7 @@
         "osm_type": "way",
         "name": "Villa Svan",
         "tourism": "hostel",
-        "phone": "050-3671020",
+        "phone": "+358 50 3671020",
         "website": "http://www.villaswan.fi/"
       }
     },
@@ -1977,7 +1985,7 @@
         "tourism": "hotel",
         "phone": "+358201234 662",
         "website": "https://www.sokoshotels.fi/en/koli/sokos-hotel-koli",
-        "check_date": "2024-09-28"
+        "check_date": "2026-10-09"
       }
     },
     {
@@ -1994,7 +2002,7 @@
         "osm_type": "way",
         "name": "Niinilahden Lomamajat",
         "tourism": "hotel",
-        "phone": "040 770 2277",
+        "phone": "+358 40 7702277",
         "website": "https://niinilahti.fi/"
       }
     },
@@ -2147,7 +2155,7 @@
         "osm_type": "way",
         "name": "Hotelli Kiteenhovi",
         "tourism": "hotel",
-        "phone": "040-1715110",
+        "phone": "+358 40 1715110",
         "website": "https://www.kiteenhovi.com/"
       }
     },
@@ -2196,7 +2204,7 @@
         "osm_type": "way",
         "name": "Seppälä vuokratupa",
         "tourism": "chalet",
-        "phone": "0205 64 5654",
+        "phone": "+358 20 5645654",
         "website": "https://www.luontoon.fi/seppalavuokratupa"
       }
     },
@@ -2222,26 +2230,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.7284293,
-          63.1309802
-        ]
-      },
-      "properties": {
-        "id": 434847250,
-        "osm_type": "way",
-        "name": "Suomun talo vuokratupa",
-        "tourism": "chalet",
-        "phone": "0458612553",
-        "website": "https://suomuntupa.johku.com/fi_FI"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          29.8144299,
-          62.5093162
+          29.8144489,
+          62.5093256
         ]
       },
       "properties": {
@@ -2249,7 +2239,7 @@
         "osm_type": "way",
         "name": "Hotelli-Ravintola Niittyranta",
         "tourism": "hotel",
-        "phone": "+ 358 50 536 0928",
+        "phone": "+358 50 5360928",
         "website": "https://www.niittyranta.com/"
       }
     },
@@ -2349,8 +2339,136 @@
         "osm_type": "way",
         "name": "Pärnälahden punainen tupa, vuokratupa",
         "tourism": "chalet",
-        "phone": "0205 64 5654",
+        "phone": "+358 20 5645654",
         "website": "https://www.luontoon.fi/parnalahdenpunainentupavuokratupa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7570431,
+          61.9430847
+        ]
+      },
+      "properties": {
+        "id": 557749535,
+        "osm_type": "way",
+        "name": "Suite",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.757207,
+          61.9409172
+        ]
+      },
+      "properties": {
+        "id": 557750215,
+        "osm_type": "way",
+        "name": "Mökki 4",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7573996,
+          61.9410309
+        ]
+      },
+      "properties": {
+        "id": 557753443,
+        "osm_type": "way",
+        "name": "Mökki 5",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.756906,
+          61.9409033
+        ]
+      },
+      "properties": {
+        "id": 557753483,
+        "osm_type": "way",
+        "name": "Mökki 3",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7570702,
+          61.9412411
+        ]
+      },
+      "properties": {
+        "id": 557753636,
+        "osm_type": "way",
+        "name": "Mökki 7",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7563303,
+          61.9408073
+        ]
+      },
+      "properties": {
+        "id": 557757450,
+        "osm_type": "way",
+        "name": "Mökki 1",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.757252,
+          61.941129
+        ]
+      },
+      "properties": {
+        "id": 557757629,
+        "osm_type": "way",
+        "name": "Mökki 6",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7566057,
+          61.9408392
+        ]
+      },
+      "properties": {
+        "id": 557758119,
+        "osm_type": "way",
+        "name": "Mökki 2",
+        "tourism": "chalet"
       }
     },
     {
@@ -2368,6 +2486,38 @@
         "name": "Juurikan vapaa-aikakeskus",
         "tourism": "apartment",
         "website": "https://juurikanoy.blogspot.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7558453,
+          61.9417074
+        ]
+      },
+      "properties": {
+        "id": 557761627,
+        "osm_type": "way",
+        "name": "Saunamajuri",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7567973,
+          61.9411583
+        ]
+      },
+      "properties": {
+        "id": 557761879,
+        "osm_type": "way",
+        "name": "Mökki 8",
+        "tourism": "chalet"
       }
     },
     {
@@ -2416,7 +2566,7 @@
         "osm_type": "way",
         "name": "Jero vuokratupa",
         "tourism": "chalet",
-        "phone": "0205 64 5654",
+        "phone": "+358 20 5645654",
         "website": "https://www.luontoon.fi/Jerovuokratupa"
       }
     },
@@ -2596,7 +2746,7 @@
         "osm_type": "way",
         "name": "Lakefinland Guesthouse",
         "tourism": "guest_house",
-        "phone": "044-0505121",
+        "phone": "+358 44 0505121",
         "website": "https://www.lakefinland.fi/"
       }
     },

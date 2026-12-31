@@ -35,8 +35,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.5028673,
-          45.0794632
+          28.5028424,
+          45.0795368
         ]
       },
       "properties": {
@@ -173,8 +173,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.2458327,
-          45.2017475
+          28.2457933,
+          45.20172
         ]
       },
       "properties": {
@@ -199,6 +199,76 @@
         "name": "Cișmeaua Carapelit",
         "access": "yes",
         "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3049596,
+          45.1055173
+        ]
+      },
+      "properties": {
+        "id": 13799211208,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7819481,
+          45.182449
+        ]
+      },
+      "properties": {
+        "id": 14112010135,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7872763,
+          45.1833772
+        ]
+      },
+      "properties": {
+        "id": 14112010304,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7896179,
+          45.1802994
+        ]
+      },
+      "properties": {
+        "id": 14112046060,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0927276,
+          45.0888509
+        ]
+      },
+      "properties": {
+        "id": 14338910812,
+        "osm_type": "node"
       }
     }
   ]

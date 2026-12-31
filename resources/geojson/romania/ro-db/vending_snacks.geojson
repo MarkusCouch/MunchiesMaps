@@ -16,6 +16,22 @@
         "vending": "coffee",
         "operator": "Primăria Vârfuri"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4601861,
+          44.9278999
+        ]
+      },
+      "properties": {
+        "id": 13888989482,
+        "osm_type": "node",
+        "name": "Kaldio",
+        "vending": "coffee"
+      }
     }
   ]
 }

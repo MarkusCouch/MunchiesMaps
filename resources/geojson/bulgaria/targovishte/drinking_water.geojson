@@ -246,13 +246,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4710838,
-          43.0592881
+          26.4702832,
+          43.0591911
         ]
       },
       "properties": {
         "id": 4981737431,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Hikmet Gençoğlu Çeşmesi"
       }
     },
     {
@@ -481,6 +482,34 @@
       },
       "properties": {
         "id": 12384623993,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5720627,
+          43.250609
+        ]
+      },
+      "properties": {
+        "id": 13790892065,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.44356,
+          43.0658804
+        ]
+      },
+      "properties": {
+        "id": 14070639851,
         "osm_type": "node"
       }
     }

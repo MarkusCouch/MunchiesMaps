@@ -15,6 +15,22 @@
         "osm_type": "node",
         "shelter_type": "basic_hut"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2086332,
+          43.2600998
+        ]
+      },
+      "properties": {
+        "id": 14408726921,
+        "osm_type": "node",
+        "name": "Ловен Заслон",
+        "shelter_type": "weather_shelter"
+      }
     }
   ]
 }

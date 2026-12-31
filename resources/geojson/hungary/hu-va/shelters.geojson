@@ -436,6 +436,21 @@
         "bench": "yes",
         "operator": "GYSEV"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3642158,
+          46.8643811
+        ]
+      },
+      "properties": {
+        "id": 1550411730,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
     }
   ]
 }

@@ -188,6 +188,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.3555859,
+          44.559794
+        ]
+      },
+      "properties": {
+        "id": 4384941192,
+        "osm_type": "node",
+        "name": "Ialomița Supermarket",
+        "opening_hours": "Mo-Sa 08:00-21:00; Su 08:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.3384362,
           44.5787275
         ]
@@ -1420,8 +1436,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.495438,
-          44.6047903
+          27.495442,
+          44.6047174
         ]
       },
       "properties": {
@@ -1533,21 +1549,6 @@
         "id": 6562482885,
         "osm_type": "node",
         "name": "Stan Vio Mar"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.8221314,
-          44.4166495
-        ]
-      },
-      "properties": {
-        "id": 6695032785,
-        "osm_type": "node",
-        "name": "Niparo Com"
       }
     },
     {
@@ -2123,21 +2124,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3593713,
-          44.5645695
-        ]
-      },
-      "properties": {
-        "id": 6784847486,
-        "osm_type": "node",
-        "name": "A. H Avalanche"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.8561769,
           44.7465044
         ]
@@ -2281,21 +2267,6 @@
         "id": 6811942785,
         "osm_type": "node",
         "name": "Alpcat"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.8263132,
-          44.4159926
-        ]
-      },
-      "properties": {
-        "id": 6813516287,
-        "osm_type": "node",
-        "name": "Brumar"
       }
     },
     {
@@ -2722,23 +2693,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.8220914,
-          44.4166111
-        ]
-      },
-      "properties": {
-        "id": 7062688485,
-        "osm_type": "node",
-        "name": "Non Stop Alex"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.8265054,
-          44.4159983
+          27.8264375,
+          44.4159368
         ]
       },
       "properties": {
@@ -2850,21 +2806,6 @@
         "id": 7136042187,
         "osm_type": "node",
         "name": "Amore Mio"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.8225963,
-          44.4160894
-        ]
-      },
-      "properties": {
-        "id": 7148191285,
-        "osm_type": "node",
-        "name": "Zina Gara"
       }
     },
     {
@@ -2992,8 +2933,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.8911779,
-          44.5660518
+          27.8911546,
+          44.5660269
         ]
       },
       "properties": {
@@ -3067,21 +3008,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.8221006,
-          44.4166034
-        ]
-      },
-      "properties": {
-        "id": 7271738987,
-        "osm_type": "node",
-        "name": "Non Stop Alex"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.8439037,
           44.3795227
         ]
@@ -3090,21 +3016,6 @@
         "id": 7271748885,
         "osm_type": "node",
         "name": "Verna 1"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.8261273,
-          44.4159898
-        ]
-      },
-      "properties": {
-        "id": 7324983286,
-        "osm_type": "node",
-        "name": "Selfbres"
       }
     },
     {
@@ -3377,8 +3288,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3687672,
-          44.5622307
+          27.3687533,
+          44.5619479
         ]
       },
       "properties": {
@@ -3562,8 +3473,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3630466,
-          44.5622625
+          27.3630264,
+          44.5623369
         ]
       },
       "properties": {
@@ -3586,6 +3497,39 @@
         "id": 13429169379,
         "osm_type": "node",
         "name": "Mere"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.370766,
+          44.5623597
+        ]
+      },
+      "properties": {
+        "id": 14331335099,
+        "osm_type": "node",
+        "name": "Ialomița Supermarket",
+        "opening_hours": "Mo-Sa 08:00-21:00; Su 08:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3849355,
+          44.5675379
+        ]
+      },
+      "properties": {
+        "id": 14331360088,
+        "osm_type": "node",
+        "name": "Penny",
+        "brand": "Penny",
+        "opening_hours": "Mo-Sa 07:00-22:00; Su 08:00-20:00"
       }
     },
     {
@@ -3625,8 +3569,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3503025,
-          44.5655989
+          27.3502621,
+          44.5656085
         ]
       },
       "properties": {
@@ -3642,8 +3586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3594981,
-          44.5643186
+          27.3594266,
+          44.5643585
         ]
       },
       "properties": {
@@ -3699,7 +3643,7 @@
         "id": 515940449,
         "osm_type": "way",
         "name": "PENNY",
-        "brand": "PENNY",
+        "brand": "Penny",
         "opening_hours": "Mo-Sa 08:00-20:00"
       }
     },
@@ -3733,7 +3677,7 @@
         "osm_type": "way",
         "name": "PENNY",
         "brand": "Penny",
-        "opening_hours": "Mo-Sa 07:30-21:00 Su 08:00-19:00"
+        "opening_hours": "Mo-Sa 07:30-21:00, Su 08:00-19:00"
       }
     },
     {
@@ -3782,6 +3726,22 @@
         "osm_type": "way",
         "name": "Penny",
         "brand": "Penny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3631969,
+          44.5661735
+        ]
+      },
+      "properties": {
+        "id": 1573397795,
+        "osm_type": "way",
+        "name": "Carrefour Market",
+        "brand": "Carrefour Market"
       }
     }
   ]

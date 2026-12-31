@@ -34,6 +34,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          35.6449016,
+          40.8340188
+        ]
+      },
+      "properties": {
+        "id": 14131958486,
+        "osm_type": "node",
+        "name": "Erkek Abdesthane"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6449319,
+          40.8339343
+        ]
+      },
+      "properties": {
+        "id": 14131958487,
+        "osm_type": "node",
+        "name": "Kadın Abdesthane"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           35.4599142,
           40.8755342
         ]
@@ -96,6 +126,62 @@
       },
       "properties": {
         "id": 1422273277,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.825274,
+          40.6486919
+        ]
+      },
+      "properties": {
+        "id": 1540740124,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6450582,
+          40.8277578
+        ]
+      },
+      "properties": {
+        "id": 1547783759,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.577932,
+          40.7901344
+        ]
+      },
+      "properties": {
+        "id": 1551045827,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5780195,
+          40.7902263
+        ]
+      },
+      "properties": {
+        "id": 1551045828,
         "osm_type": "way"
       }
     }

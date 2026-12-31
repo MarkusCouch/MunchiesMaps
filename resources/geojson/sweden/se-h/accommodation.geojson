@@ -69,7 +69,7 @@
         "name": "Stenåsa Stugor & Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46-485-440 78",
+        "phone": "+46 485 440 78",
         "website": "https://www.stenasa.com/"
       }
     },
@@ -129,23 +129,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.5068272,
-          57.0112473
-        ]
-      },
-      "properties": {
-        "id": 431824991,
-        "osm_type": "node",
-        "name": "Camping Wellness Oknö",
-        "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           17.0487995,
           57.2743971
         ]
@@ -155,24 +138,8 @@
         "osm_type": "node",
         "name": "Kronocamping Böda Sand",
         "tourism": "chalet",
-        "phone": "+46 485-22200",
+        "phone": "+46 485 222 00",
         "website": "https://www.bodasand.se/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.74865,
-          57.8742
-        ]
-      },
-      "properties": {
-        "id": 431825007,
-        "osm_type": "node",
-        "name": "Hallmare Havsbad",
-        "tourism": "camp_site"
       }
     },
     {
@@ -189,7 +156,7 @@
         "osm_type": "node",
         "name": "Grönhags Camping",
         "tourism": "camp_site",
-        "phone": "+46 485-721 16",
+        "phone": "+46 485 721 16",
         "website": "http://www.gronhagscamping.com/"
       }
     },
@@ -207,7 +174,7 @@
         "osm_type": "node",
         "name": "Kapelludden Camping o Stugor",
         "tourism": "chalet",
-        "phone": "+46 485-56 07 70",
+        "phone": "+46 485 56 07 70",
         "website": "https://www.kapelludden.se/"
       }
     },
@@ -242,7 +209,7 @@
         "name": "Klinta Camping & Stugby",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46-485-721 56",
+        "phone": "+46 485 721 56",
         "website": "https://www.klinta.se/"
       }
     },
@@ -261,24 +228,6 @@
         "name": "Hultsfreds Camping",
         "tourism": "camp_site",
         "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.7237,
-          56.88315
-        ]
-      },
-      "properties": {
-        "id": 431825058,
-        "osm_type": "node",
-        "name": "Köpingsviks Fritidsby",
-        "tourism": "camp_site",
-        "phone": "+46-485-721 25",
-        "website": "http://www.kopingsviksfritidsby.se/"
       }
     },
     {
@@ -379,7 +328,7 @@
         "name": "First Hotel Witt",
         "tourism": "hotel",
         "website": "https://www.firsthotels.com/hotels/sweden/kalmar/first-hotel-witt/",
-        "check_date": "2026-03-26"
+        "check_date": "2026-08-22"
       }
     },
     {
@@ -396,7 +345,7 @@
         "osm_type": "node",
         "name": "Calmar Stadshotell",
         "tourism": "hotel",
-        "phone": "+46 480-496900",
+        "phone": "+46 480 49 69 00",
         "website": "https://ligula.se/profilhotels/calmar-stadshotell-historik-kalmar/",
         "check_date": "2026-03-26"
       }
@@ -415,7 +364,7 @@
         "osm_type": "node",
         "name": "Logi Tuppen",
         "tourism": "hostel",
-        "phone": "0491-76 81 05",
+        "phone": "+46 491 76 81 05",
         "website": "https://munthekonferens.se/logi_tuppen/"
       }
     },
@@ -487,25 +436,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0505011,
-          57.258689
-        ]
-      },
-      "properties": {
-        "id": 850174475,
-        "osm_type": "node",
-        "name": "Bödagårdens Camping",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "phone": "+46 485-220 59",
-        "website": "https://bodagarden.nu/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           17.008112,
           57.3259479
         ]
@@ -534,7 +464,7 @@
         "osm_type": "node",
         "name": "Munken",
         "tourism": "hotel",
-        "phone": "+46 (0)499-483 90",
+        "phone": "+46 499 483 90",
         "website": "https://munkenhotell.se"
       }
     },
@@ -634,7 +564,8 @@
         "id": 1360850551,
         "osm_type": "node",
         "name": "Stora Hammersjö",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -736,7 +667,7 @@
         "osm_type": "node",
         "name": "Hotell Moliljan",
         "tourism": "hotel",
-        "phone": "+46-495-20210"
+        "phone": "+46 495 202 10"
       }
     },
     {
@@ -768,7 +699,7 @@
         "osm_type": "node",
         "name": "Bed & Breakfast Järnforsen",
         "tourism": "hostel",
-        "phone": "+46 (0)495 50030",
+        "phone": "+46 495 500 30",
         "website": "http://www.b-b-jaernforsen.de/"
       }
     },
@@ -989,7 +920,7 @@
         "osm_type": "node",
         "name": "Munken Hotell & Konferens",
         "tourism": "hotel",
-        "phone": "+46 (0)499-483 90",
+        "phone": "+46 499 483 90",
         "website": "https://munkenhotell.se"
       }
     },
@@ -1022,8 +953,8 @@
         "osm_type": "node",
         "name": "Pensionat Hornsjön",
         "tourism": "guest_house",
-        "phone": "+46 485 - 21009",
-        "website": "http://www.hornsjon.se/"
+        "phone": "+46 485 210 09",
+        "website": "https://www.hornsjon.se/"
       }
     },
     {
@@ -1080,22 +1011,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6526124,
-          57.1552996
-        ]
-      },
-      "properties": {
-        "id": 1904292878,
-        "osm_type": "node",
-        "name": "Välenbadets Camping",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.659258,
           56.8778825
         ]
@@ -1141,24 +1056,8 @@
         "name": "Drei Jahreszeiten",
         "tourism": "hotel",
         "phone": "+46 485 75021",
-        "website": "http://www.drei-jahreszeiten.se/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.5844135,
-          57.3171631
-        ]
-      },
-      "properties": {
-        "id": 2239794483,
-        "osm_type": "node",
-        "name": "Café Ängeln",
-        "tourism": "guest_house",
-        "opening_hours": "Jun-Aug"
+        "website": "http://www.drei-jahreszeiten.se/",
+        "check_date": "2026-07-28"
       }
     },
     {
@@ -1290,7 +1189,7 @@
         "osm_type": "node",
         "name": "Lilla Hotellet",
         "tourism": "hotel",
-        "phone": "+46-490-12970",
+        "phone": "+46 490 129 70",
         "website": "http://www.lillahotellet-vastervik.se/"
       }
     },
@@ -1363,7 +1262,7 @@
         "osm_type": "node",
         "name": "Möllstorps Camping o Stugor",
         "tourism": "chalet",
-        "phone": "+46-485-393 88",
+        "phone": "+46 485 393 88",
         "website": "https://mollstorps-camping.se/"
       }
     },
@@ -1629,7 +1528,7 @@
         "osm_type": "node",
         "name": "Byxelkroks Gästhem",
         "tourism": "guest_house",
-        "phone": "+46 (0) 485 286 00",
+        "phone": "+46 485 286 00",
         "website": "https://www.byxelkroksgasthem.se/",
         "check_date": "2024-07-11"
       }
@@ -1684,7 +1583,7 @@
         "osm_type": "node",
         "name": "Mellangården i Äpplerum",
         "tourism": "guest_house",
-        "phone": "+46 (0) 485563053",
+        "phone": "+46 485 56 30 53",
         "website": "http://www.mellangarden.nu/",
         "check_date": "2024-07-08"
       }
@@ -1703,7 +1602,7 @@
         "osm_type": "node",
         "name": "Allegården Kastlösa",
         "tourism": "hotel",
-        "phone": "+46 (0) 485 421 75",
+        "phone": "+46 485 421 75",
         "website": "https://www.kastlosa.se/"
       }
     },
@@ -1721,7 +1620,7 @@
         "osm_type": "node",
         "name": "Ölands Ro",
         "tourism": "guest_house",
-        "phone": "+46 (0) 48574225",
+        "phone": "+46 485 742 25",
         "website": "https://www.olandsro.se/"
       }
     },
@@ -2141,7 +2040,8 @@
         "id": 7886800685,
         "osm_type": "node",
         "name": "Påryds Lantcafé B&B",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-07-29"
       }
     },
     {
@@ -2205,7 +2105,7 @@
         "osm_type": "node",
         "name": "Rasta Kalmar",
         "tourism": "motel",
-        "phone": "0480-280 50",
+        "phone": "+46 480 280 50",
         "website": "https://www.rasta.se/kalmar/",
         "check_date": "2025-05-26"
       }
@@ -2274,26 +2174,6 @@
         "id": 9790858008,
         "osm_type": "node",
         "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.1032144,
-          58.0302446
-        ]
-      },
-      "properties": {
-        "id": 9825177690,
-        "osm_type": "node",
-        "name": "Risebo",
-        "tourism": "camp_site",
-        "opening_hours": "24/7 \"all year round\"",
-        "tents": "yes",
-        "phone": "+46 70 165 80 20",
-        "website": "https://risebogard.com"
       }
     },
     {
@@ -2834,9 +2714,62 @@
         "osm_type": "node",
         "name": "Moshults Vandrarhem",
         "tourism": "hostel",
-        "phone": "+44763134839",
+        "phone": "+46 763 13 48 39",
         "website": "https://www.moshultsvandrarhem.com",
         "check_date": "2025-08-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9260294,
+          57.0685406
+        ]
+      },
+      "properties": {
+        "id": 14177516094,
+        "osm_type": "node",
+        "name": "Hotell Persnäs",
+        "tourism": "hotel",
+        "phone": "+46 70 481 80 91",
+        "website": "https://www.hotellpersnas.se"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5749109,
+          57.3196063
+        ]
+      },
+      "properties": {
+        "id": 14209317101,
+        "osm_type": "node",
+        "name": "Virserums samhällsförening",
+        "tourism": "caravan_site",
+        "check_date": "2026-09-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5196856,
+          56.3223138
+        ]
+      },
+      "properties": {
+        "id": 14505447089,
+        "osm_type": "node",
+        "name": "Gammalsbygårdens Gästgiveri",
+        "tourism": "hotel",
+        "phone": "+46485663051",
+        "website": "https://gammalsbygarden.se/"
       }
     },
     {
@@ -2944,8 +2877,9 @@
         "name": "HAVSLÄTTS CAMPING",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46491764020",
-        "website": "https://www.havslatt.com/"
+        "phone": "+46 491 750 00",
+        "website": "https://www.havslatt.com/",
+        "check_date": "2025-08-29"
       }
     },
     {
@@ -3164,7 +3098,10 @@
       "properties": {
         "id": 267957678,
         "osm_type": "way",
-        "tourism": "camp_site"
+        "name": "Köpingsviks Fritidsby",
+        "tourism": "camp_site",
+        "phone": "+46 485 721 25",
+        "website": "http://www.kopingsviksfritidsby.se/"
       }
     },
     {
@@ -3367,7 +3304,7 @@
         "type": "Point",
         "coordinates": [
           16.4742573,
-          56.66242
+          56.6624804
         ]
       },
       "properties": {
@@ -3394,7 +3331,7 @@
         "osm_type": "way",
         "name": "Ölands Camping & Resort",
         "tourism": "camp_site",
-        "phone": "+46-485-405 91",
+        "phone": "+46 485 405 91",
         "website": "https://olandscampingresort.se/"
       }
     },
@@ -3412,7 +3349,7 @@
         "osm_type": "way",
         "name": "Sandviks Camping",
         "tourism": "camp_site",
-        "phone": "+46-485-723 46",
+        "phone": "+46 485 723 46",
         "website": "http://www.sandvikscamping.com/kategori/camping/"
       }
     },
@@ -3449,7 +3386,8 @@
         "osm_type": "way",
         "name": "Stenåsa Stugor & Camping",
         "tourism": "camp_site",
-        "phone": "+46 485 440 78, +46 70 364 01 54",
+        "tents": "yes",
+        "phone": "+46 485 440 78;+46 70 364 01 54",
         "website": "https://stenasa.com/?lang=en"
       }
     },
@@ -3482,8 +3420,8 @@
         "osm_type": "way",
         "name": "Köpingbaden Camping",
         "tourism": "camp_site",
-        "phone": "+46-485-723 46",
-        "website": "http://www.kopingbaden.se/campingen/"
+        "phone": "+46 485 723 46",
+        "website": "https://www.kopingbaden.se/campingen/"
       }
     },
     {
@@ -3534,7 +3472,7 @@
         "osm_type": "way",
         "name": "Sonjas Camping",
         "tourism": "camp_site",
-        "phone": "+46 485-232 12",
+        "phone": "+46 485 232 12",
         "website": "https://www.sonjascamping.se/"
       }
     },
@@ -3552,7 +3490,7 @@
         "osm_type": "way",
         "name": "BödaRivieras Kyrketorp Camping",
         "tourism": "camp_site",
-        "phone": "+46 485-222 23",
+        "phone": "+46 485 222 23",
         "website": "https://www.bodariviera.se/"
       }
     },
@@ -3571,25 +3509,8 @@
         "name": "Löttorps Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46 485-23270",
+        "phone": "+46 485 232 70",
         "website": "https://www.lottorpscamping.se/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.050009,
-          57.2566904
-        ]
-      },
-      "properties": {
-        "id": 296513630,
-        "osm_type": "way",
-        "name": "Ölandsgarden Camping",
-        "tourism": "camp_site",
-        "website": "www.olandsgarden.com"
       }
     },
     {
@@ -3606,7 +3527,8 @@
         "osm_type": "way",
         "name": "Sandbybadets Camping",
         "tourism": "camp_site",
-        "phone": "+46 485-203 22",
+        "tents": "yes",
+        "phone": "+46 485 203 22",
         "website": "https://www.sandbybadetscamping.se/"
       }
     },
@@ -3624,7 +3546,7 @@
         "osm_type": "way",
         "name": "Böda Hamns Camping",
         "tourism": "camp_site",
-        "phone": "+46 485-22043",
+        "phone": "+46 485 220 43",
         "website": "https://www.bodahamnscamping.se/"
       }
     },
@@ -3643,7 +3565,7 @@
         "name": "Tokenäs Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46 485-280 29",
+        "phone": "+46 485 280 29",
         "website": "https://tokenascamping.se/"
       }
     },
@@ -3661,7 +3583,7 @@
         "osm_type": "way",
         "name": "Neptuni Camping",
         "tourism": "camp_site",
-        "phone": "+46 485-284 95",
+        "phone": "+46 485 284 95",
         "website": "https://www.neptunicamping.se/"
       }
     },
@@ -3680,7 +3602,7 @@
         "name": "Vita Sands Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46 480-373 65",
+        "phone": "+46 480 373 65",
         "website": "https://www.vitasandscamping.se/"
       }
     },
@@ -3689,8 +3611,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0872868,
-          57.3483519
+          17.0875051,
+          57.3484338
         ]
       },
       "properties": {
@@ -3765,8 +3687,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0573051,
-          57.3558347
+          17.0573104,
+          57.3558272
         ]
       },
       "properties": {
@@ -3780,8 +3702,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0574873,
-          57.3561645
+          17.0574926,
+          57.3561578
         ]
       },
       "properties": {
@@ -3795,8 +3717,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0576591,
-          57.3555344
+          17.0576715,
+          57.3555201
         ]
       },
       "properties": {
@@ -3811,7 +3733,7 @@
         "type": "Point",
         "coordinates": [
           17.0572109,
-          57.35592
+          57.3559143
         ]
       },
       "properties": {
@@ -3825,8 +3747,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0569803,
-          57.3557514
+          17.0569874,
+          57.3557361
         ]
       },
       "properties": {
@@ -3840,8 +3762,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0576083,
-          57.3554699
+          17.0576242,
+          57.3554604
         ]
       },
       "properties": {
@@ -3855,8 +3777,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0572203,
-          57.3558706
+          17.0572291,
+          57.3558602
         ]
       },
       "properties": {
@@ -3885,8 +3807,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0573734,
-          57.3557994
+          17.0573769,
+          57.3557879
         ]
       },
       "properties": {
@@ -3915,8 +3837,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0573242,
-          57.3553314
+          17.0573384,
+          57.3553199
         ]
       },
       "properties": {
@@ -3930,8 +3852,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0570249,
-          57.3554876
+          17.0570374,
+          57.35548
         ]
       },
       "properties": {
@@ -3945,8 +3867,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0569622,
-          57.3556602
+          17.0569746,
+          57.355644
         ]
       },
       "properties": {
@@ -3960,8 +3882,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0571027,
-          57.3554114
+          17.0571152,
+          57.3554038
         ]
       },
       "properties": {
@@ -3976,7 +3898,7 @@
         "type": "Point",
         "coordinates": [
           17.0570036,
-          57.3558359
+          57.3558283
         ]
       },
       "properties": {
@@ -3990,8 +3912,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0570508,
-          57.3556011
+          17.0570579,
+          57.3555849
         ]
       },
       "properties": {
@@ -4006,7 +3928,7 @@
         "type": "Point",
         "coordinates": [
           17.0574942,
-          57.3554862
+          57.3554738
         ]
       },
       "properties": {
@@ -4020,8 +3942,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0567287,
-          57.3559487
+          17.0567305,
+          57.3559382
         ]
       },
       "properties": {
@@ -4035,8 +3957,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0572501,
-          57.3560729
+          17.0572572,
+          57.3560614
         ]
       },
       "properties": {
@@ -4050,8 +3972,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0573323,
-          57.3555369
+          17.0573394,
+          57.3555283
         ]
       },
       "properties": {
@@ -4065,8 +3987,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0571831,
-          57.3553356
+          17.0571955,
+          57.3553241
         ]
       },
       "properties": {
@@ -4080,8 +4002,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0574772,
-          57.355348
+          17.0574878,
+          57.3553385
         ]
       },
       "properties": {
@@ -4095,8 +4017,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0566941,
-          57.3558045
+          17.0566906,
+          57.3558007
         ]
       },
       "properties": {
@@ -4110,8 +4032,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0573883,
-          57.3561543
+          17.0573971,
+          57.3561409
         ]
       },
       "properties": {
@@ -4125,8 +4047,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0571863,
-          57.3555758
+          17.0572022,
+          57.3555624
         ]
       },
       "properties": {
@@ -4141,7 +4063,7 @@
         "type": "Point",
         "coordinates": [
           17.056607,
-          57.3558905
+          57.35588
         ]
       },
       "properties": {
@@ -4155,8 +4077,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0575824,
-          57.3561735
+          17.0575966,
+          57.356164
         ]
       },
       "properties": {
@@ -4171,7 +4093,7 @@
         "type": "Point",
         "coordinates": [
           17.0568573,
-          57.3560098
+          57.3559964
         ]
       },
       "properties": {
@@ -4185,8 +4107,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0573152,
-          57.3561149
+          17.0573258,
+          57.3561044
         ]
       },
       "properties": {
@@ -4201,7 +4123,7 @@
         "type": "Point",
         "coordinates": [
           17.057193,
-          57.3560338
+          57.3560223
         ]
       },
       "properties": {
@@ -4215,8 +4137,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0567828,
-          57.3557275
+          17.0567757,
+          57.35572
         ]
       },
       "properties": {
@@ -4230,8 +4152,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.3609437,
-          56.6602987
+          16.360977,
+          56.6602858
         ]
       },
       "properties": {
@@ -4274,7 +4196,7 @@
         "osm_type": "way",
         "name": "Stora Hotellet",
         "tourism": "hotel",
-        "phone": "0481-193320",
+        "phone": "+46 481 19 33 20",
         "website": "https://www.nybrostorahotellet.se/"
       }
     },
@@ -4299,7 +4221,7 @@
         "type": "Point",
         "coordinates": [
           16.4633204,
-          56.6470537
+          56.6470735
         ]
       },
       "properties": {
@@ -4635,21 +4557,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.4632978,
-          56.6476908
-        ]
-      },
-      "properties": {
-        "id": 486857522,
-        "osm_type": "way",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.8061004,
           57.576162
         ]
@@ -4711,7 +4618,7 @@
         "osm_type": "way",
         "name": "Ställplats drottning Öda",
         "tourism": "caravan_site",
-        "phone": "+46-730644016"
+        "phone": "+46 73 064 40 16"
       }
     },
     {
@@ -4871,7 +4778,7 @@
         "osm_type": "way",
         "name": "Skeppeviks Camping",
         "tourism": "camp_site",
-        "phone": "+46-486-20637",
+        "phone": "+46 486 206 37",
         "website": "https://www.skeppevik.com/"
       }
     },
@@ -5117,6 +5024,7 @@
       "properties": {
         "id": 748867704,
         "osm_type": "way",
+        "name": "Hallmare Havsbad",
         "tourism": "camp_site"
       }
     },
@@ -5540,7 +5448,7 @@
         "name": "Klintagårdens camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46-485-722 40",
+        "phone": "+46 485 722 40",
         "website": "https://www.klintagarden.se/"
       }
     },
@@ -5588,6 +5496,7 @@
         "osm_type": "way",
         "name": "Smedjans Ställplatser Köpingsvik",
         "tourism": "caravan_site",
+        "tents": "no",
         "website": "smedjansstallplatser.se"
       }
     },
@@ -5643,8 +5552,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8439955,
-          57.671466
+          15.8444791,
+          57.6713776
         ]
       },
       "properties": {
@@ -5687,7 +5596,8 @@
         "osm_type": "way",
         "name": "Revsuddens Camping",
         "tourism": "caravan_site",
-        "tents": "no"
+        "tents": "yes",
+        "phone": "+46 70 528 58 11"
       }
     },
     {
@@ -5773,24 +5683,9 @@
       "properties": {
         "id": 1329985628,
         "osm_type": "way",
+        "name": "Böda Hamn Ställplats",
         "tourism": "caravan_site",
         "tents": "no"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.5039703,
-          57.012789
-        ]
-      },
-      "properties": {
-        "id": 1421207908,
-        "osm_type": "way",
-        "name": "Camping Wellness Oknö",
-        "tourism": "camp_site"
       }
     },
     {
@@ -5805,7 +5700,8 @@
       "properties": {
         "id": 1432651843,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -5855,7 +5751,7 @@
         "name": "Bigård Birgittas ställplats",
         "tourism": "caravan_site",
         "tents": "yes",
-        "phone": "076 393 27 57",
+        "phone": "+46 76 393 27 57",
         "website": "https://www.bigardbirgitta.se/stallplats/"
       }
     },
@@ -7169,6 +7065,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.6521498,
+          57.1556006
+        ]
+      },
+      "properties": {
+        "id": 1547921689,
+        "osm_type": "way",
+        "name": "Välenbadets Camping",
+        "tourism": "caravan_site",
+        "opening_hours": "May 15 - Sep 15: open",
+        "tents": "yes",
+        "phone": "+46 73 380 09 73",
+        "website": "https://valenbadetscamping.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1034561,
+          58.0301897
+        ]
+      },
+      "properties": {
+        "id": 1561358746,
+        "osm_type": "way",
+        "name": "Risebo",
+        "tourism": "camp_site",
+        "opening_hours": "24/7 \"all year round\"",
+        "tents": "yes",
+        "phone": "+46 70 165 80 20",
+        "website": "https://risebogard.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.049932,
+          57.2580945
+        ]
+      },
+      "properties": {
+        "id": 1582420675,
+        "osm_type": "way",
+        "name": "Bödagårdens Camping",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+46 485 220 59",
+        "website": "https://bodagarden.nu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.5977065,
           57.9218287
         ]
@@ -7229,7 +7184,7 @@
         "osm_type": "relation",
         "name": "Pensionat Prästgården",
         "tourism": "guest_house",
-        "phone": "073-037 73 10",
+        "phone": "+46 73 037 73 10",
         "website": "https://guedragolf.com/boende"
       }
     },
@@ -7264,7 +7219,7 @@
         "name": "Stensö Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46-480-888 03",
+        "phone": "+46 480 888 03",
         "website": "https://firstcamp.se/destination/stenso-kalmar/"
       }
     },
@@ -7318,7 +7273,7 @@
         "osm_type": "relation",
         "name": "Kapelludden Camping o Stugor",
         "tourism": "camp_site",
-        "phone": "+46 485-56 07 70",
+        "phone": "+46 485 56 07 70",
         "website": "https://www.kapelludden.se/"
       }
     },

@@ -189,8 +189,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.8612898,
-          58.7672058
+          5.8612786,
+          58.7671951
         ]
       },
       "properties": {
@@ -369,6 +369,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.10088,
+          59.2234891
+        ]
+      },
+      "properties": {
+        "id": 437369060,
+        "osm_type": "node",
+        "name": "Driv Randøy",
+        "brand": "Driv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.2904782,
           59.4021706
         ]
@@ -473,9 +489,7 @@
       },
       "properties": {
         "id": 493338034,
-        "osm_type": "node",
-        "name": "Jæren Olje Mosterøy",
-        "brand": "Jæren Olje"
+        "osm_type": "node"
       }
     },
     {
@@ -959,7 +973,7 @@
       "properties": {
         "id": 1277731003,
         "osm_type": "node",
-        "name": "Driv Dirdal",
+        "name": "Driv Gilja",
         "brand": "Driv"
       }
     },
@@ -994,7 +1008,7 @@
         "osm_type": "node",
         "name": "YX Sand",
         "brand": "YX",
-        "opening_hours": "Mo-Fr 07:30-15:30, Sa-Su 12:00-21:00"
+        "opening_hours": "Mo-Fr 07:30-15:30, Sa-Su 00:00-00:01"
       }
     },
     {
@@ -1134,9 +1148,8 @@
       "properties": {
         "id": 2795694693,
         "osm_type": "node",
-        "name": "Best Vigrestad (butikk)",
-        "brand": "Best",
-        "opening_hours": "Mo-Fr 08:00-22:00, Sa-Su 10:00-22:00"
+        "name": "Driv Vigrestad",
+        "brand": "Driv"
       }
     },
     {
@@ -1449,16 +1462,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.2684859,
-          58.3551893
+          6.2685235,
+          58.355145
         ]
       },
       "properties": {
         "id": 5605011347,
         "osm_type": "node",
-        "name": "Jæren Olje Sokndal",
-        "brand": "Jæren Olje",
-        "opening_hours": "24/7"
+        "name": "Driv Sokndal",
+        "brand": "Driv"
       }
     },
     {
@@ -1504,9 +1516,8 @@
       "properties": {
         "id": 5803788409,
         "osm_type": "node",
-        "name": "Hjelmeland kai",
-        "brand": "Driv",
-        "opening_hours": "24/7"
+        "name": "Driv Hjelmeland",
+        "brand": "Driv"
       }
     },
     {
@@ -1521,7 +1532,7 @@
       "properties": {
         "id": 5810949063,
         "osm_type": "node",
-        "name": "YX Erfjord (automat)",
+        "name": "YX Erfjord",
         "brand": "YX",
         "opening_hours": "Mo-Sa 09:00-18:00"
       }
@@ -1531,15 +1542,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.6647549,
-          58.6194311
+          5.6647723,
+          58.6194353
         ]
       },
       "properties": {
         "id": 5810949066,
         "osm_type": "node",
-        "name": "Jæren Olje Varhaug",
-        "brand": "Jæren Olje"
+        "name": "Driv Varhaug",
+        "brand": "Driv"
       }
     },
     {
@@ -1570,8 +1581,8 @@
       "properties": {
         "id": 5986584917,
         "osm_type": "node",
-        "name": "Jæren Olje Skurve",
-        "brand": "Jæren Olje"
+        "name": "Driv Skurve",
+        "brand": "Driv"
       }
     },
     {
@@ -1613,7 +1624,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.631224,
+          5.6311799,
           58.776149
         ]
       },
@@ -2277,15 +2288,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.455791,
-          59.405834
+          5.4558713,
+          59.4058379
         ]
       },
       "properties": {
         "id": 6119739639,
         "osm_type": "node",
-        "name": "YX Truck Aksdal",
-        "brand": "YX Truck"
+        "name": "Uno-X Truck Aksdal",
+        "brand": "Uno-X"
       }
     },
     {
@@ -2410,8 +2421,8 @@
       "properties": {
         "id": 7633012850,
         "osm_type": "node",
-        "name": "Agder Olje Moi",
-        "brand": "Agder Olje"
+        "name": "Driv Moi",
+        "brand": "Driv"
       }
     },
     {
@@ -2426,8 +2437,8 @@
       "properties": {
         "id": 7633177206,
         "osm_type": "node",
-        "name": "Finnøy Olje Finnøy",
-        "brand": "Finnøy Olje"
+        "name": "Driv Finnøy",
+        "brand": "Driv"
       }
     },
     {
@@ -2442,8 +2453,8 @@
       "properties": {
         "id": 7633177207,
         "osm_type": "node",
-        "name": "Jæren Olje Bryne",
-        "brand": "Jæren Olje"
+        "name": "Driv Bryne",
+        "brand": "Driv"
       }
     },
     {
@@ -2458,8 +2469,8 @@
       "properties": {
         "id": 7633177210,
         "osm_type": "node",
-        "name": "Jæren Olje Forus",
-        "brand": "Jæren Olje"
+        "name": "Driv Forus",
+        "brand": "Driv"
       }
     },
     {
@@ -2474,24 +2485,8 @@
       "properties": {
         "id": 7633177211,
         "osm_type": "node",
-        "name": "Randøy Olje Nordmarka",
-        "brand": "Randøy Olje"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.7009196,
-          58.7808192
-        ]
-      },
-      "properties": {
-        "id": 7633177212,
-        "osm_type": "node",
-        "name": "Jæren Olje Orstad",
-        "brand": "Jæren Olje"
+        "name": "Driv Nordmarka",
+        "brand": "Driv"
       }
     },
     {
@@ -2506,8 +2501,8 @@
       "properties": {
         "id": 7633177213,
         "osm_type": "node",
-        "name": "Jæren Olje Nærbø",
-        "brand": "Jæren Olje"
+        "name": "Driv Nærbø",
+        "brand": "Driv"
       }
     },
     {
@@ -2515,15 +2510,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.9998956,
-          58.4762364
+          5.999834,
+          58.4749463
         ]
       },
       "properties": {
         "id": 7633177214,
         "osm_type": "node",
-        "name": "Jæren Olje Tengs",
-        "brand": "Jæren Olje"
+        "name": "Driv Tengs",
+        "brand": "Driv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0020435,
+          59.1164377
+        ]
+      },
+      "properties": {
+        "id": 7633177215,
+        "osm_type": "node",
+        "name": "Driv Fiskå",
+        "brand": "Driv"
       }
     },
     {
@@ -2538,8 +2549,8 @@
       "properties": {
         "id": 7633177216,
         "osm_type": "node",
-        "name": "Randøy Olje Vikaneset",
-        "brand": "Randøy Olje"
+        "name": "Driv Vikaneset",
+        "brand": "Driv"
       }
     },
     {
@@ -2570,8 +2581,8 @@
       "properties": {
         "id": 7633366287,
         "osm_type": "node",
-        "name": "Jæren Olje Gilja",
-        "brand": "Jæren Olje"
+        "name": "Driv Gilja Tre",
+        "brand": "Driv"
       }
     },
     {
@@ -2579,15 +2590,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.2890855,
-          59.3397582
+          5.289107,
+          59.3398088
         ]
       },
       "properties": {
         "id": 7633366290,
         "osm_type": "node",
-        "name": "Haugaland Olje Husøy",
-        "brand": "Haugaland Olje"
+        "name": "Driv Husøy",
+        "brand": "Driv"
       }
     },
     {
@@ -2616,8 +2627,8 @@
       "properties": {
         "id": 8200055539,
         "osm_type": "node",
-        "name": "YX Truck Vagle",
-        "brand": "YX Truck"
+        "name": "Uno-X Truck Vagle",
+        "brand": "Uno-X"
       }
     },
     {
@@ -2742,8 +2753,8 @@
       "properties": {
         "id": 10009240947,
         "osm_type": "node",
-        "name": "YX Truck Håkull",
-        "brand": "YX Truck"
+        "name": "Uno-X Truck Håkull",
+        "brand": "Uno-X"
       }
     },
     {
@@ -2783,15 +2794,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.1274029,
-          58.5275983
+          6.1274442,
+          58.527588
         ]
       },
       "properties": {
         "id": 10984511760,
         "osm_type": "node",
-        "name": "YX Truck Helleland",
-        "brand": "YX Truck"
+        "name": "Uno-X Truck Helleland",
+        "brand": "Uno-X"
       }
     },
     {
@@ -2837,7 +2848,8 @@
         "id": 12050509965,
         "osm_type": "node",
         "name": "Tanken Kåsen",
-        "brand": "Tanken"
+        "brand": "Tanken",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -2909,6 +2921,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.9133755,
+          59.062174
+        ]
+      },
+      "properties": {
+        "id": 12064366955,
+        "osm_type": "node",
+        "name": "Driv Tau",
+        "brand": "Driv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.0877345,
           58.9015233
         ]
@@ -2963,6 +2991,143 @@
       "properties": {
         "id": 13519982828,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7134888,
+          58.8111749
+        ]
+      },
+      "properties": {
+        "id": 13858517908,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7134137,
+          58.8112402
+        ]
+      },
+      "properties": {
+        "id": 13858517909,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7133386,
+          58.8113055
+        ]
+      },
+      "properties": {
+        "id": 13858517910,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.45169,
+          59.40868
+        ]
+      },
+      "properties": {
+        "id": 14124333305,
+        "osm_type": "node",
+        "name": "Driv Aksdal",
+        "brand": "Driv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8720838,
+          58.4812986
+        ]
+      },
+      "properties": {
+        "id": 14124333307,
+        "osm_type": "node",
+        "name": "Driv Hellvik",
+        "brand": "Driv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8101959,
+          58.507561
+        ]
+      },
+      "properties": {
+        "id": 14124333308,
+        "osm_type": "node",
+        "name": "Driv Sirevåg",
+        "brand": "Driv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.69664,
+          58.78573
+        ]
+      },
+      "properties": {
+        "id": 14124333310,
+        "osm_type": "node",
+        "name": "Driv Orstad",
+        "brand": "Driv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8694601,
+          59.5418211
+        ]
+      },
+      "properties": {
+        "id": 14213795602,
+        "osm_type": "node",
+        "name": "Подкачка шин."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7356599,
+          58.849591
+        ]
+      },
+      "properties": {
+        "id": 14339791900,
+        "osm_type": "node",
+        "name": "Uno-X Sandnes",
+        "opening_hours": "24/7"
       }
     },
     {

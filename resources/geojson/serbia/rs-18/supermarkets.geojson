@@ -6,8 +6,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.5159482,
-          43.1298513
+          20.5159779,
+          43.1298929
         ]
       },
       "properties": {
@@ -30,7 +30,7 @@
         "osm_type": "node",
         "name": "Maxi",
         "brand": "Maxi",
-        "opening_hours": "07:30-21:00"
+        "opening_hours": "Mo-Sa 07:30-22:00; Su 08:00-22:00"
       }
     },
     {
@@ -204,6 +204,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.9094964,
+          43.6339673
+        ]
+      },
+      "properties": {
+        "id": 11156022241,
+        "osm_type": "node",
+        "name": "Lidl",
+        "brand": "Lidl",
+        "opening_hours": "Mo-Sa 07:30-22:00; Su 08:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.6816875,
           43.7275761
         ]
@@ -242,7 +259,8 @@
         "id": 11506012295,
         "osm_type": "node",
         "name": "Mega Maxi",
-        "brand": "Mega Maxi"
+        "brand": "Mega Maxi",
+        "opening_hours": "Mo-Su 08:00-22:00"
       }
     },
     {
@@ -258,7 +276,8 @@
         "id": 11506084757,
         "osm_type": "node",
         "name": "Maxi",
-        "brand": "Maxi"
+        "brand": "Maxi",
+        "opening_hours": "Mo-Su 08:00-22:00"
       }
     },
     {
@@ -324,6 +343,53 @@
         "osm_type": "node",
         "name": "DTL Leon",
         "opening_hours": "Mo-Su 07:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6923903,
+          43.7220443
+        ]
+      },
+      "properties": {
+        "id": 13915126055,
+        "osm_type": "node",
+        "name": "IDEA",
+        "brand": "IDEA",
+        "opening_hours": "Mo-Su 07:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4799264,
+          43.1336827
+        ]
+      },
+      "properties": {
+        "id": 13961849086,
+        "osm_type": "node",
+        "name": "Tehnički Pregled AXA Novi Pazar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5209318,
+          43.1484907
+        ]
+      },
+      "properties": {
+        "id": 14352922324,
+        "osm_type": "node",
+        "name": "Bambi Plus Market"
       }
     },
     {

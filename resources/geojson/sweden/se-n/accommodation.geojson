@@ -22,23 +22,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.0446201,
-          56.5099651
-        ]
-      },
-      "properties": {
-        "id": 286032054,
-        "osm_type": "node",
-        "name": "STF Vandrarhem Laholm",
-        "tourism": "hostel",
-        "website": "https://www.svenskaturistforeningen.se/sv/upptack/Omraden/Halland/Vandrarhem/STF-Vandrarhem-Laholm/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.0991905,
           56.4624411
         ]
@@ -79,7 +62,7 @@
         "osm_type": "node",
         "name": "Lögnäs gård",
         "tourism": "hotel",
-        "contact:phone": "+46 (0)430-230 76",
+        "contact:phone": "+46 430 230 76",
         "contact:website": "https://www.lognasgard.se/"
       }
     },
@@ -213,7 +196,7 @@
         "osm_type": "node",
         "name": "Tallhöjden",
         "tourism": "hotel",
-        "phone": "03570245",
+        "phone": "+46 35 702 45",
         "website": "https://www.tallhojden.se",
         "check_date": "2025-08-26"
       }
@@ -232,25 +215,8 @@
         "osm_type": "node",
         "name": "Åkulla Outdoor Resort",
         "tourism": "hotel",
-        "phone": "+46 340-835 00",
+        "phone": "+46 340 835 00",
         "website": "https://www.akullaresort.se"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.1910285,
-          57.1912763
-        ]
-      },
-      "properties": {
-        "id": 1558151677,
-        "osm_type": "node",
-        "name": "Espeviks Camping",
-        "tourism": "caravan_site",
-        "website": "https://espevikscamping.se/"
       }
     },
     {
@@ -313,23 +279,6 @@
         "id": 1677136175,
         "osm_type": "node",
         "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.5585933,
-          57.0651501
-        ]
-      },
-      "properties": {
-        "id": 1703207350,
-        "osm_type": "node",
-        "name": "Ästad Vingård",
-        "tourism": "hotel",
-        "website": "https://www.astadvingard.se/"
       }
     },
     {
@@ -533,10 +482,10 @@
         "osm_type": "node",
         "name": "STF Vandrarhem Halmstad/Kaptenshamn",
         "tourism": "hostel",
-        "contact:phone": "+46-35-12 04 00",
+        "contact:phone": "+46 35 12 04 00",
         "website": "https://www.svenskaturistforeningen.se/sv/upptack/Omraden/Halland/Vandrarhem/STF-Hotell-Vandrarhem-Halmstad/",
         "contact:website": "https://www.svenskaturistforeningen.se/sv/upptack/Omraden/Halland/Vandrarhem/STF-Hotell-Vandrarhem-Halmstad/",
-        "check_date": "2024-07-22"
+        "check_date": "2026-08-26"
       }
     },
     {
@@ -684,7 +633,7 @@
         "id": 4238854908,
         "osm_type": "node",
         "tourism": "caravan_site",
-        "contact:phone": "+46 346-711707"
+        "contact:phone": "+46 346 71 17 07"
       }
     },
     {
@@ -692,8 +641,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.042978,
-          56.51409
+          13.0429402,
+          56.5139455
         ]
       },
       "properties": {
@@ -734,7 +683,8 @@
         "osm_type": "node",
         "name": "Hallands kustvandrarhem",
         "tourism": "hostel",
-        "website": "http://hallandskustvandrarhem.se"
+        "website": "http://hallandskustvandrarhem.se",
+        "check_date": "2026-10-08"
       }
     },
     {
@@ -837,7 +787,8 @@
         "id": 6002827098,
         "osm_type": "node",
         "name": "Hotell Hamngatan 27",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-24"
       }
     },
     {
@@ -980,7 +931,9 @@
       "properties": {
         "id": 10115444217,
         "osm_type": "node",
-        "tourism": "caravan_site"
+        "name": "Destination Apelviken",
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -1130,6 +1083,114 @@
         "name": "Bobergs Kustväg",
         "tourism": "caravan_site",
         "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3847542,
+          56.9644406
+        ]
+      },
+      "properties": {
+        "id": 14039527901,
+        "osm_type": "node",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3904497,
+          56.9232264
+        ]
+      },
+      "properties": {
+        "id": 14039737301,
+        "osm_type": "node",
+        "name": "Olofsbo Camping",
+        "tourism": "camp_site",
+        "website": "https://olofsbocamping.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.444452,
+          57.0299544
+        ]
+      },
+      "properties": {
+        "id": 14222328302,
+        "osm_type": "node",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.8757744,
+          56.8325732
+        ]
+      },
+      "properties": {
+        "id": 14222328303,
+        "osm_type": "node",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5323315,
+          57.1265884
+        ]
+      },
+      "properties": {
+        "id": 14222328401,
+        "osm_type": "node",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5447524,
+          57.122209
+        ]
+      },
+      "properties": {
+        "id": 14222328501,
+        "osm_type": "node",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5573448,
+          57.0648949
+        ]
+      },
+      "properties": {
+        "id": 14370197764,
+        "osm_type": "node",
+        "name": "Ästad Vingård Reception",
+        "tourism": "hotel"
       }
     },
     {
@@ -1315,23 +1376,6 @@
         "id": 232228490,
         "osm_type": "way",
         "name": "Simlandsgarden",
-        "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.1581427,
-          57.4242735
-        ]
-      },
-      "properties": {
-        "id": 232236246,
-        "osm_type": "way",
-        "name": "Silverlyckan Fjärås",
         "tourism": "camp_site",
         "tents": "yes"
       }
@@ -1548,7 +1592,8 @@
         "id": 486220010,
         "osm_type": "way",
         "name": "Home Hotel Fregatten",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "website": "https://www.strawberry.se/hotell/sverige/varberg/home-hotel-fregatten/"
       }
     },
     {
@@ -1568,6 +1613,152 @@
         "tents": "yes",
         "contact:phone": "+46 340 21 95 90",
         "contact:website": "http://asacamping.se/index.php/sv/contact"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5245998,
+          56.8982689
+        ]
+      },
+      "properties": {
+        "id": 539430434,
+        "osm_type": "way",
+        "name": "Hotell Vesterhavet",
+        "tourism": "hotel",
+        "phone": "+46346711880",
+        "website": "https://hotellvesterhavet.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5592263,
+          57.0642938
+        ]
+      },
+      "properties": {
+        "id": 539900987,
+        "osm_type": "way",
+        "name": "Stenbacka 121-128",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5591767,
+          57.0646098
+        ]
+      },
+      "properties": {
+        "id": 539900988,
+        "osm_type": "way",
+        "name": "Stenbacka 111-118",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.559087,
+          57.0654381
+        ]
+      },
+      "properties": {
+        "id": 539900993,
+        "osm_type": "way",
+        "name": "Cabin 171",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5592643,
+          57.0654881
+        ]
+      },
+      "properties": {
+        "id": 539900994,
+        "osm_type": "way",
+        "name": "Cabin 172",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5594275,
+          57.0655533
+        ]
+      },
+      "properties": {
+        "id": 539900995,
+        "osm_type": "way",
+        "name": "Cabin 173",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5593791,
+          57.0656664
+        ]
+      },
+      "properties": {
+        "id": 539900996,
+        "osm_type": "way",
+        "name": "Cabin 174",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.559306,
+          57.0657643
+        ]
+      },
+      "properties": {
+        "id": 539900997,
+        "osm_type": "way",
+        "name": "Cabin 175",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.558692,
+          57.0659671
+        ]
+      },
+      "properties": {
+        "id": 539900999,
+        "osm_type": "way",
+        "name": "Cabin 176",
+        "tourism": "chalet"
       }
     },
     {
@@ -1702,7 +1893,7 @@
         "name": "Rödlix Vandrarhem & Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46 (0)73 949 08 79",
+        "phone": "+46 73 949 08 79",
         "website": "https://www.rodlixvandrarhem.se"
       }
     },
@@ -1720,7 +1911,7 @@
         "osm_type": "way",
         "name": "Stråvalla Camping",
         "tourism": "camp_site",
-        "phone": "+46 340-65 73 73",
+        "phone": "+46 340 65 73 73",
         "website": "https://stravallacamping.se/"
       }
     },
@@ -1807,25 +1998,6 @@
         "tents": "yes",
         "contact:phone": "+46 73 9419093",
         "contact:website": "http://flammabadetscamping.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.1903564,
-          57.1896348
-        ]
-      },
-      "properties": {
-        "id": 702212347,
-        "osm_type": "way",
-        "name": "Espeviks Camping",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "phone": "+46 340 - 62 20 22",
-        "website": "https://www.espevikscamping.se/"
       }
     },
     {
@@ -2013,21 +2185,6 @@
         "id": 821517316,
         "osm_type": "way",
         "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.5652924,
-          57.1244097
-        ]
-      },
-      "properties": {
-        "id": 821639482,
-        "osm_type": "way",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -2475,7 +2632,7 @@
         "osm_type": "way",
         "name": "ApelvikStrand",
         "tourism": "apartment",
-        "phone": "+46 (0)340- 868 28",
+        "phone": "+46 340 868 28",
         "website": "https://www.apelvikstrand.se/",
         "check_date": "2024-09-06"
       }
@@ -2532,7 +2689,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.6846962,
+          12.684855,
           56.6956009
         ]
       },
@@ -2627,7 +2784,9 @@
       "properties": {
         "id": 1182705002,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "Öströö fårfarm",
+        "tourism": "caravan_site",
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -2718,15 +2877,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.5638311,
-          57.1241168
+          12.5584707,
+          57.0647297
         ]
       },
       "properties": {
-        "id": 1200768032,
+        "id": 1201028427,
         "osm_type": "way",
-        "tourism": "camp_site",
-        "tents": "yes"
+        "name": "Sjöparken 311-314",
+        "tourism": "chalet"
       }
     },
     {
@@ -2734,15 +2893,111 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.5621494,
-          57.125211
+          12.5584888,
+          57.0646033
         ]
       },
       "properties": {
-        "id": 1201019012,
+        "id": 1201028428,
         "osm_type": "way",
-        "tourism": "caravan_site",
-        "tents": "no"
+        "name": "Sjöparken 321-324",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5579881,
+          57.0644176
+        ]
+      },
+      "properties": {
+        "id": 1201028429,
+        "osm_type": "way",
+        "name": "Sjöparken 351-354",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5580397,
+          57.0642361
+        ]
+      },
+      "properties": {
+        "id": 1201028430,
+        "osm_type": "way",
+        "name": "Sjöparken 361-364",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5580595,
+          57.0641021
+        ]
+      },
+      "properties": {
+        "id": 1201028431,
+        "osm_type": "way",
+        "name": "Sjöparken 371-374",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5584768,
+          57.0643442
+        ]
+      },
+      "properties": {
+        "id": 1201028432,
+        "osm_type": "way",
+        "name": "Sjöparken 331-334",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5585046,
+          57.0642146
+        ]
+      },
+      "properties": {
+        "id": 1201028433,
+        "osm_type": "way",
+        "name": "Sjöparken 341-344",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.0446494,
+          56.5099846
+        ]
+      },
+      "properties": {
+        "id": 1275200020,
+        "osm_type": "way",
+        "name": "STF Vandrarhem Laholm",
+        "tourism": "hostel"
       }
     },
     {
@@ -2811,6 +3066,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.5253132,
+          56.8984884
+        ]
+      },
+      "properties": {
+        "id": 1341898181,
+        "osm_type": "way",
+        "name": "Hotell Vesterhavet",
+        "tourism": "hotel",
+        "phone": "+46346711880",
+        "website": "https://hotellvesterhavet.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.52392,
           56.8985553
         ]
@@ -2837,7 +3110,8 @@
         "id": 1376628985,
         "osm_type": "way",
         "name": "Vallåsens värdshus",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "website": "https://www.vallasensvardshus.se/"
       }
     },
     {
@@ -2889,7 +3163,42 @@
         "osm_type": "way",
         "name": "Stopover Falkenberg",
         "tourism": "hotel",
-        "website": "https://www.strawberry.se/hotell/sverige/falkenberg/stopover-falkenberg/"
+        "website": "https://www.strawberry.se/hotell/sverige/falkenberg/stopover-falkenberg/",
+        "check_date": "2026-07-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4956214,
+          56.9166277
+        ]
+      },
+      "properties": {
+        "id": 1550728023,
+        "osm_type": "way",
+        "tourism": "caravan_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3698108,
+          56.9248114
+        ]
+      },
+      "properties": {
+        "id": 6061587,
+        "osm_type": "relation",
+        "name": "Söndre Gårds Haväng",
+        "tourism": "guest_house",
+        "phone": "+46702239228",
+        "website": "https://www.sondregardshavang.com/"
       }
     },
     {
@@ -3120,7 +3429,7 @@
         "name": "Våxtorp Naturcamping",
         "tourism": "camp_site",
         "tents": "yes",
-        "contact:phone": "+46-430-33129",
+        "contact:phone": "+46 430 331 29",
         "contact:website": "https://www.naturcamping.com/"
       }
     },
@@ -3224,8 +3533,40 @@
         "name": "Vallersvik Camping & Vandrarhem",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46 340-65 30 00",
+        "phone": "+46 340 65 30 00",
         "website": "https://www.vallersvik.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.558422,
+          57.0652578
+        ]
+      },
+      "properties": {
+        "id": 15410072,
+        "osm_type": "relation",
+        "name": "Ästad Kvarnbäcken",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5589881,
+          57.0639708
+        ]
+      },
+      "properties": {
+        "id": 15410074,
+        "osm_type": "relation",
+        "name": "Stenbacka 131-138",
+        "tourism": "chalet"
       }
     },
     {
@@ -3263,6 +3604,42 @@
         "opening_hours": "24/7",
         "tents": "no",
         "website": "https://www.falkenbergs-batsallskap.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5640459,
+          57.1247084
+        ]
+      },
+      "properties": {
+        "id": 21251597,
+        "osm_type": "relation",
+        "name": "Åkulla Resort",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1908114,
+          57.1903392
+        ]
+      },
+      "properties": {
+        "id": 21452502,
+        "osm_type": "relation",
+        "name": "Espeviks Camping",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+46 340 62 20 22",
+        "website": "https://www.espevikscamping.se/"
       }
     }
   ]

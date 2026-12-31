@@ -56,24 +56,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.3385791,
-          46.3015909
-        ]
-      },
-      "properties": {
-        "id": 2617802967,
-        "osm_type": "node",
-        "name": "Pansion Restoran Garestin",
-        "tourism": "guest_house",
-        "contact:phone": "+385 42 214314",
-        "contact:website": "https://www.gastrocom-ugostiteljstvo.com/hr/restorani/pansion-restoran-garestin.html"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.0389295,
           46.2088506
         ]
@@ -157,22 +139,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.3239277,
-          46.2946887
-        ]
-      },
-      "properties": {
-        "id": 6966932345,
-        "osm_type": "node",
-        "name": "Romantic gataway",
-        "tourism": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.2718855,
           46.2381236
         ]
@@ -215,60 +181,6 @@
         "name": "Planinarski dom Ledinec",
         "tourism": "alpine_hut",
         "website": "http://hpd-dugivrh.hr/planinarski-dom/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.3859016,
-          46.232638
-        ]
-      },
-      "properties": {
-        "id": 9027183256,
-        "osm_type": "node",
-        "name": "Vineyard Villa Varaždin",
-        "tourism": "chalet",
-        "contact:phone": "+385 97 639 3904",
-        "contact:website": "https://vineyard-villa-varazdin.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.34867,
-          46.309633
-        ]
-      },
-      "properties": {
-        "id": 9997880887,
-        "osm_type": "node",
-        "name": "Studentski dom",
-        "tourism": "hostel",
-        "phone": "+385 42 332 910",
-        "website": "http://www.hostel.hr/hostel/g3"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.3405532,
-          46.3173597
-        ]
-      },
-      "properties": {
-        "id": 9997886501,
-        "osm_type": "node",
-        "name": "Stara Vaga Bar and Hostel",
-        "tourism": "hostel",
-        "phone": "+385 99 298 0048",
-        "website": "https://m.facebook.com/staravagavz/"
       }
     },
     {
@@ -359,6 +271,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.4403471,
+          46.2200438
+        ]
+      },
+      "properties": {
+        "id": 14405083081,
+        "osm_type": "node",
+        "name": "Blacksmith house",
+        "tourism": "guest_house",
+        "phone": "+385996949483",
+        "website": "https://www.instagram.com/blacksmith.house/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.3378504,
           46.3039701
         ]
@@ -371,6 +301,22 @@
         "phone": "+385 42 311100",
         "website": "http://www.maltar.hr/",
         "check_date": "2025-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3239489,
+          46.2946272
+        ]
+      },
+      "properties": {
+        "id": 240603193,
+        "osm_type": "way",
+        "name": "Romantic gataway",
+        "tourism": "apartment"
       }
     },
     {
@@ -428,6 +374,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.3385709,
+          46.30162
+        ]
+      },
+      "properties": {
+        "id": 299053090,
+        "osm_type": "way",
+        "name": "Pansion Restoran Garestin",
+        "tourism": "guest_house",
+        "contact:phone": "+385 42 214314",
+        "contact:website": "https://www.gastrocom-ugostiteljstvo.com/hr/restorani/pansion-restoran-garestin.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.9804144,
           46.2748781
         ]
@@ -452,7 +416,9 @@
         "id": 328324945,
         "osm_type": "way",
         "name": "Filićev dom",
-        "tourism": "alpine_hut"
+        "tourism": "alpine_hut",
+        "phone": "+385993329030",
+        "website": "https://www.pdravnagora-vz.com"
       }
     },
     {
@@ -487,7 +453,7 @@
         "osm_type": "way",
         "name": "Planinarski dom Josip Pasarić",
         "tourism": "alpine_hut",
-        "phone": "098 418 225"
+        "phone": "+385 98 418 225"
       }
     },
     {
@@ -504,6 +470,42 @@
         "osm_type": "way",
         "name": "Amalia",
         "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3484937,
+          46.3092755
+        ]
+      },
+      "properties": {
+        "id": 643296786,
+        "osm_type": "way",
+        "name": "Studentski dom",
+        "tourism": "hostel",
+        "phone": "+385 42 332 910",
+        "website": "http://www.hostel.hr/hostel/g3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3405514,
+          46.317375
+        ]
+      },
+      "properties": {
+        "id": 1044168321,
+        "osm_type": "way",
+        "name": "Stara Vaga Bar and Hostel",
+        "tourism": "hostel",
+        "phone": "+385 99 298 0048",
+        "website": "https://m.facebook.com/staravagavz/"
       }
     },
     {
@@ -661,6 +663,39 @@
         "tourism": "camp_site",
         "phone": "+385 99 1650 562",
         "website": "https://mylittleswan.hr/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4191089,
+          46.1999323
+        ]
+      },
+      "properties": {
+        "id": 1574362390,
+        "osm_type": "way",
+        "name": "Rigel",
+        "tourism": "apartment",
+        "phone": "+385 99 354 5959"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1183733,
+          46.2518522
+        ]
+      },
+      "properties": {
+        "id": 1589448253,
+        "osm_type": "way",
+        "name": "Hotel Orion",
+        "tourism": "hotel"
       }
     },
     {

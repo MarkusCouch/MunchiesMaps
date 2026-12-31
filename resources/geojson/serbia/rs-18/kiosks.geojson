@@ -14,7 +14,8 @@
         "id": 610467307,
         "osm_type": "node",
         "name": "Maxi",
-        "brand": "Maxi"
+        "brand": "Maxi",
+        "opening_hours": "Mo-Su 08:00-20:00"
       }
     },
     {
@@ -30,7 +31,8 @@
         "id": 1163258248,
         "osm_type": "node",
         "name": "IDEA",
-        "brand": "IDEA"
+        "brand": "IDEA",
+        "opening_hours": "Mo-Su 07:00-22:00"
       }
     },
     {
@@ -777,7 +779,7 @@
         "osm_type": "node",
         "name": "Maxi",
         "brand": "Maxi",
-        "opening_hours": "Mo-Sa 07:30-21:00; Su 07:30-15:00"
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-15:00"
       }
     },
     {
@@ -976,6 +978,69 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.8903785,
+          43.621597
+        ]
+      },
+      "properties": {
+        "id": 13915126047,
+        "osm_type": "node",
+        "name": "Maslačak",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-16:00; Su 08:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8940702,
+          43.6277312
+        ]
+      },
+      "properties": {
+        "id": 14138853803,
+        "osm_type": "node",
+        "name": "Janko ic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8989743,
+          43.6263495
+        ]
+      },
+      "properties": {
+        "id": 14300037175,
+        "osm_type": "node",
+        "name": "Maxi",
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su off"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5306026,
+          43.1546541
+        ]
+      },
+      "properties": {
+        "id": 14355057348,
+        "osm_type": "node",
+        "name": "HBC System"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.6177301,
           43.4697481
         ]
@@ -1015,6 +1080,21 @@
         "id": 613045430,
         "osm_type": "way",
         "name": "Rafaello"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5206562,
+          43.1486565
+        ]
+      },
+      "properties": {
+        "id": 1575899191,
+        "osm_type": "way",
+        "name": "Mango Market"
       }
     }
   ]

@@ -2750,21 +2750,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          45.2580433,
-          -12.7825862
-        ]
-      },
-      "properties": {
-        "id": 7082765587,
-        "osm_type": "node",
-        "name": "Épicerie"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           45.1898312,
           -12.844516
         ]
@@ -3612,7 +3597,8 @@
       "properties": {
         "id": 7293700785,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -3627,7 +3613,8 @@
       "properties": {
         "id": 7399582638,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -3702,7 +3689,8 @@
       "properties": {
         "id": 8043979603,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -3717,7 +3705,8 @@
       "properties": {
         "id": 8043979604,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -3732,7 +3721,8 @@
       "properties": {
         "id": 8043979605,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -3747,7 +3737,8 @@
       "properties": {
         "id": 8043979608,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -3762,7 +3753,8 @@
       "properties": {
         "id": 8043979610,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -3836,7 +3828,8 @@
       "properties": {
         "id": 8339002619,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -4167,7 +4160,8 @@
       "properties": {
         "id": 9230424377,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -4212,7 +4206,8 @@
       "properties": {
         "id": 9234593592,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -4287,7 +4282,8 @@
       "properties": {
         "id": 9355589384,
         "osm_type": "node",
-        "name": "La boutique TotalEnergies"
+        "name": "La boutique TotalEnergies",
+        "opening_hours": "Mo-Sa 06:00-20:00; Su 06:00-19:00"
       }
     },
     {
@@ -4501,7 +4497,8 @@
       "properties": {
         "id": 9642318717,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -4516,7 +4513,8 @@
       "properties": {
         "id": 9672762272,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -4531,7 +4529,8 @@
       "properties": {
         "id": 9672767150,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -4576,7 +4575,8 @@
       "properties": {
         "id": 9772350617,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -4606,7 +4606,8 @@
       "properties": {
         "id": 9803198520,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -4683,7 +4684,8 @@
       "properties": {
         "id": 9850219617,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -5768,7 +5770,8 @@
       "properties": {
         "id": 11174390119,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -6534,7 +6537,8 @@
       "properties": {
         "id": 12107728026,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -6549,7 +6553,8 @@
       "properties": {
         "id": 12107728027,
         "osm_type": "node",
-        "name": "Douka"
+        "name": "Douka",
+        "brand": "Douka"
       }
     },
     {
@@ -7775,8 +7780,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          45.1322061,
-          -12.8366872
+          45.1322028,
+          -12.8367022
         ]
       },
       "properties": {
@@ -8023,6 +8028,21 @@
         "id": 13372373153,
         "osm_type": "node",
         "name": "Duka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.1413189,
+          -12.7881992
+        ]
+      },
+      "properties": {
+        "id": 13902093168,
+        "osm_type": "node",
+        "name": "Ouvenoufou M2R"
       }
     },
     {

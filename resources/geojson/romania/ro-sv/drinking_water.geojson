@@ -12,7 +12,8 @@
       },
       "properties": {
         "id": 1948766211,
-        "osm_type": "node"
+        "osm_type": "node",
+        "check_date": "2026-08-09"
       }
     },
     {
@@ -306,6 +307,62 @@
       },
       "properties": {
         "id": 13112338402,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2670637,
+          47.6701418
+        ]
+      },
+      "properties": {
+        "id": 13802022670,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6010714,
+          47.8672231
+        ]
+      },
+      "properties": {
+        "id": 13970274412,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6010556,
+          47.8673064
+        ]
+      },
+      "properties": {
+        "id": 13970284899,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4354893,
+          47.2484542
+        ]
+      },
+      "properties": {
+        "id": 13973917331,
         "osm_type": "node"
       }
     }

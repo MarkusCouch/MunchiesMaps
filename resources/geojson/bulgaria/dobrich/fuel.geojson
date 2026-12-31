@@ -14,7 +14,8 @@
         "id": 566577338,
         "osm_type": "node",
         "name": "Shell",
-        "brand": "Shell"
+        "brand": "Shell",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -30,7 +31,8 @@
         "id": 840619824,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -61,8 +63,8 @@
       "properties": {
         "id": 1256677587,
         "osm_type": "node",
-        "name": "Петрол",
-        "brand": "Петрол"
+        "name": "Бенита",
+        "brand": "Бенита"
       }
     },
     {
@@ -95,7 +97,8 @@
         "id": 1260525472,
         "osm_type": "node",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 06:00-22:00"
       }
     },
     {
@@ -131,13 +134,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.1643002,
-          43.4211079
+          28.1643413,
+          43.4211418
         ]
       },
       "properties": {
         "id": 1497189616,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Лафи"
       }
     },
     {
@@ -362,7 +366,8 @@
       "properties": {
         "id": 4891258483,
         "osm_type": "node",
-        "name": "Бултрейд"
+        "name": "Бенита",
+        "brand": "Бенита"
       }
     },
     {
@@ -377,7 +382,8 @@
       "properties": {
         "id": 6684177713,
         "osm_type": "node",
-        "name": "Benita"
+        "name": "Бенита",
+        "brand": "Бенита"
       }
     },
     {
@@ -638,7 +644,8 @@
         "id": 207859776,
         "osm_type": "way",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -903,6 +910,20 @@
         "id": 725025773,
         "osm_type": "way",
         "brand": "Атанасов груп"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8226345,
+          43.561976
+        ]
+      },
+      "properties": {
+        "id": 1560770089,
+        "osm_type": "way"
       }
     }
   ]

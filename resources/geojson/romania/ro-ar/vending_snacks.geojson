@@ -1,4 +1,20 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3253986,
+          46.1897208
+        ]
+      },
+      "properties": {
+        "id": 14420014671,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    }
+  ]
 }

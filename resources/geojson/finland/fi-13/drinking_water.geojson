@@ -68,22 +68,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.3886394,
-          62.5267022
-        ]
-      },
-      "properties": {
-        "id": 7671032453,
-        "osm_type": "node",
-        "access": "yes",
-        "fee": "no"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           30.0702997,
           63.3080892
         ]
@@ -106,21 +90,6 @@
         "id": 8443035568,
         "osm_type": "node",
         "access": "yes",
-        "fee": "no"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          29.7407186,
-          62.592405
-        ]
-      },
-      "properties": {
-        "id": 9907913596,
-        "osm_type": "node",
         "fee": "no"
       }
     },
@@ -166,6 +135,62 @@
         "osm_type": "node",
         "access": "yes",
         "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7426471,
+          62.60074
+        ]
+      },
+      "properties": {
+        "id": 13875682046,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.0707978,
+          63.307889
+        ]
+      },
+      "properties": {
+        "id": 13955301601,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8054495,
+          63.0962162
+        ]
+      },
+      "properties": {
+        "id": 14077985736,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8162208,
+          62.7195082
+        ]
+      },
+      "properties": {
+        "id": 14085947601,
+        "osm_type": "node"
       }
     }
   ]

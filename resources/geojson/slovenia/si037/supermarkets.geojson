@@ -211,6 +211,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.5906472,
+          45.701083
+        ]
+      },
+      "properties": {
+        "id": 14092722589,
+        "osm_type": "node",
+        "name": "Mercator",
+        "brand": "Mercator",
+        "opening_hours": "Mo-Sa 07:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1532632,
+          45.8155896
+        ]
+      },
+      "properties": {
+        "id": 14158315390,
+        "osm_type": "node",
+        "name": "Lidl",
+        "brand": "Lidl",
+        "opening_hours": "Mo-Sa 08:00-21:00; Su, PH off"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.8532462,
           45.6479483
         ]
@@ -220,24 +254,7 @@
         "osm_type": "way",
         "name": "Lidl",
         "brand": "Lidl",
-        "opening_hours": "Mo-Sa 08:00-20:00; Su 08:00-13:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.1534654,
-          45.8159128
-        ]
-      },
-      "properties": {
-        "id": 282026246,
-        "osm_type": "way",
-        "name": "Lidl",
-        "brand": "Lidl",
-        "opening_hours": "Mo-Sa 08:00-21:00; Su 08:00-15:00"
+        "opening_hours": "Mo-Sa 08:00-20:00; Su, PH off"
       }
     },
     {
@@ -262,8 +279,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.852884,
-          45.6493846
+          14.8529072,
+          45.6493312
         ]
       },
       "properties": {
@@ -279,8 +296,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1580283,
-          45.8232574
+          15.1579708,
+          45.8232187
         ]
       },
       "properties": {
@@ -288,7 +305,7 @@
         "osm_type": "way",
         "name": "Hofer",
         "brand": "Hofer",
-        "opening_hours": "Mo-Sa 08:00-20:00; Su 08:00-15:00"
+        "opening_hours": "Mo-Sa 08:00-21:00; Su, PH off"
       }
     },
     {
@@ -322,7 +339,7 @@
         "osm_type": "way",
         "name": "Market Gala Metlika",
         "brand": "Mercator",
-        "opening_hours": "Mo-Fr 06:30-20:00; Sa 06:30-17:00; Su 08:00-12:00"
+        "opening_hours": "Mo-Sa 06:30-21:00; Su, PH off"
       }
     },
     {
@@ -338,7 +355,7 @@
         "id": 298050420,
         "osm_type": "way",
         "name": "Market TUŠ Metlika",
-        "opening_hours": "Mo-Fr 07:30-20:00; Sa 07:30-17:00; Su 08:00-12:00"
+        "opening_hours": "Mo-Fr 07:00-20:00; Sa 07:00-18:00; Su off"
       }
     },
     {
@@ -388,7 +405,7 @@
         "osm_type": "way",
         "name": "Spar Črnomelj",
         "brand": "Spar",
-        "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-17:00; Su 08:00-12:00"
+        "opening_hours": "Mo-Sa 08:00-20:00; Su, PH off"
       }
     },
     {
@@ -427,8 +444,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8542121,
-          45.6499511
+          14.8542013,
+          45.6499431
         ]
       },
       "properties": {
@@ -436,7 +453,7 @@
         "osm_type": "way",
         "name": "Spar",
         "brand": "Spar",
-        "opening_hours": "Mo-Su 08:00-20:00"
+        "opening_hours": "Mo-Sa 08:00-20:00; Su off"
       }
     },
     {
@@ -444,14 +461,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8485295,
-          45.6553172
+          14.8485341,
+          45.6553067
         ]
       },
       "properties": {
         "id": 372305584,
         "osm_type": "way",
-        "name": "TUŠ"
+        "name": "Tuš"
       }
     },
     {
@@ -499,7 +516,7 @@
         "osm_type": "way",
         "name": "Supermarket Spar Metlika",
         "brand": "Spar",
-        "opening_hours": "Mo-Sa 08:00-20:00; Su 08:00-12:00"
+        "opening_hours": "Mo-Sa 08:00-20:00; Su, PH off"
       }
     },
     {
@@ -507,8 +524,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.0191042,
-          45.9067138
+          15.0191075,
+          45.906705
         ]
       },
       "properties": {
@@ -548,22 +565,6 @@
         "osm_type": "way",
         "name": "Mercator",
         "brand": "Mercator"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.1545242,
-          45.8141904
-        ]
-      },
-      "properties": {
-        "id": 382226634,
-        "osm_type": "way",
-        "name": "Spar",
-        "brand": "Spar"
       }
     },
     {
@@ -635,8 +636,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8575037,
-          45.6432298
+          14.8574751,
+          45.6432358
         ]
       },
       "properties": {
