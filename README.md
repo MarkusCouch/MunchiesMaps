@@ -6,6 +6,10 @@ The project is a practical reference tool rather than a routing or navigation ap
 
 Live: <https://nightrides.cc/munchiesmaps/>
 
+## User guide
+How to use Munchies Maps – map and categories, night badges, GPX routes, offline use, sharing, rain radar,
+3D view and settings – with screenshots: **[docs/guide/](docs/guide/README.md)**.
+
 ## Who it’s for
 - Night riders and long-distance cyclists
 - Brevet, randonneuring and ultra-distance riders
