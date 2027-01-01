@@ -116,6 +116,8 @@ declare const i18next: any;
 interface Element {
   /** Popup favorite button: click handler attached (js/app/main.js). */
   __favoriteBound?: boolean;
+  /** Popup Hide / Restore button: click handler attached (js/app/main.js). */
+  __hideBound?: boolean;
   /** Popup Google Maps link: click handler attached (js/app/main.js). */
   __gmapsBound?: boolean;
 }

@@ -72,11 +72,16 @@ Object.assign(window, {
 });
 Object.defineProperty(window, 'activeRouteSource', { get: () => activeRouteSource, configurable: true });
 
-map.on('popupopen', (e) => {
-  const popupEl = e.popup && e.popup.getElement ? e.popup.getElement() : null;
-  if (!popupEl) return;
+/**
+ * Wires the buttons of a POI popup (favorite star, Hide / Restore, Google Maps link) — for the
+ * Leaflet popups and for the popups of the 3D view (js/map3d.js, through its bridge).
+ * @param {HTMLElement} popupEl
+ * @param {{ closePopup: () => void }} options
+ */
+function wirePoiPopupActions(popupEl, { closePopup }) {
   const hideActionBtn = popupEl.querySelector('.popup-hide-pill');
-  if (hideActionBtn) {
+  if (hideActionBtn && !hideActionBtn.__hideBound) {
+    hideActionBtn.__hideBound = true;
     hideActionBtn.addEventListener('click', (event) => {
       event.preventDefault();
       event.stopPropagation();
@@ -86,7 +91,7 @@ map.on('popupopen', (e) => {
       if (action === 'restore') poiVisibilityState.hiddenPoiIds.delete(poiId);
       else poiVisibilityState.hiddenPoiIds.add(poiId);
       poiVisibilityState.unsavedChanges = true;
-      map.closePopup();
+      closePopup();
       applyCurrentMapFiltersAndClustering();
       refreshGpxUiState();
     });
@@ -107,7 +112,6 @@ map.on('popupopen', (e) => {
   }
   const link = /** @type {HTMLAnchorElement | null} */ (popupEl.querySelector('a.open-gmaps'));
   if (!link) return;
-
   if (link.__gmapsBound) return;
   link.__gmapsBound = true;
 
@@ -154,6 +158,12 @@ map.on('popupopen', (e) => {
       }, 1200);
     }
   }, { passive: false });
+}
+
+map.on('popupopen', (e) => {
+  const popupEl = e.popup && e.popup.getElement ? e.popup.getElement() : null;
+  if (!popupEl) return;
+  wirePoiPopupActions(popupEl, { closePopup: () => map.closePopup() });
 });
 LIGHT_TILES.on('tileerror', handleTileLayerError);
 DARK_TILES.on('tileerror', handleTileLayerError);
@@ -224,6 +234,8 @@ if (window.MunchiesMap3D) {
       return { html: opts.html, className: opts.className, size: /** @type {L.Point} */ (opts.iconSize).x };
     },
     popupHtml: (point) => popupHtml(point.propsRef, point.categoryId, point.lat, point.lng, point.id),
+    // The popup buttons (favorite, Hide) work in 3D too; the markers follow through notifyDataChanged.
+    onPopupOpen: (popupEl, { close }) => wirePoiPopupActions(popupEl, { closePopup: close }),
     isDark: () => document.documentElement.dataset.theme === 'dark',
     toast: (message) => showMapToast(message),
     updateUrl: () => updateUrlFromCurrentState({ replace: true }),

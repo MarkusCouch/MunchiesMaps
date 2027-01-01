@@ -151,3 +151,45 @@ test('a shared 3D link keeps its view when the manifest arrives late', async ({ 
     .toEqual({ a: mapView.lat.toFixed(5), o: mapView.lng.toFixed(5), z: '13', '3d': '1', p: '45', r: '30' });
   expect(pageErrors).toEqual([]);
 });
+
+test('3D popups: the favorite star and Hide work as in 2D', async ({ page }) => {
+  await page.context().route(/elevation-tiles-prod/, (route) => route.abort());
+  const { pageErrors } = await openApp(page);
+  const button = page.locator('#map3dBtn');
+  test.skip(await button.isHidden(), 'No WebGL in this browser.');
+  await importGpx(page);
+  await closeDrawer(page);
+  await button.click();
+  await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getPoiCount())).toBeGreaterThan(10);
+  // Plain markers (no clusters), so single POIs can be clicked.
+  await page.evaluate(() => {
+    const input = document.querySelector('#clusterThresholdInput');
+    input.value = '100000';
+    input.dispatchEvent(new Event('change', { bubbles: true }));
+  });
+  const poiMarkers3d = page.locator('#map3d .map3d-marker:has(.mm-marker)');
+  await expect.poll(() => poiMarkers3d.count()).toBeGreaterThan(3);
+
+  const popup = page.locator('#map3d .maplibregl-popup');
+  await poiMarkers3d.nth(0).dispatchEvent('click');
+  await expect(popup).toHaveCount(1);
+  const favoriteId = await popup.locator('.popup-favorite-toggle').getAttribute('data-poi-id');
+  await popup.locator('.popup-favorite-toggle').click();
+  await expect.poll(() => page.evaluate(() => [...poiVisibilityState.favoritePoiIds])).toEqual([favoriteId]);
+  await expect(popup.locator('.popup-favorite-toggle')).toHaveClass(/is-active/);
+  await expect.poll(() => page.locator('#map3d .map3d-marker.mm-marker--favorite').count()).toBe(1);
+
+  // Hide mode on: the popup offers "Hide", which hides the POI and closes the popup.
+  await page.click('#poiHideToggleBtn');
+  await expect(page.locator('#poiHideMenu')).toBeVisible();
+  const countBefore = await page.evaluate(() => window.MunchiesMap3D.getPoiCount());
+  await poiMarkers3d.nth(2).dispatchEvent('click');
+  await expect(popup).toHaveCount(1);
+  const hideButton = popup.locator('.popup-hide-pill');
+  const hiddenId = await hideButton.getAttribute('data-poi-id');
+  await hideButton.click();
+  await expect(popup).toHaveCount(0);
+  await expect.poll(() => page.evaluate(() => [...poiVisibilityState.hiddenPoiIds])).toEqual([hiddenId]);
+  await expect.poll(() => page.evaluate(() => window.MunchiesMap3D.getPoiCount())).toBe(countBefore - 1);
+  expect(pageErrors).toEqual([]);
+});
