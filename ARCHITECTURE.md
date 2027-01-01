@@ -130,7 +130,7 @@ workflow `sw-build-id.yml` runs it anyway.
 
 ### Agent team (Claude Code)
 
-Six subagents in [`.claude/agents/`](.claude/agents/), each with its role, the project's rules and the checks
+Seven subagents in [`.claude/agents/`](.claude/agents/), each with its role, the project's rules and the checks
 it must run:
 
 | Agent | Role |
@@ -141,8 +141,9 @@ it must run:
 | `qa-engineer` | e2e, compatibility and regression tests, performance measurements |
 | `devops-release` | CI workflows, dependencies, `vendor/`, stamps, deployment |
 | `ux-a11y` | usability and accessibility audits (WCAG 2.2 AA), proposals for visible changes |
+| `docs-writer` | user guide in `docs/guide/` (features and how to use them, screenshots, diagrams) |
 
 Usual flow: `tech-lead` plans → `frontend-dev` / `data-engineer` implement → `qa-engineer` (and `ux-a11y`
-for visible changes) check → `tech-lead` reviews. A PR is opened or merged only on the user's request.
+for visible changes) check → `docs-writer` updates the user guide for visible changes → `tech-lead` reviews. A PR is opened or merged only on the user's request.
 
 Background on how the code got here: [docs/refactor/README.md](docs/refactor/README.md).
