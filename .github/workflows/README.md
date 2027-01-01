@@ -8,6 +8,8 @@ Automation for keeping GeoJSON data up to date.
   its former monthly schedule never finished within the 6-hour job limit and was removed).
 - `fetch_matrix.yml` runs the same fetch script as a country-level matrix job (`fail-fast: false`, at most 3 countries
   at a time) and uploads per-country failure/result artifacts.
+- `docs-screenshots.yml` makes the user guide screenshots again with the real map and opens a pull request
+  (manual only, [below](#user-guide-screenshots-docs-screenshotsyml)).
 - Manual runs: **Actions → (workflow) → Run workflow**.
 
 All fetch workflows set `PYTHONUNBUFFERED=1` (log lines carry their real time), have `timeout-minutes` on their
@@ -198,3 +200,13 @@ the PR with the same data in the same browser and fails on any difference in scr
 stored state (`npm run regression`, see [`tests/regression/README.md`](../../tests/regression/README.md)).
 The HTML diff report is uploaded as the `regression-report` artifact. For a deliberate visual or behavioural
 change, add the label `intended-ui-change`: the job still reports the differences but does not fail.
+
+## User guide screenshots (`docs-screenshots.yml`)
+
+Manual only (**Actions → Docs screenshots → Run workflow**), never on push or pull requests: each run loads a few
+hundred map tiles from OpenStreetMap and CARTO (tile usage policy). The first job installs Chromium, the emoji
+font and ImageMagick and runs `npm run docs:screenshots -- --tiles real` with a read-only token; it fails, and
+nothing is proposed, if any screenshot could not be made. The second job (the only one with `contents: write`,
+`pull-requests: write` and `actions: write`) replaces the PNGs directly in `docs/guide/images/` with the new
+ones, opens a pull request from `docs/screenshots-<run id>-<attempt>` and starts `ci.yml` on it like the data
+workflows. The diagrams (`docs/guide/images/diagrams/`) are not touched; they come from `npm run docs:diagrams`.
