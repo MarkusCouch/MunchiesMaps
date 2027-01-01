@@ -152,6 +152,56 @@ assert.deepEqual(Geo.computeLatLngBBox([[-33.9, 151.2], [-34.1, 150.9]]), [-34.1
   assert.equal(Geo.isWithinMetersOfAny(nearStart.lat, nearStart.lon, split.kept, 100), false);
 }
 
+// --- Offline package: the grid test of collectRoutePois equals isFeatureNearGpx (js/app/data.js) -----
+{
+  const dataSource = readFileSync(new URL('../js/app/data.js', import.meta.url), 'utf8');
+  const extract = (name) => {
+    const start = dataSource.indexOf(`function ${name}(`);
+    assert.notEqual(start, -1, name);
+    let depth = 0;
+    for (let i = dataSource.indexOf('{', dataSource.indexOf(')', start)); i < dataSource.length; i += 1) {
+      if (dataSource[i] === '{') depth += 1;
+      if (dataSource[i] === '}') depth -= 1;
+      if (depth === 0) return dataSource.slice(start, i + 1);
+    }
+    throw new Error(name);
+  };
+  let seed = 42;
+  const random = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
+  for (const [lat0, lon0] of [[52.5, 13.4], [69.6, 18.9], [-33.9, 151.2], [0.5, -78.5]]) {
+    for (const radius of [50, 300, 1500, 5000]) {
+      const track = [];
+      let lat = lat0;
+      let lon = lon0;
+      for (let i = 0; i < 400; i += 1) {
+        lat += (random() - 0.5) * 0.01;
+        lon += (random() - 0.5) * 0.02;
+        track.push({ lat, lon });
+      }
+      const sampledPoints = Geo.downsamplePoints(track, 150);
+      const gpxState = { active: true, sampledPoints, radiusMeters: radius, bbox: Geo.computeExpandedBBox(sampledPoints, radius) };
+      const [isFeatureNearGpx, buildNearRouteTest] = new Function(
+        'gpxState', 'isPointInBBox', 'haversineMeters',
+        `${extract('isFeatureNearGpx')}; ${extract('buildNearRouteTest')}; return [isFeatureNearGpx, buildNearRouteTest];`
+      )(gpxState, Geo.isPointInBBox, Geo.haversineMeters);
+      const grid = buildNearRouteTest();
+      const { minLat, maxLat, minLon, maxLon } = gpxState.bbox;
+      let near = 0;
+      for (let i = 0; i < 4000; i += 1) {
+        // Points in and around the route's bbox, many of them close to the radius.
+        const pt = track[Math.floor(random() * track.length)];
+        const f = i % 2
+          ? { geometry: { type: 'Point', coordinates: [pt.lon + (random() - 0.5) * radius / 30000, pt.lat + (random() - 0.5) * radius / 60000] } }
+          : { geometry: { type: 'Point', coordinates: [minLon + random() * (maxLon - minLon), minLat + random() * (maxLat - minLat)] } };
+        const expected = isFeatureNearGpx(f);
+        assert.equal(grid(f), expected, `route at ${lat0},${lon0}, radius ${radius}, feature ${f.geometry.coordinates}`);
+        if (expected) near += 1;
+      }
+      assert.ok(near > 100, `enough features near the route (${near})`);
+    }
+  }
+}
+
 console.log('route module tests passed');
 
 // --- Rain radar palette (ported from Rainy) ------------------------------

@@ -105,14 +105,17 @@ export function getRegionsAlongRoute(data, sampledPoints, radiusMeters) {
   const found = new Set();
   const points = Array.isArray(sampledPoints) ? sampledPoints : [];
   if (!points.length) return found;
-  const latBuffer = radiusMeters / 111320;
+  // Metres per degree of the haversine rule (Earth radius 6371 km); the longitude buffer uses the
+  // cosine of the region's latitude farthest from the equator, so it is wide enough at that edge too.
+  const METERS_PER_DEGREE = 111195;
+  const latBuffer = radiusMeters / METERS_PER_DEGREE;
   const items = Array.isArray(data?.regions) ? data.regions : [];
   items.forEach((entry) => {
     const bbox = getRegionBBox(entry);
     if (!bbox) return;
     const [west, south, east, north] = bbox;
-    const midLatRad = ((south + north) / 2) * (Math.PI / 180);
-    const lonBuffer = radiusMeters / (111320 * Math.max(Math.cos(midLatRad), 0.0001));
+    const maxAbsLatRad = Math.max(Math.abs(south), Math.abs(north)) * (Math.PI / 180);
+    const lonBuffer = radiusMeters / (METERS_PER_DEGREE * Math.max(Math.cos(maxAbsLatRad), 0.0001));
     const minLat = south - latBuffer;
     const maxLat = north + latBuffer;
     const minLon = west - lonBuffer;
