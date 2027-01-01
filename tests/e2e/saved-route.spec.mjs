@@ -357,15 +357,15 @@ test('a saved route holds the POIs of the whole route, also when saved zoomed in
 test('a dataset that cannot be loaded: the save says so and offers to save again', async ({ page }, testInfo) => {
   test.slow();
   await saveWithoutTiles(page);
+  // Saxony's POIs fail (server error) from the start, so they are not loaded for the map either. The
+  // answers come after a short delay, so the POI progress of the save can be seen.
+  const failSaxony = async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 300));
+    await route.fulfill({ status: 503, body: 'unavailable' });
+  };
+  await page.route(/resources\/geojson\/germany\/de-sn\//, failSaxony);
   const { pageErrors } = await openApp(page, { url: START_URL });
   await importBerlinLeipzigZoomedIn(page, testInfo);
-  // Saxony's POIs fail (server error); another region answers slowly, so the POI progress shows.
-  const failSaxony = (route) => route.fulfill({ status: 503, body: 'unavailable' });
-  await page.route(/resources\/geojson\/germany\/de-sn\//, failSaxony);
-  await page.route(/resources\/geojson\/germany\/de-st\//, async (route) => {
-    await new Promise((resolve) => setTimeout(resolve, 300));
-    await route.continue();
-  });
   await openDrawerSection(page, 'gpxBody');
   await page.click('#gpxSaveBtn');
   await expect(page.locator('#offlineSaveProgress')).toHaveText(/^Loading POIs along the route… \d+\/\d+$/);
