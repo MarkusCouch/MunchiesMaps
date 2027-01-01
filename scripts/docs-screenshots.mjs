@@ -558,7 +558,7 @@ const scenarios = [
     }
   },
   {
-    images: ['map-categories-phone-light', 'settings-options-phone-light', 'faq-feedback-phone-light'],
+    images: ['map-categories-phone-light', 'settings-options-phone-light'],
     async run(browser) {
       const page = await openPage(browser, { device: 'phone' });
       await openDrawerSection(page, 'catSection');
@@ -569,9 +569,6 @@ const scenarios = [
       await page.click('button.accordion-header[data-target="zoomBody"]');
       await page.waitForTimeout(400);
       await shootDrawer(page, 'settings-options-phone-light', 'optionsSection');
-      await page.click('button.accordion-header[data-target="optionsBody"]');
-      await openDrawerSection(page, 'feedbackBody');
-      await shootDrawer(page, 'faq-feedback-phone-light', 'feedbackSection');
       return page;
     }
   },
@@ -627,7 +624,7 @@ const scenarios = [
   {
     images: [
       'routes-import-phone-light', 'getting-started-map-phone-light', 'routes-hide-menu-phone-light',
-      'routes-popup-phone-light', 'routes-trim-dialog-phone-light', 'routes-trim-applied-phone-light'
+      'routes-popup-phone-light', 'routes-trim-dialog-phone-light'
     ],
     async run(browser) {
       const page = await openPage(browser, { device: 'phone' });
@@ -669,12 +666,6 @@ const scenarios = [
       await page.locator('#poiTrimEndKm').blur();
       await page.waitForTimeout(200);
       await shoot(page, 'routes-trim-dialog-phone-light', { around: '.route-trim-dialog', pad: 12 });
-      await page.click('.route-trim-dialog [data-trim-action="apply"]');
-      // Without the message, which would cover the buttons at the bottom right.
-      await page.waitForSelector('#mapToast.is-visible');
-      await page.waitForFunction(() => !document.getElementById('mapToast').classList.contains('is-visible'), null, { timeout: 10_000 });
-      await settle(page);
-      await shoot(page, 'routes-trim-applied-phone-light');
       return page;
     }
   },
@@ -726,17 +717,7 @@ const scenarios = [
     }
   },
   {
-    images: ['routes-tools-phone-light'],
-    async run(browser) {
-      const page = await openPage(browser, { device: 'phone' });
-      await importGpx(page);
-      await openDrawerSection(page, 'gpxBody');
-      await shootDrawer(page, 'routes-tools-phone-light', 'gpxSection');
-      return page;
-    }
-  },
-  {
-    images: ['offline-saved-phone-dark', 'offline-load-saved-phone-dark', 'offline-mode-phone-dark'],
+    images: ['offline-saved-phone-dark', 'offline-mode-phone-dark'],
     async run(browser) {
       const page = await openPage(browser, { device: 'phone', theme: 'dark', serviceWorker: true });
       // The service worker must have stored the app before the page can load without a network.
@@ -752,12 +733,6 @@ const scenarios = [
       await page.waitForFunction(() => document.getElementById('gpxSaveBtn')?.textContent === 'Saved', null, { timeout: 90_000 });
       await page.waitForFunction(() => !document.getElementById('mapToast').classList.contains('is-visible'), null, { timeout: 10_000 });
       await shootDrawer(page, 'offline-saved-phone-dark', 'gpxSection');
-
-      await page.reload();
-      await page.waitForSelector('#map .leaflet-pane', { state: 'attached' });
-      await settle(page);
-      await openDrawerSection(page, 'gpxBody');
-      await shootDrawer(page, 'offline-load-saved-phone-dark', 'gpxSection');
 
       await page.context().setOffline(true);
       await page.reload();
@@ -780,17 +755,6 @@ const scenarios = [
       await shoot(page, 'rain-radar-desktop-light', {
         around: ['#rainRadarLegend', '.rain-motion-tip', '.rain-motion-marker'], pad: { top: 24, right: 24, bottom: 24, left: 8 }
       });
-      return page;
-    }
-  },
-  {
-    images: ['rain-radar-legend-phone-dark'],
-    async run(browser) {
-      const page = await openPage(browser, { device: 'phone', theme: 'dark' });
-      await page.click('#rainRadarBtn');
-      await page.waitForSelector('#rainRadarMotion:not([hidden])', { timeout: 30_000 });
-      await settle(page, { quietMs: 1500 });
-      await shoot(page, 'rain-radar-legend-phone-dark', { around: ['#rainRadarLegend', '#rainRadarBtn'], pad: 12 });
       return page;
     }
   }
