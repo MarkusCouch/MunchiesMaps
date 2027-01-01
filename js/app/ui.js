@@ -118,16 +118,22 @@ export function setAccordionHandlers() {
   });
 }
 
+let drawerOpenListener = null;
+/** Runs whenever the drawer opens (main.js closes the hide menu, which would cover it). */
+export function setDrawerOpenListener(listener) { drawerOpenListener = listener; }
+
 export function setDrawerState(isOpen) {
   const drawer = qs('#layerDrawer');
   const backdrop = qs('#layerDrawerBackdrop');
   const toggleBtn = qs('#layerDrawerToggle');
   if (!drawer || !backdrop || !toggleBtn) return;
+  const opens = isOpen && !drawer.classList.contains('open');
   drawer.classList.toggle('open', isOpen);
   drawer.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
   backdrop.classList.toggle('open', isOpen);
   backdrop.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
   toggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  if (opens) drawerOpenListener?.();
 }
 
 export function setupDrawer() {

@@ -3,7 +3,7 @@
 import { test, expect } from '@playwright/test';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { getRouteState, openApp, openDrawerSection } from './helpers.mjs';
+import { closeDrawer, getRouteState, importGpx, openApp, openDrawerSection } from './helpers.mjs';
 
 const BACKUP_V1 = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fixtures', 'compat', 'inputs', 'route-backup-v1.json');
 
@@ -44,4 +44,25 @@ test('after a backup import the category list shows and changes the restored cat
   await page.locator('#catList input[value="fast_food"]').uncheck();
   expect(await page.evaluate(() => [...filterState.kategorien].sort())).toEqual(['bakerys_cafes', 'drinking_water', 'toilets_public']);
   expect(await checked()).toEqual(['bakerys_cafes', 'drinking_water', 'toilets_public']);
+});
+
+test('opening the drawer closes the hide menu, which would cover its close button', async ({ page }) => {
+  await openApp(page);
+  await importGpx(page);
+  await closeDrawer(page);
+  await page.click('#poiHideToggleBtn');
+  await expect(page.locator('#poiHideMenu')).toBeVisible();
+  await page.click('#layerDrawerToggle');
+  await expect(page.locator('#poiHideMenu')).toBeHidden();
+  await expect(page.locator('#poiHideToggleBtn')).toHaveAttribute('aria-expanded', 'false');
+  // The drawer's close button is not covered any more: a plain click reaches it.
+  await page.click('#layerDrawerClose');
+  await expect(page.locator('#layerDrawer')).toHaveAttribute('aria-hidden', 'true');
+
+  // With the focus in the menu (keyboard), it moves into the drawer.
+  await page.click('#poiHideToggleBtn');
+  await expect(page.locator('#poiHideMenu [data-action="restore-hidden"]')).toBeFocused();
+  await page.evaluate(() => document.getElementById('layerDrawerToggle').click());
+  await expect(page.locator('#poiHideMenu')).toBeHidden();
+  await expect(page.locator('#layerDrawerClose')).toBeFocused();
 });

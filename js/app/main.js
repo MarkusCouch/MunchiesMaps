@@ -9,7 +9,8 @@ import {
   setBaseLayers, setupThemeToggle
 } from './theme.js';
 import {
-  setAccordionHandlers, setAppVersion, setupDrawer, setupDrawerWidthMeasurement, showMapToast
+  setAccordionHandlers, setAppVersion, setDrawerOpenListener, setupDrawer, setupDrawerWidthMeasurement,
+  showMapToast
 } from './ui.js';
 import {
   applyShareStateFromUrl, debouncedUrlUpdate, hasPendingSharedView, pendingSharedView,
@@ -246,6 +247,16 @@ document.addEventListener('keydown', (event) => {
   if (!menu.contains(active) && active !== qs('#poiHideToggleBtn')) return;
   event.preventDefault();
   closePoiHideMenu();
+});
+
+// The hide menu lies above the drawer: opening the drawer closes it, so it cannot cover the drawer's
+// close button and the route tools. A focus inside the menu moves to the drawer.
+setDrawerOpenListener(() => {
+  if (!poiVisibilityState.hideModeActive) return;
+  const menu = qs('#poiHideMenu');
+  const focusWasInMenu = Boolean(menu?.contains(document.activeElement));
+  closePoiHideMenu({ returnFocus: false });
+  if (focusWasInMenu) /** @type {HTMLElement | null} */ (qs('#layerDrawerClose'))?.focus();
 });
 
 on(qs('#poiHideMenu'), 'click', async (event) => {

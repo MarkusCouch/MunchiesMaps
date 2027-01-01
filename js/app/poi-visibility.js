@@ -372,9 +372,12 @@ export function focusPoiHideMenu() {
   /** @type {HTMLElement | null} */ (qs('#poiHideMenu button'))?.focus();
 }
 
-/** Closes the hide menu (Esc); the focus goes back to the eye button that opens it. */
-export function closePoiHideMenu() {
-  /** @type {HTMLElement | null} */ (qs('#poiHideToggleBtn'))?.focus();
+/**
+ * Closes the hide menu (Esc, or the drawer opening); with `returnFocus` the focus goes back to the
+ * eye button that opens it.
+ */
+export function closePoiHideMenu({ returnFocus = true } = {}) {
+  if (returnFocus) /** @type {HTMLElement | null} */ (qs('#poiHideToggleBtn'))?.focus();
   poiVisibilityState.hideModeActive = false;
   updatePoiHideControlsVisibility();
   applyCurrentMapFiltersAndClustering();

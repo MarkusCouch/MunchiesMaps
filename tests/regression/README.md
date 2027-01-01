@@ -72,4 +72,5 @@ Verified: six full runs of identical code without a single difference; a border 
 - Under CPU load, cluster counts differed slightly between runs of identical code (with a running clock);
   with the paused clock they never do. Likely cause: `chunkedLoading` cuts marker chunks by elapsed time,
   and a new render can start while the previous one is still adding chunks – so slow phones may see it.
-- The open hide menu (`#poiHideMenu`) covers the drawer's close button.
+- ~~The open hide menu (`#poiHideMenu`) covers the drawer's close button.~~ Changed: opening the drawer
+  closes the hide menu.
