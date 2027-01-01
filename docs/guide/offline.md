@@ -5,8 +5,11 @@ shows the route, its POIs and a map without a network.
 
 ```mermaid
 flowchart TD
+  accTitle: Prepare a route for offline use
+  accDescr: Import the GPX and choose categories, favorite and hide POIs, zoom out to the whole route, choose the offline map detail, save the route, test it in airplane mode, then ride: the app loads the saved route by itself.
   A["Import GPX and choose categories"] --> B["Favorite ⭐ and hide POIs"]
-  B --> C["Choose Offline map detail"]
+  B --> Z["Zoom out: whole route on screen"]
+  Z --> C["Choose Offline map detail"]
   C --> D["Save Route"]
   D --> E["Test: airplane mode on, open the app"]
   E --> F["On the ride: the app loads the saved route by itself"]
@@ -15,19 +18,21 @@ flowchart TD
 ## How offline use works
 
 - After your first visit, the browser keeps a copy of the app itself, so it opens without a network.
-- POIs and the map are only there for **the route you saved**. Other areas show no POIs without a network.
-- You can save **one route** at a time. Saving a route replaces the one you saved before.
+- POIs and the map are only there for the route you saved. Other areas show no POIs without a network.
+- You can save one route at a time. Saving a route replaces the one you saved before.
 - The saved route stays in your browser on this device. It is not uploaded anywhere.
 
 ## Save a route for offline use
 
-<img src="images/offline-saved-phone-dark.png" width="320" alt="Route tools in dark mode after saving: the note 'Saved 21 route tiles and 2 context tiles at route zoom 13', the status Available offline, a disabled button Saved, and the buttons Delete saved route, Export GPX (Route + visible POIs), Export Backup and Clear Route.">
+<img src="images/offline-saved-phone-dark.png" width="320" alt="Route tools in dark mode after saving: the number of saved map tiles, Available offline and a disabled Saved button.">
 
 1. [Import your route](routes.md#import-a-gpx-route) and tick every
    [category](map-and-categories.md#choose-categories) you may need on the ride.
 2. Optional: [mark favorites](routes.md#mark-favorites) and [hide POIs](routes.md#hide-pois).
-3. In **Route tools**, choose the **Offline map detail** (see [below](#choose-the-offline-map-detail)).
-4. Tap **Save Route** and keep the app open until it is done.
+3. Zoom out until the whole route is on the screen, and wait until its POIs appear along all of it.
+4. In **Route tools**, choose the **Offline map detail** (see
+   [Choose the offline map detail](#choose-the-offline-map-detail)).
+5. Tap **Save Route** and keep the app open until it is done.
 
 While it saves, you see the progress, for example **Saving offline map tiles: 40%**, with the number of map
 tiles saved. When it is done:
@@ -41,10 +46,13 @@ opening hours and a few more details), your hidden POIs, favorites and
 
 Good to know:
 
+- The saved route keeps only the POIs the map has loaded when you save: those of the areas on the screen
+  that the route passes through. Saved while zoomed in on part of a long route, POIs along the other parts
+  may be missing. Zoom out to the whole route first.
 - Save on Wi-Fi if you can: a high detail level on a long route means many map tiles.
 - Your previously saved route is deleted only once the new one is stored. If there is not enough storage,
-  you see **Not enough storage to save this route.** or **Not enough storage. Your saved route is kept –
-  delete it to save this one.**
+  you see **Not enough storage to save this route.**, **Not enough storage to save this route. Your saved
+  route is kept.** or **Not enough storage. Your saved route is kept – delete it to save this one.**
 - Changed something after saving? See [Save your changes](routes.md#save-your-changes).
 - Clearing your browser data (site data, cache) deletes the saved route.
 - On iPhones, an app added to the home screen and Safari keep their data apart. Save the route in the one
@@ -55,13 +63,13 @@ Good to know:
 In **Route tools**, the list **Offline map detail** sets how detailed the saved map is. The app remembers
 your choice.
 
-| Option | Map along the route |
+| Option | What you see on the saved map (roughly) |
 |---|---|
-| **No map – route and POIs only** | No map, only the route and its POIs. Smallest and fastest |
-| **Low – smaller offline map** | Zoom level 12 |
-| **Medium – balanced** (default) | Zoom level 13 |
-| **High – more detail** | Zoom level 14 |
-| **Very high – maximum detail** | Zoom level 16, largest |
+| **No map – route and POIs only** | No map, only the route and its POIs. Smallest and fastest to save |
+| **Low – smaller offline map** | Main roads and place names (zoom level 12) |
+| **Medium – balanced** (default) | Most roads and streets (zoom level 13) |
+| **High – more detail** | All streets and the larger tracks and paths (zoom level 14) |
+| **Very high – maximum detail** | Small paths and details in towns (zoom level 16). Largest, slowest to save |
 
 Every level with a map also saves a coarse map of the surroundings (zoom level 10) for orientation.
 
@@ -74,18 +82,17 @@ Good to know:
 
 ## Load your saved route
 
-<img src="images/offline-load-saved-phone-dark.png" width="320" alt="Route tools in dark mode without a route on the map: the buttons Load saved route, Load Backup, Import new GPX and Delete saved route.">
+<img src="images/offline-load-saved-phone-dark.png" width="320" alt="Route tools in dark mode without a route: Load saved route, Load Backup, Import new GPX and Delete saved route.">
 
-With a network, the saved route does not open by itself. To bring it back:
+With a network, the saved route does not open by itself. To bring it back, tap **Load saved route** in
+**Route tools**.
 
-1. In **Route tools**, tap **Load saved route**.
-
-The route appears with your hidden POIs and favorites. With a network, the app shows the current POI data
-for it.
+The route appears with your hidden POIs and favorites and the POIs stored with it. Current POI data replaces
+them when the map loads data again, for example when you move to another area or change a category.
 
 ## Use the app without a network
 
-<img src="images/offline-mode-phone-dark.png" width="320" alt="Phone without a network: the label Offline mode active at the top right, the saved route with its POIs on the saved map, a dark grid beyond the saved map area, and the message Saved route loaded for offline use.">
+<img src="images/offline-mode-phone-dark.png" width="320" alt="Phone without a network: Offline mode active at the top right, the saved route and its POIs, a dark grid beyond the saved map.">
 
 1. Open Munchies Maps, for example from your home screen.
 2. The label **Offline mode active** appears at the top right.

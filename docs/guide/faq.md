@@ -15,18 +15,18 @@
 
 Check these, from the most common:
 
-1. **Zoom in.** POIs appear from zoom level 9 on. Further out, a short hint at the bottom right asks you to
+1. Zoom in. POIs appear from zoom level 9 on. Further out, a short hint at the bottom right asks you to
    zoom in (at the moment in German: "Zoome weiter hinein, um POIs anzuzeigen."). See
    [Minimum zoom level](settings.md#minimum-zoom-level-for-pois).
-2. **Rain radar on?** The POIs are hidden while the [rain radar](rain-radar.md) is on. Tap the blue cloud
+2. Rain radar on? The POIs are hidden while the [rain radar](rain-radar.md) is on. Tap the blue cloud
    button to switch it off.
-3. **Categories:** check that the categories you want are ticked in **Category**.
-4. **Night badges:** with **Hide entries without badges** on, only places with **24h** or 🌙 are shown. See
+3. Categories: check that the categories you want are ticked in **Category**.
+4. Night badges: with **Hide entries without badges** on, only places with **24h** or 🌙 are shown. See
    [Night badges](night-badges.md#show-only-places-that-are-open-at-night).
-5. **Route on the map?** Then only the POIs near the route are shown, within the radius. Also check the hide
+5. Route on the map? Then only the POIs near the route are shown, within the radius. Also check the hide
    menu: **Show favorites only**, hidden POIs and **Hide POIs near start/end**. See [Routes](routes.md).
-6. **No network?** Without a network only the POIs of your [saved route](offline.md) are available.
-7. **Area not covered?** See [which countries are covered](#which-countries-are-covered).
+6. No network? Without a network only the POIs of your [saved route](offline.md) are available.
+7. Area not covered? See [which countries are covered](#which-countries-are-covered).
 
 ## A POI is missing or wrong
 
@@ -39,9 +39,10 @@ opening hours there, it is the same in Munchies Maps.
 
 ## How fresh is the data?
 
-The POI data is updated from OpenStreetMap every week. Each Monday, about a quarter of the data files are
-fetched again, so every area and category is refreshed about every four weeks. A change in OpenStreetMap can
-therefore take a few weeks to appear.
+The POI data comes from OpenStreetMap and is refreshed in weekly runs: each Monday, a quarter of the data
+files is fetched again (those of that week's group that are older than three weeks). The update is proposed
+as a change that a maintainer then accepts. So every area and category is usually refreshed about every four
+weeks, and a change in OpenStreetMap can take a few weeks to appear.
 
 - The pages under **Browse by country** (menu, **About**) show the date of the data.
 - In a popup, **Last checked** shows when a mapper last checked the place, if recorded.
@@ -88,28 +89,30 @@ version number is shown in the menu under **About**.
 
 ## What happens with my data?
 
-- **No account.** You never sign up or log in.
-- **On your device:** your settings, your saved route (with its POIs and map), your last known position,
+- No account: you never sign up or log in.
+- On your device: your settings, your saved route (with its POIs and map), your last known position,
   your privacy choice and the time of your last feedback are stored in your browser. They are not sent to
   Munchies Maps.
-- **GPX files** are read on your device and not uploaded.
-- **Your location** is used in your browser to center the map. When the [rain radar](rain-radar.md) is on,
+- GPX files are read on your device and not uploaded.
+- Your location is used in your browser to center the map. When the [rain radar](rain-radar.md) is on,
   your position (or the map center) is sent to RainViewer and Open-Meteo to get the rain movement and the
   wind for that place.
-- **Map services:** the map comes from OpenStreetMap (light) and CARTO (dark), the 3D terrain from AWS.
+- Map services: the map comes from OpenStreetMap (light) and CARTO (dark), the 3D terrain from AWS.
   Like any website they see your IP address and which map area you load.
-- **Google Analytics** is used only if you tap **Allow analytics**. Change it any time under **About** →
+- Google Analytics is used only if you tap **Allow analytics**. Change it any time under **About** →
   **Privacy settings**.
-- **Feedback form:** when you tap **Send**, your message, the page address (with the map position and
-  settings), the time, your browser type and the app version are sent.
-- **Share links** contain the map position you share, not your live location.
+- Feedback form: when you tap **Send**, your message, the page address (with the map position and
+  settings), the time, your browser type and the app version are sent to a Google Apps Script (a Google
+  service) run by the maintainer of Munchies Maps, and stored there to handle your feedback. Do not write
+  personal or sensitive data into the message.
+- Share links contain the map position you share, not your live location.
 
 Details: the [privacy policy](https://nightrides.cc/munchiesmaps/legal/privacy.html) (also linked in the app
 under **About** → **Privacy**).
 
 ## Report a problem or wrong data
 
-<img src="images/faq-feedback-phone-light.png" width="320" alt="The menu with Feedback & Support open: a short explanation, the text field Quick feedback (no account), the Send button, and the Donate via Paypal button.">
+<img src="images/faq-feedback-phone-light.png" width="320" alt="Feedback & Support: the text field Quick feedback (no account), the Send button and the Donate via Paypal button.">
 
 1. Open the menu and tap **Feedback & Support**.
 2. Write what is wrong or missing in **Quick feedback (no account)**. For wrong data, move the map to the

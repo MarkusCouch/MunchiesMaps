@@ -17,7 +17,7 @@ Good to know:
 
 ## Clustering
 
-<img src="images/settings-options-phone-light.png" width="320" alt="The menu with Options open: under Clustering the field Enable clustering above (visible POIs) with 200 and the line Visible POIs: 97; under Zoom the field Minimum zoom level for POIs with 9 and its explanation; at the bottom the text 'Reset all filters, GPX state, and options to defaults.' and the Reset button.">
+<img src="images/settings-options-phone-light.png" width="320" alt="Options open: clustering above 200 visible POIs, minimum zoom level 9, and the Reset button at the bottom.">
 
 When many POIs are in view, nearby markers are grouped into numbered circles (see
 [Clusters](map-and-categories.md#clusters)). You decide from how many POIs on.
@@ -31,9 +31,9 @@ Good to know:
 
 - A lower number groups markers sooner and keeps the map fast on slow phones. A higher number shows more
   single markers. 0 always groups.
-- When you import a route, the app raises the number to the number of POIs along the route, so they all
-  show as single markers. The raised number stays afterwards; change it back by hand or with
-  [Reset](#reset-everything).
+- When you import a route, the app sets the number to the number of POIs in view along the route, so they
+  show as single markers. That can be higher or lower than before, for example 97. The number stays after
+  you remove the route; change it by hand or with [Reset](#reset-everything).
 - Your device remembers the number.
 
 ## Minimum zoom level for POIs
@@ -54,6 +54,7 @@ Good to know:
 ## Reset everything
 
 In the menu, open **Options** and tap **Reset** ("Reset all filters, GPX state, and options to defaults.").
+There is no confirmation: the route is removed at once.
 
 This sets back:
 
@@ -62,7 +63,7 @@ This sets back:
 - clustering to 200 and the minimum zoom level to 9,
 - the route: it is removed from the map.
 
-It does **not** change dark mode, the offline map detail, your privacy choice, or your saved route: you can
+It does not change dark mode, the offline map detail, your privacy choice, or your saved route: you can
 still open it with **Load saved route**.
 
 ## Privacy settings

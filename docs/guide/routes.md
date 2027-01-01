@@ -1,7 +1,11 @@
 # Routes
 
-Import the GPX file of your ride and Munchies Maps shows only the stops near it. You can then mark
-favorites, hide the stops you will not use, export the stops to your bike computer and keep a backup.
+Import the GPX file of your ride and Munchies Maps shows only the POIs (points of interest: fuel, food,
+water, toilets, shelters and more) near it. A GPX file is a route file; you can download one from route
+planners and ride apps such as Komoot, Strava, Ride with GPS or Garmin Connect.
+
+You can then mark favorites, hide the POIs you will not use, export them to your bike computer and keep a
+backup.
 
 - [Import a GPX route](#import-a-gpx-route)
 - [Change the radius](#change-the-radius)
@@ -17,15 +21,15 @@ To take a route offline, see [Offline use](offline.md).
 
 ## Import a GPX route
 
-<img src="images/routes-import-phone-light.png" width="320" alt="The menu with Route tools open: the buttons Load Backup and Import GPX, and the import form with the field GPX file showing berlin-route.gpx, the field Radius (km) with 0.3 and the button Apply.">
+<img src="images/routes-import-phone-light.png" width="320" alt="Route tools with the import form: GPX file berlin-route.gpx, Radius (km) 0.3 and the Apply button.">
 
 1. Open the menu (sliders button at the bottom right) and tap **Route tools**.
-2. Tap **Import GPX** (**Import new GPX** if a route is already there).
+2. Tap **Import GPX**. If a route is on the map or a route is saved, the button reads **Import new GPX**.
 3. Under **GPX file**, choose the GPX file of your route.
 4. Under **Radius (km)**, set how far from the route a POI may be. The default is 0.3 km.
 5. Tap **Apply**.
 
-![The whole route as a red line across the map, with a kilometre marker and many coloured POI markers along it; the crossed-out eye button is now among the buttons at the bottom right.](images/routes-route-desktop-light.png)
+![The route as a red line with a kilometre marker and POI markers along it, next to the buttons, now including the crossed-out eye.](images/routes-route-desktop-light.png)
 
 What you see:
 
@@ -34,10 +38,13 @@ What you see:
 - Only the POIs within the radius of the route, of the [selected categories](map-and-categories.md#choose-categories).
   They show at every zoom level, also far out.
 - A new button with a crossed-out eye at the bottom right. It opens the [hide menu](#hide-pois).
-- More buttons in **Route tools**: **Offline map detail** and **Save Route** ([Offline use](offline.md)),
-  **Export GPX (Route + visible POIs)**, **Export Backup** and **Clear Route** (below on this page).
+- More controls in **Route tools**: **Offline map detail** and **Save Route** (see
+  [Offline use](offline.md)), **Export GPX (Route + visible POIs)** (see
+  [Export the route with its POIs as GPX](#export-the-route-with-its-pois-as-gpx)), **Export Backup** (see
+  [Back up a route](#back-up-a-route-and-load-the-backup)) and **Clear Route** (see
+  [Remove the route from the map](#remove-the-route-from-the-map)).
 
-<img src="images/routes-tools-phone-light.png" width="320" alt="Route tools with a route on the map: the button Import new GPX, the import form with berlin-route.gpx, Radius (km) 0.3 and Apply, then Offline map detail set to Medium – balanced, the status No offline package saved, and the buttons Save Route, Export GPX (Route + visible POIs), Export Backup and Clear Route.">
+<img src="images/routes-tools-phone-light.png" width="320" alt="Route tools with a route on the map: the import form, Offline map detail, Save Route, Export GPX, Export Backup and Clear Route.">
 
 Good to know:
 
@@ -52,14 +59,14 @@ Good to know:
 1. In **Route tools**, change **Radius (km)**, for example to 1 for more stops in the countryside.
 2. Tap **Apply**.
 
-Good to know: **Apply** builds the POI list of the route anew. It **removes your hidden POIs and
-favorites** of this route. The values of [Hide POIs near start/end](#hide-pois-near-the-start-and-end-of-a-route)
+Warning: **Apply** builds the POI list of the route anew and removes your hidden POIs and favorites of
+this route. The values of [Hide POIs near start/end](#hide-pois-near-the-start-and-end-of-a-route)
 stay. Set the radius before you start hiding and marking POIs. After **Apply** the route counts as a new,
 unsaved route: **Save Route** saves it and replaces your saved route.
 
 ## Mark favorites
 
-<img src="images/routes-popup-phone-light.png" width="320" alt="Popup of a supermarket on the route: a filled orange star on the left, the category Supermarkets, a Hide button with a crossed-out eye, the name, its details and Open in Google Maps.">
+<img src="images/routes-popup-phone-light.png" width="320" alt="Popup of a supermarket on the route: a filled orange star, the category, a Hide button, the name and its details.">
 
 Favorites are the stops you plan to use. They need a route on the map.
 
@@ -89,8 +96,8 @@ The menu has more actions:
 | **Show hidden** | Shows the hidden POIs grey, smaller and with a dashed border. Their popup has **Restore** to bring one back |
 | **Show favorites only** | Shows only your [favorites](#mark-favorites) |
 | **Hide multiple** | Hides a POI with a single tap on its marker, without opening the popup. Tap it again to stop |
-| **Hide POIs near start/end** | Leaves out the POIs near the first and last kilometres, see [below](#hide-pois-near-the-start-and-end-of-a-route) |
-| **Save changes** | Stores hidden POIs, favorites and the start/end values with your saved route, see [below](#save-your-changes) |
+| **Hide POIs near start/end** | Leaves out the POIs near the first and last kilometres, see [Hide POIs near the start and end](#hide-pois-near-the-start-and-end-of-a-route) |
+| **Save changes** | Stores hidden POIs, favorites and the start/end values with your saved route, see [Save your changes](#save-your-changes) |
 
 To leave hide mode, tap the eye button again, or press Esc while the menu has the focus.
 
@@ -102,7 +109,7 @@ top and covers the upper right part of the main menu, including its **×**.
 Many rides start and end in a town where you do not need stops, for example a brevet that starts at your
 door. This option leaves out the POIs near the first and the last kilometres of the route.
 
-<img src="images/routes-trim-dialog-phone-light.png" width="320" alt="The dialog Hide POIs near start/end with the note 'POIs you pass again later stay visible. Favorites always stay.', the fields First km with 1.5 and Last km with 1, and the buttons Cancel and Apply.">
+<img src="images/routes-trim-dialog-phone-light.png" width="320" alt="The dialog Hide POIs near start/end with First km 1.5, Last km 1, and the buttons Cancel and Apply.">
 
 1. Tap the crossed-out eye button to open the hide menu.
 2. Tap **Hide POIs near start/end**. A dialog opens.
@@ -110,7 +117,7 @@ door. This option leaves out the POIs near the first and the last kilometres of 
    decimal comma work.
 4. Tap **Apply** (or press Enter).
 
-<img src="images/routes-trim-applied-phone-light.png" width="320" alt="The route on the phone after applying: the first and last part of the red line have no POI markers. The menu entry Hide POIs near start/end is highlighted, the eye button has a small blue dot, and a message says 100 POIs near start/end hidden.">
+<img src="images/routes-trim-applied-phone-light.png" width="320" alt="The whole route after applying: no POI markers at both ends, the menu entry highlighted and a blue dot on the eye button.">
 
 What you see:
 
@@ -124,8 +131,8 @@ beside the dialog close it without changes.
 
 Good to know:
 
-- Only the part of the route between the two cuts counts, measured along the whole route. On a loop or an
-  out-and-back route, the POIs you pass again later in the ride stay visible.
+- The app counts the kilometres along your route. If the route passes a POI again later, for example on a
+  loop or an out-and-back route, that POI stays visible.
 - Favorites always stay visible.
 - **Show hidden** and **Restore hidden** do not bring these POIs back; set the values to 0 instead.
 - If start and end together are as long as the route, nothing is hidden and the dialog stays open with a
@@ -142,10 +149,10 @@ Good to know:
 
 Hidden POIs, favorites and the start/end values belong to the route.
 
-- **The route is not saved yet:** use **Save Route** in **Route tools**. It saves everything together. See
+- If the route is not saved yet, use **Save Route** in **Route tools**. It saves everything together. See
   [Offline use](offline.md#save-a-route-for-offline-use).
-- **The route is saved already:** after you hide POIs, mark favorites or change the start/end values, tap
-  **Save changes** in the hide menu. The message **POI visibility saved for this route** confirms it.
+- If the route is saved already, tap **Save changes** in the hide menu after you hide POIs, mark favorites
+  or change the start/end values. The message **POI visibility saved for this route** confirms it.
 
 Good to know:
 
@@ -159,13 +166,14 @@ Good to know:
 Put the stops on your bike computer or in your ride app: export a GPX file with the route and one waypoint
 per POI.
 
-1. Zoom the map so that the whole route is in view. The export contains the POIs **in the current map
-   view**.
+1. Zoom the map so that the whole route is in view. The export contains only the POIs in the current map
+   view.
 2. In **Route tools**, tap **Export GPX (Route + visible POIs)**. Or tap the share button and then
    **Export POIs with GPX**.
 
 Your browser downloads `munchiesmaps_route_with_pois.gpx`, and the message **POIs exported to GPX.**
-appears.
+appears. If no POI is in view, the file has only the route and the message reads
+**Route exported without POIs.**
 
 Good to know:
 
@@ -186,8 +194,9 @@ several planned routes (the app saves [only one route](offline.md#save-a-route-f
 To make a backup:
 
 1. In **Route tools**, tap **Export Backup**.
-2. The browser downloads a file like `munchies-backup-2026-06-19-2230-taco-trails.json`. On some phones the
-   share menu opens instead, so you can send the file or store it.
+2. The browser downloads a file like `munchies-backup-2026-06-19-2230-taco-trails.json`: the date, the time
+   and a random snack name, so several backups are easy to tell apart. On some phones the share menu opens
+   instead, so you can send the file or store it.
 
 To load a backup:
 

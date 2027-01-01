@@ -5,27 +5,27 @@ whether to wait, ride on or take shelter.
 
 ## Show the rain radar
 
-![Desktop map with the rain radar: a band of rain west of the location in green, cyan and violet, the legend 'Rain radar · 22:30' at the top left with five colour steps from light to heavy and the line 'Wind aloft (≈3 km) toward ENE · 32 km/h · from your location', and an arrow pointing to the blue location dot with marks +1 h to +4 h.](images/rain-radar-desktop-light.png)
+![Rain radar: a green, cyan and violet rain band, the legend top left, and an arrow to your position marked +1 h to +4 h.](images/rain-radar-desktop-light.png)
 
 *The rain in this screenshot is made-up test data.*
 
-1. Tap the cloud button at the bottom right. It turns blue.
+1. Tap the cloud button at the bottom right. The button turns solid blue.
 2. The map zooms out to show the rain around you and the arrow.
 
 What you see:
 
-- **The radar image:** rain in five steps from light to very heavy: green, darker green, cyan, blue and
+- The radar image: rain in five steps from light to very heavy: green, darker green, cyan, blue and
   violet. Areas without colour have no rain.
-- **The legend** at the top left: **Rain radar** with the time of the radar image, the colour steps from
+- The legend at the top left: **Rain radar** with the time of the radar image, the colour steps from
   **light** to **heavy**, and one line about the movement, for example
   **Rain moving toward NE · 25 km/h · from your location**.
-- **The arrow** ends at your position. The marks **+1 h** to **+4 h** along it show where the rain is now
-  that would reach you in 1 to 4 hours. Rain on the **+1 h** mark arrives in about an hour.
+- The arrow, which ends at your position. The marks **+1 h** to **+4 h** show where the rain is now that
+  will reach you in 1 to 4 hours. Rain on the **+1 h** mark arrives in about an hour.
 
 The POIs are hidden while the radar is on. Tap the cloud button again to switch it off: the POIs come back
 and the map returns to where it was.
 
-<img src="images/rain-radar-legend-phone-dark.png" width="320" alt="Phone in dark mode with the rain radar: the legend at the top with the colour steps and the line about the wind, below it the rain band and the arrow with the marks +2 h and +4 h and the label wind aloft.">
+<img src="images/rain-radar-legend-phone-dark.png" width="320" alt="Rain radar on a phone in dark mode: the legend at the top, the rain band and the arrow marked +2 h and +4 h.">
 
 ## Where the arrow comes from
 

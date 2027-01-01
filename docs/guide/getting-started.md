@@ -5,38 +5,39 @@ account and nothing to install.
 
 ## Your first visit
 
-<img src="images/getting-started-first-visit-phone-light.png" width="320" alt="Phone screen on the first visit: the intro window 'Munchies Maps - Alpha 0.5' in the middle, and below it the privacy banner asking to use Google Analytics, with the buttons Decline and Allow analytics.">
+<img src="images/getting-started-first-visit-phone-light.png" width="320" alt="First visit on a phone: the intro window, partly covered at the bottom by the privacy banner with the buttons Decline and Allow analytics.">
 
-On the first visit you see two things:
+On the first visit you see an intro window and, at the bottom, a privacy banner. On a phone the banner
+covers the bottom of the intro window, so answer the banner first:
 
-1. **The intro window.** It explains what the map is for. Tick **Do not show this again** if you do not
-   want to see it next time, then tap **Close**.
-2. **The privacy banner.** Munchies Maps asks whether it may use Google Analytics. Tap **Decline** or
+1. The privacy banner asks whether Munchies Maps may use Google Analytics. Tap **Decline** or
    **Allow analytics**. The map works the same either way. You can change your choice later in the menu
    under **About** → **Privacy settings**.
+2. The intro window explains what the map is for. If you do not want to see it next time, tick
+   **Do not show this again**. Then tap **Close**.
 
 Then your browser asks whether the site may use your location. If you allow it, the map opens at your
 position. If not, it opens at your last known position, or in Berlin if there is none.
 
 ## The screen at a glance
 
-<img src="images/getting-started-map-phone-light.png" width="320" alt="Phone screen with a route: a red line with coloured POI markers along it, the zoom buttons plus and minus at the top left, the title Munchies Maps at the bottom left and a column of round buttons at the bottom right.">
+<img src="images/getting-started-map-phone-light.png" width="320" alt="Phone screen: a red route line with coloured POI markers, zoom buttons top left, a column of buttons bottom right.">
 
 - **+** and **−** at the top left zoom in and out. You can also pinch or scroll.
-- The round markers are the POIs (points of interest). Their icon and colour show the category, see
-  [Map and categories](map-and-categories.md).
+- The round markers are the POIs (points of interest): places such as fuel stations, water taps or
+  toilets. Their icon and colour show the category, see [Map and categories](map-and-categories.md).
 - The buttons at the bottom right open the app's functions:
 
-<img src="images/getting-started-controls-desktop-light.png" width="64" alt="The column of buttons at the bottom right, from top to bottom: a cloud with rain drops, a 3D label, a crossed-out eye, a crosshair, a share symbol and a slider symbol.">
+<img src="images/getting-started-controls-desktop-light.png" width="64" alt="The buttons at the bottom right, top to bottom: cloud with rain drops, 3D, crossed-out eye, crosshair, share symbol, sliders.">
 
 | Button | What it does | Details |
 |---|---|---|
 | Cloud with rain drops | Turns the rain radar on and off | [Rain radar](rain-radar.md) |
 | **3D** | Opens the 3D view. Only in browsers on computers | [3D view](3d-view.md) |
 | Crossed-out eye | Opens the menu to hide POIs and show favorites. Only shown while a route is on the map | [Routes](routes.md#hide-pois) |
-| Crosshair | Centers the map on your location | [below](#find-your-location) |
+| Crosshair | Centers the map on your location | [Find your location](#find-your-location) |
 | Share symbol (three connected dots) | Copies a link to the map, exports POIs | [Sharing](sharing.md) |
-| Sliders | Opens the menu with filters and options | [below](#open-the-menu) |
+| Sliders | Opens the menu with filters and options | [Open the menu](#open-the-menu) |
 
 ## Open the menu
 
@@ -51,6 +52,11 @@ Tap the sliders button at the bottom right. A panel opens with these sections:
 
 Tap a section heading to open or close it. To close the menu, tap **×**, tap the map beside the menu or
 press Esc.
+
+## Riding at night: dark mode
+
+Dark mode makes the screen less bright at night: open the menu, tap **Night-Features** and switch on
+**Dark mode**. See [Settings](settings.md#dark-mode).
 
 ## Find your location
 
@@ -72,8 +78,8 @@ Good to know:
 
 You can add Munchies Maps to your home screen. It then opens full screen like an app.
 
-- **iPhone (Safari):** tap the share button of Safari, then **Add to Home Screen**.
-- **Android (Chrome):** open the browser menu (⋮), then **Add to Home screen** or **Install app**.
+- iPhone (Safari): tap the share button of Safari, then **Add to Home Screen**.
+- Android (Chrome): open the browser menu (⋮), then **Add to Home screen** or **Install app**.
 
 After the first visit the browser keeps a copy of the app, so it also opens without a network. To see POIs
 and a map without a network, [save a route for offline use](offline.md).

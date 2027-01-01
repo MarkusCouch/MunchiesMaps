@@ -8,13 +8,13 @@ the **3D** button is not shown.
 
 ## Open the 3D view
 
-![The 3D view on a computer: the tilted map with the route and its POI markers, zoom, compass and terrain buttons at the top left, and the button 2D at the bottom right.](images/3d-view-desktop-light.png)
-
 1. Click the **3D** button at the bottom right.
 2. The button shows **…** while the 3D map loads, the first time for a few seconds.
 3. The map tilts. The button now reads **2D**.
 
 Click **2D** to go back to the normal map.
+
+*A screenshot of the 3D view will follow once screenshots with the real map and terrain can be made.*
 
 ## Move around in 3D
 

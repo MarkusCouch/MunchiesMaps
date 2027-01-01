@@ -13,11 +13,11 @@ Good to know:
   you to zoom in. You can change the level, see [Settings](settings.md#minimum-zoom-level-for-pois).
 - While a route is on the map, you see only the POIs near the route, at every zoom level. See
   [Routes](routes.md).
-- Munchies Maps covers 33 countries. See [which countries are covered](faq.md#which-countries-are-covered).
+- Most of Europe and Kyrgyzstan are covered. See [which countries are covered](faq.md#which-countries-are-covered).
 
 ## Choose categories
 
-<img src="images/map-categories-phone-light.png" width="320" alt="The menu with the Category section open: buttons Select all and Select none, then a checklist of ten categories with their icons. All are ticked except Accommodation.">
+<img src="images/map-categories-phone-light.png" width="320" alt="The Category section: Select all, Select none and ten categories with icons, all ticked except Accommodation.">
 
 1. Open the menu (sliders button at the bottom right).
 2. Tap **Category**.
@@ -71,6 +71,21 @@ While a route is on the map, the popup also has a star to mark a favorite, and i
 button. See [Routes](routes.md#mark-favorites).
 
 Tap the **×** of the popup or the map beside it to close the popup.
+
+### How to read opening hours
+
+The `opening_hours` line uses the short format of OpenStreetMap: days, then times in the 24-hour clock.
+Several rules are separated by `;`.
+
+| Text | Meaning |
+|---|---|
+| `Mo-Sa 07:00-22:00` | Monday to Saturday, 7:00 to 22:00 |
+| `Mo-Fr 06:00-01:00` | Monday to Friday, from 6:00 until 1:00 at night |
+| `Su off` | Closed on Sundays |
+| `PH off` | Closed on public holidays |
+| `24/7` | Always open |
+
+Days are written `Mo Tu We Th Fr Sa Su`. The [night badges](night-badges.md) are worked out from this line.
 
 ## Browse by country
 

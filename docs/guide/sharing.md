@@ -2,7 +2,7 @@
 
 ## Share a link to the map
 
-![The Share / Export popover above the share button: the buttons Share link and Export POIs with GPX, and between them the confirmation Link copied.](images/sharing-popover-desktop-light.png)
+![The Share / Export box above the share button: Share link, the confirmation Link copied, and Export POIs with GPX.](images/sharing-popover-desktop-light.png)
 
 1. Tap the share button at the bottom right (three connected dots). The **Share / Export** box opens.
 2. Tap **Share link**.
@@ -20,8 +20,8 @@ The link opens Munchies Maps with:
 
 Good to know:
 
-- The link does **not** contain your route, hidden POIs or favorites. To share a route, see
-  [below](#share-a-route).
+- The link does not contain your route, hidden POIs or favorites. To share a route, see
+  [Share a route](#share-a-route).
 - The address bar always shows the current link, so you can also copy it from there or bookmark the page.
 - A link that shows a very zoomed-out view (at or below the minimum zoom level for POIs) opens at the
   receiver's own location instead; the other settings still apply.
@@ -32,12 +32,12 @@ Good to know:
 
 A share link never contains your route. To give a route to someone:
 
-- **With its stops, for a bike computer or ride app:** [export the route with its POIs as
+- With its stops, for a bike computer or ride app: [export the route with its POIs as
   GPX](routes.md#export-the-route-with-its-pois-as-gpx) and send the file. In the **Share / Export** box,
   **Export POIs with GPX** does the same as the button in **Route tools**. It needs an imported route:
   without one, the box says **Requires an imported GPX track.**, and the button opens **Route tools** with
   the message **Import a GPX first.**
-- **With your hidden POIs and favorites, for Munchies Maps:** [export a backup](routes.md#back-up-a-route-and-load-the-backup)
+- With your hidden POIs and favorites, for Munchies Maps: [export a backup](routes.md#back-up-a-route-and-load-the-backup)
   and send the file. The receiver opens it with **Load Backup**.
 
 ---
