@@ -1,7 +1,11 @@
 // Fixes found while writing the user guide: English texts, correct help texts, the hide menu and the
 // drawer, the save state after favorites / hiding, the category list after a backup import.
 import { test, expect } from '@playwright/test';
-import { openApp } from './helpers.mjs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { getRouteState, openApp, openDrawerSection } from './helpers.mjs';
+
+const BACKUP_V1 = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fixtures', 'compat', 'inputs', 'route-backup-v1.json');
 
 test('the zoom hint and the badge tooltips are in English', async ({ page }) => {
   await openApp(page, { url: 'index.html?v=2&a=52.52000&o=13.40500&z=15&b=1' });
@@ -24,4 +28,20 @@ test('the category is spelled "Bakeries & Cafes" (the id bakerys_cafes stays)', 
   await expect(page.locator('#catList')).toContainText('Bakeries & Cafes');
   await expect(page.locator('#catList')).not.toContainText('Bakerys');
   await expect(page.locator('#catList input[value="bakerys_cafes"]')).toHaveCount(1);
+});
+
+test('after a backup import the category list shows and changes the restored categories', async ({ page }) => {
+  await openApp(page);
+  await openDrawerSection(page, 'gpxBody');
+  const [chooser] = await Promise.all([page.waitForEvent('filechooser'), page.click('#loadRouteBackupBtn')]);
+  await chooser.setFiles(BACKUP_V1);
+  await expect.poll(async () => (await getRouteState(page)).routeSource).toBe('backup-import');
+  const restored = ['bakerys_cafes', 'drinking_water', 'fast_food', 'toilets_public'];
+  const checked = () => page.locator('#catList input:checked').evaluateAll((els) => els.map((el) => el.value).sort());
+  await expect.poll(checked).toEqual(restored);
+
+  await openDrawerSection(page, 'catSection');
+  await page.locator('#catList input[value="fast_food"]').uncheck();
+  expect(await page.evaluate(() => [...filterState.kategorien].sort())).toEqual(['bakerys_cafes', 'drinking_water', 'toilets_public']);
+  expect(await checked()).toEqual(['bakerys_cafes', 'drinking_water', 'toilets_public']);
 });

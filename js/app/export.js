@@ -14,6 +14,7 @@ import {
   setGpxUiMode
 } from './route.js';
 import { hasSavedGpxRoute } from './route-storage.js';
+import { renderCategoryChecklist } from './controls.js';
 import { formatOfflineSaveProgress } from './offline-tiles.js';
 import {
   activeRouteSource, clearSavedRouteCache, loadSavedRouteFromCache, saveCurrentRouteToCache
@@ -406,7 +407,11 @@ export function setupGpxExportButton() {
             const radiusInput = /** @type {HTMLInputElement} */ (document.getElementById('gpxRadiusKm'));
             if (radiusInput) radiusInput.value = radiusKm.toFixed(1);
           }
-          if (backup.selectedCategories) filterState.kategorien = new Set(backup.selectedCategories);
+          if (backup.selectedCategories) {
+            filterState.kategorien = new Set(backup.selectedCategories);
+            // The checkboxes show (and change) the restored selection.
+            renderCategoryChecklist();
+          }
           // Backups still carry the active regions (format compatibility). Restoring them is harmless:
           // the regions follow the viewport again at the next map move (debouncedAutoRegionUpdate).
           if (backup.selectedRegions) filterState.bundeslaender = new Set(backup.selectedRegions);
