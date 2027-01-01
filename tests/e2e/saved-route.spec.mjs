@@ -302,3 +302,42 @@ test('a legacy saved route stays until it could be migrated', async ({ page }) =
   expect(await page.evaluate(() => window.__toasts)).not.toContain(RESET_NOTICE);
   expect(pageErrors).toEqual([]);
 });
+
+test('a saved route holds the POIs of the whole route, also when saved zoomed in on its start', async ({ page }, testInfo) => {
+  test.slow();
+  // Berlin (de-be) to Leipzig (de-sn): zoomed in on Berlin, Saxony is not in view, so its POIs are
+  // not loaded for the map.
+  const count = 1500;
+  const lines = [];
+  for (let i = 0; i <= count; i += 1) {
+    const t = i / count;
+    lines.push(`<trkpt lat="${(52.52 - 1.18 * t).toFixed(6)}" lon="${(13.40 - 1.03 * t).toFixed(6)}"></trkpt>`);
+  }
+  const gpxPath = testInfo.outputPath('berlin-leipzig.gpx');
+  await writeFile(gpxPath, `<?xml version="1.0"?><gpx version="1.1" creator="e2e"><trk><trkseg>\n${lines.join('\n')}\n</trkseg></trk></gpx>`);
+  await saveWithoutTiles(page);
+  const { pageErrors } = await openApp(page, { url: START_URL });
+  await openDrawerSection(page, 'gpxBody');
+  await page.click('#gpxImportNewBtn');
+  await page.setInputFiles('#gpxFileInput', gpxPath);
+  await page.click('#gpxApplyBtn');
+  await expect.poll(async () => (await getRouteState(page)).trackPoints).toBe(count + 1);
+  await closeDrawer(page);
+
+  await page.evaluate(() => map.setView([52.52, 13.40], 15, { animate: false }));
+  // The map shows only regions in view now (de-be, de-bb): no POI south of Brandenburg.
+  await expect.poll(() => page.evaluate(() => filterState.bundeslaender.has('de-sn'))).toBe(false);
+  await page.waitForTimeout(1500);
+  const markersBefore = await poiMarkers(page).count();
+
+  expect(await clickSave(page)).toBe('Route saved without offline map tiles.');
+  const pkg = (await readOfflineDb(page)).routes[0];
+  const regionsInPackage = new Set(pkg.pois.map((poi) => poi.id.split('__')[0]));
+  expect([...regionsInPackage]).toContain('de-sn');
+  // POIs around Leipzig, south of Brandenburg's bbox (51.366° N), are in the package.
+  expect(pkg.pois.filter((poi) => poi.lat < 51.36).length).toBeGreaterThan(0);
+  // The map itself did not change.
+  expect(await poiMarkers(page).count()).toBe(markersBefore);
+  expect(await page.evaluate(() => filterState.bundeslaender.has('de-sn'))).toBe(false);
+  expect(pageErrors).toEqual([]);
+});

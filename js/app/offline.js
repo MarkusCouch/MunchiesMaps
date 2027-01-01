@@ -9,7 +9,7 @@ import { computeExpandedBBox, computeLatLngBBox, downsamplePoints } from './geo.
 import { activeBaseLayer, applyTheme, baseLayers, setActiveBaseLayer } from './theme.js';
 import { showMapToast } from './ui.js';
 import { markerLabel } from './icons.js';
-import { categoryLabelMap } from './data.js';
+import { categoryLabelMap, collectRoutePois } from './data.js';
 import { activePoints, clearPoiLayers, markerCache, rebuildGridIndex, setActivePoints } from './poi-layer.js';
 import {
   getCurrentFavoritePoiIdsArray, getRouteTrimFields, restoreFavoritePoiIds, setRouteTrimKm,
@@ -79,7 +79,8 @@ function freezePoiForOffline(point) {
 async function buildOfflineRoutePackage(rawText, { onProgress } = {}) {
   const latlngs = (appState.gpxTrackLatLngs || []).map((pt) => [pt.lat ?? pt[0], pt.lng ?? pt[1]]).filter((pt) => Number.isFinite(pt[0]) && Number.isFinite(pt[1]));
   if (!latlngs.length) return null;
-  const pois = activePoints.map(freezePoiForOffline).filter(Boolean);
+  // All POIs along the route, not only those of the regions in view (collectRoutePois).
+  const pois = (await collectRoutePois()).map(freezePoiForOffline).filter(Boolean);
   const routeBBox = computeLatLngBBox(latlngs);
   const detail = getOfflineMapDetailSetting();
   const preset = getEffectiveOfflineMapDetailPreset(detail);

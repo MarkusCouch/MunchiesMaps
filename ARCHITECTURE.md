@@ -75,9 +75,11 @@ until "Save changes" or "Save route"), but only when > 0, so files written with 
 Another route and removing the route reset them to 0; "Apply" with a new radius keeps them for the same
 route (it still clears hidden POIs and favorites, as before). While they are applied, the menu entry is
 shown active and a dot on the eye button shows it also while the menu is closed. `offline.js` saves a
-route package to IndexedDB (`js/offline-route-store.js`) with map tiles from `offline-tiles.js`; the
-previously saved package is deleted only once the new one is stored (the localStorage fallback without
-IndexedDB swaps it in one write). `export.js` writes GPX exports and JSON route backups
+route package to IndexedDB (`js/offline-route-store.js`) with map tiles from `offline-tiles.js` and the
+POIs near the whole route, from all regions along it, whatever the map view shows (`data.js`
+`collectRoutePois`; datasets not loaded yet are fetched for this and not kept); the previously saved
+package is deleted only once the new one is stored (the localStorage fallback without IndexedDB swaps it
+in one write). `export.js` writes GPX exports and JSON route backups
 (`js/route-state.js`).
 
 ## Contracts

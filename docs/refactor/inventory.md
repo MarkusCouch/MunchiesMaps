@@ -76,7 +76,9 @@ reordered regions in the manifest cannot break a link.
 - Offline route package `version: '1.2.0'`: `{ id, createdAt, version, route: { gpxRaw, latlngs, bbox, radius }, view, filters, hiddenPoiIds, favoritePoiIds, pois, mapTexture, … }`.
   Optional since 2026-12: `hidePoisStartKm`, `hidePoisEndKm` ("Hide first / last … km", numbers in km,
   0.1 km steps), written only when > 0; a package without them means 0. `pois` still holds every POI near
-  the route, the values are applied when the route is shown.
+  the route, the values are applied when the route is shown. Since 2027-01 `pois` holds the POIs near the
+  whole route for the selected categories, from all regions along it (before: only regions in view at
+  save time); the format is unchanged.
 
 ### Cache Storage (service worker)
 
