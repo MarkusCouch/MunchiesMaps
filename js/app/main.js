@@ -14,7 +14,6 @@ import {
 } from './ui.js';
 import {
   applyShareStateFromUrl, debouncedUrlUpdate, hasPendingSharedView, pendingSharedView,
-  setPendingSharedViewSeen, setupSharedViewPrompt, updateSharedViewPromptVisibility,
   updateUrlFromCurrentState
 } from './url-state.js';
 import { setupIntroPopup } from './intro.js';
@@ -381,7 +380,6 @@ updatePoiHideControlsVisibility();
   setupGpxExportButton();
   setupQuickFeedbackForm();
   setupSharePopover();
-  setupSharedViewPrompt();
 
   if (!navigator.onLine) {
     appState.isOfflineMode = true;
@@ -411,8 +409,6 @@ updatePoiHideControlsVisibility();
     map.whenReady(() => {
       map.setView([pendingSharedView.lat, pendingSharedView.lng], pendingSharedView.z, { animate: false });
     });
-    setPendingSharedViewSeen(true);
-    updateSharedViewPromptVisibility();
   } else {
     const initialFix = await tryGetInitialGeolocation();
     if (initialFix) {

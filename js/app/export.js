@@ -209,7 +209,6 @@ function buildRouteBackupPayload() {
 export function setupGpxExportButton() {
   const exportBtn = document.getElementById('gpxExportBtn');
   const saveBtn = /** @type {HTMLButtonElement} */ (document.getElementById('gpxSaveBtn'));
-  const refreshTilesBtn = /** @type {HTMLButtonElement} */ (document.getElementById('gpxRefreshTilesBtn'));
   const loadSavedBtn = document.getElementById('gpxLoadSavedBtn');
   const deleteSavedBtn = document.getElementById('gpxDeleteSavedBtn');
   const importNewBtn = document.getElementById('gpxImportNewBtn');
@@ -239,7 +238,6 @@ export function setupGpxExportButton() {
         if (progressEl) progressEl.textContent = text;
       };
       saveBtn.disabled = true;
-      if (refreshTilesBtn) refreshTilesBtn.disabled = true;
       try {
         setOfflineSaveProgress('Preparing offline route package…');
         showMapToast('Refreshing and saving offline route…');
@@ -307,13 +305,9 @@ export function setupGpxExportButton() {
         refreshGpxUiState();
       } finally {
         saveBtn.disabled = false;
-        if (refreshTilesBtn) refreshTilesBtn.disabled = false;
       }
     };
     saveBtn.addEventListener('click', () => handleSaveRoute());
-    if (refreshTilesBtn) {
-      refreshTilesBtn.addEventListener('click', () => handleSaveRoute());
-    }
   }
   if (loadSavedBtn) {
     loadSavedBtn.addEventListener('click', () => {

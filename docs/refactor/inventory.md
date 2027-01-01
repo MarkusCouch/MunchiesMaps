@@ -22,7 +22,7 @@ results recorded from that version (see [its fixtures](../../tests/e2e/fixtures/
 | Route | Hide POIs (single / multiple tap), show hidden, restore hidden (confirm dialog), favorites, favorites only, save hidden, hide POIs near the first / last km of the route ("Hide POIs near start/end" opens a dialog; favorites stay; entry active and a dot on `#poiHideToggleBtn` while applied), Esc closes the menu | `#poiHideMenu` |
 | Route | Save route offline (IndexedDB) incl. tile snapshot (`Offline Map detail`), load / delete saved route | `#gpxSaveBtn` |
 | Route | GPX export of visible POIs, JSON route backup export / import | `#gpxExportBtn`, `#exportRouteBackupBtn`, `#loadRouteBackupBtn` |
-| Sharing | Share popover: copy link, export GPX; compact URL state (see below); shared-view prompt | `#shareMainBtn`, `#sharedViewPrompt` |
+| Sharing | Share popover: copy link, export GPX; compact URL state (see below); a shared link opens at its view | `#shareMainBtn` |
 | Weather | Rain mode: RainViewer radar in Rainy's 5 classes, legend + time, motion arrow (+1 h … +4 h), wind fallback | `#rainRadarBtn` |
 | Location | Locate button, initial geolocation, last known location fallback, accuracy circle | `#locateButton` |
 | UI | Drawer with accordions, dark mode toggle, cluster threshold, min POI zoom, reset all, visible POI count | `#layerDrawer` |

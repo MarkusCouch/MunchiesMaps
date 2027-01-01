@@ -101,7 +101,17 @@ test('a favorite or a hidden POI on a saved route shows "Update saved route"', a
   // Hide with "Hide multiple" (one tap on a marker).
   await page.click('#poiHideMenu [data-action="hide-multiple"]');
   const hiddenBefore = (await getRouteState(page)).hidden.length;
-  await page.locator('.leaflet-marker-icon.mm-marker-wrap').nth(5).click({ force: true });
-  await expect.poll(async () => (await getRouteState(page)).hidden.length).toBe(hiddenBefore + 1);
+  // Markers are drawn again in chunks after "Save changes": retry a click that hit a replaced one.
+  await expect(async () => {
+    await page.locator('.leaflet-marker-icon.mm-marker-wrap').nth(5).click({ force: true, timeout: 2_000 });
+    expect((await getRouteState(page)).hidden.length).toBe(hiddenBefore + 1);
+  }).toPass({ timeout: 15_000 });
   await expect(saveButton).toHaveText('Update saved route');
+});
+
+test('no dead controls: no hidden "Refresh offline map tiles" button, no shared-view prompt', async ({ page }) => {
+  await openApp(page, { url: 'index.html?v=2&a=52.52000&o=13.41200&z=14' });
+  await expect(page.locator('#gpxRefreshTilesBtn, #sharedViewPrompt, #goSharedViewBtn, #dismissSharedViewBtn')).toHaveCount(0);
+  // A shared link still opens at its view.
+  await expect.poll(() => page.evaluate(() => [map.getZoom(), map.getCenter().lat.toFixed(2), map.getCenter().lng.toFixed(2)])).toEqual([14, '52.52', '13.41']);
 });

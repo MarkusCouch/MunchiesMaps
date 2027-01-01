@@ -35,7 +35,7 @@ The only additions are `import`/`export` lines and a few setter functions (see [
 | `geo.js` | Geometry helpers: bounding boxes, distances (also along a track), tile coordinates |
 | `theme.js` | Light/dark theme and the matching base tile layers |
 | `ui.js` | Generic UI: toast, clipboard, drawer, accordions, app version |
-| `url-state.js` | Share URL format: reading and writing the URL (view, categories, settings), shared-view prompt |
+| `url-state.js` | Share URL format: reading and writing the URL (view, categories, settings), the shared view to start at |
 | `intro.js` | Intro popup on the first visit |
 | `icons.js` | Category icons, marker and cluster icons |
 | `badges.js` | Opening-hours badges (open 24h, open at night) based on opening_hours.js |
