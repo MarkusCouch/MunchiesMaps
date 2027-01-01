@@ -2,7 +2,7 @@
 
 Save your route before the ride, and the app shows the route, its POIs and a map even without a network.
 
-<img src="images/diagrams/offline.svg" width="320" alt="Four steps: import the route and tick your categories, tap Save Route, test it in airplane mode, ride without a network.">
+<img src="images/diagrams/offline.svg" width="330" alt="Four steps: import the route and tick your categories, tap Save Route, test it in airplane mode, ride without a network.">
 
 ## Save a route for offline use
 
@@ -10,14 +10,13 @@ Save your route before the ride, and the app shows the route, its POIs and a map
 
 1. [Import your route](routes.md#import-a-gpx-route) and tick every [category](map-and-categories.md#choose-categories)
    you may need.
-2. Zoom out until the whole route is on the screen and its POIs have appeared.
-3. In **Route tools**, choose the **Offline map detail**:
+2. In **Route tools**, choose the **Offline map detail**:
    - **No map – route and POIs only**: no map, smallest.
    - **Low – smaller offline map**: main roads and towns.
    - **Medium – balanced**: most roads and streets (default).
    - **High – more detail** and **Very high – maximum detail**: small roads and paths; take longer and
      need more space.
-4. Tap **Save Route** and wait until the button reads **Saved**.
+3. Tap **Save Route** and wait until the button reads **Saved**.
 
 Good to know: you can save one route at a time; saving another one replaces it. Save on Wi-Fi if you can.
 

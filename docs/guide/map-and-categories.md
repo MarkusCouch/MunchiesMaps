@@ -1,7 +1,7 @@
 # Map and categories
 
-Move and zoom the map; the POIs of the area you look at appear by themselves. If you see none, zoom in
-further.
+Move and zoom the map; the POIs of the area you look at appear by themselves. If you see none, the map
+says "Zoom in to see POIs.": zoom in further.
 
 ## Choose categories
 
@@ -22,7 +22,7 @@ At first everything is on except **Accommodation**.
 | **Vending (Snacks & Drinks)** | closed door |
 | **Shelters** | tent |
 | **Accommodation** | bed (camp sites: tent) |
-| **Bakerys & Cafes** | coffee cup |
+| **Bakeries & Cafes** | coffee cup |
 | **Kiosks** | shop front |
 
 When many POIs are close together, they are grouped into a circle with a number. Tap it to zoom in.

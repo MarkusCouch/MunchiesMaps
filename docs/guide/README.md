@@ -26,7 +26,7 @@ needed.
 
 A GPX file is a route file, for example from Komoot, Strava, Ride with GPS or Garmin Connect.
 
-<img src="images/diagrams/plan-a-ride.svg" width="290" alt="Five steps: import your GPX route, check which stops are open at night, mark favorites and hide the rest, save the route for offline use, ride.">
+<img src="images/diagrams/plan-a-ride.svg" width="320" alt="Five steps: import your GPX route, check which stops are open at night, mark favorites and hide the rest, save the route for offline use, ride.">
 
 1. [Import your GPX route](routes.md#import-a-gpx-route).
 2. Turn on the [night badges](night-badges.md) to see which stops are open at night.

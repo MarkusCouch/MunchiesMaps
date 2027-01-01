@@ -13,11 +13,11 @@ night. The app remembers it.
 
 Under **Options**:
 
-- **Clustering** → **Enable clustering above (visible POIs)**: from how many POIs on the map groups nearby
-  markers into numbered circles (default 200). A lower number keeps slow phones fast. Importing a route
-  changes this number to fit the route.
-- **Zoom** → **Minimum zoom level for POIs**: how far you must zoom in before POIs appear (6 to 19,
-  default 9). With a route on the map, its POIs always show.
+- **Clustering** → **Enable clustering above (visible POIs)**: with more POIs than this number in view,
+  nearby markers are grouped into numbered circles (default 200). A lower number keeps slow phones fast.
+  Importing a route changes this number to fit the route.
+- **Zoom** → **Minimum zoom level for POIs**: POIs show at this zoom level and closer (6 to 19, default 9).
+  With a route on the map, its POIs always show.
 
 ## Reset everything
 

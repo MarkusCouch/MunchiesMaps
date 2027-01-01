@@ -4,7 +4,7 @@
 
 Check, in this order:
 
-1. Zoom in further.
+1. Zoom in further ("Zoom in to see POIs.").
 2. Is the [rain radar](rain-radar.md) on? It hides the POIs.
 3. Are the categories you want ticked under **Category**?
 4. Is **Hide entries without badges** on? Then only places with **24h** or 🌙 show.

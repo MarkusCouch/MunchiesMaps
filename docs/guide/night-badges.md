@@ -3,7 +3,9 @@
 Night badges show at a glance which places you can use at night:
 
 - **24h**: open around the clock.
-- 🌙: open after 21:00.
+- 🌙: still open at 21:00.
+
+On a computer, hover over a badge to see its meaning.
 
 ## Show night badges
 

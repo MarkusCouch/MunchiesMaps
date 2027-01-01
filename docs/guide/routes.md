@@ -44,8 +44,7 @@ them: crossed-out eye button → **Show favorites only**.
 | **Hide POIs near start/end** | See [the next section](#hide-pois-near-the-start-and-end-of-a-route) |
 | **Save changes** | Saves hidden POIs, favorites and start/end values with your saved route |
 
-Tap the eye button again to close the menu. Close it before you open the main menu, which it would
-otherwise cover.
+Tap the eye button again to close the menu.
 
 ## Hide POIs near the start and end of a route
 
@@ -66,7 +65,7 @@ Good to know: POIs you pass again later on the route stay visible, and favorites
 
 - Route not saved yet: tap **Save Route** in **Route tools** ([Offline use](offline.md#save-a-route-for-offline-use)).
 - Route already saved: after hiding POIs, marking favorites or changing start/end values, tap
-  **Save changes** in the hide menu.
+  **Save changes** in the hide menu, or **Update saved route** in **Route tools**.
 
 ## Export the route with its POIs as GPX
 

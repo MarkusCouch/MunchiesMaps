@@ -14,8 +14,9 @@ no **3D** button.
 | Face north and flatten | Click the compass at the top left |
 | Terrain off or on | Click the mountain button at the top left |
 
-Good to know: the 3D view needs a network, and the rain radar is off while it is open. To hide POIs or mark
-favorites, switch back to **2D**.
+Click a marker to open its popup; favorites and **Hide** work there too.
+
+Good to know: the 3D view needs a network, and the rain radar is off while it is open.
 
 *A screenshot will follow with the real map.*
 
