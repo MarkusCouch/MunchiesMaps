@@ -96,7 +96,7 @@ CATEGORY_LABELS: Dict[str, str] = {
     "vending_snacks": "Vending (Snacks & Drinks)",
     "shelters": "Shelters",
     "accommodation": "Accommodation",
-    "bakerys_cafes": "Bakerys & Cafes",
+    "bakerys_cafes": "Bakeries & Cafes",
     "kiosks": "Kiosks",
 }
 PHASE1_ISO_PREFERRED_COUNTRIES = {"DE", "AT", "CH", "CZ", "HR", "BA", "BG", "TR"}

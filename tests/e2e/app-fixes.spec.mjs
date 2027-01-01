@@ -18,3 +18,10 @@ test('the help texts match the rules of the cluster threshold and the minimum PO
   await expect(page.locator('.cluster-helper')).toHaveText('Clusters are applied when the number of visible POIs is above this value.');
   await expect(page.locator('.zoom-helper')).toContainText('POIs are hidden when the map zoom is below the selected level.');
 });
+
+test('the category is spelled "Bakeries & Cafes" (the id bakerys_cafes stays)', async ({ page }) => {
+  await openApp(page);
+  await expect(page.locator('#catList')).toContainText('Bakeries & Cafes');
+  await expect(page.locator('#catList')).not.toContainText('Bakerys');
+  await expect(page.locator('#catList input[value="bakerys_cafes"]')).toHaveCount(1);
+});
