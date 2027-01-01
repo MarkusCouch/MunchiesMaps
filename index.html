@@ -304,7 +304,7 @@
                 <div class="cluster-row">
                   <label for="clusterThresholdInput">Enable clustering above (visible POIs)</label>
                   <input type="number" id="clusterThresholdInput" min="0" step="1" />
-                  <p class="cluster-helper">Clusters are applied when the number of visible POIs reaches this value.</p>
+                  <p class="cluster-helper">Clusters are applied when the number of visible POIs is above this value.</p>
                   <p class="cluster-status" id="visiblePoiCountStatus">Visible POIs: 0</p>
                 </div>
               </div>
@@ -318,7 +318,7 @@
                 <div class="zoom-row">
                   <label for="minPoiZoomInput">Minimum zoom level for POIs</label>
                   <input type="number" id="minPoiZoomInput" min="6" max="19" step="1" />
-                  <p class="zoom-helper">POIs are hidden when the map zoom is at or below the selected level. Higher zoom levels mean a closer zoom-in. Maximum zoom level: 19.</p>
+                  <p class="zoom-helper">POIs are hidden when the map zoom is below the selected level. Higher zoom levels mean a closer zoom-in. Maximum zoom level: 19.</p>
                 </div>
               </div>
             </div>

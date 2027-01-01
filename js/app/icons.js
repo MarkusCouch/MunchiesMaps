@@ -108,8 +108,8 @@ export function getLayerMarkerIcon(layerKey, featureProps = {}, _options = {}) {
   const outlineColor = config.outlineColor || 'rgba(255,255,255,0.25)';
   const badgeHtml = appState.showBadges && badgeType
     ? badgeType === 'twentyfour'
-      ? '<span class="mm-badge mm-badge--247" title="Durchgehend geöffnet">24h</span>'
-      : '<span class="mm-badge mm-badge--moon" title="Nach 21 Uhr geöffnet">🌙</span>'
+      ? '<span class="mm-badge mm-badge--247" title="Open around the clock">24h</span>'
+      : '<span class="mm-badge mm-badge--moon" title="Open at 21:00">🌙</span>'
     : '';
   const favoriteBadgeHtml = '<span class="mm-marker-favorite-badge" aria-hidden="true"><i class="fa-solid fa-star"></i></span>';
   const html = `

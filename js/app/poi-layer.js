@@ -370,7 +370,7 @@ export function updateClusteringForViewport({ viewportOnly = false } = {}) {
     updateVisiblePoiCountStatus(0);
     clearPoiLayers();
     if (!zoomHintActive) {
-      showMapToast('Zoome weiter hinein, um POIs anzuzeigen.');
+      showMapToast('Zoom in to see POIs.');
       zoomHintActive = true;
     }
     return;
