@@ -20,8 +20,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.261499,
-          39.2533939
+          34.2613703,
+          39.2534271
         ]
       },
       "properties": {
@@ -923,6 +923,20 @@
       },
       "properties": {
         "id": 13611572677,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.3042892,
+          39.2773248
+        ]
+      },
+      "properties": {
+        "id": 14528057668,
         "osm_type": "node"
       }
     },

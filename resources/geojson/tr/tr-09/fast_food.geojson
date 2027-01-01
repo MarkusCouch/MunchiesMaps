@@ -502,23 +502,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.8609333,
-          37.8454154
-        ]
-      },
-      "properties": {
-        "id": 11300040834,
-        "osm_type": "node",
-        "name": "HD İskender",
-        "cuisine": "kebab",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.3924804,
           37.7662196
         ]
@@ -563,7 +546,7 @@
         "osm_type": "node",
         "name": "DİDİM HATAY DÖNER",
         "opening_hours": "Mo-Su 10:00-21:00",
-        "phone": "0537 787 77 42",
+        "phone": "+90 537 787 77 42",
         "operator": "DİDİM HATAY DÖNER",
         "cuisine": "chicken;hatay_döner",
         "chain": "unknown"

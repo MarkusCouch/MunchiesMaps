@@ -23,8 +23,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.2796791,
-          43.9022224
+          22.2797209,
+          43.9022293
         ]
       },
       "properties": {
@@ -84,6 +84,77 @@
         "osm_type": "node",
         "name": "King",
         "opening_hours": "Mo-Sa 08:00-00:00; Su 15:00-00:00",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2796526,
+          43.9022062
+        ]
+      },
+      "properties": {
+        "id": 13923296156,
+        "osm_type": "node",
+        "name": "Libero",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8717192,
+          43.6433186
+        ]
+      },
+      "properties": {
+        "id": 13924006002,
+        "osm_type": "node",
+        "name": "Pronto Pizza",
+        "cuisine": "pizza;sandwich",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8699738,
+          43.6432089
+        ]
+      },
+      "properties": {
+        "id": 13924006004,
+        "osm_type": "node",
+        "name": "Њам њам",
+        "cuisine": "pasta;kebab;pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2801414,
+          43.9018023
+        ]
+      },
+      "properties": {
+        "id": 14338143235,
+        "osm_type": "node",
+        "name": "American Style 019",
+        "opening_hours": "Mo-Sa 08:00-24:00",
+        "phone": "+381 61 6666731",
+        "website": "https://americanstyle019.com",
+        "cuisine": "burger;pizza;regional",
         "chain": "unknown"
       }
     },

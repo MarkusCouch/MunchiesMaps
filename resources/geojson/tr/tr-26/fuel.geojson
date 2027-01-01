@@ -214,8 +214,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.612217,
-          39.745216
+          30.6121082,
+          39.7451663
         ]
       },
       "properties": {
@@ -230,14 +230,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.3631536,
-          39.7265586
+          30.3630501,
+          39.7264842
         ]
       },
       "properties": {
         "id": 1705350990,
         "osm_type": "node",
-        "name": "BP"
+        "name": "BP",
+        "brand": "BP"
       }
     },
     {
@@ -434,7 +435,8 @@
       "properties": {
         "id": 4699019377,
         "osm_type": "node",
-        "name": "Opet Odunpazarı"
+        "name": "Opet Odunpazarı",
+        "brand": "Opet"
       }
     },
     {
@@ -808,62 +810,6 @@
         "id": 4996093212,
         "osm_type": "node",
         "name": "BP"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.1538024,
-          39.7025093
-        ]
-      },
-      "properties": {
-        "id": 4996093217,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.1587228,
-          39.7114748
-        ]
-      },
-      "properties": {
-        "id": 4996093220,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.157926,
-          39.7124349
-        ]
-      },
-      "properties": {
-        "id": 4996093221,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.1627395,
-          39.709517
-        ]
-      },
-      "properties": {
-        "id": 4996093222,
-        "osm_type": "node"
       }
     },
     {

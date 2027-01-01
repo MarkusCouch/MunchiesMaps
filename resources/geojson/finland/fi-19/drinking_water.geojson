@@ -41,7 +41,9 @@
       },
       "properties": {
         "id": 2949013513,
-        "osm_type": "node"
+        "osm_type": "node",
+        "indoor": "no",
+        "check_date": "2026-07-19"
       }
     },
     {
@@ -63,8 +65,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.7946332,
-          60.2581176
+          22.7945012,
+          60.2582202
         ]
       },
       "properties": {
@@ -77,8 +79,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.7949885,
-          60.2583209
+          22.7947948,
+          60.2583514
         ]
       },
       "properties": {
@@ -186,21 +188,6 @@
       "properties": {
         "id": 6761574365,
         "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.8738141,
-          60.4904523
-        ]
-      },
-      "properties": {
-        "id": 9893893579,
-        "osm_type": "node",
-        "name": "Source captee"
       }
     },
     {
@@ -365,6 +352,80 @@
       "properties": {
         "id": 13028641015,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.561177,
+          60.1630139
+        ]
+      },
+      "properties": {
+        "id": 13818078114,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.0746589,
+          60.2996952
+        ]
+      },
+      "properties": {
+        "id": 13917829987,
+        "osm_type": "node",
+        "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3982578,
+          60.8098292
+        ]
+      },
+      "properties": {
+        "id": 14015754004,
+        "osm_type": "node",
+        "operator": "Santtioranta Camping"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2853954,
+          60.4419814
+        ]
+      },
+      "properties": {
+        "id": 14089655653,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.142149,
+          60.6554508
+        ]
+      },
+      "properties": {
+        "id": 14398557030,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
       }
     }
   ]

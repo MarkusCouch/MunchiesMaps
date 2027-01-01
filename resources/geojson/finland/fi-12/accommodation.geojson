@@ -15,7 +15,8 @@
         "osm_type": "node",
         "name": "Scandic Waskia",
         "tourism": "hotel",
-        "website": "https://www.scandichotels.fi/hotellit/suomi/vaasa/scandic-waskia/ravintola-ja-baari/ravintola-waskia"
+        "contact:phone": "+358 300 308 461",
+        "contact:website": "https://www.scandichotels.com/fi/hotellit/scandic-waskia"
       }
     },
     {
@@ -71,23 +72,7 @@
         "opening_hours": "24/7",
         "phone": "+358 6 3269111",
         "website": "https://astorvaasa.fi/",
-        "check_date": "2024-10-07"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.2354386,
-          62.3937807
-        ]
-      },
-      "properties": {
-        "id": 280097598,
-        "osm_type": "node",
-        "name": "Mariestrandens Camping",
-        "tourism": "camp_site"
+        "check_date": "2026-11-21"
       }
     },
     {
@@ -148,8 +133,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.7106621,
-          63.6753096
+          22.7107106,
+          63.6753129
         ]
       },
       "properties": {
@@ -157,7 +142,7 @@
         "osm_type": "node",
         "name": "Hotel Epoque",
         "tourism": "hotel",
-        "phone": "(06) 788 7100",
+        "phone": "+358 6 7887100",
         "website": "http://www.hotelepoque.fi/"
       }
     },
@@ -175,7 +160,7 @@
         "osm_type": "node",
         "name": "Mässkärs Naturstation",
         "tourism": "motel",
-        "phone": "(06) 729 4092, (06) 723 1940"
+        "phone": "+358 6 7294092; +358 6 7231940"
       }
     },
     {
@@ -227,7 +212,7 @@
         "name": "Stadshotellet",
         "tourism": "hotel",
         "opening_hours": "06:00-24:00",
-        "phone": "+358-6-788 8111",
+        "phone": "+358 6 7888111",
         "website": "https://www.stadshotellet.fi/",
         "check_date": "2024-09-04"
       }
@@ -246,8 +231,9 @@
         "osm_type": "node",
         "name": "Jugend Guest Home",
         "tourism": "hotel",
-        "phone": "(06) 781 4300",
-        "website": "https://www.visitjugend.fi/"
+        "phone": "+358 6 7814300",
+        "website": "https://www.visitjugend.fi/",
+        "check_date": "2026-07-14"
       }
     },
     {
@@ -264,7 +250,7 @@
         "osm_type": "node",
         "name": "Westerlund's Inn",
         "tourism": "guest_house",
-        "phone": "(06) 723 0440",
+        "phone": "+358 6 7230440",
         "website": "http://www.multi.fi/westerlund/"
       }
     },
@@ -291,17 +277,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.030809,
-          63.7274367
+          23.0306856,
+          63.7273827
         ]
       },
       "properties": {
         "id": 650379549,
         "osm_type": "node",
-        "name": "Hotel Crone",
+        "name": "Botnia Hotel",
         "tourism": "hotel",
-        "opening_hours": "Mo-Th 08:00-21:00; Fr 08:00-24:00; Sa 15:00-02:00; Su 14:00-18:00",
-        "phone": "(06) 823 1100; 040-522 1874"
+        "contact:phone": "+358 6 823 1000",
+        "contact:website": "https://www.botniahotel.fi/"
       }
     },
     {
@@ -309,8 +295,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6987663,
-          63.6874707
+          22.6962376,
+          63.6879969
         ]
       },
       "properties": {
@@ -465,7 +451,7 @@
         "osm_type": "node",
         "name": "Björkören",
         "tourism": "chalet",
-        "phone": "040 595 5114"
+        "phone": "+358 40 5955114"
       }
     },
     {
@@ -583,6 +569,8 @@
         "osm_type": "node",
         "name": "Scandic Vaasa",
         "tourism": "hotel",
+        "contact:phone": "+358 300 308 460",
+        "contact:website": "https://www.scandichotels.com/fi/hotellit/scandic-vaasa",
         "check_date": "2025-09-09"
       }
     },
@@ -738,7 +726,7 @@
         "tourism": "camp_site",
         "opening_hours": "Mo-Su 09:00-21:00",
         "tents": "yes",
-        "phone": "+358 (0)50 468 4822",
+        "phone": "+358 50 4684822",
         "website": "https://www.aminnestugby.fi/sv/"
       }
     },
@@ -783,6 +771,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.2871932,
+          63.2021331
+        ]
+      },
+      "properties": {
+        "id": 14232522745,
+        "osm_type": "node",
+        "name": "Lillstugans Gästhem",
+        "tourism": "guest_house",
+        "website": "https://lillstugans.traveleto.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6237938,
+          63.0939467
+        ]
+      },
+      "properties": {
+        "id": 14516262591,
+        "osm_type": "node",
+        "name": "AinaBnB",
+        "tourism": "apartment",
+        "website": "https://ainabnb.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.5728829,
           63.1007935
         ]
@@ -799,8 +821,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.3623591,
-          62.263384
+          21.3623141,
+          62.2634174
         ]
       },
       "properties": {
@@ -808,22 +830,9 @@
         "osm_type": "way",
         "name": "Pukinsaari-Bockholmen Camping",
         "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.5890415,
-          63.0882994
-        ]
-      },
-      "properties": {
-        "id": 88148339,
-        "osm_type": "way",
-        "tourism": "hotel"
+        "tents": "yes",
+        "phone": "+358505273356",
+        "website": "https://www.pukinsaaricamping.fi/fi"
       }
     },
     {
@@ -968,6 +977,141 @@
         "name": "Hotel Alma",
         "tourism": "hotel",
         "website": "https://www.hotelleila.fi/hotelalma/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3611263,
+          62.2628419
+        ]
+      },
+      "properties": {
+        "id": 660476509,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3611667,
+          62.262953
+        ]
+      },
+      "properties": {
+        "id": 660476511,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3612125,
+          62.2630566
+        ]
+      },
+      "properties": {
+        "id": 660476512,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3612439,
+          62.2631601
+        ]
+      },
+      "properties": {
+        "id": 660476513,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3634499,
+          62.2637047
+        ]
+      },
+      "properties": {
+        "id": 660476518,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3612753,
+          62.26326
+        ]
+      },
+      "properties": {
+        "id": 660476520,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.361309,
+          62.2633631
+        ]
+      },
+      "properties": {
+        "id": 660476521,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.361345,
+          62.2634593
+        ]
+      },
+      "properties": {
+        "id": 660476522,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3614199,
+          62.2635825
+        ]
+      },
+      "properties": {
+        "id": 660476523,
+        "osm_type": "way",
+        "tourism": "chalet"
       }
     },
     {
@@ -1125,6 +1269,7 @@
       "properties": {
         "id": 1053686630,
         "osm_type": "way",
+        "name": "Mariestrandens Camping",
         "tourism": "camp_site"
       }
     },
@@ -1227,6 +1372,173 @@
         "tourism": "apartment",
         "phone": "+358 41 5036072",
         "website": "https://www.bblapvaartti.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3691041,
+          63.4610678
+        ]
+      },
+      "properties": {
+        "id": 1535180133,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3677356,
+          63.4612173
+        ]
+      },
+      "properties": {
+        "id": 1535180134,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3670086,
+          63.4612986
+        ]
+      },
+      "properties": {
+        "id": 1535180135,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3683257,
+          63.4614316
+        ]
+      },
+      "properties": {
+        "id": 1535180902,
+        "osm_type": "way",
+        "name": "Glasbruket",
+        "tourism": "chalet",
+        "website": "https://www.glasbruket.fi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3626692,
+          62.2638229
+        ]
+      },
+      "properties": {
+        "id": 1539196362,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3627004,
+          62.263902
+        ]
+      },
+      "properties": {
+        "id": 1539196363,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.362788,
+          62.2639697
+        ]
+      },
+      "properties": {
+        "id": 1539196364,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3626506,
+          62.2639979
+        ]
+      },
+      "properties": {
+        "id": 1539196365,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3626257,
+          62.2640783
+        ]
+      },
+      "properties": {
+        "id": 1539196366,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3626824,
+          62.2641802
+        ]
+      },
+      "properties": {
+        "id": 1539196367,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3630505,
+          62.2631025
+        ]
+      },
+      "properties": {
+        "id": 1539196368,
+        "osm_type": "way",
+        "tourism": "chalet"
       }
     }
   ]

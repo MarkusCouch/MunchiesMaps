@@ -345,25 +345,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.8301902,
-          43.5679589
-        ]
-      },
-      "properties": {
-        "id": 6660446854,
-        "osm_type": "node",
-        "name": "Hesburger",
-        "brand": "Hesburger",
-        "brand:wikidata": "Q1276832",
-        "cuisine": "burger",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.8312065,
           43.5650702
         ]
@@ -505,6 +486,146 @@
       "properties": {
         "id": 12816800386,
         "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8297677,
+          43.5786315
+        ]
+      },
+      "properties": {
+        "id": 13808272631,
+        "osm_type": "node",
+        "name": "1 minute",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8297283,
+          43.5785936
+        ]
+      },
+      "properties": {
+        "id": 13808272632,
+        "osm_type": "node",
+        "name": "Mercin",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.829681,
+          43.5785479
+        ]
+      },
+      "properties": {
+        "id": 13808272633,
+        "osm_type": "node",
+        "name": "La Pizza",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8296219,
+          43.5785757
+        ]
+      },
+      "properties": {
+        "id": 13808272634,
+        "osm_type": "node",
+        "name": "Milk Bar",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.829529,
+          43.5786193
+        ]
+      },
+      "properties": {
+        "id": 13808272635,
+        "osm_type": "node",
+        "name": "Hesburger",
+        "brand": "Hesburger",
+        "opening_hours": "Su-Th 09:00-21:00; Fr-Sa 09:00-22:00",
+        "phone": "+359 87 636 6005",
+        "website": "https://hesburger.bg",
+        "brand:wikidata": "Q1276832",
+        "cuisine": "burger",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3342028,
+          43.4361786
+        ]
+      },
+      "properties": {
+        "id": 14017360230,
+        "osm_type": "node",
+        "name": "La Pizza",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3352074,
+          43.434039
+        ]
+      },
+      "properties": {
+        "id": 14106826176,
+        "osm_type": "node",
+        "name": "Doner house",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1590181,
+          43.4280919
+        ]
+      },
+      "properties": {
+        "id": 14292879682,
+        "osm_type": "node",
+        "name": "GO Grill",
+        "brand": "GO Grill",
+        "brand:wikidata": "Q137165486",
         "chain": "unknown"
       }
     },

@@ -23,21 +23,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3627788,
-          46.9307057
-        ]
-      },
-      "properties": {
-        "id": 1968304317,
-        "osm_type": "node",
-        "name": "Winmarkt"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.5059797,
           46.838878
         ]
@@ -53,8 +38,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9285013,
-          46.9255844
+          26.9282157,
+          46.9255476
         ]
       },
       "properties": {
@@ -148,20 +133,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9211303,
-          46.9355211
-        ]
-      },
-      "properties": {
-        "id": 4355233191,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.3709545,
           46.9277641
         ]
@@ -240,8 +211,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9334875,
-          46.9224644
+          26.9336209,
+          46.9224733
         ]
       },
       "properties": {
@@ -272,8 +243,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9234161,
-          46.9378174
+          26.9233887,
+          46.9376922
         ]
       },
       "properties": {
@@ -288,8 +259,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3135501,
-          47.215584
+          26.3135908,
+          47.2154831
         ]
       },
       "properties": {
@@ -395,7 +366,7 @@
         "id": 8711945964,
         "osm_type": "node",
         "name": "PENNY",
-        "brand": "PENNY",
+        "brand": "Penny",
         "opening_hours": "Mo-Sa 07:30-22:00; Su 08:00-20:00"
       }
     },
@@ -539,8 +510,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9274394,
-          46.9299124
+          26.9275668,
+          46.9300864
         ]
       },
       "properties": {
@@ -573,8 +544,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9340053,
-          46.9251007
+          26.9340221,
+          46.9250827
         ]
       },
       "properties": {
@@ -673,13 +644,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9094323,
-          46.8047271
+          25.9093826,
+          46.8046539
         ]
       },
       "properties": {
         "id": 9162905071,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "DAY Market"
       }
     },
     {
@@ -800,21 +772,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4159202,
-          46.9012546
-        ]
-      },
-      "properties": {
-        "id": 13265440018,
-        "osm_type": "node",
-        "name": "Action"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.0074735,
           46.9708018
         ]
@@ -861,8 +818,224 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9231769,
-          46.9167158
+          26.5179028,
+          47.1812304
+        ]
+      },
+      "properties": {
+        "id": 13928973902,
+        "osm_type": "node",
+        "name": "Isomar Supermarket"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5041232,
+          46.8406488
+        ]
+      },
+      "properties": {
+        "id": 14098494497,
+        "osm_type": "node",
+        "name": "Penny",
+        "brand": "Penny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3621354,
+          46.9281287
+        ]
+      },
+      "properties": {
+        "id": 14103258402,
+        "osm_type": "node",
+        "name": "Super Mercato"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9225459,
+          46.9234827
+        ]
+      },
+      "properties": {
+        "id": 14335978163,
+        "osm_type": "node",
+        "name": "Carrefour",
+        "brand": "Carrefour",
+        "opening_hours": "Mo-Sa 07:00-22:00; Su 07:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9216284,
+          46.9208818
+        ]
+      },
+      "properties": {
+        "id": 14371181629,
+        "osm_type": "node",
+        "name": "Penny",
+        "brand": "Penny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8649588,
+          46.9017701
+        ]
+      },
+      "properties": {
+        "id": 14468753444,
+        "osm_type": "node",
+        "name": "Market Eva",
+        "opening_hours": "06:00-22:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9877706,
+          46.8688725
+        ]
+      },
+      "properties": {
+        "id": 14468986384,
+        "osm_type": "node",
+        "name": "Market Eva",
+        "opening_hours": "06:00-22:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5490282,
+          47.2313949
+        ]
+      },
+      "properties": {
+        "id": 14504217703,
+        "osm_type": "node",
+        "name": "Market Mareta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5133288,
+          47.2556652
+        ]
+      },
+      "properties": {
+        "id": 14504217775,
+        "osm_type": "node",
+        "name": "Market Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5535245,
+          47.2238696
+        ]
+      },
+      "properties": {
+        "id": 14504217790,
+        "osm_type": "node",
+        "name": "Magazin mixt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5373278,
+          47.234996
+        ]
+      },
+      "properties": {
+        "id": 14504227561,
+        "osm_type": "node",
+        "name": "Depozit ceriale"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.504931,
+          47.2289069
+        ]
+      },
+      "properties": {
+        "id": 14504227646,
+        "osm_type": "node",
+        "name": "Mini market miron"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5005443,
+          47.228908
+        ]
+      },
+      "properties": {
+        "id": 14504227648,
+        "osm_type": "node",
+        "name": "Market plăieșu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5007429,
+          47.2320772
+        ]
+      },
+      "properties": {
+        "id": 14504227655,
+        "osm_type": "node",
+        "name": "market bar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.923437,
+          46.9161766
         ]
       },
       "properties": {
@@ -1008,8 +1181,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9446364,
-          46.9252008
+          26.9446984,
+          46.92518
         ]
       },
       "properties": {
@@ -1104,8 +1277,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.0860033,
-          46.9108914
+          26.0860212,
+          46.9109511
         ]
       },
       "properties": {
@@ -1130,21 +1303,6 @@
         "name": "Kaufland",
         "brand": "Kaufland",
         "opening_hours": "Mo-Sa 07:00-21:30; Su 08:00-19:30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.0366207,
-          47.0622194
-        ]
-      },
-      "properties": {
-        "id": 1060412927,
-        "osm_type": "way",
-        "name": "La 2 Pași"
       }
     },
     {
@@ -1184,21 +1342,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3181634,
-          47.1423216
-        ]
-      },
-      "properties": {
-        "id": 1161451506,
-        "osm_type": "way",
-        "name": "La 2 Pasi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.4174219,
           47.0290192
         ]
@@ -1206,8 +1349,8 @@
       "properties": {
         "id": 1214872870,
         "osm_type": "way",
-        "name": "PENNY",
-        "brand": "PENNY"
+        "name": "Profi Loco",
+        "brand": "Profi"
       }
     },
     {
@@ -1215,8 +1358,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9328898,
-          46.937201
+          26.9329678,
+          46.9371962
         ]
       },
       "properties": {
@@ -1263,40 +1406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4175449,
-          46.9005625
-        ]
-      },
-      "properties": {
-        "id": 1445811296,
-        "osm_type": "way",
-        "name": "Lidl",
-        "brand": "Lidl"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.4151303,
-          46.901961
-        ]
-      },
-      "properties": {
-        "id": 1445811297,
-        "osm_type": "way",
-        "name": "Auchan",
-        "brand": "Auchan"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.9453756,
-          46.924502
+          26.9454131,
+          46.9245002
         ]
       },
       "properties": {
@@ -1304,6 +1415,35 @@
         "osm_type": "way",
         "name": "Lidl",
         "brand": "Lidl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9878407,
+          46.8688075
+        ]
+      },
+      "properties": {
+        "id": 1591854293,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5357143,
+          47.2352654
+        ]
+      },
+      "properties": {
+        "id": 1595795518,
+        "osm_type": "way",
+        "name": "Market Trazan"
       }
     }
   ]

@@ -41,25 +41,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.8715023,
-          60.7018251
-        ]
-      },
-      "properties": {
-        "id": 316073029,
-        "osm_type": "node",
-        "name": "Kaksvetisen kota",
-        "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          23.8915177,
-          60.6990949
+          23.8915207,
+          60.6991187
         ]
       },
       "properties": {
@@ -108,8 +91,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.7679381,
-          60.735253
+          24.7680171,
+          60.7351668
         ]
       },
       "properties": {
@@ -225,23 +208,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.6219969,
-          60.8117316
-        ]
-      },
-      "properties": {
-        "id": 1844330397,
-        "osm_type": "node",
-        "name": "Hotelli Maakunta",
-        "tourism": "hotel",
-        "website": "https://www.hotellimaakunta.fi/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.6045769,
           61.1946093
         ]
@@ -269,43 +235,6 @@
         "name": "Wanhan raitin kievari",
         "tourism": "guest_house",
         "website": "https://www.ravintolakievari.fi/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          23.8139793,
-          60.7926963
-        ]
-      },
-      "properties": {
-        "id": 2948998645,
-        "osm_type": "node",
-        "name": "Venesillan leirintäalue",
-        "tourism": "caravan_site",
-        "tents": "yes",
-        "phone": "+358 40 775 4360",
-        "website": "https://www.venesiltaleirinta.fi/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.8189774,
-          60.8317173
-        ]
-      },
-      "properties": {
-        "id": 3119212381,
-        "osm_type": "node",
-        "name": "SFC Vantaan Talli",
-        "tourism": "camp_site",
-        "phone": "+358 50 522 3902",
-        "website": "http://www.sfc-vantaa.fi/index.html"
       }
     },
     {
@@ -528,7 +457,8 @@
         "osm_type": "node",
         "name": "Hotelli Vanajanlinna",
         "tourism": "hotel",
-        "website": "https://www.vanajanlinna.fi/"
+        "website": "https://www.vanajanlinna.fi/",
+        "check_date": "2026-06-03"
       }
     },
     {
@@ -566,24 +496,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.1710247,
-          60.7358291
-        ]
-      },
-      "properties": {
-        "id": 9114090797,
-        "osm_type": "node",
-        "name": "Camping Laakasalo",
-        "tourism": "caravan_site",
-        "tents": "yes",
-        "website": "http://www.campinglaakasalo.fi/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.6925884,
           60.8391668
         ]
@@ -592,7 +504,8 @@
         "id": 9114090798,
         "osm_type": "node",
         "name": "SFC Hämeenhelmi",
-        "tourism": "caravan_site",
+        "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+358400898792",
         "website": "https://hameenhelmi.com/"
       }
@@ -770,7 +683,8 @@
         "osm_type": "node",
         "name": "Erävismaja",
         "tourism": "camp_site",
-        "website": "https://www.klev.fi/GalleriaMaja/",
+        "tents": "no",
+        "website": "https://klev.fi/kuvagalleria.php",
         "check_date": "2023-08-12"
       }
     },
@@ -1051,6 +965,74 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.8724245,
+          60.7015701
+        ]
+      },
+      "properties": {
+        "id": 14015479149,
+        "osm_type": "node",
+        "name": "Kaksvetisen telttailualue",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8723358,
+          60.7014151
+        ]
+      },
+      "properties": {
+        "id": 14114869675,
+        "osm_type": "node",
+        "name": "Kaksvetisen telttailualue",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.363182,
+          61.1414341
+        ]
+      },
+      "properties": {
+        "id": 14238880019,
+        "osm_type": "node",
+        "name": "Hattulan RantaTalot",
+        "tourism": "chalet",
+        "phone": "+358 41 3119441",
+        "website": "https://www.rantatalot.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7602362,
+          60.8197107
+        ]
+      },
+      "properties": {
+        "id": 14380620421,
+        "osm_type": "node",
+        "tourism": "apartment",
+        "website": "https://www.airbnb.fi/rooms/578118990137931399"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.789502,
           60.7239292
         ]
@@ -1105,8 +1087,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.0209329,
-          61.2164695
+          25.0209282,
+          61.2164889
         ]
       },
       "properties": {
@@ -1147,7 +1129,7 @@
         "osm_type": "way",
         "name": "Räyskälän Motelli",
         "tourism": "motel",
-        "phone": "0400921260",
+        "phone": "+358400921260",
         "website": "https://www.rayskala.fi/palvelut/majoitus/"
       }
     },
@@ -1163,6 +1145,7 @@
       "properties": {
         "id": 260271534,
         "osm_type": "way",
+        "name": "Räyskälän Suuri Huvila",
         "tourism": "chalet",
         "phone": "+358 20 7300 888",
         "website": "https://www.peaceandprivacy.travel/property/rayskala-grand-villa/",
@@ -1214,7 +1197,7 @@
         "osm_type": "way",
         "name": "Tervakosken Tervaniemi",
         "tourism": "guest_house",
-        "phone": "050 404 7718",
+        "phone": "+358 50 4047718",
         "website": "https://www.tervaniemi.fi/fi/etusivu/"
       }
     },
@@ -1239,24 +1222,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.8193511,
-          60.8321748
-        ]
-      },
-      "properties": {
-        "id": 369378366,
-        "osm_type": "way",
-        "name": "Caravan Storage Area",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.0197408,
-          61.215874
+          25.0197252,
+          61.2158771
         ]
       },
       "properties": {
@@ -1317,6 +1284,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.8895949,
+          60.697426
+        ]
+      },
+      "properties": {
+        "id": 533140873,
+        "osm_type": "way",
+        "name": "Peukaloisen vuokratupa",
+        "tourism": "chalet",
+        "website": "https://www.eraluvat.fi/kohteet/peukaloinen-1096"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.841411,
+          60.6810593
+        ]
+      },
+      "properties": {
+        "id": 533367635,
+        "osm_type": "way",
+        "name": "Hyypiö vuokratupa",
+        "tourism": "chalet",
+        "phone": "+358 20 692 424",
+        "website": "https://www.luontoon.fi/fi/palvelut/hyypio-vuokratupa-vuokratupa-822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.4527361,
           61.0229777
         ]
@@ -1369,6 +1371,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.6219756,
+          60.8117293
+        ]
+      },
+      "properties": {
+        "id": 716832170,
+        "osm_type": "way",
+        "name": "Hotelli Maakunta",
+        "tourism": "hotel",
+        "phone": "+358 40 417 4001",
+        "website": "https://www.hotellimaakunta.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.8184979,
           60.8313227
         ]
@@ -1376,8 +1396,12 @@
       "properties": {
         "id": 729438594,
         "osm_type": "way",
-        "name": "SFC Vantaan Talli ry",
-        "tourism": "caravan_site"
+        "name": "SFC Vantaan Talli",
+        "tourism": "caravan_site",
+        "opening_hours": "24/7",
+        "tents": "yes",
+        "phone": "+358 50 522 3902",
+        "website": "https://sfc-vantaa.fi/"
       }
     },
     {
@@ -1395,7 +1419,7 @@
         "name": "Taika Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+358 8028599",
+        "phone": "+358 50 3609647",
         "website": "https://www.taikacamping.fi"
       }
     },
@@ -1426,6 +1450,7 @@
       "properties": {
         "id": 1082674136,
         "osm_type": "way",
+        "name": "Hirvijärven leirikeskus",
         "tourism": "camp_site"
       }
     },
@@ -1473,6 +1498,7 @@
         "osm_type": "way",
         "name": "Jalavaniemi",
         "tourism": "camp_site",
+        "phone": "+358505120718",
         "website": "https://jalavaniemi.fi/"
       }
     },
@@ -1490,6 +1516,74 @@
         "osm_type": "way",
         "name": "Hämeensaaren matkaparkki",
         "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7358796,
+          60.8558326
+        ]
+      },
+      "properties": {
+        "id": 1497404710,
+        "osm_type": "way",
+        "name": "Lähdekallion Huvila",
+        "tourism": "chalet",
+        "website": "https://www.evonluonto.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7759151,
+          60.8171984
+        ]
+      },
+      "properties": {
+        "id": 1535693566,
+        "osm_type": "way",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0330564,
+          60.7774585
+        ]
+      },
+      "properties": {
+        "id": 1547421604,
+        "osm_type": "way",
+        "name": "SFC Majamäki",
+        "tourism": "caravan_site",
+        "website": "https://www.sfcforssa.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8137836,
+          60.7929389
+        ]
+      },
+      "properties": {
+        "id": 1554751874,
+        "osm_type": "way",
+        "name": "Venesillan leirintäalue",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+358 50 555 1996",
+        "website": "https://www.venesiltacamping.com/"
       }
     }
   ]

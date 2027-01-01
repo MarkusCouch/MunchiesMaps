@@ -177,6 +177,24 @@
         "osm_type": "way",
         "shelter_type": "weather_shelter"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6619686,
+          38.5441952
+        ]
+      },
+      "properties": {
+        "id": 1524881789,
+        "osm_type": "way",
+        "access": "yes",
+        "shelter_type": "basic_hut",
+        "bench": "yes",
+        "fee": "no"
+      }
     }
   ]
 }

@@ -409,22 +409,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.9388669,
-          47.0548597
-        ]
-      },
-      "properties": {
-        "id": 10216055085,
-        "osm_type": "node",
-        "name": "apa potabila",
-        "operator": "CAO"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.2161435,
           47.1609664
         ]
@@ -489,20 +473,6 @@
       },
       "properties": {
         "id": 11114997467,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.3261018,
-          46.9723629
-        ]
-      },
-      "properties": {
-        "id": 11299984936,
         "osm_type": "node"
       }
     },
@@ -1333,22 +1303,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.9414548,
-          47.0534633
-        ]
-      },
-      "properties": {
-        "id": 13100409908,
-        "osm_type": "node",
-        "name": "apa potabila",
-        "operator": "CAO"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           21.9461329,
           47.0506222
         ]
@@ -1608,6 +1562,23 @@
       "properties": {
         "id": 13701136421,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.0954765,
+          47.2203938
+        ]
+      },
+      "properties": {
+        "id": 14219130747,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "indoor": "no"
       }
     }
   ]

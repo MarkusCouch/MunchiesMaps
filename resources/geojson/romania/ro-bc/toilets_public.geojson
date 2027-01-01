@@ -166,6 +166,81 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.4619228,
+          46.1607176
+        ]
+      },
+      "properties": {
+        "id": 14109481205,
+        "osm_type": "node",
+        "name": "WC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9300375,
+          46.5106904
+        ]
+      },
+      "properties": {
+        "id": 14214449008,
+        "osm_type": "node",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9284987,
+          46.5095195
+        ]
+      },
+      "properties": {
+        "id": 14214449014,
+        "osm_type": "node",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9219897,
+          46.5630305
+        ]
+      },
+      "properties": {
+        "id": 14401743113,
+        "osm_type": "node",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8950729,
+          46.5657808
+        ]
+      },
+      "properties": {
+        "id": 14402235800,
+        "osm_type": "node",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.9125006,
           46.5649745
         ]
@@ -217,6 +292,51 @@
         "osm_type": "way",
         "name": "WC gară",
         "opening_hours": "sunrise-sunset",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9392052,
+          46.4040432
+        ]
+      },
+      "properties": {
+        "id": 1551440573,
+        "osm_type": "way",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9104956,
+          46.4131107
+        ]
+      },
+      "properties": {
+        "id": 1551900942,
+        "osm_type": "way",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9095471,
+          46.5830189
+        ]
+      },
+      "properties": {
+        "id": 1563122701,
+        "osm_type": "way",
         "access": "yes"
       }
     }

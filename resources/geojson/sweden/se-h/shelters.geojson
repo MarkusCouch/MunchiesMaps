@@ -366,7 +366,7 @@
         "id": 6268026512,
         "osm_type": "node",
         "shelter_type": "lean_to",
-        "bench": "no",
+        "bench": "yes",
         "url": "https://vindskyddskartan.se/en/places/3270/Hors%C3%B6%252FV%C3%A4rsn%C3%A4s%20V%C3%A4st"
       }
     },
@@ -619,8 +619,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8545965,
-          57.7477048
+          15.8549172,
+          57.7475802
         ]
       },
       "properties": {
@@ -1472,6 +1472,66 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.8621164,
+          57.7391307
+        ]
+      },
+      "properties": {
+        "id": 14058625314,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8743196,
+          57.7443453
+        ]
+      },
+      "properties": {
+        "id": 14058665997,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7246873,
+          57.4698829
+        ]
+      },
+      "properties": {
+        "id": 14066983649,
+        "osm_type": "node",
+        "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6088053,
+          57.412919
+        ]
+      },
+      "properties": {
+        "id": 14077559890,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.3730426,
           56.4712714
         ]
@@ -1582,8 +1642,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.6018707,
-          57.5143935
+          16.6019092,
+          57.5143475
         ]
       },
       "properties": {

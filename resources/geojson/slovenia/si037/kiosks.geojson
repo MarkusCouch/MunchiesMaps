@@ -202,6 +202,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.1537155,
+          45.8157446
+        ]
+      },
+      "properties": {
+        "id": 14225797201,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.1874562,
           45.5789422
         ]
@@ -210,7 +224,7 @@
         "id": 328468963,
         "osm_type": "way",
         "name": "Tuš market Črnomelj",
-        "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-13:00"
+        "opening_hours": "Mo-Sa 0800-20:00; Su, PH off"
       }
     },
     {
@@ -235,8 +249,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.9341114,
-          45.8333893
+          14.9341117,
+          45.8333982
         ]
       },
       "properties": {
@@ -250,8 +264,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.0194804,
-          45.9066756
+          15.0194839,
+          45.9066749
         ]
       },
       "properties": {
@@ -280,8 +294,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1821528,
-          45.7996569
+          15.1821349,
+          45.7996572
         ]
       },
       "properties": {
@@ -296,7 +310,7 @@
         "type": "Point",
         "coordinates": [
           15.3405037,
-          45.8433003
+          45.8432972
         ]
       },
       "properties": {
@@ -405,8 +419,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1931803,
-          45.5708853
+          15.1932469,
+          45.5708996
         ]
       },
       "properties": {
@@ -442,7 +456,8 @@
         "id": 1093599403,
         "osm_type": "way",
         "name": "Mercator",
-        "opening_hours": "Mo-Fr 07:00-19:00; Sa 07:00-15:00; Su 07:30-12:00"
+        "brand": "Mercator",
+        "opening_hours": "Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su, PH off"
       }
     },
     {
@@ -465,8 +480,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.073717,
-          45.7827149
+          15.0737202,
+          45.7827138
         ]
       },
       "properties": {

@@ -65,7 +65,8 @@
         "name": "Radisson Blu Scandinavia",
         "tourism": "hotel",
         "phone": "+46 31 758 50 00",
-        "website": "http://www.radissonblu.se/hotell-goteborg"
+        "website": "https://www.radissonhotels.com/sv-se/hotell/radisson-blu-gothenburg-scandinavia",
+        "check_date": "2026-05-31"
       }
     },
     {
@@ -133,7 +134,10 @@
         "id": 285734366,
         "osm_type": "node",
         "name": "Scandic Europa",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "phone": "+46 31 7516500",
+        "website": "https://www.scandichotels.com/sv/hotell/scandic-europa",
+        "check_date": "2026-05-31"
       }
     },
     {
@@ -186,7 +190,7 @@
         "osm_type": "node",
         "name": "Stenungsbaden",
         "tourism": "hotel",
-        "check_date": "2024-05-18"
+        "check_date": "2026-11-07"
       }
     },
     {
@@ -203,7 +207,7 @@
         "osm_type": "node",
         "name": "Wauglen Kynnefjäll",
         "tourism": "hostel",
-        "phone": "+46 70-692 11 88",
+        "phone": "+46 70 692 11 88",
         "website": "http://www.wauglen.se/"
       }
     },
@@ -221,7 +225,7 @@
         "osm_type": "node",
         "name": "Tanumstrand",
         "tourism": "hotel",
-        "contact:phone": "+46 525-190 00",
+        "contact:phone": "+46 525 190 00",
         "contact:website": "https://www.tanumstrand.se/"
       }
     },
@@ -254,7 +258,8 @@
         "id": 314445376,
         "osm_type": "node",
         "name": "Skara Stadshotell",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-09-05"
       }
     },
     {
@@ -347,23 +352,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.2571046,
-          58.3921573
-        ]
-      },
-      "properties": {
-        "id": 431825340,
-        "osm_type": "node",
-        "name": "Solvik Camping och Stugby",
-        "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.4627035,
           57.7070811
         ]
@@ -410,24 +398,7 @@
         "tourism": "camp_site",
         "opening_hours": "Jan-Dec",
         "tents": "yes",
-        "phone": "+46 500-47 16 33"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.50075,
-          58.5453
-        ]
-      },
-      "properties": {
-        "id": 431825499,
-        "osm_type": "node",
-        "name": "Karlsborgs Camping",
-        "tourism": "camp_site",
-        "tents": "yes"
+        "phone": "+46 500 47 16 33"
       }
     },
     {
@@ -562,7 +533,7 @@
         "tourism": "hotel",
         "contact:phone": "+46 33 7858200",
         "contact:website": "https://www.scandichotels.se/",
-        "check_date": "2023-07-22"
+        "check_date": "2026-11-21"
       }
     },
     {
@@ -578,7 +549,8 @@
         "id": 446014982,
         "osm_type": "node",
         "name": "Best Western Hotell Borås",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-11-07"
       }
     },
     {
@@ -627,38 +599,6 @@
         "osm_type": "node",
         "name": "Park hotell",
         "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.4012642,
-          58.4298101
-        ]
-      },
-      "properties": {
-        "id": 457511246,
-        "osm_type": "node",
-        "name": "Breviks Camping",
-        "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.403636,
-          58.4293159
-        ]
-      },
-      "properties": {
-        "id": 457511247,
-        "osm_type": "node",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -726,7 +666,7 @@
         "osm_type": "node",
         "name": "Hotel Örgryte",
         "tourism": "hotel",
-        "contact:phone": "+46-31-7078900",
+        "contact:phone": "+46 31 707 89 00",
         "contact:website": "http://www.hotelorgryte.se",
         "check_date": "2024-06-12"
       }
@@ -794,7 +734,7 @@
         "osm_type": "node",
         "name": "Slottsskogens Vandrahem & Hotell",
         "tourism": "hostel",
-        "contact:phone": "+46 31-42 65 20",
+        "contact:phone": "+46 31 42 65 20",
         "contact:website": "www.sov.nu"
       }
     },
@@ -829,22 +769,6 @@
         "name": "Scandic Billingen",
         "tourism": "hotel",
         "check_date": "2024-08-08"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.7893626,
-          57.6071164
-        ]
-      },
-      "properties": {
-        "id": 606936074,
-        "osm_type": "node",
-        "name": "Pensionat Styrsö Skäret",
-        "tourism": "hotel"
       }
     },
     {
@@ -894,7 +818,7 @@
         "name": "Göteborgs Vandrarhem",
         "tourism": "hostel",
         "opening_hours": "Mo-Fr 08:00-16:00",
-        "contact:phone": "+4631-401050",
+        "contact:phone": "+46 31 40 10 50",
         "contact:website": "http://www.goteborgsvandrarhem.se/",
         "check_date": "2026-02-03"
       }
@@ -930,7 +854,8 @@
         "id": 670439672,
         "osm_type": "node",
         "name": "Grand Hotel",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-04"
       }
     },
     {
@@ -963,8 +888,8 @@
         "osm_type": "node",
         "name": "Quality Hotel Waterfront",
         "tourism": "hotel",
-        "contact:phone": "+46-31-720 22 20",
-        "check_date": "2024-05-31"
+        "contact:phone": "+46 31 720 22 20",
+        "check_date": "2026-06-17"
       }
     },
     {
@@ -1134,7 +1059,7 @@
         "osm_type": "node",
         "name": "Öhns gård",
         "tourism": "hostel",
-        "phone": "+46 500-44 13 17",
+        "phone": "+46 500 44 13 17",
         "website": "http://www.ohnsgard.se/"
       }
     },
@@ -1267,7 +1192,7 @@
         "osm_type": "node",
         "name": "City Lägenhetshotell",
         "tourism": "hotel",
-        "contact:phone": "+46-31-401911"
+        "contact:phone": "+46 31 40 19 11"
       }
     },
     {
@@ -1336,8 +1261,9 @@
         "osm_type": "node",
         "name": "Hotell Barken Viking",
         "tourism": "hotel",
-        "contact:phone": "+46 03 163 5800",
-        "contact:website": "http://www.barkenviking.com/"
+        "contact:phone": "+46 31 63 58 00",
+        "contact:website": "https://www.dialoghotels.se/sv/hotell/hotell-barken-viking",
+        "check_date": "2026-05-31"
       }
     },
     {
@@ -1377,8 +1303,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.4166415,
-          57.819895
+          12.4167055,
+          57.8199181
         ]
       },
       "properties": {
@@ -1536,7 +1462,8 @@
         "osm_type": "node",
         "name": "Apple Hotel",
         "tourism": "hotel",
-        "contact:phone": "+46-31-251100"
+        "contact:phone": "+46 31 25 11 00",
+        "website": "https://www.applehotel.se"
       }
     },
     {
@@ -1588,7 +1515,7 @@
         "osm_type": "node",
         "name": "Aprikosen B&B",
         "tourism": "guest_house",
-        "contact:phone": "+46-31-141 40 50",
+        "contact:phone": "+46 31 141 40 50",
         "contact:website": "http://www.aprikosenbab.se/"
       }
     },
@@ -1656,7 +1583,7 @@
         "osm_type": "node",
         "name": "Grebbestads vandrarheim & minihotell",
         "tourism": "hostel",
-        "contact:phone": "+46-525 61414",
+        "contact:phone": "+46 525 614 14",
         "contact:website": "http://www.grebbestadsvandrarhem.se/sv/"
       }
     },
@@ -1673,7 +1600,7 @@
         "id": 1592334757,
         "osm_type": "node",
         "tourism": "hostel",
-        "contact:phone": "+46 524-28 236",
+        "contact:phone": "+46 524 282 36",
         "contact:website": "http://naturbruk.nu/sv/Startsida/Skolorna/Dingle/Om-skolan2/Vandrarhemmet/"
       }
     },
@@ -1710,7 +1637,8 @@
         "name": "Surfviken",
         "tourism": "hotel",
         "contact:phone": "+46 303 82120",
-        "contact:website": "https://surfviken.se/"
+        "contact:website": "https://surfviken.se/",
+        "check_date": "2026-09-06"
       }
     },
     {
@@ -1742,7 +1670,7 @@
         "osm_type": "node",
         "name": "Läckö Strand",
         "tourism": "hostel",
-        "phone": "+46 510-100 47",
+        "phone": "+46 510 100 47",
         "website": "https://www.lackostrand.se/"
       }
     },
@@ -1794,7 +1722,7 @@
         "osm_type": "node",
         "name": "Hotel Riverside",
         "tourism": "hotel",
-        "contact:phone": "+46 522-331 30",
+        "contact:phone": "+46 522 331 30",
         "website": "https://hotelriverside.nu/"
       }
     },
@@ -1829,7 +1757,7 @@
         "osm_type": "node",
         "name": "Quality Hotel 11",
         "tourism": "hotel",
-        "contact:phone": "+46-317791111",
+        "contact:phone": "+46 31 779 11 11",
         "contact:website": "http://www.choicehotels.no/choice/en/goteborg-hotel-quality-se032-en"
       }
     },
@@ -1847,7 +1775,7 @@
         "osm_type": "node",
         "name": "Vandrarhem Kalv",
         "tourism": "guest_house",
-        "contact:phone": "+46-(0)325-51000"
+        "contact:phone": "+46 325 510 00"
       }
     },
     {
@@ -1880,7 +1808,7 @@
         "osm_type": "node",
         "name": "Charlottenlund Vandrarhem",
         "tourism": "hostel",
-        "contact:phone": "+46 (0)525-10080",
+        "contact:phone": "+46 525 100 80",
         "contact:website": "https://www.vastsverige.com/tanum/b/222890/Charlottenlund-Grebbestad"
       }
     },
@@ -2000,7 +1928,7 @@
         "tourism": "hostel",
         "phone": "+46 762 881748",
         "website": "https://www.hunnebergsgard.com/",
-        "check_date": "2023-06-11"
+        "check_date": "2026-09-03"
       }
     },
     {
@@ -2117,7 +2045,7 @@
         "osm_type": "node",
         "name": "Linné Hostel",
         "tourism": "hostel",
-        "contact:phone": "+46 (0)31 10 10 60",
+        "contact:phone": "+46 31 10 10 60",
         "contact:website": "http://www.linnehostel.com"
       }
     },
@@ -2241,15 +2169,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.9745062,
-          57.6984833
+          11.9744986,
+          57.6985246
         ]
       },
       "properties": {
         "id": 1932729472,
         "osm_type": "node",
         "name": "Hotell Maria Eriksson",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "website": "https://mariaeriksson.hotellgoeteborg.com/sv/"
       }
     },
     {
@@ -2283,7 +2212,7 @@
         "osm_type": "node",
         "name": "Emmas Kök & Boende",
         "tourism": "hostel",
-        "contact:phone": "+46304-21175",
+        "contact:phone": "+46 304 211 75",
         "contact:website": "http://www.cafeemma.com"
       }
     },
@@ -2343,8 +2272,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.9718646,
-          57.705927
+          11.97189,
+          57.7059552
         ]
       },
       "properties": {
@@ -2437,7 +2366,7 @@
         "osm_type": "node",
         "name": "Hällestrand Resort",
         "tourism": "chalet",
-        "contact:phone": "+46 526-10 09 5"
+        "contact:phone": "+46 526 100 95"
       }
     },
     {
@@ -2558,7 +2487,7 @@
         "osm_type": "node",
         "name": "Trädhushotell Islanna",
         "tourism": "hotel",
-        "phone": "+46-515-720384"
+        "phone": "+46 515 72 03 84"
       }
     },
     {
@@ -2594,22 +2523,6 @@
         "name": "Hotell Göta Avenyn",
         "tourism": "hotel",
         "website": "http://cityhotelgbg.se/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.3031834,
-          58.3099182
-        ]
-      },
-      "properties": {
-        "id": 2736623554,
-        "osm_type": "node",
-        "name": "Hjo Camping",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -2710,7 +2623,7 @@
         "osm_type": "node",
         "name": "Stora Hotellet",
         "tourism": "hotel",
-        "contact:phone": "+46 (0)525-76 50 20",
+        "contact:phone": "+46 525 76 50 20",
         "website": "https://shfjallbacka.se/",
         "contact:website": "http://www.storahotellet-fjallbacka.se/"
       }
@@ -2746,7 +2659,7 @@
         "osm_type": "node",
         "name": "Ållebergs cafe & restaurang",
         "tourism": "camp_site",
-        "contact:phone": "+46 515-37157",
+        "contact:phone": "+46 515 371 57",
         "website": "https://www.allebergscafe.se/"
       }
     },
@@ -2796,7 +2709,8 @@
         "id": 3145648996,
         "osm_type": "node",
         "name": "Stephans Käring Hotell",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-06-20"
       }
     },
     {
@@ -2913,7 +2827,7 @@
         "osm_type": "node",
         "name": "Spar Hotel Majorna",
         "tourism": "hotel",
-        "contact:phone": "+46-31-751 07 00",
+        "contact:phone": "+46 31 751 07 00",
         "contact:website": "https://www.sparhotel.se/hotell/majorna"
       }
     },
@@ -2931,7 +2845,7 @@
         "osm_type": "node",
         "name": "Linnéplatsens Hotell & Vandrarhem",
         "tourism": "hostel",
-        "contact:phone": "+46-31-775 75 75",
+        "contact:phone": "+46 31 775 75 75",
         "contact:website": "http://www.linneplatsensvandrarhem.se/"
       }
     },
@@ -2949,7 +2863,7 @@
         "osm_type": "node",
         "name": "Göteborgs Mini-Hotel",
         "tourism": "hostel",
-        "contact:phone": "+46 (0)31-24 10 23",
+        "contact:phone": "+46 31 24 10 23",
         "contact:website": "http://www.minihotel.se"
       }
     },
@@ -2967,7 +2881,7 @@
         "osm_type": "node",
         "name": "Masthuggsterrassens Vandrarhem",
         "tourism": "hostel",
-        "contact:phone": "+46-31-42 48 20",
+        "contact:phone": "+46 31 42 48 20",
         "contact:website": "http://www.mastenvandrarhem.se"
       }
     },
@@ -3266,7 +3180,7 @@
         "osm_type": "node",
         "name": "Väderöarnas värdshus",
         "tourism": "guest_house",
-        "contact:phone": "+46 525 32001;+46 (0)525 32006",
+        "contact:phone": "+46 525 320 01; +46 525 320 06",
         "contact:website": "http://vaderoarna.com/"
       }
     },
@@ -3501,7 +3415,11 @@
         "id": 4459840402,
         "osm_type": "node",
         "name": "Hotell Allén",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "opening_hours": "24/7",
+        "phone": "+4631101450",
+        "website": "https://hotelallen.se/",
+        "check_date": "2026-07-19"
       }
     },
     {
@@ -3605,7 +3523,7 @@
         "osm_type": "node",
         "name": "Home Hotel Mektagonen",
         "tourism": "hotel",
-        "phone": "+46 31-387 90 00",
+        "phone": "+46 31 387 90 00",
         "website": "https://www.strawberry.se/hotell/sverige/goteborg/clarion-collection-hotel-mektagonen/"
       }
     },
@@ -3655,7 +3573,7 @@
         "osm_type": "node",
         "name": "At Home",
         "tourism": "guest_house",
-        "contact:phone": "+46-31-811000",
+        "contact:phone": "+46 31 81 10 00",
         "contact:website": "http://athomebab.com/"
       }
     },
@@ -3715,8 +3633,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.9871915,
-          57.4976703
+          12.9872264,
+          57.4975781
         ]
       },
       "properties": {
@@ -3812,7 +3730,7 @@
         "osm_type": "node",
         "name": "Källö-Knipplas vandrarhem",
         "tourism": "guest_house",
-        "contact:phone": "+46 730-583460"
+        "contact:phone": "+46 73 058 34 60"
       }
     },
     {
@@ -3879,7 +3797,7 @@
         "name": "Ramsviks Övergård",
         "tourism": "chalet",
         "opening_hours": "24/7 \"reservation beforehand online or by phone\"",
-        "contact:phone": "+46 523–581 84",
+        "contact:phone": "+46 523 581 84",
         "website": "https://www.ramsviksovergard.se/"
       }
     },
@@ -4212,21 +4130,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.163186,
-          58.1772381
-        ]
-      },
-      "properties": {
-        "id": 7619476085,
-        "osm_type": "node",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.2114471,
           58.6434886
         ]
@@ -4303,7 +4206,8 @@
         "id": 8236879945,
         "osm_type": "node",
         "name": "Torslanda Hotel Apartment",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-10-12"
       }
     },
     {
@@ -4337,7 +4241,7 @@
         "osm_type": "node",
         "name": "Falköpings vandrarhem",
         "tourism": "hostel",
-        "website": "http://falkopingsvandrarhem.se/"
+        "website": "https://falkopingsvandrarhem.se/"
       }
     },
     {
@@ -4398,6 +4302,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.9728795,
+          57.7161837
+        ]
+      },
+      "properties": {
+        "id": 8719634038,
+        "osm_type": "node",
+        "name": "Good Morning+ Göteborg City",
+        "tourism": "hotel",
+        "website": "https://ligula.se/goodmorninghotels/goteborg-city/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.6416695,
           57.5293803
         ]
@@ -4441,7 +4362,7 @@
         "osm_type": "node",
         "name": "Solliden",
         "tourism": "hotel",
-        "phone": "+46-303-69870",
+        "phone": "+46 303 698 70",
         "website": "https://hotellsolliden.se/",
         "check_date": "2025-06-18"
       }
@@ -5002,8 +4923,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.9716838,
-          57.7133659
+          11.9716543,
+          57.7133553
         ]
       },
       "properties": {
@@ -5012,24 +4933,6 @@
         "name": "Scandic Göteborg Central",
         "tourism": "hotel",
         "website": "https://www.scandichotels.se/hotell/sverige/goteborg/scandic-goteborg-central"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.128917,
-          58.8495325
-        ]
-      },
-      "properties": {
-        "id": 9927870169,
-        "osm_type": "node",
-        "name": "Lindhagens Jordbruk",
-        "tourism": "caravan_site",
-        "phone": "+46723978537",
-        "website": "https://wordpress.lindhagens-jordbruk.se/worum-es-hier-geht/angebote/stellplatz-fuer-dein-wohnmobil-bei-deinem-urlaub-in-schweden/"
       }
     },
     {
@@ -5161,22 +5064,6 @@
         "name": "Hällsnäs Hotell & Konferens",
         "tourism": "hotel",
         "website": "https://hallsnas.se/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.3754731,
-          57.4719054
-        ]
-      },
-      "properties": {
-        "id": 10846253996,
-        "osm_type": "node",
-        "name": "Kroksjöns Fiskecamp Tranemo",
-        "tourism": "camp_site"
       }
     },
     {
@@ -5328,7 +5215,8 @@
         "osm_type": "node",
         "name": "Jacy'z",
         "tourism": "hotel",
-        "website": "https://jacyzhotel.com"
+        "website": "https://jacyzhotel.com",
+        "check_date": "2026-11-18"
       }
     },
     {
@@ -5479,10 +5367,11 @@
       "properties": {
         "id": 12093501733,
         "osm_type": "node",
-        "name": "Gråbogården AB",
+        "name": "Gråbogården",
         "tourism": "hotel",
         "phone": "+46708696953",
-        "website": "https://www.grabogarden.com"
+        "website": "https://www.grabogarden.com",
+        "check_date": "2026-09-18"
       }
     },
     {
@@ -5612,7 +5501,7 @@
         "name": "Garviks Camping",
         "tourism": "caravan_site",
         "tents": "yes",
-        "phone": "+46 526-223 27",
+        "phone": "+46 526 223 27",
         "website": "https://garvikscamping.se/"
       }
     },
@@ -5805,7 +5694,8 @@
         "name": "Prästgårdens Pensionat",
         "tourism": "hotel",
         "phone": "+4630421058",
-        "website": "https://www.prastgardens.se"
+        "website": "https://www.prastgardens.se",
+        "check_date": "2026-06-19"
       }
     },
     {
@@ -6142,22 +6032,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.4603162,
-          58.3063086
-        ]
-      },
-      "properties": {
-        "id": 13130350923,
-        "osm_type": "node",
-        "name": "Trellebystrand Camping",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.3826352,
           58.6900396
         ]
@@ -6265,7 +6139,9 @@
         "osm_type": "node",
         "name": "Kaneeling Stugby",
         "tourism": "camp_site",
-        "website": "https://www.kaneeling-stugby.com"
+        "phone": "+49 1515 9486006",
+        "website": "https://www.kaneeling-stugby.com",
+        "check_date": "2026-08-07"
       }
     },
     {
@@ -6282,6 +6158,7 @@
         "osm_type": "node",
         "name": "Viking Republic Nature Camp",
         "tourism": "camp_site",
+        "phone": "+49 451 69345965",
         "website": "https://www.viking-republic.de"
       }
     },
@@ -6307,6 +6184,266 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.1564458,
+          58.5126252
+        ]
+      },
+      "properties": {
+        "id": 13869014885,
+        "osm_type": "node",
+        "name": "Småbåtshamnen",
+        "tourism": "caravan_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9393466,
+          57.7102006
+        ]
+      },
+      "properties": {
+        "id": 13949676631,
+        "osm_type": "node",
+        "name": "Clarion Hotel Karlatornet",
+        "tourism": "hotel",
+        "website": "https://clarionkarlatornet.hotelgoeteborg.com/sv/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2974041,
+          58.2814743
+        ]
+      },
+      "properties": {
+        "id": 13957264020,
+        "osm_type": "node",
+        "name": "Trollhättans Bed & Breakfast",
+        "tourism": "guest_house",
+        "phone": "+46 705 34 75 72"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2166345,
+          57.6883331
+        ]
+      },
+      "properties": {
+        "id": 13995731770,
+        "osm_type": "node",
+        "name": "Nytt & modernt hus",
+        "tourism": "chalet",
+        "phone": "+46 73 465 83 81"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4960842,
+          58.3879842
+        ]
+      },
+      "properties": {
+        "id": 14022377017,
+        "osm_type": "node",
+        "name": "48h",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7425109,
+          58.4946152
+        ]
+      },
+      "properties": {
+        "id": 14058397902,
+        "osm_type": "node",
+        "name": "Silverfallens ställplats",
+        "tourism": "caravan_site",
+        "opening_hours": "24/7",
+        "website": "https://www.karlsfors.se/",
+        "check_date": "2026-07-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2718829,
+          58.271943
+        ]
+      },
+      "properties": {
+        "id": 14059763502,
+        "osm_type": "node",
+        "name": "Abrahamstorp ställplats",
+        "tourism": "caravan_site",
+        "tents": "yes",
+        "check_date": "2026-07-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5641937,
+          58.1623762
+        ]
+      },
+      "properties": {
+        "id": 14067030252,
+        "osm_type": "node",
+        "name": "Hotell Syfabriken",
+        "tourism": "hotel",
+        "website": "https://hotellsyfabriken.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2881327,
+          58.748796
+        ]
+      },
+      "properties": {
+        "id": 14078973697,
+        "osm_type": "node",
+        "name": "Lilla Dalskog Ställplatser",
+        "tourism": "camp_site",
+        "website": "https://lilladalskog.se",
+        "check_date": "2026-08-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2883372,
+          58.9726339
+        ]
+      },
+      "properties": {
+        "id": 14086172501,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9678446,
+          57.7122553
+        ]
+      },
+      "properties": {
+        "id": 14086421601,
+        "osm_type": "node",
+        "name": "Scandic Go, Lilla Bommen 5",
+        "tourism": "hotel",
+        "phone": "+46317514000",
+        "website": "https://www.scandichotels.com/sv/hotell/scandic-go-lilla-bommen-5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.9856574,
+          58.4594282
+        ]
+      },
+      "properties": {
+        "id": 14134420490,
+        "osm_type": "node",
+        "name": "Klåvasten stallplats",
+        "tourism": "camp_site",
+        "phone": "+46 73 334 01 23",
+        "website": "https://klavasten.se/stallplatser/",
+        "check_date": "2026-08-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9946561,
+          57.7475242
+        ]
+      },
+      "properties": {
+        "id": 14475890669,
+        "osm_type": "node",
+        "name": "Euroway Hotel",
+        "tourism": "motel",
+        "website": "https://eurowayhotel.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8936607,
+          57.6858101
+        ]
+      },
+      "properties": {
+        "id": 14490063232,
+        "osm_type": "node",
+        "name": "Mercure Gothenburg",
+        "tourism": "hotel",
+        "website": "https://all.accor.com/hotel/C7B8/index.en.shtml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1110537,
+          58.9102282
+        ]
+      },
+      "properties": {
+        "id": 14524396231,
+        "osm_type": "node",
+        "name": "Treesuite Styrsö Koster",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://www.treesuite.org"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.0146292,
           57.6536998
         ]
@@ -6316,7 +6453,7 @@
         "osm_type": "way",
         "name": "Scandic Mölndal",
         "tourism": "hotel",
-        "contact:phone": "+46 31-7515200",
+        "contact:phone": "+46 31 751 52 00",
         "contact:website": "www.scandichotels.com"
       }
     },
@@ -6352,7 +6489,7 @@
         "osm_type": "way",
         "name": "Hotell Villan",
         "tourism": "hotel",
-        "phone": "+46 31-725 77 77",
+        "phone": "+46 31 725 77 77",
         "website": "https://dialoghotels.se/en/hotels/hotel-villan"
       }
     },
@@ -6361,8 +6498,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.5477929,
-          58.1803389
+          13.5478261,
+          58.1803401
         ]
       },
       "properties": {
@@ -6370,7 +6507,7 @@
         "osm_type": "way",
         "name": "Falköpings vandrarhem",
         "tourism": "hostel",
-        "website": "http://falkopingsvandrarhem.se/"
+        "website": "https://falkopingsvandrarhem.se/"
       }
     },
     {
@@ -6419,10 +6556,10 @@
       "properties": {
         "id": 33285062,
         "osm_type": "way",
-        "name": "Ibis hotel Göteborg-Mölndal",
+        "name": "Good Morning Mölndal",
         "tourism": "hotel",
         "contact:phone": "+4631679630",
-        "contact:website": "www.ibishotel.se/goteborg-molndal/"
+        "contact:website": "https://ligula.se/sv/good-morning-hotels/good-morning-molndal/"
       }
     },
     {
@@ -6430,8 +6567,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.9876199,
-          57.689533
+          11.9875839,
+          57.6895509
         ]
       },
       "properties": {
@@ -6574,7 +6711,8 @@
         "id": 71525922,
         "osm_type": "way",
         "name": "Kvibergs vandrarhem & stugby",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-12-13"
       }
     },
     {
@@ -6592,7 +6730,8 @@
         "name": "Clarion Hotel Post",
         "tourism": "hotel",
         "contact:phone": "+46 31 619000",
-        "contact:website": "http://www.clarionpost.se/"
+        "contact:website": "https://www.strawberry.se/hotell/sverige/goteborg/clarion-hotel-post/",
+        "check_date": "2026-05-31"
       }
     },
     {
@@ -6634,16 +6773,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.9910833,
-          57.6881946
+          11.9886085,
+          57.6882602
         ]
       },
       "properties": {
-        "id": 83423839,
+        "id": 83429590,
         "osm_type": "way",
-        "name": "Nice Bed & Breakfast",
+        "name": "Eklinds Rum och Trädgård",
         "tourism": "guest_house",
-        "website": "https://www.hotelnice.se/"
+        "website": "https://eklindsrumochtradgard.se/"
       }
     },
     {
@@ -6660,7 +6799,7 @@
         "osm_type": "way",
         "name": "Annes Hus",
         "tourism": "hotel",
-        "contact:phone": "+46-706209403",
+        "contact:phone": "+46 70 620 94 03",
         "contact:website": "http://www.annes-hus.o.se/"
       }
     },
@@ -6818,39 +6957,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.7893093,
-          57.6065041
-        ]
-      },
-      "properties": {
-        "id": 105764237,
-        "osm_type": "way",
-        "name": "Styrsö B&B",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.9729275,
-          57.7161892
-        ]
-      },
-      "properties": {
-        "id": 108654587,
-        "osm_type": "way",
-        "name": "Good Morning+ Göteborg City",
-        "tourism": "hotel",
-        "website": "https://ligula.se/goodmorninghotels/goteborg-city/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.3418306,
           58.4916322
         ]
@@ -6860,7 +6966,8 @@
         "osm_type": "way",
         "name": "Villa Akvarellen",
         "tourism": "guest_house",
-        "contact:website": "http://www.villaakvarellen.se"
+        "contact:website": "http://www.villaakvarellen.se",
+        "check_date": "2026-05-22"
       }
     },
     {
@@ -6875,10 +6982,10 @@
       "properties": {
         "id": 111320453,
         "osm_type": "way",
-        "name": "Skärholmens vandrarhem",
-        "tourism": "hostel",
-        "contact:phone": "+46 523-518 25",
-        "contact:website": "http://skarholmensvandrarhem.se"
+        "name": "Bottna Inn",
+        "tourism": "hotel",
+        "contact:phone": "+46 73 074 0056",
+        "contact:website": "https://www.bottnainn.se/"
       }
     },
     {
@@ -7016,10 +7123,10 @@
       "properties": {
         "id": 135514550,
         "osm_type": "way",
-        "name": "Aspen Camping",
-        "tourism": "camp_site",
-        "contact:phone": "+46 302-71166",
-        "contact:website": "www.aspencamping.se"
+        "name": "Ställplats Lerum",
+        "tourism": "caravan_site",
+        "tents": "no",
+        "website": "https://stallplatslerum.se"
       }
     },
     {
@@ -7068,6 +7175,24 @@
         "osm_type": "way",
         "name": "Albert Hotel",
         "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2711659,
+          58.2810337
+        ]
+      },
+      "properties": {
+        "id": 151104087,
+        "osm_type": "way",
+        "name": "Spirans Rum och Logi",
+        "tourism": "hostel",
+        "phone": "+46725605153",
+        "website": "https://spirans.se/"
       }
     },
     {
@@ -7204,7 +7329,7 @@
         "osm_type": "way",
         "name": "Smögens Hafvsbad",
         "tourism": "hotel",
-        "contact:phone": "+46 (0)523 66 84 50",
+        "contact:phone": "+46 523 66 84 50",
         "contact:website": "https://www.smogenshafvsbad.se/"
       }
     },
@@ -7335,7 +7460,7 @@
         "osm_type": "way",
         "name": "Floby Gästgiveri",
         "tourism": "hotel",
-        "phone": "+46-515-40805",
+        "phone": "+46 515 408 05",
         "website": "http://flobygastis.se"
       }
     },
@@ -7385,7 +7510,7 @@
         "osm_type": "way",
         "name": "Fossen Camping",
         "tourism": "camp_site",
-        "contact:phone": "+46 727-20 37 00",
+        "contact:phone": "+46 72 720 37 00",
         "website": "https://fossencamping.se/"
       }
     },
@@ -7553,7 +7678,7 @@
         "osm_type": "way",
         "name": "Bikers Bead & Breakfast",
         "tourism": "guest_house",
-        "phone": "+46-760-385768",
+        "phone": "+46 76 038 57 68",
         "website": "www.bikersbedandbreakfast.se"
       }
     },
@@ -7772,7 +7897,7 @@
         "name": "Hotell Sankt Olof",
         "tourism": "hotel",
         "opening_hours": "Tu-Fr 11:00-16:00; Su 13:00-16:00",
-        "phone": "+46-515-10728",
+        "phone": "+46 515 107 28",
         "website": "https://www.hotellstolof.com/"
       }
     },
@@ -7851,38 +7976,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.4498875,
-          58.2980626
-        ]
-      },
-      "properties": {
-        "id": 278093334,
-        "osm_type": "way",
-        "name": "Siviks camping",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.4466765,
-          58.297321
-        ]
-      },
-      "properties": {
-        "id": 278093335,
-        "osm_type": "way",
-        "name": "Siviks camping",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.462589,
           58.3077612
         ]
@@ -7890,7 +7983,7 @@
       "properties": {
         "id": 278149560,
         "osm_type": "way",
-        "name": "Trellebystrands camping",
+        "name": "Trellebystrand Camping",
         "tourism": "camp_site",
         "tents": "yes"
       }
@@ -7943,7 +8036,9 @@
         "id": 279982248,
         "osm_type": "way",
         "name": "Mössebergs Camping & Stugby",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "phone": "+46 515 432 80",
+        "website": "https://www.mossebergcamping.se/"
       }
     },
     {
@@ -8411,8 +8506,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.7798567,
-          57.5734923
+          11.7798772,
+          57.573505
         ]
       },
       "properties": {
@@ -8420,7 +8515,7 @@
         "osm_type": "way",
         "name": "Kajkanten Vrångö",
         "tourism": "hostel",
-        "phone": "+46 734-000 174",
+        "phone": "+46 73 400 01 74",
         "website": "https://kajkantenvrango.se/"
       }
     },
@@ -8457,8 +8552,9 @@
         "osm_type": "way",
         "name": "Mollösunds Hotell & Wärdshus",
         "tourism": "hotel",
-        "contact:phone": "+46 304-211 08",
-        "contact:website": "http://www.mwhus.se"
+        "contact:phone": "+46 304 211 08",
+        "contact:website": "http://www.mwhus.se",
+        "check_date": "2026-06-19"
       }
     },
     {
@@ -8561,7 +8657,7 @@
         "osm_type": "way",
         "name": "Slussvaktarbostaden i Håverud",
         "tourism": "guest_house",
-        "phone": "+46 0530 44750",
+        "phone": "+46 530 447 50",
         "website": "https://www.vastsverige.com/dalslandskanal/produkter/slussvaktarbostaden-i-haverud/"
       }
     },
@@ -8744,7 +8840,8 @@
         "osm_type": "way",
         "name": "Laholmen Hotell",
         "tourism": "hotel",
-        "website": "http://www.laholmen.se/"
+        "website": "http://www.laholmen.se/",
+        "check_date": "2026-07-25"
       }
     },
     {
@@ -8860,7 +8957,7 @@
         "osm_type": "way",
         "name": "Scoutvandrarhemmet",
         "tourism": "hostel",
-        "contact:phone": "+460523660079",
+        "contact:phone": "+46 523 66 00 79",
         "contact:website": "http://www.lysestrand.se"
       }
     },
@@ -9404,8 +9501,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.2504485,
-          58.6937408
+          11.2503961,
+          58.6937451
         ]
       },
       "properties": {
@@ -9531,7 +9628,7 @@
         "osm_type": "way",
         "name": "Ramviksgården",
         "tourism": "hostel",
-        "contact:phone": "+46523-50202",
+        "contact:phone": "+46 523 502 02",
         "website": "https://ramsviksgarden.nu/"
       }
     },
@@ -9556,6 +9653,141 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.3328076,
+          58.3432389
+        ]
+      },
+      "properties": {
+        "id": 398850242,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3314237,
+          58.343146
+        ]
+      },
+      "properties": {
+        "id": 398850277,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3327322,
+          58.3431258
+        ]
+      },
+      "properties": {
+        "id": 398850297,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3316,
+          58.3431225
+        ]
+      },
+      "properties": {
+        "id": 398850298,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3310761,
+          58.3431905
+        ]
+      },
+      "properties": {
+        "id": 398850320,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3321171,
+          58.3430376
+        ]
+      },
+      "properties": {
+        "id": 398850339,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3312494,
+          58.3431675
+        ]
+      },
+      "properties": {
+        "id": 398850343,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3319409,
+          58.3430586
+        ]
+      },
+      "properties": {
+        "id": 398850354,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3317725,
+          58.3430978
+        ]
+      },
+      "properties": {
+        "id": 398850357,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.4572506,
           58.1179342
         ]
@@ -9565,7 +9797,7 @@
         "osm_type": "way",
         "name": "Hotell Strana",
         "tourism": "hotel",
-        "contact:phone": "+46030412303",
+        "contact:phone": "+46 304 123 03",
         "contact:website": "https://www.hotelstrana.com"
       }
     },
@@ -9599,8 +9831,120 @@
         "osm_type": "way",
         "name": "Kanalvillan",
         "tourism": "hostel",
-        "website": "http://www.kanalvillan.com/",
+        "website": "https://www.kanalvillan.com/",
         "check_date": "2026-04-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5284753,
+          58.1756107
+        ]
+      },
+      "properties": {
+        "id": 420388188,
+        "osm_type": "way",
+        "name": "Sätuna",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5282633,
+          58.1760715
+        ]
+      },
+      "properties": {
+        "id": 420388218,
+        "osm_type": "way",
+        "name": "Alphem",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5283761,
+          58.1759432
+        ]
+      },
+      "properties": {
+        "id": 420388224,
+        "osm_type": "way",
+        "name": "Bjurum",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5283412,
+          58.1755033
+        ]
+      },
+      "properties": {
+        "id": 420388225,
+        "osm_type": "way",
+        "name": "Ugglum",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5282232,
+          58.1753957
+        ]
+      },
+      "properties": {
+        "id": 420388236,
+        "osm_type": "way",
+        "name": "Åsle",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5284807,
+          58.1757111
+        ]
+      },
+      "properties": {
+        "id": 420388237,
+        "osm_type": "way",
+        "name": "Gökhem",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5284619,
+          58.1758271
+        ]
+      },
+      "properties": {
+        "id": 420388255,
+        "osm_type": "way",
+        "name": "Gudhem",
+        "tourism": "chalet"
       }
     },
     {
@@ -9617,7 +9961,10 @@
         "osm_type": "way",
         "name": "Sikhalls Camping & Restaurang",
         "tourism": "camp_site",
-        "tents": "yes"
+        "opening_hours": "Mo-Su 18:00-20:00",
+        "tents": "yes",
+        "phone": "+46730976100",
+        "check_date": "2026-09-04"
       }
     },
     {
@@ -9722,7 +10069,7 @@
         "name": "Tåtorps café & logi",
         "tourism": "hostel",
         "opening_hours": "Jul 1-Aug 1 12:00-16:00",
-        "phone": "+46 506-530 86",
+        "phone": "+46 506 530 86",
         "website": "https://www.tatorp.se/"
       }
     },
@@ -9772,10 +10119,9 @@
         "id": 436480247,
         "osm_type": "way",
         "name": "Dalbergså Camping och Gästhamn",
-        "tourism": "caravan_site",
+        "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46 521 33009",
-        "contact:phone": "+46 52133009",
+        "phone": "+46 521 330 09",
         "website": "https://dalbergsa.se/"
       }
     },
@@ -9793,7 +10139,7 @@
         "osm_type": "way",
         "name": "Tanums Gestgifveri",
         "tourism": "hotel",
-        "contact:phone": "+46 (0)525 290 10",
+        "contact:phone": "+46 525 290 10",
         "contact:website": "http://www.hoteltanum.se"
       }
     },
@@ -10125,7 +10471,7 @@
         "osm_type": "way",
         "name": "STF Bohus,Björkö",
         "tourism": "hostel",
-        "contact:phone": "+46 31-96 16 19",
+        "contact:phone": "+46 31 96 16 19",
         "contact:website": "http://www.vandrarhemskartan.se/053469/STF_Bohus,Bj%C3%B6rk%C3%B6_Vandrarhem"
       }
     },
@@ -10143,7 +10489,7 @@
         "osm_type": "way",
         "name": "Tillfälligt boende för asylsökande",
         "tourism": "hotel",
-        "contact:phone": "+46 (0)525 - 20074",
+        "contact:phone": "+46 525 200 74",
         "contact:website": "http://www.hotelvinback.se"
       }
     },
@@ -10212,7 +10558,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+46 510 484668",
-        "website": "https://www.lackoslott.se/camping-gasthamn.aspx"
+        "website": "https://www.lackoslott.se/boende/camping/"
       }
     },
     {
@@ -10295,7 +10641,6 @@
         "name": "Henåns Vandrarhem / Lägenheten",
         "tourism": "hostel",
         "phone": "+46 76 400 35 45",
-        "contact:phone": "+46 76 400 35 45",
         "contact:website": "https://henansvandrarhem.se"
       }
     },
@@ -10314,7 +10659,6 @@
         "name": "Henåns Vandrarhem / Lägenheten",
         "tourism": "hostel",
         "phone": "+46 76 400 35 45",
-        "contact:phone": "+46 76 400 35 45",
         "contact:website": "https://henansvandrarhem.se"
       }
     },
@@ -10333,7 +10677,6 @@
         "name": "Henåns Vandrarhem / Lägenheten",
         "tourism": "hostel",
         "phone": "+46 76 400 35 45",
-        "contact:phone": "+46 76 400 35 45",
         "contact:website": "https://henansvandrarhem.se"
       }
     },
@@ -10382,6 +10725,23 @@
         "id": 518617257,
         "osm_type": "way",
         "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2512431,
+          57.86466
+        ]
+      },
+      "properties": {
+        "id": 525316252,
+        "osm_type": "way",
+        "name": "Lövsjöstugan",
+        "tourism": "chalet",
+        "website": "https://lovsjostugan.se"
       }
     },
     {
@@ -10678,6 +11038,7 @@
         "osm_type": "way",
         "name": "Strömsnäs Naturcamping",
         "tourism": "camp_site",
+        "tents": "yes",
         "website": "https://stromsnascamping.se/"
       }
     },
@@ -10930,6 +11291,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.5948978,
+          58.2625271
+        ]
+      },
+      "properties": {
+        "id": 649741480,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.3814136,
           58.445189
         ]
@@ -10939,7 +11315,7 @@
         "osm_type": "way",
         "name": "Tossene vandrarhem",
         "tourism": "hostel",
-        "website": "http://www.tosseneskola.se/"
+        "website": "https://tosseneskola.se/"
       }
     },
     {
@@ -11147,6 +11523,23 @@
         "tourism": "camp_site",
         "tents": "yes",
         "website": "https://murum4u.wixsite.com/sams-camping-cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4337318,
+          57.9791967
+        ]
+      },
+      "properties": {
+        "id": 721736320,
+        "osm_type": "way",
+        "name": "Brobacka B&B",
+        "tourism": "guest_house",
+        "website": "https://brobackakaffestuga.com/sv/boende"
       }
     },
     {
@@ -11735,8 +12128,9 @@
       "properties": {
         "id": 834641006,
         "osm_type": "way",
-        "name": "Reservatet Camping",
-        "tourism": "camp_site"
+        "name": "Lyths Nordkoster",
+        "tourism": "camp_site",
+        "website": "https://lyths.se/"
       }
     },
     {
@@ -11881,7 +12275,7 @@
         "osm_type": "way",
         "name": "Kajutan",
         "tourism": "guest_house",
-        "phone": "+46 501-51480",
+        "phone": "+46 501 514 80",
         "website": "https://www.kajutansjotorp.se/"
       }
     },
@@ -11966,7 +12360,7 @@
         "osm_type": "way",
         "name": "Tingvall B&B eco-lodge",
         "tourism": "hotel",
-        "contact:phone": "+46 (0)525 40120",
+        "contact:phone": "+46 525 401 20",
         "website": "https://www.minto-tingvall.com/"
       }
     },
@@ -12030,7 +12424,8 @@
         "osm_type": "way",
         "name": "Scandic Landvetter",
         "tourism": "hotel",
-        "website": "https://www.scandichotels.com/sv/hotell/scandic-landvetter"
+        "website": "https://www.scandichotels.com/sv/hotell/scandic-landvetter",
+        "check_date": "2026-07-25"
       }
     },
     {
@@ -12694,8 +13089,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.9486634,
-          57.7105927
+          11.9485477,
+          57.7105911
         ]
       },
       "properties": {
@@ -12951,6 +13346,7 @@
       "properties": {
         "id": 1149880099,
         "osm_type": "way",
+        "name": "Hålan",
         "tourism": "chalet"
       }
     },
@@ -13316,7 +13712,7 @@
         "tourism": "camp_site",
         "opening_hours": "10:00-18:00",
         "tents": "yes",
-        "phone": "+46 70-540 84 84",
+        "phone": "+46 70 540 84 84",
         "website": "https://kungalvscamping.se",
         "check_date": "2025-08-19"
       }
@@ -13577,27 +13973,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.9209872,
-          57.3769252
+          12.9209866,
+          57.3769912
         ]
       },
       "properties": {
         "id": 1302842597,
-        "osm_type": "way",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.9209745,
-          57.3770669
-        ]
-      },
-      "properties": {
-        "id": 1302842598,
         "osm_type": "way",
         "tourism": "caravan_site"
       }
@@ -13696,8 +14077,24 @@
       "properties": {
         "id": 1315304781,
         "osm_type": "way",
+        "name": "First Camp Solvik – Kungshamn",
         "tourism": "camp_site",
         "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6655259,
+          57.3716272
+        ]
+      },
+      "properties": {
+        "id": 1316874410,
+        "osm_type": "way",
+        "tourism": "chalet"
       }
     },
     {
@@ -13846,7 +14243,7 @@
         "type": "Point",
         "coordinates": [
           11.9711344,
-          57.7078125
+          57.7078165
         ]
       },
       "properties": {
@@ -13854,9 +14251,9 @@
         "osm_type": "way",
         "name": "Hotel Opera",
         "tourism": "hotel",
-        "contact:phone": "+46 31-80 50 80",
-        "contact:website": "https://ligula.se/profilhotels/hotel-opera",
-        "check_date": "2024-06-20"
+        "contact:phone": "+46 31 80 50 80",
+        "contact:website": "https://ligula.se/sv/profilhotels/opera/",
+        "check_date": "2026-05-31"
       }
     },
     {
@@ -14074,8 +14471,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.9724461,
-          57.7091245
+          11.9724743,
+          57.709136
         ]
       },
       "properties": {
@@ -14243,6 +14640,137 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.7894678,
+          57.6071327
+        ]
+      },
+      "properties": {
+        "id": 1543091402,
+        "osm_type": "way",
+        "name": "Kusthotellet Styrsö",
+        "tourism": "hotel",
+        "website": "https://www.kusthotelletstyrso.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.611656,
+          57.9156529
+        ]
+      },
+      "properties": {
+        "id": 1544290187,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6002015,
+          57.9103418
+        ]
+      },
+      "properties": {
+        "id": 1544290188,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1633234,
+          58.1779271
+        ]
+      },
+      "properties": {
+        "id": 1546283114,
+        "osm_type": "way",
+        "name": "Bisonfarm RV Camping",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1625127,
+          58.1734087
+        ]
+      },
+      "properties": {
+        "id": 1546285278,
+        "osm_type": "way",
+        "name": "Extra spaces for Bison RV camping",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4027849,
+          58.4294496
+        ]
+      },
+      "properties": {
+        "id": 1550763840,
+        "osm_type": "way",
+        "name": "Breviks Camping",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.7750001,
+          58.3378253
+        ]
+      },
+      "properties": {
+        "id": 1551408635,
+        "osm_type": "way",
+        "name": "Utby Sörgård",
+        "tourism": "camp_site",
+        "tents": "no",
+        "phone": "+46761036858",
+        "website": "https://xn--utby-srgrd-85a5r.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.8878972,
+          57.6931715
+        ]
+      },
+      "properties": {
+        "id": 1556727239,
+        "osm_type": "way",
+        "name": "Funningen",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.9813433,
           57.7016448
         ]
@@ -14319,7 +14847,8 @@
         "id": 6868900,
         "osm_type": "relation",
         "name": "Barfotens Camping",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -14422,7 +14951,7 @@
         "name": "Prångens Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "website": "http://prangenscamping.se"
+        "website": "https://prangenscamping.se/"
       }
     },
     {
@@ -14439,7 +14968,7 @@
         "osm_type": "relation",
         "name": "Skotteksgården",
         "tourism": "camp_site",
-        "phone": "+46-321-13 184",
+        "phone": "+46 321 131 84",
         "website": "http://www.skottek.cc/"
       }
     },
@@ -14471,6 +15000,7 @@
       "properties": {
         "id": 10521531,
         "osm_type": "relation",
+        "name": "Kroksjöns Fiskecamp Tranemo",
         "tourism": "caravan_site"
       }
     },
@@ -14567,7 +15097,8 @@
         "id": 10616125,
         "osm_type": "relation",
         "name": "Wiggersviks Camping",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "check_date": "2026-07-29"
       }
     },
     {
@@ -14634,7 +15165,7 @@
         "name": "Högsbyns Fritidscenter",
         "tourism": "camp_site",
         "tents": "yes",
-        "contact:phone": "+46 531-43011",
+        "contact:phone": "+46 531 430 11",
         "website": "http://www.hogsbynsfritidscenter.se",
         "contact:website": "http://www.hogsbynsfritidscenter.se"
       }
@@ -14644,8 +15175,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.6001917,
-          58.6806097
+          14.6001275,
+          58.6805818
         ]
       },
       "properties": {
@@ -14663,7 +15194,7 @@
         "type": "Point",
         "coordinates": [
           11.2652969,
-          58.6819927
+          58.6817179
         ]
       },
       "properties": {
@@ -14885,7 +15416,8 @@
         "id": 11650512,
         "osm_type": "relation",
         "name": "Hafsten Resort",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "check_date": "2026-08-08"
       }
     },
     {
@@ -14901,7 +15433,9 @@
         "id": 11653650,
         "osm_type": "relation",
         "name": "Vindöns Camping & Marina",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://vindonscamping.se/"
       }
     },
     {
@@ -15005,7 +15539,7 @@
         "name": "Lisebergs camping Askim Strand",
         "tourism": "camp_site",
         "tents": "yes",
-        "contact:phone": "+46 31-400 100",
+        "contact:phone": "+46 31 40 01 00",
         "contact:website": "https://www.liseberg.com/accommodation/accommodation-types/camping/lisebergs-camping-askim-strand"
       }
     },
@@ -15038,6 +15572,23 @@
         "id": 15030359,
         "osm_type": "relation",
         "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9938834,
+          57.6918055
+        ]
+      },
+      "properties": {
+        "id": 15756954,
+        "osm_type": "relation",
+        "name": "Liseberg Grand Curiosa Hotel",
+        "tourism": "hotel",
+        "website": "https://www.liseberg.se/grandcuriosa/"
       }
     },
     {
@@ -15103,7 +15654,7 @@
         "name": "Stocken Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "contact:phone": "+46 304-511 00",
+        "contact:phone": "+46 304 511 00",
         "website": "https://www.stockencamping.se/",
         "contact:website": "http://www.stocken.nu"
       }
@@ -15225,6 +15776,39 @@
         "tourism": "hostel",
         "phone": "+4650414864",
         "website": "https://www.vandrarhemmettarnan.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4479385,
+          58.297328
+        ]
+      },
+      "properties": {
+        "id": 21452521,
+        "osm_type": "relation",
+        "name": "Siviks camping",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.995958,
+          57.6914631
+        ]
+      },
+      "properties": {
+        "id": 23125206,
+        "osm_type": "relation",
+        "name": "Quality Hotel The Book",
+        "tourism": "hotel",
+        "website": "https://www.strawberry.se/hotell/sverige/goteborg/quality-hotel-the-book/"
       }
     }
   ]

@@ -104,23 +104,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.0682543,
-          45.2153944
-        ]
-      },
-      "properties": {
-        "id": 6207624506,
-        "osm_type": "node",
-        "name": "Stâna Cacova",
-        "shelter_type": "weather_shelter",
-        "bench": "no"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.1045952,
           45.2079591
         ]
@@ -147,22 +130,6 @@
         "osm_type": "node",
         "name": "Fosta Stâna Dosul Albului",
         "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.1142382,
-          45.195418
-        ]
-      },
-      "properties": {
-        "id": 6214782902,
-        "osm_type": "node",
-        "name": "Anexă stație epurare",
-        "shelter_type": "lean_to"
       }
     },
     {
@@ -270,14 +237,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.1122594,
-          45.1999239
+          24.3709354,
+          44.9718721
         ]
       },
       "properties": {
-        "id": 486458268,
+        "id": 13898653795,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9176344,
+          45.1892744
+        ]
+      },
+      "properties": {
+        "id": 14130734290,
+        "osm_type": "node",
+        "name": "Casa de sub pădure",
+        "shelter_type": "lean_to",
+        "operator": "0729784466"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0682642,
+          45.2153979
+        ]
+      },
+      "properties": {
+        "id": 663152020,
         "osm_type": "way",
-        "shelter_type": "lean_to"
+        "name": "Stâna Cacova",
+        "shelter_type": "weather_shelter",
+        "bench": "no"
       }
     },
     {
@@ -293,6 +294,21 @@
         "id": 669177014,
         "osm_type": "way",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8611636,
+          45.13196
+        ]
+      },
+      "properties": {
+        "id": 1556834229,
+        "osm_type": "way",
+        "name": "Cabana La Canton"
       }
     }
   ]

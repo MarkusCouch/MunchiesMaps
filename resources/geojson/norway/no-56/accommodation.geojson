@@ -115,7 +115,7 @@
         "tourism": "hotel",
         "phone": "+4778468860",
         "website": "https://www.scandichotels.no/Hotels/Norge/Karasjok/Karasjok",
-        "check_date": "2024-04-07"
+        "check_date": "2026-07-17"
       }
     },
     {
@@ -148,7 +148,8 @@
         "id": 872454603,
         "osm_type": "node",
         "name": "Havøysund Hotell",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2025-07-01"
       }
     },
     {
@@ -165,7 +166,8 @@
         "osm_type": "node",
         "name": "Russenes Hotell",
         "tourism": "hotel",
-        "website": "https://www.olderfjord.no/"
+        "website": "https://www.olderfjord.no/",
+        "check_date": "2026-07-18"
       }
     },
     {
@@ -383,7 +385,7 @@
         "osm_type": "node",
         "name": "Suolovuopmi Fjellstue",
         "tourism": "alpine_hut",
-        "website": "https://ut.no/hytte/suolovuopmi-fjellstue"
+        "website": "https://ut.no/hytte/1075/suolovuopmi-fjellstue"
       }
     },
     {
@@ -617,7 +619,8 @@
         "id": 2888649243,
         "osm_type": "node",
         "name": "Kirkenes Snowhotel",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "website": "https://www.snowresortkirkenes.com/"
       }
     },
     {
@@ -634,7 +637,7 @@
         "osm_type": "node",
         "name": "Repparfjord Camping og Misjonssenter",
         "tourism": "hostel",
-        "opening_hours": "jan-may off; jun-aug 08:00-23:00; sep-dec off",
+        "opening_hours": "Jan-May off; Jun-Aug 08:00-23:00; Sep-Dec off",
         "phone": "+4778416165",
         "website": "https://no.eurocampings.net/norge/finnmark/kvalsund/repparfjord-ungdomssenter-105924/"
       }
@@ -739,7 +742,7 @@
         "osm_type": "node",
         "name": "Bingis Fjellstue",
         "tourism": "chalet",
-        "website": "http://www.bingis.no"
+        "website": "https://www.bingis.no/"
       }
     },
     {
@@ -1033,7 +1036,7 @@
         "osm_type": "node",
         "name": "Repparfjord Camping og Misjonssenter",
         "tourism": "camp_site",
-        "opening_hours": "jan-may off; jun-aug 08:00-23:00; sep-dec off",
+        "opening_hours": "Jan-May off; Jun-Aug 08:00-23:00; Sep-Dec off",
         "phone": "+47 78 41 61 65",
         "website": "https://no.eurocampings.net/norge/finnmark/kvalsund/repparfjord-ungdomssenter-105924/"
       }
@@ -1050,10 +1053,11 @@
       "properties": {
         "id": 3663316189,
         "osm_type": "node",
-        "name": "Repvåg Camping og Kafe",
+        "name": "NORTH CAPE ACCOMODATION",
         "tourism": "camp_site",
-        "phone": "+47 78 47 54 31",
-        "website": "http://www.repvog.no"
+        "phone": "+47 45 85 20 69",
+        "website": "http://www.repvog.no",
+        "check_date": "2026-08-21"
       }
     },
     {
@@ -1071,7 +1075,7 @@
         "name": "Storfossen Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "website": "http://www.storfossen.com"
+        "website": "https://www.storfossen.com/"
       }
     },
     {
@@ -1156,7 +1160,7 @@
         "osm_type": "node",
         "name": "Repparfjord Camping og Misjonssenter",
         "tourism": "chalet",
-        "opening_hours": "jan-may off; jun-aug 08:00-23:00; sep-dec off",
+        "opening_hours": "Jan-May off; Jun-Aug 08:00-23:00; Sep-Dec off",
         "phone": "+4778416165",
         "website": "https://no.eurocampings.net/norge/finnmark/kvalsund/repparfjord-ungdomssenter-105924/"
       }
@@ -1811,21 +1815,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.1887989,
-          71.0921447
-        ]
-      },
-      "properties": {
-        "id": 13247363701,
-        "osm_type": "node",
-        "tourism": "alpine_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           29.7169071,
           70.630311
         ]
@@ -1842,8 +1831,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.731715,
-          70.6384314
+          29.7317343,
+          70.6384398
         ]
       },
       "properties": {
@@ -1899,8 +1888,39 @@
         "osm_type": "node",
         "tourism": "hotel",
         "opening_hours": "24/7",
-        "phone": "90704505",
+        "phone": "+47 90 70 45 05",
         "website": "http://Https://berlevagmotell.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.635956,
+          70.3431827
+        ]
+      },
+      "properties": {
+        "id": 14173748702,
+        "osm_type": "node",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5113725,
+          69.4698207
+        ]
+      },
+      "properties": {
+        "id": 14520348876,
+        "osm_type": "node",
+        "name": "Givas",
+        "tourism": "hostel"
       }
     },
     {
@@ -2004,7 +2024,8 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+47 78 47 33 77",
-        "website": "http://www.nordkappcamping.no"
+        "website": "http://www.nordkappcamping.no",
+        "check_date": "2025-07-03"
       }
     },
     {
@@ -2298,7 +2319,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+47 913 65 856",
-        "website": "http://www.vj-camping.no"
+        "website": "https://www.vj-camping.no/"
       }
     },
     {
@@ -2446,6 +2467,7 @@
         "osm_type": "way",
         "name": "Karasjok Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+47 78 46 61 35",
         "website": "http://www.karacamp.no"
       }
@@ -2557,7 +2579,7 @@
         "tents": "yes",
         "phone": "+47 78 92 86 30",
         "website": "https://famcamp.no",
-        "check_date": "2025-07-07"
+        "check_date": "2026-09-11"
       }
     },
     {
@@ -2628,7 +2650,7 @@
         "tourism": "camp_site",
         "opening_hours": "sunrise-sunset",
         "tents": "yes",
-        "phone": "+47 907 04 505",
+        "phone": "+47 90 70 45 05",
         "website": "https://www.berlevagmotell.com/"
       }
     },
@@ -2990,7 +3012,9 @@
         "id": 667973651,
         "osm_type": "way",
         "name": "Båtsfjord bobilparkering",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "phone": "+47 78 98 35 98",
+        "website": "https://www.batsfjordhavn.no/tjenester/bobilparkering"
       }
     },
     {
@@ -3180,6 +3204,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.4246475,
+          70.9347575
+        ]
+      },
+      "properties": {
+        "id": 704020572,
+        "osm_type": "way",
+        "name": "Davvi Sida",
+        "tourism": "guest_house",
+        "phone": "+4794799864",
+        "website": "https://davvisiida.no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.6328454,
           69.9743739
         ]
@@ -3206,7 +3248,8 @@
         "name": "Kunes Camping",
         "tourism": "camp_site",
         "phone": "+47 95118700",
-        "website": "https://kunes.no/camping/"
+        "website": "https://kunes.no/camping/",
+        "check_date": "2026-09-11"
       }
     },
     {
@@ -3257,7 +3300,7 @@
         "name": "Berlevåg Motell & Camping",
         "tourism": "hotel",
         "opening_hours": "sunrise-sunset",
-        "phone": "+47 90704505",
+        "phone": "+47 90 70 45 05",
         "website": "https://www.berlevagmotell.com/"
       }
     },
@@ -3324,7 +3367,7 @@
         "name": "Fjordutsikten Motell & Camping",
         "tourism": "camp_site",
         "phone": "+47 996 11 741",
-        "website": "http://www.fjordutsikten.no"
+        "website": "https://www.fjordutsikten.no/"
       }
     },
     {
@@ -3341,6 +3384,24 @@
         "osm_type": "way",
         "name": "Perletur-Hytta",
         "tourism": "alpine_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7245844,
+          70.634693
+        ]
+      },
+      "properties": {
+        "id": 1512254592,
+        "osm_type": "way",
+        "name": "Bobilparkering på Servicekaia",
+        "tourism": "caravan_site",
+        "tents": "no",
+        "website": "https://www.batsfjordhavn.no/tjenester/bobilparkering"
       }
     },
     {

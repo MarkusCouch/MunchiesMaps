@@ -51,6 +51,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.7816388,
+          49.3611943
+        ]
+      },
+      "properties": {
+        "id": 773080441,
+        "osm_type": "node",
+        "name": "Sulínka",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.2088738,
           48.8853073
         ]
@@ -684,7 +700,8 @@
       },
       "properties": {
         "id": 7933576072,
-        "osm_type": "node"
+        "osm_type": "node",
+        "access": "customers"
       }
     },
     {
@@ -993,20 +1010,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.0854103,
-          49.1746574
-        ]
-      },
-      "properties": {
-        "id": 9952951406,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           21.2796393,
           49.0207868
         ]
@@ -1057,21 +1060,9 @@
         "id": 10055787376,
         "osm_type": "node",
         "name": "Pitná fontána Hríb",
+        "access": "yes",
+        "fee": "no",
         "operator": "Prešov"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.2242269,
-          49.0171773
-        ]
-      },
-      "properties": {
-        "id": 10055787377,
-        "osm_type": "node"
       }
     },
     {
@@ -1213,7 +1204,9 @@
       "properties": {
         "id": 11057174495,
         "osm_type": "node",
-        "name": "Ščevica - prameň č. 1"
+        "name": "Ščevica - prameň č. 1",
+        "access": "yes",
+        "fee": "no"
       }
     },
     {
@@ -1228,7 +1221,9 @@
       "properties": {
         "id": 11057174496,
         "osm_type": "node",
-        "name": "Ščevica - prameň č. 2"
+        "name": "Ščevica - prameň č. 2",
+        "access": "yes",
+        "fee": "no"
       }
     },
     {
@@ -1353,8 +1348,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.2217265,
-          49.0020982
+          21.2216723,
+          49.0021239
         ]
       },
       "properties": {
@@ -1487,6 +1482,90 @@
       },
       "properties": {
         "id": 12983084941,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7588319,
+          49.3794148
+        ]
+      },
+      "properties": {
+        "id": 13945721771,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2284574,
+          49.0151706
+        ]
+      },
+      "properties": {
+        "id": 13971106735,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2290558,
+          49.0155784
+        ]
+      },
+      "properties": {
+        "id": 13971106758,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.311976,
+          48.9906002
+        ]
+      },
+      "properties": {
+        "id": 13988428061,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2722444,
+          48.982054
+        ]
+      },
+      "properties": {
+        "id": 14029674574,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2957878,
+          49.0600254
+        ]
+      },
+      "properties": {
+        "id": 14196847001,
         "osm_type": "node"
       }
     }

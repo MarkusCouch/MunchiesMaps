@@ -383,8 +383,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.106803,
-          56.3563811
+          13.1068001,
+          56.3563502
         ]
       },
       "properties": {
@@ -870,6 +870,21 @@
       },
       "properties": {
         "id": 13022564677,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1887162,
+          57.4467969
+        ]
+      },
+      "properties": {
+        "id": 14080241499,
         "osm_type": "node",
         "shelter_type": "lean_to"
       }

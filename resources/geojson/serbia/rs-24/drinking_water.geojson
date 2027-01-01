@@ -133,12 +133,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.9722418,
-          42.5648118
+          21.8981427,
+          42.5545411
         ]
       },
       "properties": {
-        "id": 6738693985,
+        "id": 8168889491,
         "osm_type": "node"
       }
     },
@@ -147,12 +147,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.8981427,
-          42.5545411
+          21.6472602,
+          42.3102218
         ]
       },
       "properties": {
-        "id": 8168889491,
+        "id": 8662927187,
         "osm_type": "node"
       }
     },
@@ -195,20 +195,6 @@
       },
       "properties": {
         "id": 10154508178,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.2912492,
-          42.6688148
-        ]
-      },
-      "properties": {
-        "id": 11182567915,
         "osm_type": "node"
       }
     },
@@ -266,6 +252,76 @@
       },
       "properties": {
         "id": 13353981939,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7673236,
+          42.4599331
+        ]
+      },
+      "properties": {
+        "id": 13947954195,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5562192,
+          42.3563439
+        ]
+      },
+      "properties": {
+        "id": 13953943082,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5650356,
+          42.3503825
+        ]
+      },
+      "properties": {
+        "id": 13953943083,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6345879,
+          42.3201012
+        ]
+      },
+      "properties": {
+        "id": 13953943084,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5876407,
+          42.3446783
+        ]
+      },
+      "properties": {
+        "id": 13955529057,
         "osm_type": "node"
       }
     },

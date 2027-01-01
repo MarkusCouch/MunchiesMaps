@@ -168,6 +168,21 @@
         "id": 11051268236,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.9643461,
+          40.9849571
+        ]
+      },
+      "properties": {
+        "id": 14175051182,
+        "osm_type": "node",
+        "name": "Drinking water"
+      }
     }
   ]
 }

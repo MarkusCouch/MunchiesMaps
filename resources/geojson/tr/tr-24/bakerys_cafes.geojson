@@ -28,7 +28,8 @@
       },
       "properties": {
         "id": 5109143921,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Cafetelli"
       }
     },
     {
@@ -102,6 +103,172 @@
         "osm_type": "node",
         "name": "Soğuk Sular",
         "opening_hours": "Tu-Su 10:00-19:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.5445741,
+          39.6636413
+        ]
+      },
+      "properties": {
+        "id": 14091574722,
+        "osm_type": "node",
+        "name": "Beğendik Kıraathanesi",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.5157857,
+          39.7528725
+        ]
+      },
+      "properties": {
+        "id": 14142770346,
+        "osm_type": "node",
+        "name": "Erhan Ekmek Fabrikası"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.5163002,
+          39.7532106
+        ]
+      },
+      "properties": {
+        "id": 14142776968,
+        "osm_type": "node",
+        "name": "Oyşim Okey Salonu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4892213,
+          39.7377252
+        ]
+      },
+      "properties": {
+        "id": 14196396480,
+        "osm_type": "node",
+        "name": "Kandilli Çay Bahçesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4954667,
+          39.7386978
+        ]
+      },
+      "properties": {
+        "id": 14206999625,
+        "osm_type": "node",
+        "name": "Gül Kardeşler Ekmek Fabrikası"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4950005,
+          39.7465906
+        ]
+      },
+      "properties": {
+        "id": 14206999660,
+        "osm_type": "node",
+        "name": "Erzincan Yıldız Fırın&Kafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4893926,
+          39.7350945
+        ]
+      },
+      "properties": {
+        "id": 14246438675,
+        "osm_type": "node",
+        "name": "İstasyon Kafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4693667,
+          39.7493333
+        ]
+      },
+      "properties": {
+        "id": 14270063907,
+        "osm_type": "node",
+        "name": "Neon Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4886549,
+          39.7351706
+        ]
+      },
+      "properties": {
+        "id": 14281544269,
+        "osm_type": "node",
+        "name": "Alaçatı Kafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4691414,
+          39.7477747
+        ]
+      },
+      "properties": {
+        "id": 14353027781,
+        "osm_type": "node",
+        "name": "Kocatepe Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4905016,
+          39.7438501
+        ]
+      },
+      "properties": {
+        "id": 14357049765,
+        "osm_type": "node",
+        "name": "Yıldız Fırını"
       }
     },
     {

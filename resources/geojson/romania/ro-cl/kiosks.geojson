@@ -477,8 +477,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.326908,
-          44.1959121
+          27.3268879,
+          44.1959592
         ]
       },
       "properties": {
@@ -856,6 +856,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.463589,
+          44.4333986
+        ]
+      },
+      "properties": {
+        "id": 6648407183,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1815292,
+          44.3558661
+        ]
+      },
+      "properties": {
+        "id": 6648498763,
+        "osm_type": "node",
+        "name": "ONEL SRL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.2824473,
           44.3137327
         ]
@@ -929,8 +958,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.1752713,
-          44.4324236
+          27.1753115,
+          44.4324086
         ]
       },
       "properties": {
@@ -1041,7 +1070,7 @@
       "properties": {
         "id": 8485137017,
         "osm_type": "node",
-        "name": "DARIA ROBERTO"
+        "name": "Daria Roberto"
       }
     },
     {
@@ -1632,7 +1661,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3232639,
+          27.3232924,
           44.2011101
         ]
       },
@@ -1781,6 +1810,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.312187,
+          44.2093676
+        ]
+      },
+      "properties": {
+        "id": 14159843550,
+        "osm_type": "node",
+        "name": "Buum Discount"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1580443,
+          44.4364026
+        ]
+      },
+      "properties": {
+        "id": 14283576162,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.313618,
           44.2095037
         ]
@@ -1789,6 +1849,21 @@
         "id": 220021675,
         "osm_type": "way",
         "name": "Moro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4554553,
+          44.2326558
+        ]
+      },
+      "properties": {
+        "id": 261742836,
+        "osm_type": "way",
+        "name": "Magazin mixt"
       }
     },
     {
@@ -1810,14 +1885,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3120258,
-          44.2052684
+          27.3121796,
+          44.2093733
         ]
       },
       "properties": {
-        "id": 435573905,
-        "osm_type": "way",
-        "name": "Legume Fructe"
+        "id": 1563135940,
+        "osm_type": "way"
       }
     }
   ]

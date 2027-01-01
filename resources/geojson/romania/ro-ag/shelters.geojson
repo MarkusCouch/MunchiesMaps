@@ -72,6 +72,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.1961322,
+          45.4980933
+        ]
+      },
+      "properties": {
+        "id": 4296551584,
+        "osm_type": "node",
+        "name": "Refugiul Saua Funduri",
+        "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.5749193,
           45.582689
         ]
@@ -105,6 +121,96 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.074878,
+          44.8691617
+        ]
+      },
+      "properties": {
+        "id": 13892209006,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0631833,
+          44.8693101
+        ]
+      },
+      "properties": {
+        "id": 13894067385,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1137161,
+          44.8688613
+        ]
+      },
+      "properties": {
+        "id": 13894781071,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1499139,
+          44.8610403
+        ]
+      },
+      "properties": {
+        "id": 13894781072,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0401064,
+          44.9483677
+        ]
+      },
+      "properties": {
+        "id": 13894791036,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.046723,
+          44.9366741
+        ]
+      },
+      "properties": {
+        "id": 13894812016,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.2169228,
           45.5171162
         ]
@@ -115,7 +221,8 @@
         "name": "Refugiul Grind",
         "access": "yes",
         "shelter_type": "weather_shelter",
-        "fee": "no"
+        "fee": "no",
+        "url": "https://www.carpati.org/ghid_montan/muntii/piatra_craiului/refugiul_grind-72/"
       }
     },
     {
@@ -149,21 +256,6 @@
         "name": "Refugiul Viștea Mare",
         "shelter_type": "basic_hut",
         "capacity": "10"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.681882,
-          45.599294
-        ]
-      },
-      "properties": {
-        "id": 689235102,
-        "osm_type": "way",
-        "shelter_type": "weather_shelter"
       }
     },
     {

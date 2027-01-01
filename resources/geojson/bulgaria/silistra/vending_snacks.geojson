@@ -45,6 +45,21 @@
         "osm_type": "node",
         "vending": "coffee"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0202356,
+          43.8320356
+        ]
+      },
+      "properties": {
+        "id": 14231693112,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
     }
   ]
 }

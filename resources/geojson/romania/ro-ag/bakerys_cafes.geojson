@@ -209,7 +209,8 @@
       "properties": {
         "id": 2564122880,
         "osm_type": "node",
-        "name": "cafegiu.ro"
+        "name": "Cafegiu",
+        "opening_hours": "Mo-Fr 07:00-15:00"
       }
     },
     {
@@ -379,7 +380,8 @@
       "properties": {
         "id": 5747594653,
         "osm_type": "node",
-        "name": "Luca"
+        "name": "Luca",
+        "brand": "Luca"
       }
     },
     {
@@ -456,7 +458,10 @@
         "id": 6414793518,
         "osm_type": "node",
         "name": "Starbucks",
-        "brand": "Starbucks"
+        "brand": "Starbucks",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "takeaway": "yes",
+        "outdoor_seating": "yes"
       }
     },
     {
@@ -520,21 +525,6 @@
         "id": 7889733285,
         "osm_type": "node",
         "name": "Coloniale"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.6760035,
-          45.1463862
-        ]
-      },
-      "properties": {
-        "id": 7896421785,
-        "osm_type": "node",
-        "name": "Patiseria Bulevard"
       }
     },
     {
@@ -609,21 +599,9 @@
       "properties": {
         "id": 9810777348,
         "osm_type": "node",
-        "name": "5ToGo"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.9384039,
-          44.9569081
-        ]
-      },
-      "properties": {
-        "id": 9919589228,
-        "osm_type": "node"
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes"
       }
     },
     {
@@ -683,7 +661,8 @@
       "properties": {
         "id": 10278315117,
         "osm_type": "node",
-        "name": "Fulgerul SRL"
+        "name": "Fulgerul",
+        "opening_hours": "Mo-Sa 07:00-22:00; Su 07:00-21:00"
       }
     },
     {
@@ -715,6 +694,7 @@
         "osm_type": "node",
         "name": "5 to go",
         "brand": "5 to go",
+        "opening_hours": "Mo-Fr 07:00-20:00; Sa,Su 08:00-20:00",
         "takeaway": "yes"
       }
     },
@@ -731,7 +711,8 @@
         "id": 12109888485,
         "osm_type": "node",
         "name": "Luca",
-        "brand": "Luca"
+        "brand": "Luca",
+        "opening_hours": "Mo-Fr 06:30-20:30; Sa-Su 07:30-19:30"
       }
     },
     {
@@ -747,7 +728,8 @@
         "id": 12109888486,
         "osm_type": "node",
         "name": "Luca",
-        "brand": "Luca"
+        "brand": "Luca",
+        "opening_hours": "Mo-Fr 07:00-20:00; Sa-Su 08:30-20:30"
       }
     },
     {
@@ -816,21 +798,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.8722903,
-          44.8559385
-        ]
-      },
-      "properties": {
-        "id": 12375871247,
-        "osm_type": "node",
-        "name": "Chess Table"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.951561,
           44.4941286
         ]
@@ -853,6 +820,317 @@
       "properties": {
         "id": 13724580601,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0437835,
+          45.2692486
+        ]
+      },
+      "properties": {
+        "id": 13820918810,
+        "osm_type": "node",
+        "name": "Cuptorul de Aur",
+        "opening_hours": "Mo-Sa 07:00-22:00; Su 07:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0412068,
+          45.2669375
+        ]
+      },
+      "properties": {
+        "id": 13822397495,
+        "osm_type": "node",
+        "name": "COART",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0440644,
+          45.269712
+        ]
+      },
+      "properties": {
+        "id": 13825273279,
+        "osm_type": "node",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0584789,
+          45.2876993
+        ]
+      },
+      "properties": {
+        "id": 13825924251,
+        "osm_type": "node",
+        "name": "Dieter’s Bread",
+        "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.2290975,
+          44.6996468
+        ]
+      },
+      "properties": {
+        "id": 13855387992,
+        "osm_type": "node",
+        "name": "Cafe bar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0539207,
+          45.2833597
+        ]
+      },
+      "properties": {
+        "id": 13861037592,
+        "osm_type": "node",
+        "name": "Grace",
+        "opening_hours": "Tu-Th 08:00-16:00; Fr 08:00-17:30; Sa 08:00-14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0473277,
+          45.2733443
+        ]
+      },
+      "properties": {
+        "id": 13861037596,
+        "osm_type": "node",
+        "name": "Zichil",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0456116,
+          45.2735751
+        ]
+      },
+      "properties": {
+        "id": 13861037597,
+        "osm_type": "node",
+        "name": "Billy Booba",
+        "opening_hours": "Mo-Sa 08:00-22:00; Su 10:00-22:00",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0454937,
+          45.2733212
+        ]
+      },
+      "properties": {
+        "id": 13861037598,
+        "osm_type": "node",
+        "name": "Atelio",
+        "opening_hours": "Mo-Fr 07:30-19:30; Sa-Su 08:30-19:30",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0501784,
+          45.2727887
+        ]
+      },
+      "properties": {
+        "id": 13861037600,
+        "osm_type": "node",
+        "name": "Motiv",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9332441,
+          44.95452
+        ]
+      },
+      "properties": {
+        "id": 13894333293,
+        "osm_type": "node",
+        "name": "The VIP Experience",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8448252,
+          44.8718329
+        ]
+      },
+      "properties": {
+        "id": 14029014408,
+        "osm_type": "node",
+        "name": "Luca",
+        "brand": "Luca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8550647,
+          44.8501369
+        ]
+      },
+      "properties": {
+        "id": 14061011082,
+        "osm_type": "node",
+        "name": "Zeus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8714948,
+          44.857865
+        ]
+      },
+      "properties": {
+        "id": 14128857520,
+        "osm_type": "node",
+        "name": "Patizzeria",
+        "opening_hours": "Mo-Su 07:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8706206,
+          44.8596639
+        ]
+      },
+      "properties": {
+        "id": 14128857620,
+        "osm_type": "node",
+        "name": "Fornetti",
+        "brand": "Fornetti"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8691824,
+          44.858878
+        ]
+      },
+      "properties": {
+        "id": 14128857625,
+        "osm_type": "node",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 10:00-22:00",
+        "takeaway": "yes",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8752659,
+          44.8563639
+        ]
+      },
+      "properties": {
+        "id": 14128857638,
+        "osm_type": "node",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "opening_hours": "Mo-Su 07:00-18:00",
+        "takeaway": "yes",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1726671,
+          45.2471984
+        ]
+      },
+      "properties": {
+        "id": 14339021161,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8518399,
+          44.8515412
+        ]
+      },
+      "properties": {
+        "id": 136266680,
+        "osm_type": "way",
+        "name": "Romancuta",
+        "opening_hours": "Mo-Fr 07:00-21:00; Sa-Su 07:00-20:00"
       }
     },
     {
@@ -889,28 +1167,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.851631,
-          44.8514178
-        ]
-      },
-      "properties": {
-        "id": 1336922261,
-        "osm_type": "way",
-        "name": "Româncuța"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.8549722,
-          44.8502163
+          24.8550105,
+          44.8502081
         ]
       },
       "properties": {
         "id": 1336922262,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "Romancuta"
       }
     },
     {
@@ -945,6 +1209,51 @@
         "name": "Starbucks",
         "brand": "Starbucks",
         "takeaway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8483142,
+          44.8498177
+        ]
+      },
+      "properties": {
+        "id": 1545847505,
+        "osm_type": "way",
+        "name": "Romancuta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8483933,
+          44.849414
+        ]
+      },
+      "properties": {
+        "id": 1584581048,
+        "osm_type": "way",
+        "name": "Sabion Brutarie Artizanala"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8489292,
+          44.8496094
+        ]
+      },
+      "properties": {
+        "id": 1584581057,
+        "osm_type": "way",
+        "name": "Patiserie Simigerie ANDREI"
       }
     }
   ]

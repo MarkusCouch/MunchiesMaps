@@ -292,6 +292,22 @@
         "name": "A101",
         "brand": "A101"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0901467,
+          39.5418068
+        ]
+      },
+      "properties": {
+        "id": 14109877201,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
     }
   ]
 }

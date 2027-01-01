@@ -169,7 +169,8 @@
       },
       "properties": {
         "id": 4040587589,
-        "osm_type": "node"
+        "osm_type": "node",
+        "opening_hours": "Tu-Sa 08:30-23:00; Mo,Su off"
       }
     },
     {
@@ -233,8 +234,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4610327,
-          42.8338989
+          26.461017,
+          42.8339238
         ]
       },
       "properties": {
@@ -312,7 +313,7 @@
       "properties": {
         "id": 7825566487,
         "osm_type": "node",
-        "name": "Mагазинът на Радка"
+        "name": "Магазинът на Радка"
       }
     },
     {
@@ -445,6 +446,100 @@
         "id": 13168906926,
         "osm_type": "node",
         "name": "Кишер"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3094213,
+          42.6832537
+        ]
+      },
+      "properties": {
+        "id": 13974660814,
+        "osm_type": "node",
+        "name": "Моят Магазин \"Алпина\""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3076585,
+          42.6815561
+        ]
+      },
+      "properties": {
+        "id": 13974660815,
+        "osm_type": "node",
+        "name": "Еко Асорти",
+        "opening_hours": "Mo-Sa 07:00-21:00, Su 08:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3172413,
+          42.679071
+        ]
+      },
+      "properties": {
+        "id": 13975472567,
+        "osm_type": "node",
+        "name": "Minimart",
+        "brand": "Minimart"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3112061,
+          42.6795262
+        ]
+      },
+      "properties": {
+        "id": 13975504036,
+        "osm_type": "node",
+        "name": "Tobacco Shop",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3201517,
+          42.6805602
+        ]
+      },
+      "properties": {
+        "id": 14366854294,
+        "osm_type": "node",
+        "name": "Унишоп"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3147788,
+          42.6787525
+        ]
+      },
+      "properties": {
+        "id": 14409725451,
+        "osm_type": "node",
+        "name": "Minimart",
+        "brand": "Minimart"
       }
     },
     {

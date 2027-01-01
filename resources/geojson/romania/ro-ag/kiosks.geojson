@@ -214,21 +214,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.8758463,
-          44.8446956
-        ]
-      },
-      "properties": {
-        "id": 1495075593,
-        "osm_type": "node",
-        "name": "Supermarket"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.8680735,
           44.8642921
         ]
@@ -296,20 +281,6 @@
         "id": 1495075754,
         "osm_type": "node",
         "name": "Minimarket Non Stop"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.8782739,
-          44.8429319
-        ]
-      },
-      "properties": {
-        "id": 1495075788,
-        "osm_type": "node"
       }
     },
     {
@@ -715,21 +686,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.6732453,
-          45.1535307
-        ]
-      },
-      "properties": {
-        "id": 4027659832,
-        "osm_type": "node",
-        "name": "Minimarket"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.6725157,
           45.1550382
         ]
@@ -791,14 +747,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.8618557,
-          44.8650362
+          24.8551048,
+          44.8499133
         ]
       },
       "properties": {
-        "id": 4054681636,
+        "id": 4204195194,
         "osm_type": "node",
-        "name": "Magazin mixt"
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
       }
     },
     {
@@ -1046,8 +1003,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.8575994,
-          45.1001587
+          24.8575663,
+          45.1001289
         ]
       },
       "properties": {
@@ -1152,7 +1109,7 @@
         "type": "Point",
         "coordinates": [
           24.8378192,
-          45.1410113
+          45.1409802
         ]
       },
       "properties": {
@@ -1489,7 +1446,8 @@
         "id": 4671507789,
         "osm_type": "node",
         "name": "Annabella",
-        "brand": "Annabella"
+        "brand": "Annabella",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 07:30-19:00"
       }
     },
     {
@@ -2081,6 +2039,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.5600007,
+          45.1380092
+        ]
+      },
+      "properties": {
+        "id": 4732385229,
+        "osm_type": "node",
+        "name": "Diana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.66112,
           45.1309929
         ]
@@ -2221,8 +2194,7 @@
       },
       "properties": {
         "id": 5765171934,
-        "osm_type": "node",
-        "name": "Minimarket"
+        "osm_type": "node"
       }
     },
     {
@@ -2237,7 +2209,7 @@
       "properties": {
         "id": 5848142420,
         "osm_type": "node",
-        "name": "Ministerul market"
+        "name": "Laura Non Stop"
       }
     },
     {
@@ -2274,30 +2246,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.8718106,
-          44.8574844
-        ]
-      },
-      "properties": {
-        "id": 6414807123,
-        "osm_type": "node",
-        "name": "Carrefour Market",
-        "brand": "Carrefour Market"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.5031361,
           45.0281206
         ]
       },
       "properties": {
         "id": 6468140000,
-        "osm_type": "node",
-        "name": "Magazin Alimentar"
+        "osm_type": "node"
       }
     },
     {
@@ -2347,8 +2302,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.1065796,
-          45.2966253
+          25.1065962,
+          45.2966348
         ]
       },
       "properties": {
@@ -2376,8 +2331,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.0983574,
-          45.2918744
+          25.0983369,
+          45.2918345
         ]
       },
       "properties": {
@@ -2405,6 +2360,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.126362,
+          45.1790679
+        ]
+      },
+      "properties": {
+        "id": 9713768481,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.9564417,
           44.8837751
         ]
@@ -2420,8 +2391,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.9542483,
-          44.8667744
+          24.9542027,
+          44.8667877
         ]
       },
       "properties": {
@@ -2457,7 +2428,8 @@
       "properties": {
         "id": 9979885940,
         "osm_type": "node",
-        "name": "Ladoipaşi"
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
       }
     },
     {
@@ -2720,6 +2692,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.8546217,
+          44.8501312
+        ]
+      },
+      "properties": {
+        "id": 11825001224,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.8475436,
           44.8684245
         ]
@@ -2759,21 +2747,6 @@
       "properties": {
         "id": 12075077653,
         "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.8509972,
-          44.8503278
-        ]
-      },
-      "properties": {
-        "id": 12167864416,
-        "osm_type": "node",
-        "name": "Alimar Market"
       }
     },
     {
@@ -2868,21 +2841,6 @@
         "id": 12335064427,
         "osm_type": "node",
         "name": "Supermarket Ursus"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.9360226,
-          44.9566002
-        ]
-      },
-      "properties": {
-        "id": 12335064428,
-        "osm_type": "node",
-        "name": "Supermarket Servcomex"
       }
     },
     {
@@ -3092,6 +3050,380 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.1342201,
+          44.868192
+        ]
+      },
+      "properties": {
+        "id": 13891763117,
+        "osm_type": "node",
+        "name": "La Centru"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0835167,
+          44.8748779
+        ]
+      },
+      "properties": {
+        "id": 13891867538,
+        "osm_type": "node",
+        "name": "Prima Market",
+        "opening_hours": "Mo-Fr 08:00-22:00; Sa-Su 08:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0832059,
+          44.8747296
+        ]
+      },
+      "properties": {
+        "id": 13891867541,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0855104,
+          44.864538
+        ]
+      },
+      "properties": {
+        "id": 13891867545,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9583775,
+          44.9674101
+        ]
+      },
+      "properties": {
+        "id": 13894067359,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0262207,
+          44.87661
+        ]
+      },
+      "properties": {
+        "id": 13894067387,
+        "osm_type": "node",
+        "name": "La Mandu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9602241,
+          44.9688187
+        ]
+      },
+      "properties": {
+        "id": 13894067395,
+        "osm_type": "node",
+        "name": "Ciu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9808899,
+          44.9727973
+        ]
+      },
+      "properties": {
+        "id": 13894067398,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0312273,
+          44.8668738
+        ]
+      },
+      "properties": {
+        "id": 13894067400,
+        "osm_type": "node",
+        "name": "Cris Elle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9325875,
+          44.9541402
+        ]
+      },
+      "properties": {
+        "id": 13894143851,
+        "osm_type": "node",
+        "name": "Evedi Family Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9387163,
+          44.9570282
+        ]
+      },
+      "properties": {
+        "id": 13894334706,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9117152,
+          44.9667613
+        ]
+      },
+      "properties": {
+        "id": 13895525037,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8636832,
+          44.9482043
+        ]
+      },
+      "properties": {
+        "id": 13896265204,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8812142,
+          44.9593368
+        ]
+      },
+      "properties": {
+        "id": 13899957292,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.671904,
+          45.0336941
+        ]
+      },
+      "properties": {
+        "id": 13899958450,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7546488,
+          45.0008158
+        ]
+      },
+      "properties": {
+        "id": 13899958478,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0478146,
+          45.2841224
+        ]
+      },
+      "properties": {
+        "id": 14026117747,
+        "osm_type": "node",
+        "name": "GEVISTON",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.783243,
+          45.2205522
+        ]
+      },
+      "properties": {
+        "id": 14048937847,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8500291,
+          44.8488967
+        ]
+      },
+      "properties": {
+        "id": 14060021967,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8545022,
+          44.8501272
+        ]
+      },
+      "properties": {
+        "id": 14061011081,
+        "osm_type": "node",
+        "name": "Praxis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8764662,
+          44.8547772
+        ]
+      },
+      "properties": {
+        "id": 14064817569,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași",
+        "opening_hours": "Mo-Fr 07:30-21:00; Sa 08:30-22:00; Su 09:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1841949,
+          45.2345172
+        ]
+      },
+      "properties": {
+        "id": 14084340323,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.5120941,
+          45.334517
+        ]
+      },
+      "properties": {
+        "id": 14105305212,
+        "osm_type": "node",
+        "name": "Magazin Mixt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8736,
+          44.8564815
+        ]
+      },
+      "properties": {
+        "id": 14128857515,
+        "osm_type": "node",
+        "name": "Froo",
+        "brand": "Froo",
+        "opening_hours": "Mo-Su 06:00-23:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6735532,
+          45.1521061
+        ]
+      },
+      "properties": {
+        "id": 14289275798,
+        "osm_type": "node",
+        "name": "Magazin Mixt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.6517896,
           45.0405491
         ]
@@ -3201,6 +3533,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.8758378,
+          44.8447343
+        ]
+      },
+      "properties": {
+        "id": 319067336,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.6694629,
           45.2210119
         ]
@@ -3262,7 +3608,7 @@
         "type": "Point",
         "coordinates": [
           24.6126892,
-          44.9834056
+          44.983435
         ]
       },
       "properties": {
@@ -3349,6 +3695,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.8532305,
+          44.8474391
+        ]
+      },
+      "properties": {
+        "id": 1182303985,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.8821297,
           44.8748654
         ]
@@ -3356,6 +3716,21 @@
       "properties": {
         "id": 1331555033,
         "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.849742,
+          44.8459197
+        ]
+      },
+      "properties": {
+        "id": 1336917937,
+        "osm_type": "way",
+        "name": "Express Markt"
       }
     },
     {
@@ -3388,6 +3763,183 @@
         "osm_type": "way",
         "name": "La Doi Pași",
         "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0429456,
+          45.1283217
+        ]
+      },
+      "properties": {
+        "id": 1517791663,
+        "osm_type": "way",
+        "name": "Central Shop - Magazin Poștașu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7061517,
+          45.1859509
+        ]
+      },
+      "properties": {
+        "id": 1519880069,
+        "osm_type": "way",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8489871,
+          44.848416
+        ]
+      },
+      "properties": {
+        "id": 1539173278,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8494734,
+          44.8476995
+        ]
+      },
+      "properties": {
+        "id": 1540749996,
+        "osm_type": "way",
+        "name": "La Adi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.848244,
+          44.8497909
+        ]
+      },
+      "properties": {
+        "id": 1545847506,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8509906,
+          44.8504332
+        ]
+      },
+      "properties": {
+        "id": 1547707674,
+        "osm_type": "way",
+        "name": "Mini Market Alimar Star Divers"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8476304,
+          44.8467809
+        ]
+      },
+      "properties": {
+        "id": 1550352872,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.848667,
+          44.8496745
+        ]
+      },
+      "properties": {
+        "id": 1584581042,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8485803,
+          44.8496398
+        ]
+      },
+      "properties": {
+        "id": 1584581043,
+        "osm_type": "way",
+        "name": "supermarket Favorit",
+        "opening_hours": "Mo-Fr 07:30-21:30; Sa 07:30-20:30; Su 08:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.848106,
+          44.8493746
+        ]
+      },
+      "properties": {
+        "id": 1584581091,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8480451,
+          44.8494541
+        ]
+      },
+      "properties": {
+        "id": 1584581093,
+        "osm_type": "way",
+        "name": "NON-STOP",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8479902,
+          44.849651
+        ]
+      },
+      "properties": {
+        "id": 1584581095,
+        "osm_type": "way"
       }
     }
   ]

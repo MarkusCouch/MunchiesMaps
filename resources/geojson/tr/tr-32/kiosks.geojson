@@ -6,22 +6,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.2283622,
-          37.4658278
-        ]
-      },
-      "properties": {
-        "id": 3523709560,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.2299336,
-          37.4663161
+          31.2300808,
+          37.4664779
         ]
       },
       "properties": {
@@ -99,20 +85,6 @@
       },
       "properties": {
         "id": 5513676437,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.1911222,
-          37.5282848
-        ]
-      },
-      "properties": {
-        "id": 5517010914,
         "osm_type": "node"
       }
     },
@@ -701,8 +673,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.2298297,
-          37.4666182
+          31.2297533,
+          37.4664497
         ]
       },
       "properties": {
@@ -1139,21 +1111,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.5414468,
-          37.7632416
-        ]
-      },
-      "properties": {
-        "id": 13070425679,
-        "osm_type": "node",
-        "name": "H&S Market"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           30.5559318,
           37.7647436
         ]
@@ -1349,6 +1306,139 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          30.8263025,
+          37.8754049
+        ]
+      },
+      "properties": {
+        "id": 13943306562,
+        "osm_type": "node",
+        "name": "Yüksel Büfe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5455829,
+          37.7739969
+        ]
+      },
+      "properties": {
+        "id": 14269892134,
+        "osm_type": "node",
+        "name": "Emek Tekel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.523596,
+          37.7434798
+        ]
+      },
+      "properties": {
+        "id": 14324019927,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1919412,
+          37.5281373
+        ]
+      },
+      "properties": {
+        "id": 14415513785,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5545484,
+          37.7672922
+        ]
+      },
+      "properties": {
+        "id": 14486031740,
+        "osm_type": "node",
+        "name": "Atlas Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5551837,
+          37.7665863
+        ]
+      },
+      "properties": {
+        "id": 14486031769,
+        "osm_type": "node",
+        "name": "Cadde Büfe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5572583,
+          37.7695294
+        ]
+      },
+      "properties": {
+        "id": 14489541655,
+        "osm_type": "node",
+        "name": "Gönül Tekel Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5589111,
+          37.7670138
+        ]
+      },
+      "properties": {
+        "id": 14489565163,
+        "osm_type": "node",
+        "name": "Gülsitan Gıda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5591869,
+          37.7678549
+        ]
+      },
+      "properties": {
+        "id": 14498661289,
+        "osm_type": "node",
+        "name": "Furkan Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           30.5184148,
           37.7639984
         ]
@@ -1415,6 +1505,21 @@
         "id": 1459912787,
         "osm_type": "way",
         "name": "Aliköy Kooperatifi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5563251,
+          37.7660676
+        ]
+      },
+      "properties": {
+        "id": 1594303152,
+        "osm_type": "way",
+        "name": "Gaziler Büfe"
       }
     }
   ]

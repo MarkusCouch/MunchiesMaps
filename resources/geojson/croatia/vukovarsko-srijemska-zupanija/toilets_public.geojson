@@ -76,6 +76,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.0117879,
+          45.3443733
+        ]
+      },
+      "properties": {
+        "id": 14020399101,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0970927,
+          45.0486203
+        ]
+      },
+      "properties": {
+        "id": 14114239397,
+        "osm_type": "node",
+        "access": "yes",
+        "check_date": "2026-08-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0004875,
+          45.0453405
+        ]
+      },
+      "properties": {
+        "id": 14311847975,
+        "osm_type": "node",
+        "opening_hours": "24/7",
+        "access": "yes",
+        "check_date": "2026-10-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.9963014,
           45.0450278
         ]

@@ -147,8 +147,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.0944324,
-          41.6338374
+          28.094381,
+          41.6338255
         ]
       },
       "properties": {
@@ -255,7 +255,8 @@
       },
       "properties": {
         "id": 4953844579,
-        "osm_type": "node"
+        "osm_type": "node",
+        "check_date": "2026-09-18"
       }
     },
     {
@@ -970,21 +971,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.6820335,
-          41.7592308
-        ]
-      },
-      "properties": {
-        "id": 8090172210,
-        "osm_type": "node",
-        "name": "Haydut Çeşmesi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.7915898,
           41.8342373
         ]
@@ -1029,8 +1015,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.6311867,
-          41.7679223
+          27.6311746,
+          41.7679723
         ]
       },
       "properties": {
@@ -1108,7 +1094,8 @@
       },
       "properties": {
         "id": 8149515361,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "needs wrench to open water"
       }
     },
     {
@@ -1304,7 +1291,7 @@
       "properties": {
         "id": 8815689635,
         "osm_type": "node",
-        "name": "Ayvalıpınar Çeşmesi"
+        "name": "doesn't exist!"
       }
     },
     {
@@ -1858,8 +1845,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.5831338,
-          41.3084698
+          27.5831211,
+          41.3085166
         ]
       },
       "properties": {
@@ -2079,8 +2066,111 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.4814014,
-          41.8464246
+          27.510134,
+          41.8702715
+        ]
+      },
+      "properties": {
+        "id": 11482732437,
+        "osm_type": "node",
+        "name": "Dede Halil ve Naile Hayratı",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5059655,
+          41.8674389
+        ]
+      },
+      "properties": {
+        "id": 11483398438,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4918651,
+          41.8539549
+        ]
+      },
+      "properties": {
+        "id": 11483398439,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4907097,
+          41.8524809
+        ]
+      },
+      "properties": {
+        "id": 11483398440,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4891731,
+          41.8516888
+        ]
+      },
+      "properties": {
+        "id": 11483398441,
+        "osm_type": "node",
+        "name": "Hacı Remzi Daloğlu ve Ailesi Hayratı"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4878366,
+          41.8505883
+        ]
+      },
+      "properties": {
+        "id": 11483398442,
+        "osm_type": "node",
+        "name": "İsmail Daloğlu Hayratı"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4839699,
+          41.8480962
+        ]
+      },
+      "properties": {
+        "id": 11483398443,
+        "osm_type": "node",
+        "name": "Ahmet Selçuk Ailesi Hayratı"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4815597,
+          41.8462398
         ]
       },
       "properties": {
@@ -2094,12 +2184,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.4787391,
+          41.8431984
+        ]
+      },
+      "properties": {
+        "id": 11483398445,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.4787859,
           41.8420325
         ]
       },
       "properties": {
         "id": 11483398446,
+        "osm_type": "node",
+        "name": "Reşat Topçu Hayratı"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4784354,
+          41.8400716
+        ]
+      },
+      "properties": {
+        "id": 11483398447,
         "osm_type": "node"
       }
     },
@@ -2467,7 +2586,7 @@
       "properties": {
         "id": 13057764098,
         "osm_type": "node",
-        "name": "Hafize Ahmet Bektaş Hayratı 2011"
+        "name": "Hacı Hafize Ahmet Bektaş Hayratı 2011"
       }
     },
     {
@@ -2704,6 +2823,230 @@
         "id": 13736682145,
         "osm_type": "node",
         "name": "Kuru Çeşme"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.524668,
+          41.8859809
+        ]
+      },
+      "properties": {
+        "id": 13762164100,
+        "osm_type": "node",
+        "name": "Ihlamuriras Çeşme"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5462437,
+          41.8081208
+        ]
+      },
+      "properties": {
+        "id": 13762164595,
+        "osm_type": "node",
+        "name": "Manafın Çeşme",
+        "indoor": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.478939,
+          41.8430245
+        ]
+      },
+      "properties": {
+        "id": 13784861505,
+        "osm_type": "node",
+        "name": "Fatma Kasatura Hayratı"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3068243,
+          41.5832442
+        ]
+      },
+      "properties": {
+        "id": 13785135887,
+        "osm_type": "node",
+        "name": "Hacı Mustafa Karacan Hayratı 2.5.2003"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2280881,
+          41.7785978
+        ]
+      },
+      "properties": {
+        "id": 13785136480,
+        "osm_type": "node",
+        "name": "Karakoç Çeşmesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7796267,
+          41.5136859
+        ]
+      },
+      "properties": {
+        "id": 14106942791,
+        "osm_type": "node",
+        "name": "Çeşme"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7948965,
+          41.5316966
+        ]
+      },
+      "properties": {
+        "id": 14107000067,
+        "osm_type": "node",
+        "name": "Çeşme"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5386897,
+          41.4399834
+        ]
+      },
+      "properties": {
+        "id": 14161866301,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1287017,
+          41.3885333
+        ]
+      },
+      "properties": {
+        "id": 14293193886,
+        "osm_type": "node",
+        "name": "Eski Çeşme"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6856531,
+          41.7710417
+        ]
+      },
+      "properties": {
+        "id": 14337949980,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6710283,
+          41.7483952
+        ]
+      },
+      "properties": {
+        "id": 14337950238,
+        "osm_type": "node",
+        "name": "Eski Çeşme"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6821046,
+          41.7594278
+        ]
+      },
+      "properties": {
+        "id": 14337950283,
+        "osm_type": "node",
+        "name": "Hacı Halil Yacuz Hankuş Yavuz Hayratı"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.682159,
+          41.7596526
+        ]
+      },
+      "properties": {
+        "id": 14337950284,
+        "osm_type": "node",
+        "name": "Sabri ve Bedriye Tümeğ Hayratı"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6690142,
+          41.7500771
+        ]
+      },
+      "properties": {
+        "id": 14357364842,
+        "osm_type": "node",
+        "name": "Tomallı Refik ve Fatma Bertan Hayratı"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9745724,
+          41.4263367
+        ]
+      },
+      "properties": {
+        "id": 14399975829,
+        "osm_type": "node",
+        "name": "Hacı Sahime ve Nurettin Yılmaz Hayratı"
       }
     }
   ]

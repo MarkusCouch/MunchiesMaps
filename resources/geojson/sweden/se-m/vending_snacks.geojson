@@ -121,6 +121,40 @@
         "osm_type": "node",
         "vending": "food"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.367939,
+          55.5405561
+        ]
+      },
+      "properties": {
+        "id": 13785965634,
+        "osm_type": "node",
+        "vending": "coffee;snacks",
+        "operator": "Selecta",
+        "check_date": "2026-05-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3643499,
+          55.5400425
+        ]
+      },
+      "properties": {
+        "id": 13807764267,
+        "osm_type": "node",
+        "vending": "drinks;sweets;snacks",
+        "operator": "Selecta",
+        "check_date": "2026-05-08"
+      }
     }
   ]
 }

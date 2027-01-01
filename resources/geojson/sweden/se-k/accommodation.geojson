@@ -52,7 +52,7 @@
         "name": "Kristianopel Resort",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46-455-36 61 30",
+        "phone": "+46 455 36 61 30",
         "website": "https://www.visitkarlskrona.se/sv/kristianopel-resort"
       }
     },
@@ -141,7 +141,7 @@
         "osm_type": "node",
         "name": "Best Western",
         "tourism": "hotel",
-        "phone": "+46-454-588700",
+        "phone": "+46 454 58 87 00",
         "website": "https://www.bestwesternkarlshamn.se/"
       }
     },
@@ -175,6 +175,7 @@
         "osm_type": "node",
         "name": "Ljuvadal Camping & Upplevelser",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+46 76 025 68 98",
         "website": "https://www.ljuvadal.se/"
       }
@@ -301,8 +302,7 @@
         "osm_type": "node",
         "name": "Logi Gärskullen",
         "tourism": "hostel",
-        "phone": "+46 455 10330",
-        "contact:phone": "+46-455-10330",
+        "phone": "+46 455 103 30",
         "website": "http://www.gullbernapark.se/",
         "contact:website": "http://www.gullbernapark.se/"
       }
@@ -943,7 +943,7 @@
         "osm_type": "node",
         "name": "Skärva Herrgård B&B",
         "tourism": "guest_house",
-        "phone": "0703980138",
+        "phone": "+46 70 398 01 38",
         "contact:website": "https://skarvaherrgard.com"
       }
     },
@@ -1119,7 +1119,7 @@
         "osm_type": "node",
         "name": "Innergårdens Bed & Breakfast",
         "tourism": "guest_house",
-        "phone": "+4673-413 92 26",
+        "phone": "+46 73 413 92 26",
         "website": "https://b4.boka-blekinge.se/sv/boende/143298/innerg%c3%a5rdens-bed-breakfast/detaljer"
       }
     },
@@ -1506,22 +1506,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.7655338,
-          56.0416044
-        ]
-      },
-      "properties": {
-        "id": 12899507417,
-        "osm_type": "node",
-        "name": "Ställplats - Hörviks gästhamn",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.6113577,
           56.0307705
         ]
@@ -1554,8 +1538,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.4687688,
-          56.3897172
+          14.471534,
+          56.3872276
         ]
       },
       "properties": {
@@ -1658,7 +1642,8 @@
         "id": 12899507430,
         "osm_type": "node",
         "name": "Strandstugor - Hälleviks strand",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "no"
       }
     },
     {
@@ -2130,22 +2115,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.7666389,
-          56.0415295
-        ]
-      },
-      "properties": {
-        "id": 12925322571,
-        "osm_type": "node",
-        "name": "Ställplats Hörviks Gästhamn",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.6420516,
           56.222087
         ]
@@ -2579,6 +2548,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.5684048,
+          56.1628515
+        ]
+      },
+      "properties": {
+        "id": 13784402601,
+        "osm_type": "node",
+        "tourism": "caravan_site",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6704521,
+          56.1196943
+        ]
+      },
+      "properties": {
+        "id": 13969404112,
+        "osm_type": "node",
+        "name": "Gurkans Camping",
+        "tourism": "camp_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.6045914,
           56.2004488
         ]
@@ -2588,6 +2590,7 @@
         "osm_type": "way",
         "name": "First Camp Skönstavik – Karlskrona",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+46 455 23700",
         "website": "https://www.visitkarlskrona.se/sv/first-camp-skonstavik-karlskrona"
       }
@@ -3028,7 +3031,7 @@
         "name": "Norje Boke Camping och stugor",
         "tourism": "camp_site",
         "phone": "+46 456 31026",
-        "website": "http://www.norjebokecamping.com/"
+        "website": "https://www.norjebokecamping.com/"
       }
     },
     {
@@ -3100,7 +3103,7 @@
         "name": "Sturkö Camping",
         "tourism": "camp_site",
         "phone": "+46 455 42482",
-        "website": "https://www.caravanclub.se/sturkoe-campinginfo"
+        "website": "https://caravanclub.se/camping/sturko/"
       }
     },
     {
@@ -4834,7 +4837,8 @@
       "properties": {
         "id": 1179842727,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -5039,6 +5043,7 @@
       "properties": {
         "id": 1304536257,
         "osm_type": "way",
+        "name": "Ubåten",
         "tourism": "chalet"
       }
     },
@@ -5054,6 +5059,7 @@
       "properties": {
         "id": 1304536258,
         "osm_type": "way",
+        "name": "Kustartilleristen",
         "tourism": "chalet"
       }
     },
@@ -5069,6 +5075,7 @@
       "properties": {
         "id": 1304536259,
         "osm_type": "way",
+        "name": "Korvetten",
         "tourism": "chalet"
       }
     },
@@ -5084,6 +5091,7 @@
       "properties": {
         "id": 1304536260,
         "osm_type": "way",
+        "name": "Minören",
         "tourism": "chalet"
       }
     },
@@ -5099,6 +5107,7 @@
       "properties": {
         "id": 1304536261,
         "osm_type": "way",
+        "name": "Maskinisten",
         "tourism": "chalet"
       }
     },
@@ -5114,6 +5123,7 @@
       "properties": {
         "id": 1304536262,
         "osm_type": "way",
+        "name": "Signalisten",
         "tourism": "chalet"
       }
     },
@@ -5129,6 +5139,7 @@
       "properties": {
         "id": 1304536263,
         "osm_type": "way",
+        "name": "Navigatören",
         "tourism": "chalet"
       }
     },
@@ -5144,6 +5155,7 @@
       "properties": {
         "id": 1304536264,
         "osm_type": "way",
+        "name": "Artillerist",
         "tourism": "chalet"
       }
     },
@@ -5991,6 +6003,22 @@
         "id": 1418988396,
         "osm_type": "way",
         "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7655255,
+          56.0416154
+        ]
+      },
+      "properties": {
+        "id": 1550430676,
+        "osm_type": "way",
+        "name": "Ställplats Hörviks Gästhamn",
+        "tourism": "caravan_site"
       }
     },
     {

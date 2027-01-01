@@ -719,8 +719,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3235954,
-          44.2045995
+          27.3236367,
+          44.2045893
         ]
       },
       "properties": {
@@ -764,43 +764,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3057755,
-          44.3019822
+          26.305801,
+          44.302015
         ]
       },
       "properties": {
         "id": 261742828,
         "osm_type": "way",
         "name": "Toto market"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.4554553,
-          44.2326558
-        ]
-      },
-      "properties": {
-        "id": 261742836,
-        "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.332111,
-          44.2020156
-        ]
-      },
-      "properties": {
-        "id": 271858046,
-        "osm_type": "way",
-        "name": "BUUM Cash & Carry"
       }
     },
     {
@@ -840,8 +811,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3148331,
-          44.2094283
+          27.3148487,
+          44.2094329
         ]
       },
       "properties": {
@@ -913,7 +884,7 @@
         "osm_type": "way",
         "name": "Penny",
         "brand": "Penny",
-        "opening_hours": "Mo-Su 07:00-22:00; SU 08:00-21:00"
+        "opening_hours": "Mo-Su 07:00-22:00; Su 08:00-21:00"
       }
     },
     {
@@ -937,8 +908,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3578918,
-          44.1893568
+          26.4706065,
+          44.2337584
+        ]
+      },
+      "properties": {
+        "id": 1299854742,
+        "osm_type": "way",
+        "name": "Penny",
+        "brand": "Penny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3578611,
+          44.1892901
         ]
       },
       "properties": {

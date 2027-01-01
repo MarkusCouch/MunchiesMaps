@@ -71,23 +71,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0576,
-          58.66668
-        ]
-      },
-      "properties": {
-        "id": 431824765,
-        "osm_type": "node",
-        "name": "Jogersö Camping",
-        "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.9047645,
           59.2810433
         ]
@@ -468,7 +451,7 @@
         "osm_type": "node",
         "name": "Hotell Laurentius",
         "tourism": "hotel",
-        "check_date": "2025-05-28"
+        "check_date": "2026-07-17"
       }
     },
     {
@@ -517,7 +500,7 @@
         "osm_type": "node",
         "name": "Strand Hotell",
         "tourism": "hotel",
-        "phone": "+46-16-395080",
+        "phone": "+46 16 39 50 80",
         "website": "https://www.strandcountrylodge.se/"
       }
     },
@@ -551,7 +534,7 @@
         "osm_type": "node",
         "name": "Lasätter gård",
         "tourism": "hostel",
-        "contact:phone": "+46-155-53033",
+        "contact:phone": "+46 155 530 33",
         "website": "http://www.lasatter.se"
       }
     },
@@ -613,8 +596,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8102274,
-          59.1317962
+          15.8104193,
+          59.1316297
         ]
       },
       "properties": {
@@ -954,7 +937,10 @@
         "id": 7184886015,
         "osm_type": "node",
         "name": "Comfort Hotel Eskilstuna",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "phone": "+46 16 17 78 00",
+        "website": "https://www.strawberry.se/hotell/sverige/eskilstuna/comfort-hotel-eskilstuna/",
+        "check_date": "2026-07-14"
       }
     },
     {
@@ -1188,8 +1174,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.9606757,
-          59.2065267
+          16.960678,
+          59.2065255
         ]
       },
       "properties": {
@@ -1203,12 +1189,93 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.3939641,
-          58.8638928
+          17.2170464,
+          59.1488585
         ]
       },
       "properties": {
-        "id": 13474349075,
+        "id": 13962042621,
+        "osm_type": "node",
+        "name": "Klövabro",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3108284,
+          59.0802912
+        ]
+      },
+      "properties": {
+        "id": 13962078045,
+        "osm_type": "node",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0273856,
+          59.3765771
+        ]
+      },
+      "properties": {
+        "id": 14022346689,
+        "osm_type": "node",
+        "name": "Hotel Bishops Arms",
+        "tourism": "hotel",
+        "check_date": "2026-07-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3998789,
+          58.8642983
+        ]
+      },
+      "properties": {
+        "id": 14072111106,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9096516,
+          58.645246
+        ]
+      },
+      "properties": {
+        "id": 14137991093,
+        "osm_type": "node",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1660108,
+          59.1857191
+        ]
+      },
+      "properties": {
+        "id": 14163641501,
         "osm_type": "node",
         "tourism": "camp_site"
       }
@@ -1322,8 +1389,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.874176,
-          59.0427375
+          15.8741636,
+          59.0427392
         ]
       },
       "properties": {
@@ -1541,7 +1608,7 @@
         "osm_type": "way",
         "name": "Home Hotel Bolinder Munktell",
         "tourism": "hotel",
-        "website": "https://www.strawberry.se/hotell/sverige/eskilstuna/home-hotel-bolinder-munktell/?utm_campaign=gmb-listing&utm_medium=organic&utm_source=google"
+        "website": "https://www.strawberry.se/hotell/sverige/eskilstuna/home-hotel-bolinder-munktell/"
       }
     },
     {
@@ -1557,7 +1624,7 @@
         "id": 365394332,
         "osm_type": "way",
         "name": "Mariefreds camping",
-        "tourism": "caravan_site",
+        "tourism": "camp_site",
         "tents": "yes",
         "phone": "+46 159 135 30",
         "website": "http://www.mariefredscamping.se/"
@@ -1914,7 +1981,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8087155,
+          15.8089028,
           59.1320336
         ]
       },
@@ -1957,7 +2024,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+46 70 199 45 00",
-        "website": "http://www.hjalmaresundscamping.se/"
+        "website": "https://www.hjalmaresundscamping.se/"
       }
     },
     {

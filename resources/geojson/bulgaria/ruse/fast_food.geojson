@@ -192,7 +192,7 @@
         "osm_type": "node",
         "name": "Aladin Foods",
         "brand": "Aladin Foods",
-        "opening_hours": "Mo-Sa 7:00-22:00; Su 8:00-21:00",
+        "opening_hours": "Mo-Sa 07:00-22:00; Su 08:00-21:00",
         "phone": "+359 700 44744",
         "website": "https://www.aladinfoods.bg/",
         "operator": "\"АЛАДИН ФУУДС\" ООД",
@@ -206,8 +206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9659235,
-          43.8452844
+          25.9658758,
+          43.8455872
         ]
       },
       "properties": {
@@ -215,7 +215,7 @@
         "osm_type": "node",
         "name": "Aladin Foods",
         "brand": "Aladin Foods",
-        "opening_hours": "Mo-Su 8:00-22:00",
+        "opening_hours": "Mo-Su 08:00-22:00",
         "phone": "+359 700 44744",
         "website": "https://www.aladinfoods.bg/",
         "brand:wikidata": "Q115656547",
@@ -253,7 +253,9 @@
         "id": 5337202768,
         "osm_type": "node",
         "name": "GO Grill",
+        "brand": "GO Grill",
         "operator": "\"ХАРМОНИЯ-Р\" ЕООД",
+        "brand:wikidata": "Q137165486",
         "cuisine": "bulgarian;regional",
         "chain": "unknown"
       }
@@ -321,6 +323,21 @@
       },
       "properties": {
         "id": 12849218939,
+        "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2639797,
+          43.7036324
+        ]
+      },
+      "properties": {
+        "id": 13759372643,
         "osm_type": "node",
         "chain": "unknown"
       }

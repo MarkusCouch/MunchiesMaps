@@ -72,7 +72,7 @@
       "properties": {
         "id": 1975042787,
         "osm_type": "node",
-        "name": "magazin"
+        "name": "Magazin"
       }
     },
     {
@@ -288,8 +288,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9346625,
-          46.9250526
+          26.9346675,
+          46.9250309
         ]
       },
       "properties": {
@@ -302,26 +302,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9341099,
-          46.9250892
+          26.9341081,
+          46.9250655
         ]
       },
       "properties": {
         "id": 2754756455,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.9360895,
-          46.9248767
-        ]
-      },
-      "properties": {
-        "id": 2754756457,
         "osm_type": "node"
       }
     },
@@ -435,15 +421,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9272357,
-          46.9252243
+          26.361975,
+          46.9277016
         ]
       },
       "properties": {
-        "id": 4468195292,
+        "id": 3719716959,
         "osm_type": "node",
-        "name": "AKY Perdele & Jaluzele",
-        "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-13:00"
+        "name": "Profi Go",
+        "brand": "Profi"
       }
     },
     {
@@ -495,8 +481,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.1956922,
-          47.2249462
+          26.1958097,
+          47.2249338
         ]
       },
       "properties": {
@@ -670,13 +656,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3055416,
-          47.2181993
+          26.3054161,
+          47.218182
         ]
       },
       "properties": {
         "id": 6452616088,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
       }
     },
     {
@@ -759,8 +747,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3566129,
-          46.9399077
+          26.3565512,
+          46.9399242
         ]
       },
       "properties": {
@@ -774,14 +762,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9691717,
-          46.9281106
+          26.9699573,
+          46.9282598
         ]
       },
       "properties": {
         "id": 7261517785,
         "osm_type": "node",
-        "name": "La doi pași",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași",
         "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-20:00"
       }
     },
@@ -1445,8 +1434,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4859488,
-          46.7107216
+          26.4856284,
+          46.710354
         ]
       },
       "properties": {
@@ -1631,7 +1620,8 @@
       "properties": {
         "id": 13391257070,
         "osm_type": "node",
-        "name": "La Doi Pași"
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
       }
     },
     {
@@ -1661,6 +1651,259 @@
       "properties": {
         "id": 13468737309,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3184431,
+          47.0660806
+        ]
+      },
+      "properties": {
+        "id": 13842766464,
+        "osm_type": "node",
+        "name": "Magazin Mixt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9969859,
+          47.1424872
+        ]
+      },
+      "properties": {
+        "id": 13974287559,
+        "osm_type": "node",
+        "name": "Mini Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9498137,
+          47.0129969
+        ]
+      },
+      "properties": {
+        "id": 13982744060,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.949055,
+          47.0130435
+        ]
+      },
+      "properties": {
+        "id": 13982744063,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2081409,
+          47.2263257
+        ]
+      },
+      "properties": {
+        "id": 14100883883,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4727504,
+          46.7194065
+        ]
+      },
+      "properties": {
+        "id": 14138901239,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4445435,
+          47.0269735
+        ]
+      },
+      "properties": {
+        "id": 14245250550,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4174794,
+          47.0287413
+        ]
+      },
+      "properties": {
+        "id": 14247227205,
+        "osm_type": "node",
+        "name": "DANIA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9017903,
+          46.8177079
+        ]
+      },
+      "properties": {
+        "id": 14250663815,
+        "osm_type": "node",
+        "name": "Magazin Sempre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9229318,
+          46.9378942
+        ]
+      },
+      "properties": {
+        "id": 14324968401,
+        "osm_type": "node",
+        "name": "contakt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9286616,
+          46.926267
+        ]
+      },
+      "properties": {
+        "id": 14325235902,
+        "osm_type": "node",
+        "name": "Aurora Multimarket"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9288754,
+          46.9272463
+        ]
+      },
+      "properties": {
+        "id": 14325248701,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9229785,
+          46.9377544
+        ]
+      },
+      "properties": {
+        "id": 14325369102,
+        "osm_type": "node",
+        "name": "mobi cell"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9200629,
+          46.9351657
+        ]
+      },
+      "properties": {
+        "id": 14325468001,
+        "osm_type": "node",
+        "name": "Minimarket Alexandra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9051958,
+          46.7986107
+        ]
+      },
+      "properties": {
+        "id": 14339609137,
+        "osm_type": "node",
+        "name": "Mix Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0784425,
+          47.0530399
+        ]
+      },
+      "properties": {
+        "id": 14443859276,
+        "osm_type": "node",
+        "name": "Seradi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.937407,
+          46.9267521
+        ]
+      },
+      "properties": {
+        "id": 14443864001,
+        "osm_type": "node",
+        "name": "Seradi"
       }
     },
     {
@@ -1953,6 +2196,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.0366207,
+          47.0622194
+        ]
+      },
+      "properties": {
+        "id": 1060412927,
+        "osm_type": "way",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.468957,
           46.7224992
         ]
@@ -1960,6 +2219,70 @@
       "properties": {
         "id": 1069073281,
         "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9128765,
+          46.9577132
+        ]
+      },
+      "properties": {
+        "id": 1149349678,
+        "osm_type": "way",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.318163,
+          47.1423191
+        ]
+      },
+      "properties": {
+        "id": 1161451506,
+        "osm_type": "way",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4745731,
+          46.7185066
+        ]
+      },
+      "properties": {
+        "id": 1554055472,
+        "osm_type": "way",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3845892,
+          47.1445447
+        ]
+      },
+      "properties": {
+        "id": 1555043414,
+        "osm_type": "way",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
       }
     }
   ]

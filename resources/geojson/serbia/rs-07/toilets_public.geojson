@@ -178,12 +178,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.7865084,
-          45.1278802
+          19.7864923,
+          45.1278811
         ]
       },
       "properties": {
         "id": 13228680079,
+        "osm_type": "node",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.608719,
+          44.9679957
+        ]
+      },
+      "properties": {
+        "id": 14074497232,
+        "osm_type": "node",
+        "name": "Јавни WC",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9016915,
+          45.1359152
+        ]
+      },
+      "properties": {
+        "id": 14220249704,
         "osm_type": "node",
         "access": "yes"
       }

@@ -553,8 +553,9 @@
         "id": 4351963589,
         "osm_type": "node",
         "name": "Cap-cap",
-        "opening_hours": "Mo-Su 07:00-23:00",
+        "opening_hours": "Mo-Su 07:00-22:00",
         "phone": "+387 66 705 359",
+        "check_date": "2026-10-15",
         "chain": "unknown"
       }
     },
@@ -778,22 +779,6 @@
       "properties": {
         "id": 5997669723,
         "osm_type": "node",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.2204923,
-          44.8380144
-        ]
-      },
-      "properties": {
-        "id": 6566684490,
-        "osm_type": "node",
-        "name": "Cap Cap",
         "chain": "unknown"
       }
     },
@@ -1117,23 +1102,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.1976675,
-          44.7806692
-        ]
-      },
-      "properties": {
-        "id": 11212192456,
-        "osm_type": "node",
-        "name": "Donuto",
-        "cuisine": "donut",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           17.1897987,
           44.7634803
         ]
@@ -1142,7 +1110,9 @@
         "id": 11230039337,
         "osm_type": "node",
         "name": "Haus Kebab",
+        "opening_hours": "Mo-Fr 09:00-22:30; Su 13:00-22:30",
         "cuisine": "kebab",
+        "check_date": "2026-12-10",
         "chain": "unknown"
       }
     },
@@ -1151,8 +1121,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.2079658,
-          44.7988899
+          17.2078843,
+          44.7988846
         ]
       },
       "properties": {
@@ -1245,6 +1215,9 @@
         "id": 11674097190,
         "osm_type": "node",
         "name": "Elektroburger",
+        "opening_hours": "Oct-Mar: Mo-Sa 10:00-21:00; Apr-Sep: Mo-Sa 10:00-22:00; Su off",
+        "phone": "066 585 405",
+        "check_date": "2026-11-16",
         "chain": "unknown"
       }
     },
@@ -1253,8 +1226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.2038273,
-          44.762458
+          17.2038423,
+          44.7624326
         ]
       },
       "properties": {
@@ -1351,25 +1324,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.1964974,
-          44.7701118
-        ]
-      },
-      "properties": {
-        "id": 12016459469,
-        "osm_type": "node",
-        "name": "Ancho Street Food",
-        "opening_hours": "Mo-Sa 09:00-23:00",
-        "phone": "+387 65 223 232",
-        "cuisine": "american;mexican",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           17.1911279,
           44.7710988
         ]
@@ -1406,8 +1360,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.1910182,
-          44.7701569
+          17.1925503,
+          44.7695182
         ]
       },
       "properties": {
@@ -1456,23 +1410,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.1865814,
-          44.7677398
-        ]
-      },
-      "properties": {
-        "id": 12620931245,
-        "osm_type": "node",
-        "name": "Chiquita",
-        "cuisine": "mexican",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.346678,
           42.7116071
         ]
@@ -1498,6 +1435,7 @@
       "properties": {
         "id": 13155001601,
         "osm_type": "node",
+        "name": "Fast food Teo",
         "chain": "unknown"
       }
     },
@@ -1531,6 +1469,291 @@
         "id": 13155066103,
         "osm_type": "node",
         "name": "BRZI",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3503334,
+          42.7095057
+        ]
+      },
+      "properties": {
+        "id": 13808849373,
+        "osm_type": "node",
+        "name": "BB DAS Trebinje",
+        "opening_hours": "Mo-Sa 09:00-16:00",
+        "phone": "066705943",
+        "cuisine": "barbecue;balkan;regional",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1915837,
+          44.7714227
+        ]
+      },
+      "properties": {
+        "id": 13952567861,
+        "osm_type": "node",
+        "name": "pizza house",
+        "opening_hours": "Mo-Sa 08:00-23:00; Su off",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2201082,
+          44.8379667
+        ]
+      },
+      "properties": {
+        "id": 13996009040,
+        "osm_type": "node",
+        "name": "CAP-CAP",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2244681,
+          44.8416035
+        ]
+      },
+      "properties": {
+        "id": 13996009059,
+        "osm_type": "node",
+        "name": "OGIVA",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2262359,
+          44.8432059
+        ]
+      },
+      "properties": {
+        "id": 13996009081,
+        "osm_type": "node",
+        "name": "DRUGA PRICA",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2316015,
+          44.8481755
+        ]
+      },
+      "properties": {
+        "id": 13996009115,
+        "osm_type": "node",
+        "name": "Pecenjara Lazic",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.232622,
+          44.8490764
+        ]
+      },
+      "properties": {
+        "id": 13997889237,
+        "osm_type": "node",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0506553,
+          44.8143373
+        ]
+      },
+      "properties": {
+        "id": 14000235118,
+        "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2112123,
+          44.7754871
+        ]
+      },
+      "properties": {
+        "id": 14224838198,
+        "osm_type": "node",
+        "name": "Studentstka menza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7098273,
+          44.9792028
+        ]
+      },
+      "properties": {
+        "id": 14225261602,
+        "osm_type": "node",
+        "name": "Good food",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.894931,
+          44.8897055
+        ]
+      },
+      "properties": {
+        "id": 14240606853,
+        "osm_type": "node",
+        "name": "Cevapi",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9003041,
+          44.8915928
+        ]
+      },
+      "properties": {
+        "id": 14240607907,
+        "osm_type": "node",
+        "name": "Garfild",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1964445,
+          44.7691363
+        ]
+      },
+      "properties": {
+        "id": 14294150716,
+        "osm_type": "node",
+        "name": "Fluffy Pancakes",
+        "phone": "+387 65 075 526",
+        "operator": "Nikolina Mitrović s.p.",
+        "cuisine": "pancake",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1904944,
+          44.7705402
+        ]
+      },
+      "properties": {
+        "id": 14361945388,
+        "osm_type": "node",
+        "name": "Bao House",
+        "opening_hours": "Mo-Sa 12:20-20:00; Su off",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1888986,
+          44.7645104
+        ]
+      },
+      "properties": {
+        "id": 14365307187,
+        "osm_type": "node",
+        "name": "Zagros",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1939949,
+          44.7629741
+        ]
+      },
+      "properties": {
+        "id": 14383944401,
+        "osm_type": "node",
+        "name": "Pica i tako to",
+        "phone": "+38766918219",
+        "check_date": "2026-11-16",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2022193,
+          44.7633491
+        ]
+      },
+      "properties": {
+        "id": 14533764101,
+        "osm_type": "node",
+        "name": "Gusto Verde",
+        "opening_hours": "Mo-Fr 07:00-22:00; Sa 09:00-16:00",
+        "phone": "+387 66 886 826",
+        "cuisine": "juice",
         "chain": "unknown"
       }
     },

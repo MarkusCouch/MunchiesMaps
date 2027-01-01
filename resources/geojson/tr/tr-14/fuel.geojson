@@ -535,8 +535,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.464879,
-          40.7196101
+          31.4650963,
+          40.7195674
         ]
       },
       "properties": {
@@ -850,7 +850,8 @@
       "properties": {
         "id": 5646579390,
         "osm_type": "node",
-        "name": "Shell"
+        "name": "Shell",
+        "brand": "Shell"
       }
     },
     {
@@ -889,14 +890,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.0761782,
-          40.7283191
+          32.076222,
+          40.7283045
         ]
       },
       "properties": {
         "id": 5701334436,
         "osm_type": "node",
-        "name": "Termo"
+        "name": "Termo",
+        "brand": "termo"
       }
     },
     {
@@ -949,13 +951,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.439224,
-          40.7239331
+          31.4392173,
+          40.7238731
         ]
       },
       "properties": {
         "id": 5716659898,
-        "osm_type": "node"
+        "osm_type": "node",
+        "brand": "KadOil"
       }
     },
     {
@@ -963,13 +966,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.4531956,
-          40.7209209
+          31.452804,
+          40.7209636
         ]
       },
       "properties": {
         "id": 5716660007,
-        "osm_type": "node"
+        "osm_type": "node",
+        "brand": "Opet"
       }
     },
     {
@@ -1478,6 +1482,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          32.2584347,
+          40.6127932
+        ]
+      },
+      "properties": {
+        "id": 14039113426,
+        "osm_type": "node",
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           31.4653184,
           40.7251387
         ]
@@ -1487,6 +1507,53 @@
         "osm_type": "way",
         "name": "Opet",
         "brand": "Opet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.0762237,
+          40.7283107
+        ]
+      },
+      "properties": {
+        "id": 1545414383,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.4647458,
+          40.7196646
+        ]
+      },
+      "properties": {
+        "id": 1597844730,
+        "osm_type": "way",
+        "name": "Gökdemirler Tesisleri",
+        "brand": "Shell"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.4528939,
+          40.7210616
+        ]
+      },
+      "properties": {
+        "id": 1597847775,
+        "osm_type": "way",
+        "name": "Opet Elmalık",
+        "brand": "Opet",
+        "opening_hours": "24/7"
       }
     }
   ]

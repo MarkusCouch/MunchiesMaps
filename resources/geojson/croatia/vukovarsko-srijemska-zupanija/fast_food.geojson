@@ -75,8 +75,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.0036235,
-          45.3499608
+          19.0037381,
+          45.3499672
         ]
       },
       "properties": {
@@ -141,21 +141,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.8023884,
-          45.2868246
-        ]
-      },
-      "properties": {
-        "id": 746751320,
-        "osm_type": "way",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.7973861,
           45.2924486
         ]
@@ -165,6 +150,42 @@
         "osm_type": "way",
         "name": "Maxo",
         "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.8028119,
+          45.2869372
+        ]
+      },
+      "properties": {
+        "id": 1531141514,
+        "osm_type": "way",
+        "name": "Hit",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.797352,
+          45.2931069
+        ]
+      },
+      "properties": {
+        "id": 1564627560,
+        "osm_type": "way",
+        "name": "McDonald's",
+        "brand": "McDonald's",
+        "website": "https://www.mcdonalds.com/hr/hr-hr.html",
+        "brand:wikidata": "Q38076",
+        "cuisine": "burger",
+        "chain": "mcdonalds"
       }
     }
   ]

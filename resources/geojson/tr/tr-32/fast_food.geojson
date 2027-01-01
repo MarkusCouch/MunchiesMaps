@@ -557,8 +557,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.5448657,
-          37.7822567
+          30.5447343,
+          37.7821657
         ]
       },
       "properties": {
@@ -576,8 +576,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.5449967,
-          37.7824028
+          30.5448255,
+          37.7823233
         ]
       },
       "properties": {
@@ -595,8 +595,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.5451353,
-          37.7824101
+          30.5449351,
+          37.7823665
         ]
       },
       "properties": {
@@ -614,8 +614,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.5452463,
-          37.782365
+          30.5451612,
+          37.7823327
         ]
       },
       "properties": {
@@ -630,8 +630,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.545314,
-          37.7822823
+          30.5452295,
+          37.7822713
         ]
       },
       "properties": {
@@ -649,8 +649,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.5453264,
-          37.7821873
+          30.5452569,
+          37.782169
         ]
       },
       "properties": {
@@ -668,8 +668,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.545274,
-          37.782096
+          30.5452223,
+          37.7820746
         ]
       },
       "properties": {
@@ -915,8 +915,8 @@
       "properties": {
         "id": 13582956137,
         "osm_type": "node",
-        "name": "Black Toast",
-        "cuisine": "kebab",
+        "name": "Cadde 20",
+        "cuisine": "kebab;soup",
         "chain": "unknown"
       }
     },
@@ -942,6 +942,203 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.3694506,
+          38.0789
+        ]
+      },
+      "properties": {
+        "id": 14006758606,
+        "osm_type": "node",
+        "name": "Üniversite Fast Food",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5386064,
+          37.7664629
+        ]
+      },
+      "properties": {
+        "id": 14148451039,
+        "osm_type": "node",
+        "name": "Bi' Döner",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5607305,
+          37.780788
+        ]
+      },
+      "properties": {
+        "id": 14204364394,
+        "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5608707,
+          37.7820138
+        ]
+      },
+      "properties": {
+        "id": 14204364395,
+        "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5554105,
+          37.7670086
+        ]
+      },
+      "properties": {
+        "id": 14485998853,
+        "osm_type": "node",
+        "name": "Street Burger",
+        "cuisine": "burger",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5551915,
+          37.7668662
+        ]
+      },
+      "properties": {
+        "id": 14486031752,
+        "osm_type": "node",
+        "name": "Sevilen Tat Çiğköfte",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5552286,
+          37.7665572
+        ]
+      },
+      "properties": {
+        "id": 14486031770,
+        "osm_type": "node",
+        "name": "Gözde Piliç",
+        "cuisine": "chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5553731,
+          37.7664618
+        ]
+      },
+      "properties": {
+        "id": 14486031772,
+        "osm_type": "node",
+        "name": "Ünal Döner",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5549208,
+          37.7665326
+        ]
+      },
+      "properties": {
+        "id": 14486031784,
+        "osm_type": "node",
+        "name": "Biberzade Çiğköfte",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5555587,
+          37.766338
+        ]
+      },
+      "properties": {
+        "id": 14486031785,
+        "osm_type": "node",
+        "name": "Sarıyer Börekçisi Ortaköy Kumpircisi",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5560779,
+          37.7659949
+        ]
+      },
+      "properties": {
+        "id": 14489565187,
+        "osm_type": "node",
+        "name": "Chiggo Çiğköfte",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5555825,
+          37.7671381
+        ]
+      },
+      "properties": {
+        "id": 14489565188,
+        "osm_type": "node",
+        "name": "Domino's",
+        "brand": "Domino's",
+        "brand:wikidata": "Q839466",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           30.5248408,
           37.8295377
         ]
@@ -950,36 +1147,6 @@
         "id": 1323301643,
         "osm_type": "way",
         "name": "Batıda Cam Kafe",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.5608764,
-          37.7819805
-        ]
-      },
-      "properties": {
-        "id": 1323303673,
-        "osm_type": "way",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.5607166,
-          37.7807525
-        ]
-      },
-      "properties": {
-        "id": 1323303677,
-        "osm_type": "way",
         "chain": "unknown"
       }
     }

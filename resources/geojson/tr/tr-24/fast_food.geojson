@@ -1,4 +1,188 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4898447,
+          39.7471931
+        ]
+      },
+      "properties": {
+        "id": 14206999684,
+        "osm_type": "node",
+        "name": "Chicken Army",
+        "cuisine": "chicken;pizza;burger;american",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4911375,
+          39.7453852
+        ]
+      },
+      "properties": {
+        "id": 14243850416,
+        "osm_type": "node",
+        "name": "Popeyes",
+        "brand": "Popeyes",
+        "brand:wikidata": "Q1330910",
+        "cuisine": "chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4913184,
+          39.7453883
+        ]
+      },
+      "properties": {
+        "id": 14243850417,
+        "osm_type": "node",
+        "name": "Cajun Corner Erzincan Meydan24 Şubesi",
+        "cuisine": "chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4911964,
+          39.7453602
+        ]
+      },
+      "properties": {
+        "id": 14243850419,
+        "osm_type": "node",
+        "name": "Burger King",
+        "brand": "Burger King",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
+        "chain": "burger_king"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4912757,
+          39.7453617
+        ]
+      },
+      "properties": {
+        "id": 14243850420,
+        "osm_type": "node",
+        "name": "Tavuk Dünyası",
+        "brand": "Tavuk Dünyası",
+        "brand:wikidata": "Q126924105",
+        "cuisine": "chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4666421,
+          39.747653
+        ]
+      },
+      "properties": {
+        "id": 14374765697,
+        "osm_type": "node",
+        "name": "Popeyes",
+        "brand": "Popeyes",
+        "brand:wikidata": "Q1330910",
+        "cuisine": "chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4665242,
+          39.7477217
+        ]
+      },
+      "properties": {
+        "id": 14374765698,
+        "osm_type": "node",
+        "name": "Burger King",
+        "brand": "Burger King",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
+        "chain": "burger_king"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4909534,
+          39.7442207
+        ]
+      },
+      "properties": {
+        "id": 14476709463,
+        "osm_type": "node",
+        "name": "Woffles",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4668909,
+          39.7478081
+        ]
+      },
+      "properties": {
+        "id": 14476709466,
+        "osm_type": "node",
+        "name": "Burger King",
+        "brand": "Burger King",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
+        "chain": "burger_king"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4914601,
+          39.7492312
+        ]
+      },
+      "properties": {
+        "id": 14495205599,
+        "osm_type": "node",
+        "name": "Burger King",
+        "brand": "Burger King",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
+        "chain": "burger_king"
+      }
+    }
+  ]
 }

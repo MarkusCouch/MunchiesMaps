@@ -6,6 +6,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.9512565,
+          47.5632866
+        ]
+      },
+      "properties": {
+        "id": 361446707,
+        "osm_type": "node",
+        "name": "Koderlander"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.9773101,
           47.5740408
         ]
@@ -252,20 +267,6 @@
         "id": 6186212591,
         "osm_type": "node",
         "name": "Magazin Mixt"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.8905324,
-          47.7987837
-        ]
-      },
-      "properties": {
-        "id": 6702587525,
-        "osm_type": "node"
       }
     },
     {
@@ -530,6 +531,99 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.3345499,
+          47.6783207
+        ]
+      },
+      "properties": {
+        "id": 13968011466,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8834762,
+          47.5841298
+        ]
+      },
+      "properties": {
+        "id": 14096300993,
+        "osm_type": "node",
+        "name": "La 2 Pasi Ratesti",
+        "opening_hours": "Mo-Su 08:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8889048,
+          47.7693204
+        ]
+      },
+      "properties": {
+        "id": 14107972167,
+        "osm_type": "node",
+        "name": "Nicovid",
+        "opening_hours": "Mo-Su 08:00 - 22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8859362,
+          47.7703817
+        ]
+      },
+      "properties": {
+        "id": 14107999866,
+        "osm_type": "node",
+        "name": "Barta Ati CBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8877917,
+          47.7705261
+        ]
+      },
+      "properties": {
+        "id": 14107999867,
+        "osm_type": "node",
+        "name": "Safir"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8595948,
+          47.7869483
+        ]
+      },
+      "properties": {
+        "id": 14168899021,
+        "osm_type": "node",
+        "name": "Derșidan Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.3728177,
           47.460133
         ]
@@ -581,7 +675,8 @@
       },
       "properties": {
         "id": 1366241941,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "Santec"
       }
     },
     {
@@ -714,6 +809,54 @@
         "osm_type": "way",
         "name": "La Doi Pași",
         "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.949653,
+          47.5627764
+        ]
+      },
+      "properties": {
+        "id": 1549091036,
+        "osm_type": "way",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași",
+        "opening_hours": "Mo-Su 07:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8833366,
+          47.5841564
+        ]
+      },
+      "properties": {
+        "id": 1549837770,
+        "osm_type": "way",
+        "name": "La 2 Pasi",
+        "opening_hours": "Mo-Su 08:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8888957,
+          47.7691464
+        ]
+      },
+      "properties": {
+        "id": 1551121520,
+        "osm_type": "way",
+        "name": "Nicovid"
       }
     }
   ]

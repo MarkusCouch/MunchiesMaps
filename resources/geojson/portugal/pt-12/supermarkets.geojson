@@ -22,21 +22,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.2869862,
-          39.1207764
-        ]
-      },
-      "properties": {
-        "id": 1018489377,
-        "osm_type": "node",
-        "name": "Coop"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.0697127,
           39.0154098
         ]
@@ -59,49 +44,6 @@
       },
       "properties": {
         "id": 1899587550,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.9351985,
-          39.4653004
-        ]
-      },
-      "properties": {
-        "id": 1899587551,
-        "osm_type": "node",
-        "name": "Supermercado Poupadinho"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.8840529,
-          39.4090246
-        ]
-      },
-      "properties": {
-        "id": 1901678672,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.8845089,
-          39.4088257
-        ]
-      },
-      "properties": {
-        "id": 1901678673,
         "osm_type": "node"
       }
     },
@@ -143,21 +85,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.4323609,
-          39.3715076
-        ]
-      },
-      "properties": {
-        "id": 3194952273,
-        "osm_type": "node",
-        "name": "Mini Mercado Miranda e Pires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.6478873,
           39.51392
         ]
@@ -167,21 +94,6 @@
         "osm_type": "node",
         "name": "My Auchan",
         "brand": "My Auchan"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.3765162,
-          39.394237
-        ]
-      },
-      "properties": {
-        "id": 4265606191,
-        "osm_type": "node",
-        "name": "Mercearia de Marvão"
       }
     },
     {
@@ -199,21 +111,6 @@
         "name": "Meu Super",
         "brand": "Meu Super",
         "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-19:00; PH 08:00-13:00; Su off"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.7203453,
-          39.4245123
-        ]
-      },
-      "properties": {
-        "id": 5096562021,
-        "osm_type": "node",
-        "name": "Queijos Fortunato"
       }
     },
     {
@@ -271,66 +168,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.4184242,
-          38.9202835
-        ]
-      },
-      "properties": {
-        "id": 7800853675,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.4187112,
-          38.9219383
-        ]
-      },
-      "properties": {
-        "id": 7800853676,
-        "osm_type": "node",
-        "name": "Carlos"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.4170589,
-          38.9195635
-        ]
-      },
-      "properties": {
-        "id": 7800853677,
-        "osm_type": "node",
-        "name": "Ana"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.1755367,
-          39.0813237
-        ]
-      },
-      "properties": {
-        "id": 9072323966,
-        "osm_type": "node",
-        "name": "Supermercado A Barragem",
-        "opening_hours": "9:00-20:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -7.4321256,
           39.2908433
         ]
@@ -340,22 +177,6 @@
         "osm_type": "node",
         "name": "Amanhecer - Mercearia A Catedral",
         "brand": "Amanhecer"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.1943475,
-          39.158529
-        ]
-      },
-      "properties": {
-        "id": 9925097026,
-        "osm_type": "node",
-        "name": "Mercearia Miminhos da Esperança",
-        "opening_hours": "Mo-Fr 09:00-13:00, 15:00-20:00; Sa 09:00-13:00"
       }
     },
     {
@@ -388,21 +209,6 @@
         "osm_type": "node",
         "name": "Intermarché",
         "brand": "Intermarché Contact"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.650922,
-          39.5168984
-        ]
-      },
-      "properties": {
-        "id": 10539045143,
-        "osm_type": "node",
-        "name": "Supermercado Amoreiras"
       }
     },
     {
@@ -501,7 +307,7 @@
       "properties": {
         "id": 102591098,
         "osm_type": "way",
-        "name": "HIPER ELVAS"
+        "name": "Hiper Elvas"
       }
     },
     {
@@ -681,7 +487,8 @@
         "id": 300953855,
         "osm_type": "way",
         "name": "E.Leclerc",
-        "brand": "E.Leclerc"
+        "brand": "E.Leclerc",
+        "opening_hours": "Mo-Su 08:30-21:00"
       }
     },
     {
@@ -782,22 +589,6 @@
         "name": "Pingo Doce",
         "brand": "Pingo Doce",
         "opening_hours": "Mo-Su 08:00-21:00; easter 08:00-14:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.2616334,
-          39.1520007
-        ]
-      },
-      "properties": {
-        "id": 823098579,
-        "osm_type": "way",
-        "name": "Aniceto",
-        "opening_hours": "Mo-Sa 08:00-20:00"
       }
     },
     {

@@ -788,6 +788,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.8722666,
+          45.9183809
+        ]
+      },
+      "properties": {
+        "id": 9686703923,
+        "osm_type": "node",
+        "name": "Pekara Korica",
+        "brand": "Studenac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.8456051,
           45.902808
         ]
@@ -870,7 +886,7 @@
       "properties": {
         "id": 9760155718,
         "osm_type": "node",
-        "name": "Caffe bar Lider"
+        "name": "Caffe bar Centar"
       }
     },
     {
@@ -923,8 +939,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.8731965,
-          45.9183752
+          16.8732954,
+          45.9183812
         ]
       },
       "properties": {
@@ -1060,8 +1076,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.8543333,
-          45.9093968
+          16.8543325,
+          45.9094017
         ]
       },
       "properties": {
@@ -1523,8 +1539,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.9295911,
-          45.9312434
+          16.9295168,
+          45.9310174
         ]
       },
       "properties": {
@@ -1920,7 +1936,7 @@
       "properties": {
         "id": 11883992254,
         "osm_type": "node",
-        "name": "Cafe bar Crodux"
+        "name": "Cafe bar H2"
       }
     },
     {
@@ -2130,7 +2146,7 @@
       "properties": {
         "id": 11985214194,
         "osm_type": "node",
-        "name": "Pero"
+        "name": "Cafe bar Garden"
       }
     },
     {
@@ -2929,6 +2945,66 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.9247653,
+          45.8574137
+        ]
+      },
+      "properties": {
+        "id": 13968440402,
+        "osm_type": "node",
+        "name": "Hrvatska Ruža"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8252902,
+          45.9055259
+        ]
+      },
+      "properties": {
+        "id": 14154059752,
+        "osm_type": "node",
+        "name": "Matić"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8476441,
+          45.8870182
+        ]
+      },
+      "properties": {
+        "id": 14318363571,
+        "osm_type": "node",
+        "name": "Leggiero Food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8548903,
+          45.9091699
+        ]
+      },
+      "properties": {
+        "id": 14352814725,
+        "osm_type": "node",
+        "name": "Pekara Oškera"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.223323,
           45.5925441
         ]
@@ -3341,21 +3417,6 @@
         "id": 1221650968,
         "osm_type": "way",
         "name": "Kod Franje"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.9247653,
-          45.8574136
-        ]
-      },
-      "properties": {
-        "id": 1223981868,
-        "osm_type": "way",
-        "name": "Caffe bar Hrvatska Ruža"
       }
     },
     {

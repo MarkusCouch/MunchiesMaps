@@ -173,6 +173,9 @@
         "id": 7208716686,
         "osm_type": "node",
         "name": "The station",
+        "opening_hours": "Mo-Su 08:00-02:00",
+        "phone": "+359 88 780 2444",
+        "website": "https://stationbansko.com/",
         "chain": "unknown"
       }
     },
@@ -360,6 +363,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.0867423,
+          42.0192061
+        ]
+      },
+      "properties": {
+        "id": 10824386017,
+        "osm_type": "node",
+        "name": "Бобо",
+        "phone": "+359 87 665 8346",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.0964084,
           42.0179356
         ]
@@ -381,6 +402,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.0937669,
+          42.0106509
+        ]
+      },
+      "properties": {
+        "id": 11217856263,
+        "osm_type": "node",
+        "name": "Pizza Place",
+        "cuisine": "pizza",
+        "check_date": "2026-12-23",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.4811568,
           41.8305791
         ]
@@ -389,7 +428,8 @@
         "id": 11242060597,
         "osm_type": "node",
         "name": "75's Tasty",
-        "cuisine": "burger",
+        "phone": "+359 87 830 1230",
+        "cuisine": "burger;pizza;sandwich",
         "chain": "unknown"
       }
     },
@@ -563,6 +603,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.0975966,
+          42.0182519
+        ]
+      },
+      "properties": {
+        "id": 13865921683,
+        "osm_type": "node",
+        "name": "Pizza Party",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.0974534,
+          42.0181681
+        ]
+      },
+      "properties": {
+        "id": 13865921686,
+        "osm_type": "node",
+        "name": "Grab > Go",
+        "brand": "Grab&Go",
+        "brand:wikidata": "Q140792140",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.4802901,
+          41.8291087
+        ]
+      },
+      "properties": {
+        "id": 13980350401,
+        "osm_type": "node",
+        "name": "Focaccia / Фокача",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "cuisine": "italian;sandwich",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9891694,
+          41.6156055
+        ]
+      },
+      "properties": {
+        "id": 14152502661,
+        "osm_type": "node",
+        "name": "Сади И",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.4654097,
           41.8863459
         ]
@@ -586,6 +696,21 @@
         "id": 1394145363,
         "osm_type": "way",
         "name": "Макс",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.0834708,
+          42.0177831
+        ]
+      },
+      "properties": {
+        "id": 1555328968,
+        "osm_type": "way",
         "chain": "unknown"
       }
     }

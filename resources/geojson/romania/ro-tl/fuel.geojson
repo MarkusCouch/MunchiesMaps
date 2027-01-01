@@ -180,21 +180,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.1269995,
-          45.2485204
-        ]
-      },
-      "properties": {
-        "id": 3009256758,
-        "osm_type": "node",
-        "name": "Stație GPL"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           28.4557761,
           45.2753867
         ]
@@ -338,6 +323,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          28.7886513,
+          45.1627617
+        ]
+      },
+      "properties": {
+        "id": 14492376101,
+        "osm_type": "node",
+        "name": "ADT Station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           28.7910105,
           45.1630878
         ]
@@ -457,6 +457,20 @@
         "osm_type": "way",
         "name": "Lukoil",
         "brand": "Lukoil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1270435,
+          45.2483596
+        ]
+      },
+      "properties": {
+        "id": 1549282053,
+        "osm_type": "way"
       }
     }
   ]

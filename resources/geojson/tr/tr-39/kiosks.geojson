@@ -291,8 +291,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.0959342,
-          41.6336095
+          28.095857,
+          41.6336312
         ]
       },
       "properties": {
@@ -590,8 +590,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.0912886,
-          41.6292575
+          28.0912369,
+          41.6292994
         ]
       },
       "properties": {
@@ -619,8 +619,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.0939729,
-          41.6339111
+          28.0939113,
+          41.6339202
         ]
       },
       "properties": {
@@ -707,8 +707,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.0914938,
-          41.6307578
+          28.0913925,
+          41.6308093
         ]
       },
       "properties": {
@@ -1392,7 +1392,7 @@
       "properties": {
         "id": 8997560556,
         "osm_type": "node",
-        "name": "Seçkin Market 2"
+        "name": "Demirtaş büfe"
       }
     },
     {
@@ -1407,7 +1407,7 @@
       "properties": {
         "id": 8997560664,
         "osm_type": "node",
-        "name": "Balkan Gıda"
+        "name": "Varol Gıda"
       }
     },
     {
@@ -1483,6 +1483,21 @@
         "id": 9163920946,
         "osm_type": "node",
         "name": "Can Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3923575,
+          41.3841675
+        ]
+      },
+      "properties": {
+        "id": 9307963978,
+        "osm_type": "node",
+        "name": "Opet Ultramarket"
       }
     },
     {
@@ -2262,7 +2277,8 @@
       "properties": {
         "id": 13057748720,
         "osm_type": "node",
-        "name": "Nihal Gıda 2"
+        "name": "Nihal Gıda 2",
+        "opening_hours": "Mo-Su 07:00-24:00"
       }
     },
     {
@@ -2443,6 +2459,367 @@
         "id": 13110708302,
         "osm_type": "node",
         "name": "Trayka Peynircilik"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8807201,
+          41.6991563
+        ]
+      },
+      "properties": {
+        "id": 13798750601,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3489684,
+          41.4885012
+        ]
+      },
+      "properties": {
+        "id": 13958325601,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3130299,
+          41.6940945
+        ]
+      },
+      "properties": {
+        "id": 14019765801,
+        "osm_type": "node",
+        "name": "Özgür Büfe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3131142,
+          41.6941288
+        ]
+      },
+      "properties": {
+        "id": 14019765901,
+        "osm_type": "node",
+        "name": "Kahya Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.778588,
+          41.516817
+        ]
+      },
+      "properties": {
+        "id": 14106942797,
+        "osm_type": "node",
+        "name": "Güncan Bakkal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2123208,
+          41.7339094
+        ]
+      },
+      "properties": {
+        "id": 14228034039,
+        "osm_type": "node",
+        "name": "Ekmekçii"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2219681,
+          41.7407953
+        ]
+      },
+      "properties": {
+        "id": 14243614773,
+        "osm_type": "node",
+        "name": "Karataş bakkal 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2106157,
+          41.737019
+        ]
+      },
+      "properties": {
+        "id": 14243615263,
+        "osm_type": "node",
+        "name": "dere"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2143119,
+          41.7370166
+        ]
+      },
+      "properties": {
+        "id": 14243624049,
+        "osm_type": "node",
+        "name": "Seray market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2157745,
+          41.739362
+        ]
+      },
+      "properties": {
+        "id": 14243649803,
+        "osm_type": "node",
+        "name": "çetin büfe tekel shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2237481,
+          41.7418849
+        ]
+      },
+      "properties": {
+        "id": 14243655149,
+        "osm_type": "node",
+        "name": "Halaçlar Bakkal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2166592,
+          41.7403907
+        ]
+      },
+      "properties": {
+        "id": 14243786825,
+        "osm_type": "node",
+        "name": "tezcan büfe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2181429,
+          41.7435995
+        ]
+      },
+      "properties": {
+        "id": 14243788692,
+        "osm_type": "node",
+        "name": "efe büfe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2228441,
+          41.7436959
+        ]
+      },
+      "properties": {
+        "id": 14243795802,
+        "osm_type": "node",
+        "name": "çamlık bakkaliyesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2187404,
+          41.7442831
+        ]
+      },
+      "properties": {
+        "id": 14243797449,
+        "osm_type": "node",
+        "name": "Cadde büfe & shop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2176663,
+          41.7367806
+        ]
+      },
+      "properties": {
+        "id": 14249217714,
+        "osm_type": "node",
+        "name": "Uysal gıda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2229143,
+          41.7337012
+        ]
+      },
+      "properties": {
+        "id": 14249237177,
+        "osm_type": "node",
+        "name": "kuruyemişçi bilal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.219954,
+          41.7338605
+        ]
+      },
+      "properties": {
+        "id": 14249290583,
+        "osm_type": "node",
+        "name": "meydan gıda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2247646,
+          41.743243
+        ]
+      },
+      "properties": {
+        "id": 14256029272,
+        "osm_type": "node",
+        "name": "kurt tekel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0221306,
+          41.961927
+        ]
+      },
+      "properties": {
+        "id": 14503549602,
+        "osm_type": "node",
+        "name": "Gözde Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0220156,
+          41.9613485
+        ]
+      },
+      "properties": {
+        "id": 14503549604,
+        "osm_type": "node",
+        "name": "Bahar Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2208855,
+          41.7332881
+        ]
+      },
+      "properties": {
+        "id": 14522899603,
+        "osm_type": "node",
+        "name": "Oktay Büfe",
+        "check_date": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2200755,
+          41.733967
+        ]
+      },
+      "properties": {
+        "id": 14523734193,
+        "osm_type": "node",
+        "name": "Dedeoğlu Kuruyemiş kuru kahve",
+        "check_date": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2209511,
+          41.7331567
+        ]
+      },
+      "properties": {
+        "id": 14525964821,
+        "osm_type": "node",
+        "name": "AntakyAşt",
+        "check_date": "2026-12-27"
       }
     },
     {

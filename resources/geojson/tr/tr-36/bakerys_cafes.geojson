@@ -109,14 +109,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          42.6096483,
-          40.3061085
+          42.6101204,
+          40.3065356
         ]
       },
       "properties": {
         "id": 7099427686,
         "osm_type": "node",
-        "name": "Orta Kafe"
+        "name": "Orta Kafe",
+        "outdoor_seating": "yes"
       }
     },
     {
@@ -221,6 +222,94 @@
         "id": 13228313611,
         "osm_type": "node",
         "name": "Çamlıca Simit2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.2790303,
+          40.2440592
+        ]
+      },
+      "properties": {
+        "id": 14230560201,
+        "osm_type": "node",
+        "check_date": "2026-09-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.0933998,
+          40.6101916
+        ]
+      },
+      "properties": {
+        "id": 14257993102,
+        "osm_type": "node",
+        "name": "Fayton 1962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.0942704,
+          40.6093658
+        ]
+      },
+      "properties": {
+        "id": 14257994101,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.0963991,
+          40.6049006
+        ]
+      },
+      "properties": {
+        "id": 14267453801,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.5822671,
+          40.2972152
+        ]
+      },
+      "properties": {
+        "id": 14293204361,
+        "osm_type": "node",
+        "name": "Karanlık Dere Kafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.6004668,
+          40.2913469
+        ]
+      },
+      "properties": {
+        "id": 14293204362,
+        "osm_type": "node",
+        "name": "Zirve Kafe"
       }
     }
   ]

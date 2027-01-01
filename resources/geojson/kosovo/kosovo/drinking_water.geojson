@@ -98,7 +98,10 @@
       "properties": {
         "id": 2039850617,
         "osm_type": "node",
-        "name": "Qeshmja"
+        "name": "Qeshmja",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no"
       }
     },
     {
@@ -759,7 +762,7 @@
       "properties": {
         "id": 4550981247,
         "osm_type": "node",
-        "name": "Çeshmja e Zajçevc"
+        "name": "Çeshmja e Zajçevcit"
       }
     },
     {
@@ -775,21 +778,6 @@
         "id": 4555737089,
         "osm_type": "node",
         "name": "Koritat qeshmja"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.162184,
-          42.3778505
-        ]
-      },
-      "properties": {
-        "id": 4676398589,
-        "osm_type": "node",
-        "name": "vaska"
       }
     },
     {
@@ -1286,7 +1274,8 @@
       },
       "properties": {
         "id": 6790595785,
-        "osm_type": "node"
+        "osm_type": "node",
+        "check_date": "2026-10-08"
       }
     },
     {
@@ -1308,8 +1297,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.1065219,
-          42.6988754
+          20.1061736,
+          42.6984993
         ]
       },
       "properties": {
@@ -2582,20 +2571,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.1461496,
-          42.6529362
-        ]
-      },
-      "properties": {
-        "id": 11201880208,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.2778315,
           42.5425456
         ]
@@ -3240,6 +3215,245 @@
       "properties": {
         "id": 13277502301,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2857157,
+          42.6573773
+        ]
+      },
+      "properties": {
+        "id": 13952747068,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3533154,
+          42.6499423
+        ]
+      },
+      "properties": {
+        "id": 13952747088,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3635387,
+          42.6488701
+        ]
+      },
+      "properties": {
+        "id": 13952747089,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3675848,
+          42.6474526
+        ]
+      },
+      "properties": {
+        "id": 13952747090,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4246461,
+          42.6016259
+        ]
+      },
+      "properties": {
+        "id": 13952826926,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4157909,
+          42.6310554
+        ]
+      },
+      "properties": {
+        "id": 13953087161,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.542328,
+          42.5369394
+        ]
+      },
+      "properties": {
+        "id": 13953943022,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1650747,
+          42.6945535
+        ]
+      },
+      "properties": {
+        "id": 14048069777,
+        "osm_type": "node",
+        "name": "Eau potable Robinet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6141306,
+          42.0918076
+        ]
+      },
+      "properties": {
+        "id": 14119734534,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1634935,
+          42.6627845
+        ]
+      },
+      "properties": {
+        "id": 14206413667,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.161662,
+          42.6712398
+        ]
+      },
+      "properties": {
+        "id": 14206413674,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.745184,
+          42.2121624
+        ]
+      },
+      "properties": {
+        "id": 14208374226,
+        "osm_type": "node",
+        "access": "permissive",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7415315,
+          42.2139498
+        ]
+      },
+      "properties": {
+        "id": 14209339038,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7340245,
+          42.2133374
+        ]
+      },
+      "properties": {
+        "id": 14210246166,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2569445,
+          42.2279767
+        ]
+      },
+      "properties": {
+        "id": 14229196785,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2800823,
+          42.6593698
+        ]
+      },
+      "properties": {
+        "id": 14248733501,
+        "osm_type": "node",
+        "name": "Kroni i Abes"
       }
     }
   ]

@@ -301,6 +301,21 @@
         "opening_hours": "08:30-23:30",
         "outdoor_seating": "yes"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.7327609,
+          37.5782196
+        ]
+      },
+      "properties": {
+        "id": 14133788601,
+        "osm_type": "node",
+        "name": "Çay Bahçe"
+      }
     }
   ]
 }

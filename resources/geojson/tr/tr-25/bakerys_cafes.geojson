@@ -530,13 +530,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          41.2486086,
-          39.8946051
+          41.2434528,
+          39.8794671
         ]
       },
       "properties": {
-        "id": 468286285,
-        "osm_type": "way"
+        "id": 13976884055,
+        "osm_type": "node",
+        "name": "Kahve Diyarı"
       }
     },
     {
@@ -597,6 +598,21 @@
         "osm_type": "way",
         "name": "Ayvalı Bahçe Dincelme Yeri",
         "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.5482274,
+          40.2963652
+        ]
+      },
+      "properties": {
+        "id": 1563884686,
+        "osm_type": "way",
+        "name": "Cevüz Kafe"
       }
     }
   ]

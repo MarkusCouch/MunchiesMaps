@@ -35,14 +35,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.9520468,
-          45.5826503
+          17.9520806,
+          45.5825846
         ]
       },
       "properties": {
         "id": 1048703164,
         "osm_type": "node",
-        "name": "Biljemerkant"
+        "name": "NTL",
+        "brand": "NTL"
       }
     },
     {
@@ -145,7 +146,7 @@
         "id": 1342105732,
         "osm_type": "node",
         "name": "ie-centar",
-        "opening_hours": "Mo-Fr 9:00-19:00; Sa 09:00-14:00"
+        "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-14:00"
       }
     },
     {
@@ -357,27 +358,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.5054416,
-          45.8543173
-        ]
-      },
-      "properties": {
-        "id": 9267193439,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.3577212,
-          45.8996797
+          17.35759,
+          45.8996586
         ]
       },
       "properties": {
         "id": 9267193440,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Trgovina K Plus"
       }
     },
     {
@@ -442,6 +430,66 @@
         "osm_type": "node",
         "name": "Pivac",
         "opening_hours": "Mo-Sa 07:00-19:00; Su 07:00-11:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5157858,
+          45.856247
+        ]
+      },
+      "properties": {
+        "id": 13986156165,
+        "osm_type": "node",
+        "name": "Supérette"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6246865,
+          45.8477683
+        ]
+      },
+      "properties": {
+        "id": 13987430193,
+        "osm_type": "node",
+        "name": "Metss market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.8221183,
+          45.7826016
+        ]
+      },
+      "properties": {
+        "id": 13987488681,
+        "osm_type": "node",
+        "name": "NTS market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.359035,
+          45.8992081
+        ]
+      },
+      "properties": {
+        "id": 14352999874,
+        "osm_type": "node",
+        "name": "Metss"
       }
     },
     {

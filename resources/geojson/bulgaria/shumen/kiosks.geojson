@@ -209,6 +209,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.6696614,
+          42.991589
+        ]
+      },
+      "properties": {
+        "id": 14105837410,
+        "osm_type": "node",
+        "name": "Магат маркет"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9234157,
+          43.2747854
+        ]
+      },
+      "properties": {
+        "id": 14137902004,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9301333,
+          43.2712357
+        ]
+      },
+      "properties": {
+        "id": 14515956653,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9205742,
+          43.2750004
+        ]
+      },
+      "properties": {
+        "id": 14528086906,
+        "osm_type": "node",
+        "opening_hours": "Mo-Fr 07:30-13:00,15:30-19:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.920593,
+          43.2750589
+        ]
+      },
+      "properties": {
+        "id": 14528087007,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9190735,
+          43.2768529
+        ]
+      },
+      "properties": {
+        "id": 14528087106,
+        "osm_type": "node",
+        "name": "Планета",
+        "opening_hours": "Mo-Su 07:00-24:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9196082,
+          43.2769273
+        ]
+      },
+      "properties": {
+        "id": 14528087110,
+        "osm_type": "node",
+        "name": "Ipek Turkish Market",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.8185054,
           43.1594162
         ]

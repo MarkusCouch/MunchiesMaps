@@ -281,24 +281,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.2528077,
-          69.4196636
-        ]
-      },
-      "properties": {
-        "id": 5758708183,
-        "osm_type": "node",
-        "name": "Vestkoia",
-        "access": "yes",
-        "shelter_type": "weather_shelter",
-        "operator": "Finnmarkseiendommen Finnmárkkuopmodat"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           29.113384,
           69.3477165
         ]
@@ -364,6 +346,21 @@
         "access": "yes",
         "shelter_type": "basic_hut",
         "operator": "Finnmarkseiendommen Finnmárkkuopmodat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.368859,
+          69.692946
+        ]
+      },
+      "properties": {
+        "id": 6135797920,
+        "osm_type": "node",
+        "access": "restricted"
       }
     },
     {
@@ -752,51 +749,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.2020067,
-          70.1975733
-        ]
-      },
-      "properties": {
-        "id": 7916639151,
-        "osm_type": "node",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.2019202,
-          70.1974468
-        ]
-      },
-      "properties": {
-        "id": 7916639152,
-        "osm_type": "node",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.2018419,
-          70.1973116
-        ]
-      },
-      "properties": {
-        "id": 7916639153,
-        "osm_type": "node",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.0702494,
           70.6018868
         ]
@@ -957,15 +909,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.2463767,
-          69.4157397
+          29.2465174,
+          69.4156356
         ]
       },
       "properties": {
         "id": 9812364195,
         "osm_type": "node",
         "name": "Vestkoia",
-        "shelter_type": "basic_hut"
+        "access": "yes",
+        "fee": "no",
+        "operator": "FeFo"
       }
     },
     {
@@ -1330,6 +1284,173 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.0018844,
+          69.0438309
+        ]
+      },
+      "properties": {
+        "id": 14080842213,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1574925,
+          70.030774
+        ]
+      },
+      "properties": {
+        "id": 14103711632,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1555294,
+          69.998475
+        ]
+      },
+      "properties": {
+        "id": 14103711639,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.2341166,
+          70.0030952
+        ]
+      },
+      "properties": {
+        "id": 14103711647,
+        "osm_type": "node",
+        "name": "Muttingshytta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1602879,
+          69.9533424
+        ]
+      },
+      "properties": {
+        "id": 14103711652,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1423764,
+          70.0082329
+        ]
+      },
+      "properties": {
+        "id": 14103711655,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1653222,
+          70.0183707
+        ]
+      },
+      "properties": {
+        "id": 14103711663,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1885702,
+          69.9569256
+        ]
+      },
+      "properties": {
+        "id": 14103711668,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.2056911,
+          70.00208
+        ]
+      },
+      "properties": {
+        "id": 14103711670,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.2135316,
+          69.9872468
+        ]
+      },
+      "properties": {
+        "id": 14103711671,
+        "osm_type": "node",
+        "name": "Rohcinnokka",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.4006509,
+          69.9635107
+        ]
+      },
+      "properties": {
+        "id": 14105315835,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.9229526,
           69.9394383
         ]
@@ -1538,24 +1659,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.6992045,
-          70.640012
-        ]
-      },
-      "properties": {
-        "id": 1008702725,
-        "osm_type": "way",
-        "name": "Tyvenhytta",
-        "access": "yes",
-        "shelter_type": "basic_hut",
-        "description": "No overnight stays"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           29.7662365,
           70.3670465
         ]
@@ -1683,8 +1786,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.5218988,
-          69.9842315
+          23.5218908,
+          69.9842321
         ]
       },
       "properties": {
@@ -1720,9 +1823,7 @@
       "properties": {
         "id": 1417502730,
         "osm_type": "way",
-        "name": "Perletur hytta i Eikebergvika",
-        "access": "permissive",
-        "description": "Turen starter opp sherpatrappa. Også brua over Perelva ble bygd ny da sherpaene var og jobbet her i 2024. Fra toppen av sherpatrappa fortsetter turen nedover mot Øvre Eikebergvatnet på bare 13 meter over havet.  Man følger den godt opptråkkede stien langs"
+        "name": "Perletur hytta i Eikebergvika"
       }
     },
     {
@@ -1730,8 +1831,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.3898798,
-          70.4540678
+          29.3898523,
+          70.4540751
         ]
       },
       "properties": {
@@ -1824,6 +1925,66 @@
         "osm_type": "way",
         "shelter_type": "lean_to",
         "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2831382,
+          70.3133721
+        ]
+      },
+      "properties": {
+        "id": 1536131192,
+        "osm_type": "way",
+        "name": "Stormheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1876644,
+          69.6285383
+        ]
+      },
+      "properties": {
+        "id": 1536131193,
+        "osm_type": "way",
+        "name": "Partisanerhytta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.5500196,
+          70.1746704
+        ]
+      },
+      "properties": {
+        "id": 1539105382,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1360738,
+          68.9464689
+        ]
+      },
+      "properties": {
+        "id": 1550338946,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
       }
     }
   ]

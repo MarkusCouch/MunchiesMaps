@@ -82,7 +82,7 @@
         "osm_type": "node",
         "name": "Kral Köfte",
         "opening_hours": "Mo-Su 10:00-00:00",
-        "phone": "05365231713",
+        "phone": "+90 536 523 17 13",
         "chain": "unknown"
       }
     },
@@ -246,23 +246,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.2229187,
-          41.7345065
-        ]
-      },
-      "properties": {
-        "id": 11335215228,
-        "osm_type": "node",
-        "name": "Mojo Burger",
-        "cuisine": "burger",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.2243474,
           41.7332046
         ]
@@ -305,40 +288,6 @@
         "osm_type": "node",
         "name": "Üçler Pide Bank",
         "cuisine": "kır_pidesi",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.2166359,
-          41.7232932
-        ]
-      },
-      "properties": {
-        "id": 11337114576,
-        "osm_type": "node",
-        "name": "Köfteci Yusuf",
-        "cuisine": "meat",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.2164931,
-          41.7225655
-        ]
-      },
-      "properties": {
-        "id": 11337114577,
-        "osm_type": "node",
-        "name": "Tavuk Dünyası",
-        "cuisine": "chicken",
         "chain": "unknown"
       }
     },
@@ -604,8 +553,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.0944248,
-          41.6337735
+          28.0943211,
+          41.6337889
         ]
       },
       "properties": {
@@ -644,6 +593,333 @@
         "id": 13720057201,
         "osm_type": "node",
         "name": "храната Ресторанта",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2219362,
+          41.7337589
+        ]
+      },
+      "properties": {
+        "id": 14249231000,
+        "osm_type": "node",
+        "name": "naz döner-tantuni",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2200167,
+          41.734007
+        ]
+      },
+      "properties": {
+        "id": 14249237272,
+        "osm_type": "node",
+        "name": "tadım börek",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2205962,
+          41.7338309
+        ]
+      },
+      "properties": {
+        "id": 14249237582,
+        "osm_type": "node",
+        "name": "burgermatik",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2232443,
+          41.7334963
+        ]
+      },
+      "properties": {
+        "id": 14249239730,
+        "osm_type": "node",
+        "name": "öncü döner",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2212092,
+          41.7338216
+        ]
+      },
+      "properties": {
+        "id": 14249244611,
+        "osm_type": "node",
+        "name": "dünya döner",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2215638,
+          41.7339191
+        ]
+      },
+      "properties": {
+        "id": 14249302477,
+        "osm_type": "node",
+        "name": "merkez döner",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2216812,
+          41.7337775
+        ]
+      },
+      "properties": {
+        "id": 14249302772,
+        "osm_type": "node",
+        "name": "pide bank",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2202673,
+          41.7339809
+        ]
+      },
+      "properties": {
+        "id": 14249324510,
+        "osm_type": "node",
+        "name": "pilav kavurma noktası",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2187566,
+          41.7372535
+        ]
+      },
+      "properties": {
+        "id": 14259343040,
+        "osm_type": "node",
+        "name": "Deniz Döner",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7610891,
+          41.5759683
+        ]
+      },
+      "properties": {
+        "id": 14357351366,
+        "osm_type": "node",
+        "name": "Bi Yarım Kokoreç",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2199965,
+          41.7343814
+        ]
+      },
+      "properties": {
+        "id": 14493227088,
+        "osm_type": "node",
+        "name": "Koko 39 kokoreç",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2200542,
+          41.7348843
+        ]
+      },
+      "properties": {
+        "id": 14493233049,
+        "osm_type": "node",
+        "name": "Ata Kumru",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2203936,
+          41.7338639
+        ]
+      },
+      "properties": {
+        "id": 14493270833,
+        "osm_type": "node",
+        "name": "Ziyafet çiğköfte",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.221852,
+          41.7337637
+        ]
+      },
+      "properties": {
+        "id": 14512663109,
+        "osm_type": "node",
+        "name": "Naz Döner & Tantuni",
+        "check_date": "2026-12-22",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2228629,
+          41.7346361
+        ]
+      },
+      "properties": {
+        "id": 14512695027,
+        "osm_type": "node",
+        "name": "Ciğercim 2",
+        "check_date": "2026-12-22",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2201443,
+          41.733528
+        ]
+      },
+      "properties": {
+        "id": 14522868697,
+        "osm_type": "node",
+        "name": "Hç Han Döner",
+        "check_date": "2026-12-26",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2208545,
+          41.7332114
+        ]
+      },
+      "properties": {
+        "id": 14522888376,
+        "osm_type": "node",
+        "name": "Hatay Döner",
+        "check_date": "2026-12-26",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2211432,
+          41.7330735
+        ]
+      },
+      "properties": {
+        "id": 14522911267,
+        "osm_type": "node",
+        "name": "Kebap 39",
+        "check_date": "2026-12-26",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2212708,
+          41.7334242
+        ]
+      },
+      "properties": {
+        "id": 14525962618,
+        "osm_type": "node",
+        "name": "Bahçeli Bursa İskender",
+        "check_date": "2026-12-27",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2213272,
+          41.7333091
+        ]
+      },
+      "properties": {
+        "id": 14525966941,
+        "osm_type": "node",
+        "name": "Kebo",
+        "check_date": "2026-12-27",
         "chain": "unknown"
       }
     }

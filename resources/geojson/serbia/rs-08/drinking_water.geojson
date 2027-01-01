@@ -108,21 +108,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.499971,
-          44.6003769
-        ]
-      },
-      "properties": {
-        "id": 7839324100,
-        "osm_type": "node",
-        "name": "Izvor česma (slabo ima vode)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.4022112,
           44.3203734
         ]
@@ -232,6 +217,21 @@
       "properties": {
         "id": 11718035765,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2382094,
+          44.4817011
+        ]
+      },
+      "properties": {
+        "id": 14097831691,
+        "osm_type": "node",
+        "name": "Česma"
       }
     }
   ]

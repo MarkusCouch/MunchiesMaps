@@ -54,7 +54,8 @@
       },
       "properties": {
         "id": 1860379152,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Petrol Ofisi"
       }
     },
     {
@@ -1361,7 +1362,9 @@
       },
       "properties": {
         "id": 7959530941,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Shell",
+        "brand": "Shell"
       }
     },
     {
@@ -1451,8 +1454,8 @@
       "properties": {
         "id": 8910552479,
         "osm_type": "node",
-        "name": "Türkiye Petrolleri",
-        "brand": "Türkiye Petrolleri"
+        "name": "Shell",
+        "brand": "Shell"
       }
     },
     {
@@ -1488,8 +1491,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          44.0316682,
-          38.0562425
+          44.0316816,
+          38.0561791
         ]
       },
       "properties": {
@@ -1601,21 +1604,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          43.3729777,
-          38.4999574
-        ]
-      },
-      "properties": {
-        "id": 12517835302,
-        "osm_type": "node",
-        "name": "Petrol Ofisi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           43.9190564,
           39.1361961
         ]
@@ -1660,13 +1648,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          43.3734977,
-          39.0270036
+          43.3636935,
+          38.5203699
         ]
       },
       "properties": {
-        "id": 1442442170,
-        "osm_type": "way"
+        "id": 14122125802,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.3281282,
+          38.543905
+        ]
+      },
+      "properties": {
+        "id": 14124522354,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.3735436,
+          39.0270542
+        ]
+      },
+      "properties": {
+        "id": 14127744700,
+        "osm_type": "node"
       }
     },
     {

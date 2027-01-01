@@ -81,22 +81,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.5724954,
-          40.4092342
-        ]
-      },
-      "properties": {
-        "id": 8810965422,
-        "osm_type": "node",
-        "name": "Çiğköfteci Ziya",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           31.5999989,
           40.73425
         ]
@@ -105,6 +89,9 @@
         "id": 10026847538,
         "osm_type": "node",
         "name": "McDonald's",
+        "brand": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "cuisine": "burger",
         "chain": "mcdonalds"
       }
     },
@@ -120,7 +107,8 @@
       "properties": {
         "id": 10068348988,
         "osm_type": "node",
-        "name": "Oses Çiğköfte",
+        "name": "Derviş Yaşar Adıyaman Çiğköfte",
+        "check_date": "2026-09-13",
         "chain": "unknown"
       }
     },
@@ -137,6 +125,137 @@
         "id": 13125543282,
         "osm_type": "node",
         "name": "II Yemekhane",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6056531,
+          40.7365421
+        ]
+      },
+      "properties": {
+        "id": 14239274401,
+        "osm_type": "node",
+        "name": "Üst Yaka Döner",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.5821107,
+          40.7390674
+        ]
+      },
+      "properties": {
+        "id": 14239274601,
+        "osm_type": "node",
+        "name": "Bodrum meze evi",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.5775942,
+          40.7407798
+        ]
+      },
+      "properties": {
+        "id": 14239274701,
+        "osm_type": "node",
+        "name": "Domino's",
+        "brand": "Domino's",
+        "brand:wikidata": "Q839466",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6123221,
+          40.7497354
+        ]
+      },
+      "properties": {
+        "id": 14265455701,
+        "osm_type": "node",
+        "name": "İstanbul Çiğköfte",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.599868,
+          40.7356134
+        ]
+      },
+      "properties": {
+        "id": 14285841801,
+        "osm_type": "node",
+        "name": "Popeyes",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6171358,
+          40.7320506
+        ]
+      },
+      "properties": {
+        "id": 14303141201,
+        "osm_type": "node",
+        "name": "Bahar Pastanesi/Adıyaman Çiğköfte",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6006257,
+          40.7309394
+        ]
+      },
+      "properties": {
+        "id": 14340241801,
+        "osm_type": "node",
+        "name": "Simitçi",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6117606,
+          40.7271606
+        ]
+      },
+      "properties": {
+        "id": 14351241301,
+        "osm_type": "node",
+        "name": "Sait Çiğköfte",
         "chain": "unknown"
       }
     },

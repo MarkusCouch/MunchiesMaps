@@ -13,8 +13,9 @@
       "properties": {
         "id": 2906107299,
         "osm_type": "node",
-        "name": "Carrefour",
-        "brand": "Carrefour"
+        "name": "Carrefour SA Süper",
+        "brand": "Carrefour",
+        "opening_hours": "Mo-Su 08:00-22:00"
       }
     },
     {
@@ -924,6 +925,99 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.4919191,
+          41.0320908
+        ]
+      },
+      "properties": {
+        "id": 13809339401,
+        "osm_type": "node",
+        "name": "Vizyon AVM",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9405056,
+          40.937951
+        ]
+      },
+      "properties": {
+        "id": 14135674401,
+        "osm_type": "node",
+        "name": "Oturoğlu Ticaret"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9388273,
+          40.9591054
+        ]
+      },
+      "properties": {
+        "id": 14135674402,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3786358,
+          41.0568083
+        ]
+      },
+      "properties": {
+        "id": 14427798992,
+        "osm_type": "node",
+        "name": "Sebze-Meyve Serası"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9142111,
+          40.9783578
+        ]
+      },
+      "properties": {
+        "id": 14464412199,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9222643,
+          40.9781239
+        ]
+      },
+      "properties": {
+        "id": 14464412200,
+        "osm_type": "node",
+        "name": "Ankamar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.5642153,
           41.0267339
         ]
@@ -979,6 +1073,20 @@
         "osm_type": "way",
         "name": "Şok Mini",
         "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9065722,
+          40.9758818
+        ]
+      },
+      "properties": {
+        "id": 1553850957,
+        "osm_type": "way"
       }
     }
   ]

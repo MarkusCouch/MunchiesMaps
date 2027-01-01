@@ -44,7 +44,8 @@
         "id": 11872144528,
         "osm_type": "node",
         "vending": "coffee",
-        "operator": "VML Consulting kft."
+        "operator": "VML Consulting kft.",
+        "check_date": "2026-08-04"
       }
     },
     {
@@ -60,7 +61,8 @@
         "id": 11872144529,
         "osm_type": "node",
         "vending": "food;drinks",
-        "operator": "VML Consulting kft."
+        "operator": "VML Consulting kft.",
+        "check_date": "2026-08-04"
       }
     },
     {
@@ -75,7 +77,8 @@
       "properties": {
         "id": 12393848814,
         "osm_type": "node",
-        "vending": "coffee;drinks;sweets"
+        "vending": "coffee",
+        "check_date": "2026-06-26"
       }
     },
     {
@@ -91,7 +94,8 @@
         "id": 12437856478,
         "osm_type": "node",
         "vending": "snacks;drinks",
-        "operator": "VML Consulting kft."
+        "operator": "VML Consulting kft.",
+        "check_date": "2026-08-04"
       }
     },
     {
@@ -107,7 +111,24 @@
         "id": 12437856479,
         "osm_type": "node",
         "vending": "coffee",
-        "operator": "VML Consulting kft."
+        "operator": "VML Consulting kft.",
+        "check_date": "2026-08-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7513625,
+          47.2237807
+        ]
+      },
+      "properties": {
+        "id": 13968300007,
+        "osm_type": "node",
+        "vending": "drinks;sweets",
+        "check_date": "2026-06-26"
       }
     }
   ]

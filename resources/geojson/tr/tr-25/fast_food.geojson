@@ -147,6 +147,56 @@
         "name": "Dürümbax",
         "chain": "unknown"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2567955,
+          39.9097481
+        ]
+      },
+      "properties": {
+        "id": 13898617301,
+        "osm_type": "node",
+        "name": "Dürümland",
+        "cuisine": "turkish",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2548228,
+          39.9089615
+        ]
+      },
+      "properties": {
+        "id": 13898617401,
+        "osm_type": "node",
+        "name": "Hot Döner",
+        "cuisine": "turkish",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2486086,
+          39.8946051
+        ]
+      },
+      "properties": {
+        "id": 468286285,
+        "osm_type": "way",
+        "name": "Kız Yurtları Merkezi Yemekhane",
+        "chain": "unknown"
+      }
     }
   ]
 }

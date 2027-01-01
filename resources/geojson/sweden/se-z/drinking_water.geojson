@@ -187,6 +187,80 @@
         "id": 13096729803,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.9682537,
+          62.5863386
+        ]
+      },
+      "properties": {
+        "id": 14016078301,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9427286,
+          62.1733992
+        ]
+      },
+      "properties": {
+        "id": 14092019019,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9418609,
+          62.1733062
+        ]
+      },
+      "properties": {
+        "id": 14092921430,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6175762,
+          63.166843
+        ]
+      },
+      "properties": {
+        "id": 14216486809,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.0792757,
+          63.4272462
+        ]
+      },
+      "properties": {
+        "id": 14354756354,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no",
+        "indoor": "yes"
+      }
     }
   ]
 }

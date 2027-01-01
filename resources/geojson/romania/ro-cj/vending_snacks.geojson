@@ -78,8 +78,9 @@
       "properties": {
         "id": 11545494422,
         "osm_type": "node",
+        "name": "Lavazza coffee",
         "vending": "coffee",
-        "operator": "Lavazza"
+        "operator": "ipc vending"
       }
     },
     {
@@ -112,6 +113,23 @@
         "osm_type": "node",
         "name": "Mebox.ro",
         "vending": "food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5863583,
+          46.7844144
+        ]
+      },
+      "properties": {
+        "id": 13984802214,
+        "osm_type": "node",
+        "name": "snacks & drinks",
+        "vending": "chewing_gums;drinks;food;sweets;water",
+        "operator": "ipc vending"
       }
     }
   ]

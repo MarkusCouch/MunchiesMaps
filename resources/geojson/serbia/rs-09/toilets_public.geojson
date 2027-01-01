@@ -6,8 +6,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.8637343,
-          44.2338948
+          19.8638269,
+          44.2339938
         ]
       },
       "properties": {
@@ -96,6 +96,20 @@
       },
       "properties": {
         "id": 13726019889,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8940811,
+          44.2697065
+        ]
+      },
+      "properties": {
+        "id": 14112240437,
         "osm_type": "node"
       }
     },

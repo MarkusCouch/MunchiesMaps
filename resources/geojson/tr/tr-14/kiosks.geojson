@@ -23,6 +23,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.5788087,
+          40.7403991
+        ]
+      },
+      "properties": {
+        "id": 5644640531,
+        "osm_type": "node",
+        "name": "Migros Jet",
+        "brand": "Migros Jet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           31.5727235,
           40.4077501
         ]
@@ -188,21 +204,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.5720948,
-          40.4082293
-        ]
-      },
-      "properties": {
-        "id": 9778888086,
-        "osm_type": "node",
-        "name": "Bakkal Ayhan"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           31.5716578,
           40.4084346
         ]
@@ -264,13 +265,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.0622065,
-          40.7207484
+          32.0622492,
+          40.7207597
         ]
       },
       "properties": {
         "id": 13043458689,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Efe Gıda"
       }
     },
     {
@@ -287,6 +289,141 @@
         "osm_type": "node",
         "name": "Erdem Büfe",
         "opening_hours": "Mo-Su 07:30-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.0629661,
+          40.7200155
+        ]
+      },
+      "properties": {
+        "id": 14051242976,
+        "osm_type": "node",
+        "name": "Çakır Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6140432,
+          40.7386175
+        ]
+      },
+      "properties": {
+        "id": 14213949002,
+        "osm_type": "node",
+        "name": "Pişti Kokoreç"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6131123,
+          40.7388236
+        ]
+      },
+      "properties": {
+        "id": 14213949101,
+        "osm_type": "node",
+        "name": "Büfe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6150214,
+          40.7404113
+        ]
+      },
+      "properties": {
+        "id": 14213949201,
+        "osm_type": "node",
+        "name": "BiMola Büfe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6128646,
+          40.7494228
+        ]
+      },
+      "properties": {
+        "id": 14213960201,
+        "osm_type": "node",
+        "name": "Nokta Bakkal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6182674,
+          40.732191
+        ]
+      },
+      "properties": {
+        "id": 14305414901,
+        "osm_type": "node",
+        "name": "Nuhmar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6187518,
+          40.7339182
+        ]
+      },
+      "properties": {
+        "id": 14305414903,
+        "osm_type": "node",
+        "name": "Nuhmar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6128963,
+          40.7502757
+        ]
+      },
+      "properties": {
+        "id": 14316547701,
+        "osm_type": "node",
+        "name": "Has Ekmek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6097503,
+          40.7320466
+        ]
+      },
+      "properties": {
+        "id": 14416045701,
+        "osm_type": "node",
+        "name": "Zeynep Büfe"
       }
     },
     {

@@ -234,6 +234,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.8223635,
+          56.3306788
+        ]
+      },
+      "properties": {
+        "id": 6266017278,
+        "osm_type": "node",
+        "name": "Ulvansjö vindskydd",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.4874455,
           56.2809999
         ]
@@ -483,6 +499,83 @@
         "shelter_type": "lean_to",
         "bench": "no",
         "url": "https://vindskyddskartan.se/en/places/155/Hjortsj%C3%B6n%20Vindskydd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6132114,
+          56.3121398
+        ]
+      },
+      "properties": {
+        "id": 13969242167,
+        "osm_type": "node",
+        "shelter_type": "lean_to",
+        "operator": "Rödeby Norra Hembygdsförening",
+        "check_date": "2026-06-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4384049,
+          56.2815924
+        ]
+      },
+      "properties": {
+        "id": 14335619261,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4383269,
+          56.2816013
+        ]
+      },
+      "properties": {
+        "id": 14335619262,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4850816,
+          56.2559176
+        ]
+      },
+      "properties": {
+        "id": 14337825982,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4330768,
+          56.2954447
+        ]
+      },
+      "properties": {
+        "id": 14338886389,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
       }
     }
   ]

@@ -88,21 +88,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.8942651,
-          77.9957977
-        ]
-      },
-      "properties": {
-        "id": 6684083285,
-        "osm_type": "node",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.5890014,
           78.2021852
         ]
@@ -122,8 +107,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.633611,
-          78.2170677
+          15.637137,
+          78.2174427
+        ]
+      },
+      "properties": {
+        "id": 13913779740,
+        "osm_type": "node",
+        "name": "Polfereren",
+        "tourism": "hotel",
+        "phone": "+47 79 02 50 01",
+        "website": "https://svalbardadventures.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6336389,
+          78.2170885
         ]
       },
       "properties": {
@@ -161,7 +164,7 @@
       "properties": {
         "id": 360063581,
         "osm_type": "way",
-        "name": "Pomor",
+        "name": "Помор",
         "tourism": "hostel",
         "website": "https://www.goarctica.ru/pomor"
       }
@@ -222,7 +225,7 @@
         "type": "Point",
         "coordinates": [
           15.6469305,
-          78.2210082
+          78.2210065
         ]
       },
       "properties": {
@@ -239,8 +242,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6350028,
-          78.2167184
+          15.6350297,
+          78.2167472
         ]
       },
       "properties": {
@@ -308,8 +311,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6335121,
-          78.2186189
+          15.6333713,
+          78.2186296
         ]
       },
       "properties": {

@@ -83,8 +83,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.828031,
-          44.8883809
+          18.8280145,
+          44.8883854
         ]
       },
       "properties": {
@@ -551,8 +551,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.9997944,
-          45.3498058
+          18.9998227,
+          45.3497695
         ]
       },
       "properties": {
@@ -608,6 +608,22 @@
         "name": "Tifon Babina Greda-sjever",
         "brand": "Tifon",
         "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.7939956,
+          45.2915661
+        ]
+      },
+      "properties": {
+        "id": 1275303495,
+        "osm_type": "way",
+        "name": "Crodux",
+        "brand": "Crodux"
       }
     },
     {

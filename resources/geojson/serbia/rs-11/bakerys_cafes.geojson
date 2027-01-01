@@ -78,21 +78,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.1737149,
-          44.7166448
-        ]
-      },
-      "properties": {
-        "id": 4332215690,
-        "osm_type": "node",
-        "name": "Bakery"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           21.6289922,
           44.6536588
         ]
@@ -152,15 +137,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6268969,
-          44.6535687
+          21.6268337,
+          44.6535497
         ]
       },
       "properties": {
         "id": 5732038668,
         "osm_type": "node",
         "name": "Ђорђе",
-        "opening_hours": "Mo-Sa 06:00-15:00; Su 06:00-14:00"
+        "opening_hours": "Mo-Sa 06:00-15:00; Su 06:00-14:00",
+        "outdoor_seating": "yes",
+        "check_date": "2026-09-26"
       }
     },
     {
@@ -405,7 +392,8 @@
       "properties": {
         "id": 11518696800,
         "osm_type": "node",
-        "name": "Tre wine"
+        "name": "Modena",
+        "check_date": "2026-09-03"
       }
     },
     {
@@ -451,22 +439,6 @@
         "id": 11687316526,
         "osm_type": "node",
         "name": "San Marco"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.187673,
-          44.6150606
-        ]
-      },
-      "properties": {
-        "id": 12117262706,
-        "osm_type": "node",
-        "name": "Kaffe 9",
-        "opening_hours": "Mo-Sa 08:00-21:00"
       }
     },
     {
@@ -521,6 +493,154 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          21.2227098,
+          44.3188433
+        ]
+      },
+      "properties": {
+        "id": 13898212960,
+        "osm_type": "node",
+        "name": "Sport cafe",
+        "opening_hours": "Mo-Su 07:00-14:00,18:30-00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2221614,
+          44.320601
+        ]
+      },
+      "properties": {
+        "id": 13898212983,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1862428,
+          44.6216397
+        ]
+      },
+      "properties": {
+        "id": 13954149722,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1838702,
+          44.6202278
+        ]
+      },
+      "properties": {
+        "id": 13983557601,
+        "osm_type": "node",
+        "name": "Скроз добра пекара",
+        "brand": "Скроз добра пекара",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1869779,
+          44.6259718
+        ]
+      },
+      "properties": {
+        "id": 14006699528,
+        "osm_type": "node",
+        "name": "Apetit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5184866,
+          44.7663528
+        ]
+      },
+      "properties": {
+        "id": 14079071176,
+        "osm_type": "node",
+        "name": "D&G"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5186334,
+          44.7661206
+        ]
+      },
+      "properties": {
+        "id": 14079088110,
+        "osm_type": "node",
+        "name": "Pekara Pauza"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1864467,
+          44.6178406
+        ]
+      },
+      "properties": {
+        "id": 14152483402,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5140906,
+          44.5774996
+        ]
+      },
+      "properties": {
+        "id": 14271634139,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.288157,
+          44.5583526
+        ]
+      },
+      "properties": {
+        "id": 14271885107,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.2112416,
           44.395229
         ]
@@ -550,8 +670,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.3963208,
-          44.5426882
+          21.3963695,
+          44.5426647
         ]
       },
       "properties": {

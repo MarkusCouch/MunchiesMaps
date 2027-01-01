@@ -265,40 +265,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.1347576,
-          61.035458
-        ]
-      },
-      "properties": {
-        "id": 1388745342,
-        "osm_type": "node",
-        "name": "Savion rantautumispaikka",
-        "shelter_type": "lean_to",
-        "operator": "Iitin kunta / Tekniset palvelut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.6974599,
-          60.9512832
-        ]
-      },
-      "properties": {
-        "id": 1976792708,
-        "osm_type": "node",
-        "name": "Härkämäen laavu",
-        "shelter_type": "lean_to",
-        "operator": "Lahti"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.758772,
           61.0243922
         ]
@@ -407,21 +373,6 @@
         "osm_type": "node",
         "name": "Lamminpolun laavu",
         "access": "yes",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.0798829,
-          61.2546785
-        ]
-      },
-      "properties": {
-        "id": 2598153637,
-        "osm_type": "node",
         "shelter_type": "lean_to"
       }
     },
@@ -557,22 +508,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.0817719,
-          61.2607678
-        ]
-      },
-      "properties": {
-        "id": 4147094758,
-        "osm_type": "node",
-        "name": "Kota",
-        "shelter_type": "basic_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.1802401,
           61.0264585
         ]
@@ -644,6 +579,7 @@
         "id": 6656790976,
         "osm_type": "node",
         "name": "Virojärven laavu",
+        "access": "permissive",
         "shelter_type": "lean_to"
       }
     },
@@ -797,22 +733,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.5321407,
-          61.1549612
-        ]
-      },
-      "properties": {
-        "id": 7312406810,
-        "osm_type": "node",
-        "name": "Varjansaaren laavu",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.7134849,
           61.2719139
         ]
@@ -882,7 +802,9 @@
       "properties": {
         "id": 7542022400,
         "osm_type": "node",
-        "shelter_type": "lean_to"
+        "name": "Enonsaaren laavu",
+        "shelter_type": "lean_to",
+        "operator": "Lahti"
       }
     },
     {
@@ -959,25 +881,8 @@
       "properties": {
         "id": 7809302815,
         "osm_type": "node",
-        "name": "Haavistonniemenlaavu",
+        "name": "Haavistonniemen laavu",
         "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.9411725,
-          61.5629986
-        ]
-      },
-      "properties": {
-        "id": 7809474092,
-        "osm_type": "node",
-        "name": "Keijulankosken laavu",
-        "shelter_type": "lean_to",
-        "bench": "yes"
       }
     },
     {
@@ -1078,6 +983,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.0146822,
+          61.1184302
+        ]
+      },
+      "properties": {
+        "id": 8530148595,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.5269587,
           61.1512238
         ]
@@ -1141,6 +1061,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.319329,
+          61.0089779
+        ]
+      },
+      "properties": {
+        "id": 8766204540,
+        "osm_type": "node",
+        "name": "Sairakkalanjärven laavu",
+        "shelter_type": "lean_to",
+        "bench": "yes",
+        "operator": "Hollolan kunta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.1815143,
           61.0177389
         ]
@@ -1167,6 +1105,23 @@
         "id": 8795704562,
         "osm_type": "node",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3508292,
+          61.0904267
+        ]
+      },
+      "properties": {
+        "id": 8979846894,
+        "osm_type": "node",
+        "shelter_type": "lean_to",
+        "bench": "yes",
+        "operator": "Hollolan kunta"
       }
     },
     {
@@ -1265,7 +1220,8 @@
         "id": 9915812673,
         "osm_type": "node",
         "name": "Kammiovuoren laavu",
-        "shelter_type": "lean_to"
+        "shelter_type": "lean_to",
+        "check_date": "2026-08-04"
       }
     },
     {
@@ -1448,6 +1404,101 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.1853004,
+          60.9453508
+        ]
+      },
+      "properties": {
+        "id": 13910631880,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8803276,
+          60.8227702
+        ]
+      },
+      "properties": {
+        "id": 14045699593,
+        "osm_type": "node",
+        "access": "yes",
+        "shelter_type": "lean_to",
+        "operator": "Niinikosken kyläyhdistys"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6009868,
+          61.531154
+        ]
+      },
+      "properties": {
+        "id": 14065944104,
+        "osm_type": "node",
+        "name": "Peten laavu",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5931551,
+          61.5069737
+        ]
+      },
+      "properties": {
+        "id": 14065986020,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8692322,
+          61.4024219
+        ]
+      },
+      "properties": {
+        "id": 14066007359,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1958886,
+          60.9983072
+        ]
+      },
+      "properties": {
+        "id": 14225173362,
+        "osm_type": "node",
+        "shelter_type": "lean_to",
+        "bench": "yes",
+        "operator": "Hollolan kunta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.2745985,
           60.9201175
         ]
@@ -1541,8 +1592,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4067792,
-          60.9007034
+          26.4067727,
+          60.9007033
         ]
       },
       "properties": {
@@ -1565,7 +1616,8 @@
         "id": 140677661,
         "osm_type": "way",
         "name": "Anhavan maja",
-        "shelter_type": "basic_hut"
+        "shelter_type": "basic_hut",
+        "bench": "yes"
       }
     },
     {
@@ -1810,6 +1862,7 @@
       "properties": {
         "id": 918415248,
         "osm_type": "way",
+        "name": "Sydänlammen kota",
         "shelter_type": "basic_hut"
       }
     },
@@ -1900,8 +1953,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.2213273,
-          61.2570547
+          25.223376,
+          61.2570114
         ]
       },
       "properties": {
@@ -1955,7 +2008,9 @@
       "properties": {
         "id": 1335746473,
         "osm_type": "way",
-        "shelter_type": "lean_to"
+        "name": "Keijulankosken laavu",
+        "shelter_type": "lean_to",
+        "bench": "yes"
       }
     },
     {
@@ -1974,6 +2029,87 @@
         "shelter_type": "lean_to",
         "operator": "hattapukki.fi",
         "description": "Soilahdella liikkuvien vapaassa käytössä.\nFree for use by those moving around Soilahti."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.1347546,
+          61.0354774
+        ]
+      },
+      "properties": {
+        "id": 1548209444,
+        "osm_type": "way",
+        "shelter_type": "lean_to",
+        "operator": "Iitin kunta / Tekniset palvelut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.0376518,
+          61.5672976
+        ]
+      },
+      "properties": {
+        "id": 1558389896,
+        "osm_type": "way",
+        "name": "Ekonkosken laavu",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8070496,
+          61.5221174
+        ]
+      },
+      "properties": {
+        "id": 1558393597,
+        "osm_type": "way",
+        "name": "Joutsjärven laavu",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5323187,
+          61.1548799
+        ]
+      },
+      "properties": {
+        "id": 1559101776,
+        "osm_type": "way",
+        "name": "Varjansaaren laavu",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6974358,
+          60.9513206
+        ]
+      },
+      "properties": {
+        "id": 1584446236,
+        "osm_type": "way",
+        "name": "Härkämäen laavu",
+        "shelter_type": "lean_to",
+        "operator": "Lahti"
       }
     }
   ]

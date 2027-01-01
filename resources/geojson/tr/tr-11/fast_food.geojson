@@ -57,6 +57,24 @@
         "cuisine": "pizza",
         "chain": "unknown"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9808888,
+          40.141679
+        ]
+      },
+      "properties": {
+        "id": 14062120101,
+        "osm_type": "node",
+        "name": "Nazlı Döner",
+        "phone": "+90 228 212 76 78",
+        "cuisine": "turkish",
+        "chain": "unknown"
+      }
     }
   ]
 }

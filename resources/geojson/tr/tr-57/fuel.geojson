@@ -515,13 +515,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.191073,
-          41.7989312
+          35.1910963,
+          41.7989389
         ]
       },
       "properties": {
         "id": 8006182180,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi"
       }
     },
     {
@@ -585,8 +587,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.6600252,
-          41.5704163
+          34.6601152,
+          41.5702506
         ]
       },
       "properties": {
@@ -650,6 +652,37 @@
       "properties": {
         "id": 13625443931,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.0305661,
+          42.030632
+        ]
+      },
+      "properties": {
+        "id": 14088103602,
+        "osm_type": "node",
+        "name": "Petrol Ofisi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.0943391,
+          41.9887242
+        ]
+      },
+      "properties": {
+        "id": 1535862291,
+        "osm_type": "way",
+        "name": "Opet",
+        "brand": "Opet"
       }
     }
   ]

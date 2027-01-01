@@ -13,7 +13,6 @@
       "properties": {
         "id": 2863856866,
         "osm_type": "node",
-        "name": "Пицария",
         "cuisine": "pizza",
         "chain": "unknown"
       }
@@ -73,15 +72,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.7073351,
-          43.141521
+          23.7074243,
+          43.1415487
         ]
       },
       "properties": {
         "id": 6636975495,
         "osm_type": "node",
         "name": "Закусвалня \"Край реката\"",
+        "opening_hours": "Mo-Fr 07:00-16:00; Sa-Su 08:00-15:00",
+        "phone": "+359 89 405 3063",
+        "operator": "Марили Брит ООД",
         "cuisine": "regional",
+        "check_date": "2026-09-06",
         "chain": "unknown"
       }
     },
@@ -107,8 +110,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.5572612,
-          43.2088022
+          23.5572813,
+          43.2088139
         ]
       },
       "properties": {
@@ -263,12 +266,440 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.714783,
+          43.1436361
+        ]
+      },
+      "properties": {
+        "id": 13974069387,
+        "osm_type": "node",
+        "name": "Dany Foods",
+        "opening_hours": "Mo-Fr 08:00-19:00; Sa-Su off",
+        "phone": "+359892207194",
+        "operator": "ДАНИ ФУУД 01 ЕООД",
+        "cuisine": "pizza",
+        "check_date": "2026-07-23",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7203905,
+          43.1469095
+        ]
+      },
+      "properties": {
+        "id": 13974069392,
+        "osm_type": "node",
+        "opening_hours": "Mo-Fr",
+        "cuisine": "pizza",
+        "check_date": "2026-09-20",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7144541,
+          43.1437276
+        ]
+      },
+      "properties": {
+        "id": 13974112908,
+        "osm_type": "node",
+        "name": "При Испанеца",
+        "opening_hours": "Mo-Fr 08:30-17:30; Sa 10:00-14:00; Su off",
+        "operator": "ИВАНОВИ ИПР 25 ЕООД",
+        "cuisine": "kebab",
+        "check_date": "2026-08-15",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7143496,
+          43.1438526
+        ]
+      },
+      "properties": {
+        "id": 13974112911,
+        "osm_type": "node",
+        "name": "Lavanda",
+        "cuisine": "burger",
+        "check_date": "2026-08-16",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7129963,
+          43.1420641
+        ]
+      },
+      "properties": {
+        "id": 13974112927,
+        "osm_type": "node",
+        "phone": "+359 91 055 534",
+        "cuisine": "barbecue",
+        "check_date": "2026-09-20",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5493867,
+          43.2029312
+        ]
+      },
+      "properties": {
+        "id": 14022093001,
+        "osm_type": "node",
+        "name": "Burger4e",
+        "opening_hours": "Tu-Fr 12:00-20:00; Sa-Su 12:00-21:00",
+        "phone": "+359 87 899 2482",
+        "website": "https://burger4e.bg/",
+        "cuisine": "burger",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7216855,
+          43.1478032
+        ]
+      },
+      "properties": {
+        "id": 14042289501,
+        "osm_type": "node",
+        "opening_hours": "06:00-14:00,16:00-22:00",
+        "phone": "+359 88 571 6041",
+        "operator": "ТРАНС ГРУП ДП ЕООД",
+        "cuisine": "barbecue;regional",
+        "check_date": "2026-08-16",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.711709,
+          43.1422579
+        ]
+      },
+      "properties": {
+        "id": 14042326803,
+        "osm_type": "node",
+        "name": "Ротана",
+        "opening_hours": "Mo-Fr 09:00-18:00; Sa-Su off",
+        "phone": "+359 89 021 5025",
+        "check_date": "2026-08-16",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7069678,
+          43.1418218
+        ]
+      },
+      "properties": {
+        "id": 14045285104,
+        "osm_type": "node",
+        "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-14:00; Su off",
+        "operator": "Марая Трейд ЕООД",
+        "check_date": "2026-08-15",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7024823,
+          43.1469769
+        ]
+      },
+      "properties": {
+        "id": 14096398731,
+        "osm_type": "node",
+        "name": "Lavanda",
+        "opening_hours": "Mo-Fr 08:00-17:00; Sa-Su off",
+        "operator": "АЯ 904-АЛЕКС ОР НОВ ЕООД",
+        "cuisine": "kebab",
+        "check_date": "2026-08-15",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.717186,
+          43.1426427
+        ]
+      },
+      "properties": {
+        "id": 14099500571,
+        "osm_type": "node",
+        "opening_hours": "Mo-Sa 07:00-22:00; Su off",
+        "phone": "+359 88 983 7366",
+        "operator": "ПЕПИ - ПЕПА ВЪЛЧЕВА ЕТ",
+        "check_date": "2026-08-16",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7138499,
+          43.1421448
+        ]
+      },
+      "properties": {
+        "id": 14201759891,
+        "osm_type": "node",
+        "opening_hours": "Mo-Fr 05:30-12:00; Sa 06:00-11:30; Su off",
+        "check_date": "2026-09-20",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5537442,
+          43.205232
+        ]
+      },
+      "properties": {
+        "id": 14268275817,
+        "osm_type": "node",
+        "check_date": "2026-10-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.554732,
+          43.2053122
+        ]
+      },
+      "properties": {
+        "id": 14268275859,
+        "osm_type": "node",
+        "check_date": "2026-10-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5624331,
+          43.1971141
+        ]
+      },
+      "properties": {
+        "id": 14268275870,
+        "osm_type": "node",
+        "name": "Дюнерете",
+        "cuisine": "kebab",
+        "check_date": "2026-10-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5605086,
+          43.1983322
+        ]
+      },
+      "properties": {
+        "id": 14268275871,
+        "osm_type": "node",
+        "check_date": "2026-10-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5491022,
+          43.2021938
+        ]
+      },
+      "properties": {
+        "id": 14268275874,
+        "osm_type": "node",
+        "name": "Мали",
+        "cuisine": "pizza;kebab",
+        "check_date": "2026-10-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5491928,
+          43.2020283
+        ]
+      },
+      "properties": {
+        "id": 14268275876,
+        "osm_type": "node",
+        "name": "Fast food factory",
+        "check_date": "2026-10-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5487444,
+          43.2025007
+        ]
+      },
+      "properties": {
+        "id": 14268275884,
+        "osm_type": "node",
+        "name": "Food point",
+        "check_date": "2026-10-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5499311,
+          43.2042979
+        ]
+      },
+      "properties": {
+        "id": 14268275890,
+        "osm_type": "node",
+        "cuisine": "kebab;hot_dog",
+        "check_date": "2026-10-09",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5537183,
+          43.2049079
+        ]
+      },
+      "properties": {
+        "id": 14269268524,
+        "osm_type": "node",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7540576,
+          43.4269303
+        ]
+      },
+      "properties": {
+        "id": 14341765801,
+        "osm_type": "node",
+        "name": "Гъбката",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.7251536,
           43.7810088
         ]
       },
       "properties": {
         "id": 1021301203,
+        "osm_type": "way",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5524815,
+          43.2210845
+        ]
+      },
+      "properties": {
+        "id": 1574807666,
+        "osm_type": "way",
+        "name": "I and D Fast Food & Grill",
+        "phone": "+359895150151",
+        "cuisine": "burger;kebab;barbecue;chicken;salad",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5525716,
+          43.2210915
+        ]
+      },
+      "properties": {
+        "id": 1574807667,
         "osm_type": "way",
         "chain": "unknown"
       }

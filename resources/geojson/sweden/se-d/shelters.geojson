@@ -228,8 +228,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.2897843,
-          58.8964572
+          16.2897824,
+          58.8964562
         ]
       },
       "properties": {
@@ -301,6 +301,7 @@
       "properties": {
         "id": 3547631891,
         "osm_type": "node",
+        "name": "Skäret rastskydd",
         "shelter_type": "weather_shelter"
       }
     },
@@ -575,7 +576,7 @@
       "properties": {
         "id": 6676624035,
         "osm_type": "node",
-        "name": "Näsnaren",
+        "name": "Näsnaren vindskydd",
         "shelter_type": "lean_to",
         "description": "Ett trevligt vindskydd vid vattnet. Det finns ett utedass bakom skyddet. Det går utmärkt att bada i sjön. Det finns en kallkälla väster om skyddet med friskt vatten."
       }
@@ -867,6 +868,7 @@
       "properties": {
         "id": 11983520668,
         "osm_type": "node",
+        "name": "Sjöskogen vindskydd",
         "shelter_type": "lean_to"
       }
     },
@@ -897,9 +899,11 @@
       "properties": {
         "id": 12694863112,
         "osm_type": "node",
+        "name": "Gubbängsudden",
         "shelter_type": "lean_to",
         "bench": "yes",
         "table": "no",
+        "operator": "Holmen",
         "url": "https://vindskyddskartan.se/en/places/4093/Gubb%C3%A4gnsudden"
       }
     },
@@ -950,6 +954,42 @@
         "id": 13537552094,
         "osm_type": "node",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5977673,
+          58.9109508
+        ]
+      },
+      "properties": {
+        "id": 14076983767,
+        "osm_type": "node",
+        "name": "Offene Schutzhütte am Sörmlandsleden",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7823389,
+          58.6739734
+        ]
+      },
+      "properties": {
+        "id": 1558829218,
+        "osm_type": "way",
+        "name": "vindskydded Utsikt",
+        "shelter_type": "lean_to",
+        "fee": "no",
+        "operator": "Sörmlandsleden",
+        "description": "Vindskydd och rastplats på etapp 36:1 på Sörmlandsleden",
+        "check_date": "2026-09-14"
       }
     }
   ]

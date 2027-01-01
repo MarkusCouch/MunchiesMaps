@@ -60,8 +60,8 @@
       "properties": {
         "id": 3441412628,
         "osm_type": "node",
-        "shelter_type": "basic_hut",
-        "description": "Egy nagyobb csoport befogadására alkalmas esőbeálló."
+        "shelter_type": "weather_shelter",
+        "description": "Egy nagyobb csoport befogadására alkalmas esőbeálló, oldalfal nélkül."
       }
     },
     {
@@ -99,8 +99,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.7159009,
-          47.4932913
+          17.7159075,
+          47.4932926
         ]
       },
       "properties": {

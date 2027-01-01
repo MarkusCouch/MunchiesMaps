@@ -605,22 +605,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.3318828,
-          43.8833001
-        ]
-      },
-      "properties": {
-        "id": 11018583493,
-        "osm_type": "node",
-        "name": "Picerija Svan",
-        "outdoor_seating": "terrace"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.347231,
           43.890404
         ]
@@ -734,7 +718,8 @@
       "properties": {
         "id": 13069238001,
         "osm_type": "node",
-        "name": "Cafe Kontrast"
+        "name": "Kontrast",
+        "opening_hours": "Mo-Su 07:00-00:00"
       }
     },
     {
@@ -749,7 +734,8 @@
       "properties": {
         "id": 13069253301,
         "osm_type": "node",
-        "name": "Bon Ami"
+        "name": "Bon Ami",
+        "opening_hours": "Mo-Su 07:00-00:00"
       }
     },
     {
@@ -779,7 +765,8 @@
       "properties": {
         "id": 13069253501,
         "osm_type": "node",
-        "name": "Smiley Caffe"
+        "name": "Smiley Caffe",
+        "opening_hours": "Su-Fr 07:00-00:00; Sa-Su 08:00-00:00"
       }
     },
     {
@@ -802,23 +789,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.2278262,
-          43.5827868
-        ]
-      },
-      "properties": {
-        "id": 13069296801,
-        "osm_type": "node",
-        "name": "Stari Rizling"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          20.2276063,
-          43.5826334
+          20.2276018,
+          43.5826417
         ]
       },
       "properties": {
@@ -832,8 +804,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.2275418,
-          43.5824023
+          20.2275318,
+          43.5823983
         ]
       },
       "properties": {
@@ -854,7 +826,8 @@
       "properties": {
         "id": 13069330801,
         "osm_type": "node",
-        "name": "Извор иц"
+        "name": "Извор",
+        "opening_hours": "Mo-Su 06:00-22:00"
       }
     },
     {
@@ -933,6 +906,66 @@
         "osm_type": "node",
         "name": "Anchy",
         "opening_hours": "Mo-Fr 07:00-17:00; Sa 08:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2049911,
+          43.6028322
+        ]
+      },
+      "properties": {
+        "id": 13906002013,
+        "osm_type": "node",
+        "name": "Ofis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2258385,
+          43.5952827
+        ]
+      },
+      "properties": {
+        "id": 13929334136,
+        "osm_type": "node",
+        "name": "Ogi",
+        "opening_hours": "Mo-Sa 07:00-23:00; Su 08:00-16:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3503854,
+          43.8923049
+        ]
+      },
+      "properties": {
+        "id": 14141807127,
+        "osm_type": "node",
+        "name": "Star Café"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1927614,
+          43.9122978
+        ]
+      },
+      "properties": {
+        "id": 14426505051,
+        "osm_type": "node"
       }
     },
     {

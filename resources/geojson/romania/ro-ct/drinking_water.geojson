@@ -6,6 +6,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          28.5969867,
+          43.8457315
+        ]
+      },
+      "properties": {
+        "id": 356724603,
+        "osm_type": "node",
+        "name": "Blues House Bar",
+        "access": "yes",
+        "operator": "Blues House Bar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.8140336,
           44.0913381
         ]
@@ -513,6 +530,38 @@
         "id": 12270518112,
         "osm_type": "node",
         "name": "Fântâna Almălău"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.4525983,
+          44.4899659
+        ]
+      },
+      "properties": {
+        "id": 14067712253,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6516829,
+          44.1788322
+        ]
+      },
+      "properties": {
+        "id": 14175708088,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no",
+        "operator": "RAJA"
       }
     }
   ]

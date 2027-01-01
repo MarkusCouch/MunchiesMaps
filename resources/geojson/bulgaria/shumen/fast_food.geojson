@@ -37,8 +37,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9274894,
-          43.2724985
+          26.9274798,
+          43.2725059
         ]
       },
       "properties": {
@@ -89,26 +89,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9252045,
-          43.272462
-        ]
-      },
-      "properties": {
-        "id": 7887709283,
-        "osm_type": "node",
-        "name": "Мястото",
-        "opening_hours": "Mo-Fr 06:00-13:00",
-        "phone": "+359882907027",
-        "operator": "Antoaneta Tomova",
-        "cuisine": "regional;balkan;bakery",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.9231498,
           43.2709766
         ]
@@ -127,8 +107,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9267372,
-          43.2724035
+          26.926685,
+          43.2724032
         ]
       },
       "properties": {
@@ -187,9 +167,10 @@
         "id": 9439355128,
         "osm_type": "node",
         "name": "НаФургон",
-        "opening_hours": "Mo-Su 10:00-21:30",
-        "phone": "+359 87 877 7669",
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "phone": "+359 898336769",
         "website": "https://www.facebook.com/nafurgon/",
+        "operator": "Деспотов и Петров ЕООД",
         "cuisine": "burger",
         "chain": "unknown"
       }
@@ -265,8 +246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.931406,
-          43.275064
+          26.9314895,
+          43.2750877
         ]
       },
       "properties": {
@@ -276,6 +257,93 @@
         "brand": "GO Grill",
         "brand:wikidata": "Q137165486",
         "cuisine": "barbecue",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9523215,
+          43.2812452
+        ]
+      },
+      "properties": {
+        "id": 14087006721,
+        "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9247602,
+          43.2750519
+        ]
+      },
+      "properties": {
+        "id": 14453020294,
+        "osm_type": "node",
+        "cuisine": "chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9144697,
+          43.2783981
+        ]
+      },
+      "properties": {
+        "id": 14476735211,
+        "osm_type": "node",
+        "name": "Българска скара",
+        "opening_hours": "Mo-Sa 09:00-20:00; Su 11:00-20:00",
+        "cuisine": "local;barbecue;regional",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9298386,
+          43.2714532
+        ]
+      },
+      "properties": {
+        "id": 14515956645,
+        "osm_type": "node",
+        "name": "Кристал",
+        "opening_hours": "Mo-Sa 10:00-22:00",
+        "operator": "Саджо ООД",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9187799,
+          43.2768729
+        ]
+      },
+      "properties": {
+        "id": 14528087100,
+        "osm_type": "node",
+        "name": "Buon di",
+        "opening_hours": "Mo-Fr 09:30-19:00; Sa 10:00-17:00",
+        "operator": "МА КУЛИНАРИУМ ЕООД",
+        "cuisine": "regional",
         "chain": "unknown"
       }
     },
@@ -300,8 +368,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9267197,
-          43.2803584
+          26.9266607,
+          43.280376
         ]
       },
       "properties": {

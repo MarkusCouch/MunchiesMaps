@@ -232,6 +232,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.3373477,
+          52.0207681
+        ]
+      },
+      "properties": {
+        "id": 13957678747,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.337793,
+          52.021079
+        ]
+      },
+      "properties": {
+        "id": 13957678748,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.39285,
+          51.9224683
+        ]
+      },
+      "properties": {
+        "id": 14076354571,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3937539,
+          51.9225421
+        ]
+      },
+      "properties": {
+        "id": 14076354572,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2501273,
+          51.8145071
+        ]
+      },
+      "properties": {
+        "id": 14132915354,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.85144,
+          51.9375954
+        ]
+      },
+      "properties": {
+        "id": 14137822089,
+        "osm_type": "node",
+        "shelter_type": "basic_hut",
+        "bench": "yes",
+        "operator": "Cork County Council"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -8.6281978,
           52.6574544
         ]
@@ -308,8 +400,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.4326266,
-          52.8429344
+          -9.5639002,
+          51.9660708
+        ]
+      },
+      "properties": {
+        "id": 260643077,
+        "osm_type": "way",
+        "name": "Hiker Shelter",
+        "shelter_type": "weather_shelter",
+        "operator": "OPW"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.4326269,
+          52.8429347
         ]
       },
       "properties": {
@@ -473,6 +582,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -9.3719138,
+          53.0129756
+        ]
+      },
+      "properties": {
+        "id": 1181802328,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -8.5907124,
           51.8865274
         ]
@@ -518,6 +642,51 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.6387729,
+          52.6520701
+        ]
+      },
+      "properties": {
+        "id": 1446990522,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6380185,
+          52.6521152
+        ]
+      },
+      "properties": {
+        "id": 1446990523,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6379627,
+          52.652234
+        ]
+      },
+      "properties": {
+        "id": 1446990524,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -7.7128582,
           52.2131069
         ]
@@ -554,6 +723,81 @@
       },
       "properties": {
         "id": 1488793445,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.4740339,
+          51.8903626
+        ]
+      },
+      "properties": {
+        "id": 1524820736,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.4738703,
+          51.8903349
+        ]
+      },
+      "properties": {
+        "id": 1524820737,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2464591,
+          51.8237012
+        ]
+      },
+      "properties": {
+        "id": 1554528990,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.246113,
+          51.8244076
+        ]
+      },
+      "properties": {
+        "id": 1554528991,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5784218,
+          52.4876302
+        ]
+      },
+      "properties": {
+        "id": 1587360704,
         "osm_type": "way",
         "shelter_type": "weather_shelter"
       }

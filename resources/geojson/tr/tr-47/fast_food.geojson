@@ -252,6 +252,146 @@
         "name": "Pasaport Pizza",
         "chain": "unknown"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.7258202,
+          37.3199783
+        ]
+      },
+      "properties": {
+        "id": 14206854488,
+        "osm_type": "node",
+        "name": "Burger King",
+        "chain": "burger_king"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.7252047,
+          37.319444
+        ]
+      },
+      "properties": {
+        "id": 14206864073,
+        "osm_type": "node",
+        "name": "Balta Burger",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.7283499,
+          37.3141113
+        ]
+      },
+      "properties": {
+        "id": 14206876168,
+        "osm_type": "node",
+        "name": "Burger King",
+        "chain": "burger_king"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2023461,
+          37.0886715
+        ]
+      },
+      "properties": {
+        "id": 14412240657,
+        "osm_type": "node",
+        "name": "Komagene",
+        "brand": "Komagene",
+        "phone": "+90 530 670 72 46",
+        "brand:wikidata": "Q108919263",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2017655,
+          37.0886929
+        ]
+      },
+      "properties": {
+        "id": 14412444607,
+        "osm_type": "node",
+        "name": "Mayones Döner",
+        "phone": "+90 541 246 50 47",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2011834,
+          37.0887161
+        ]
+      },
+      "properties": {
+        "id": 14412512437,
+        "osm_type": "node",
+        "name": "Diyarbakır Ciğercisi",
+        "phone": "+90 533 913 18 56",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2012531,
+          37.0885985
+        ]
+      },
+      "properties": {
+        "id": 14412512438,
+        "osm_type": "node",
+        "name": "Tito Gece Dürümcüsü",
+        "phone": "+90 541 205 40 03",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2007873,
+          37.0882912
+        ]
+      },
+      "properties": {
+        "id": 14412576255,
+        "osm_type": "node",
+        "name": "Kaptanın Yeri Gece Dürümcüsü",
+        "phone": "+90 538 499 69 47",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
     }
   ]
 }

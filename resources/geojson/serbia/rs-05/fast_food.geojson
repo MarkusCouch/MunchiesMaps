@@ -114,6 +114,8 @@
       "properties": {
         "id": 7923626479,
         "osm_type": "node",
+        "name": "Gurman",
+        "opening_hours": "Mo-Su 08:00-00:00",
         "chain": "unknown"
       }
     },
@@ -187,22 +189,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.1972475,
-          45.4987808
-        ]
-      },
-      "properties": {
-        "id": 9795335379,
-        "osm_type": "node",
-        "name": "Врањанка",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.1973616,
           45.4989779
         ]
@@ -227,6 +213,299 @@
         "id": 13037955001,
         "osm_type": "node",
         "name": "In Bongo",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2026194,
+          45.5587725
+        ]
+      },
+      "properties": {
+        "id": 13789640834,
+        "osm_type": "node",
+        "name": "Metropola",
+        "opening_hours": "Mo-Su 08:00-00:00",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5315817,
+          45.6104566
+        ]
+      },
+      "properties": {
+        "id": 14507162241,
+        "osm_type": "node",
+        "name": "Klopa Kod Jokića",
+        "check_date": "2026-12-24",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5293013,
+          45.6113483
+        ]
+      },
+      "properties": {
+        "id": 14507176501,
+        "osm_type": "node",
+        "name": "Alfa Grill Q",
+        "phone": "+381 69 5509962",
+        "check_date": "2026-12-24",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5283721,
+          45.6109681
+        ]
+      },
+      "properties": {
+        "id": 14507176502,
+        "osm_type": "node",
+        "name": "Principessa",
+        "cuisine": "pizza",
+        "check_date": "2026-12-20",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5286371,
+          45.6108172
+        ]
+      },
+      "properties": {
+        "id": 14507176504,
+        "osm_type": "node",
+        "name": "Fruštuk",
+        "check_date": "2026-12-20",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5289663,
+          45.6109759
+        ]
+      },
+      "properties": {
+        "id": 14507176506,
+        "osm_type": "node",
+        "name": "Alfa Pekara",
+        "check_date": "2026-12-20",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5288187,
+          45.6108369
+        ]
+      },
+      "properties": {
+        "id": 14507176508,
+        "osm_type": "node",
+        "name": "Obeliks",
+        "check_date": "2026-12-24",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5307797,
+          45.6093514
+        ]
+      },
+      "properties": {
+        "id": 14508211210,
+        "osm_type": "node",
+        "name": "Stefano",
+        "cuisine": "pizza",
+        "check_date": "2026-12-21",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5318119,
+          45.6092159
+        ]
+      },
+      "properties": {
+        "id": 14518218425,
+        "osm_type": "node",
+        "name": "Gagi Grill",
+        "check_date": "2026-12-24",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5318437,
+          45.6092433
+        ]
+      },
+      "properties": {
+        "id": 14518218426,
+        "osm_type": "node",
+        "name": "Čudesa",
+        "check_date": "2026-12-24",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5313066,
+          45.6095323
+        ]
+      },
+      "properties": {
+        "id": 14518218428,
+        "osm_type": "node",
+        "name": "Kaja's Smash",
+        "check_date": "2026-12-24",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5312484,
+          45.6095092
+        ]
+      },
+      "properties": {
+        "id": 14518218429,
+        "osm_type": "node",
+        "name": "Grill Popaj",
+        "check_date": "2026-12-24",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5300225,
+          45.6078717
+        ]
+      },
+      "properties": {
+        "id": 14518329424,
+        "osm_type": "node",
+        "name": "Burgerdžinica Mavrovo",
+        "check_date": "2026-12-24",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5328008,
+          45.6098154
+        ]
+      },
+      "properties": {
+        "id": 14518771859,
+        "osm_type": "node",
+        "name": "Langoš Kutak",
+        "check_date": "2026-12-24",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5328636,
+          45.6098528
+        ]
+      },
+      "properties": {
+        "id": 14518771860,
+        "osm_type": "node",
+        "name": "Top Food",
+        "check_date": "2026-12-24",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5328959,
+          45.6098919
+        ]
+      },
+      "properties": {
+        "id": 14518771861,
+        "osm_type": "node",
+        "name": "Palačikarnica Anđela",
+        "check_date": "2026-12-24",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5316324,
+          45.609944
+        ]
+      },
+      "properties": {
+        "id": 14518771865,
+        "osm_type": "node",
+        "name": "Napoli",
+        "cuisine": "pizza",
+        "check_date": "2026-12-24",
         "chain": "unknown"
       }
     }

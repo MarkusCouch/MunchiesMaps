@@ -100,6 +100,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.1694751,
+          45.8015945
+        ]
+      },
+      "properties": {
+        "id": 482830638,
+        "osm_type": "node",
+        "name": "Premio"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.1399293,
           45.796223
         ]
@@ -360,21 +375,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.5689196,
-          46.2159912
-        ]
-      },
-      "properties": {
-        "id": 3455232609,
-        "osm_type": "node",
-        "name": "OVD"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.1564604,
           45.717753
         ]
@@ -518,8 +518,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.0097617,
-          45.7895519
+          24.0093916,
+          45.7893275
         ]
       },
       "properties": {
@@ -632,6 +632,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.1672812,
+          45.7819112
+        ]
+      },
+      "properties": {
+        "id": 14325179725,
+        "osm_type": "node",
+        "brand": "Socar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.7358147,
           45.9100052
         ]
@@ -728,8 +743,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.1713493,
-          45.7765304
+          24.1713919,
+          45.7765462
         ]
       },
       "properties": {
@@ -1047,8 +1062,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.1519276,
-          45.8212353
+          24.1519384,
+          45.8212283
         ]
       },
       "properties": {
@@ -1079,8 +1094,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.1741728,
-          45.7754626
+          24.1741383,
+          45.7754331
         ]
       },
       "properties": {
@@ -1103,22 +1118,6 @@
         "id": 1429482217,
         "osm_type": "way",
         "brand": "Petroliv"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.1672529,
-          45.7819119
-        ]
-      },
-      "properties": {
-        "id": 16192428,
-        "osm_type": "relation",
-        "name": "Socar",
-        "brand": "Socar"
       }
     }
   ]

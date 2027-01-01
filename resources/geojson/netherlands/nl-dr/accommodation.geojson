@@ -69,7 +69,8 @@
         "name": "Hotel Wesseling",
         "tourism": "hotel",
         "contact:phone": "+31 521 591 319",
-        "contact:website": "https://hotelwesseling.nl/"
+        "contact:website": "https://hotelwesseling.nl/",
+        "check_date": "2026-10-19"
       }
     },
     {
@@ -95,8 +96,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.3627075,
-          52.8335869
+          6.3627078,
+          52.8335872
         ]
       },
       "properties": {
@@ -104,7 +105,8 @@
         "osm_type": "node",
         "name": "De ster van Dwingeloo",
         "tourism": "guest_house",
-        "website": "https://www.stervandwingeloo.nl/"
+        "website": "https://www.stervandwingeloo.nl/",
+        "check_date": "2026-10-21"
       }
     },
     {
@@ -122,7 +124,8 @@
         "name": "Boutique Hotel de Drentse Liefde",
         "tourism": "hotel",
         "phone": "+31 521 591 538",
-        "website": "https://www.dedrentseliefde.nl/"
+        "website": "https://www.dedrentseliefde.nl/",
+        "check_date": "2026-10-21"
       }
     },
     {
@@ -227,7 +230,10 @@
         "osm_type": "node",
         "name": "Het Wapen van Aelden",
         "tourism": "hotel",
-        "phone": "+31 591 371 241"
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "phone": "+31 6 380 655 30",
+        "website": "https://hetwapenvanaelden.nl/",
+        "check_date": "2026-06-09"
       }
     },
     {
@@ -317,7 +323,8 @@
         "name": "B&B Slaoperij",
         "tourism": "guest_house",
         "phone": "+31 593 322 256",
-        "website": "https://www.slaoperij.nl"
+        "website": "https://www.slaoperij.nl",
+        "check_date": "2026-07-28"
       }
     },
     {
@@ -340,8 +347,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.4099705,
-          53.1007361
+          6.4098985,
+          53.1006922
         ]
       },
       "properties": {
@@ -399,10 +406,10 @@
       "properties": {
         "id": 1601790714,
         "osm_type": "node",
-        "name": "Familiehotel Paterswolde",
+        "name": "Fletcher Familiehotel Paterswolde",
         "tourism": "hotel",
-        "phone": "+31 347 750 451",
-        "website": "https://www.familiehotelpaterswolde.nl/"
+        "phone": "+31503095400",
+        "website": "https://www.familiehotelpaterswolde.nl/nl/"
       }
     },
     {
@@ -417,10 +424,12 @@
       "properties": {
         "id": 1604251484,
         "osm_type": "node",
-        "name": "Hotel-Restaurant De Zeegser Duinen",
+        "name": "Fletcher Hotel-Restaurant De Zeegser Duinen",
         "tourism": "hotel",
+        "phone": "+31592530099",
         "contact:phone": "+31 347 750 466",
-        "contact:website": "https://www.hoteldezeegserduinen.nl"
+        "website": "https://www.hoteldezeegserduinen.nl/nl/",
+        "contact:website": "https://www.hoteldezeegserduinen.nl/nl/"
       }
     },
     {
@@ -612,7 +621,8 @@
         "name": "Hotel Café Restaurant 't Wapen van Exloo",
         "tourism": "hotel",
         "contact:phone": "+31 591 549 946",
-        "contact:website": "https://www.wapenvanexloo.nl"
+        "contact:website": "https://www.wapenvanexloo.nl",
+        "check_date": "2026-09-21"
       }
     },
     {
@@ -811,6 +821,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.1507233,
+          52.7478721
+        ]
+      },
+      "properties": {
+        "id": 2729877160,
+        "osm_type": "node",
+        "name": "Puurderij",
+        "tourism": "guest_house",
+        "phone": "+31 6 19618172",
+        "website": "https://www.puurderij.nl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.1964001,
           52.6962367
         ]
@@ -857,6 +885,23 @@
         "tourism": "guest_house",
         "contact:phone": "+31 592 354 243",
         "contact:website": "https://www.camping-buitenpret.nl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2075044,
+          52.686358
+        ]
+      },
+      "properties": {
+        "id": 2740074333,
+        "osm_type": "node",
+        "name": "Bed and Breakfast Reestdal",
+        "tourism": "guest_house",
+        "contact:website": "https://bedandbreakfastreestdal.nl"
       }
     },
     {
@@ -1454,6 +1499,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.6744593,
+          52.9014563
+        ]
+      },
+      "properties": {
+        "id": 2768365120,
+        "osm_type": "node",
+        "name": "Bij De Boswachter",
+        "tourism": "guest_house",
+        "website": "https://bijdeboswachter.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.5873571,
           52.8532616
         ]
@@ -1518,7 +1580,8 @@
         "name": "Bed & Breakfast ﻿﻿﻿Buitenwereld",
         "tourism": "guest_house",
         "contact:phone": "+31 593 566 712",
-        "contact:website": "https://www.campingbuitenwereld.nl"
+        "contact:website": "https://www.campingbuitenwereld.nl",
+        "check_date": "2026-07-29"
       }
     },
     {
@@ -1589,7 +1652,7 @@
         "osm_type": "node",
         "name": "Bed & Breakfast Van hunebed naar jullie bed",
         "tourism": "guest_house",
-        "website": "http://www.vanhunebednaarjulliebed.nl/"
+        "website": "https://www.vanhunebednaarjulliebed.nl/"
       }
     },
     {
@@ -1986,7 +2049,7 @@
         "osm_type": "node",
         "name": "Bed & Breakfast Bij de Molen",
         "tourism": "guest_house",
-        "website": "http://www.bedandbreakfast-rolde.nl/"
+        "website": "https://www.bedandbreakfast-rolde.nl/"
       }
     },
     {
@@ -2189,9 +2252,10 @@
       "properties": {
         "id": 2772415711,
         "osm_type": "node",
-        "name": "BijAnderen",
+        "name": "Vakantiehuis BijAnderen",
         "tourism": "apartment",
-        "website": "http://www.bijanderen.nl"
+        "website": "https://www.bijanderen.nl",
+        "check_date": "2026-08-04"
       }
     },
     {
@@ -2313,7 +2377,8 @@
         "osm_type": "node",
         "name": "Bed & Breakfast Schipborg",
         "tourism": "guest_house",
-        "website": "https://bb-schipborg.nl/"
+        "website": "https://bb-schipborg.nl/",
+        "check_date": "2026-09-10"
       }
     },
     {
@@ -2525,22 +2590,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.3911149,
-          53.0716611
-        ]
-      },
-      "properties": {
-        "id": 2778025542,
-        "osm_type": "node",
-        "name": "De Herberg van Een",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.4212273,
           53.1429243
         ]
@@ -2548,10 +2597,10 @@
       "properties": {
         "id": 2778089787,
         "osm_type": "node",
-        "name": "Fletcher Hotel Langewold",
+        "name": "Fletcher Hotel-Restaurant Langewold",
         "tourism": "hotel",
-        "phone": "+31 347 750 430",
-        "website": "https://www.fletcher.nl/nl/hotel-restaurant-langewold"
+        "phone": "+31505013850",
+        "website": "https://www.hotellangewold.nl/nl/"
       }
     },
     {
@@ -2812,9 +2861,10 @@
       "properties": {
         "id": 2805744129,
         "osm_type": "node",
-        "name": "Hotel Kasteel Coevorden",
+        "name": "Fletcher Hotel-Restaurant Kasteel Coevorden",
         "tourism": "hotel",
-        "website": "https://kasteelcoevorden.nl"
+        "phone": "+31524820993",
+        "website": "https://kasteelcoevorden.nl/nl/"
       }
     },
     {
@@ -3053,9 +3103,10 @@
       "properties": {
         "id": 2825552920,
         "osm_type": "node",
-        "name": "Landhotel De Borken",
+        "name": "Fletcher Landhotel De Borken",
         "tourism": "hotel",
-        "website": "https://www.hoteldeborken.nl/"
+        "phone": "+31521597200",
+        "website": "https://www.hoteldeborken.nl/nl/"
       }
     },
     {
@@ -3233,8 +3284,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.3070637,
-          52.8986562
+          6.3070145,
+          52.8986637
         ]
       },
       "properties": {
@@ -4007,10 +4058,12 @@
       "properties": {
         "id": 2851752687,
         "osm_type": "node",
-        "name": "Naturistencamping ONS Kantelhuis",
+        "name": "ONS Kantelhuis",
         "tourism": "camp_site",
         "tents": "yes",
-        "website": "https://onskantelhuis.nl/"
+        "website": "https://onskantelhuis.nl/",
+        "contact:website": "https://campspace.com/nl/s/kamperen-in-de-kanteltuin_5389",
+        "check_date": "2026-07-15"
       }
     },
     {
@@ -4096,7 +4149,8 @@
         "id": 2852948284,
         "osm_type": "node",
         "name": "De Meulenhoek",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-09-21"
       }
     },
     {
@@ -4129,10 +4183,10 @@
       "properties": {
         "id": 2853289456,
         "osm_type": "node",
-        "name": "de Oringer Marke",
+        "name": "Fletcher Hotel-Restaurant De Hondsrug",
         "tourism": "hotel",
-        "phone": "+31 591 519 000",
-        "website": "https://www.deoringermarke.nl/",
+        "phone": "+31591519000",
+        "website": "https://www.fletcherhoteldehondsrug.nl/nl/",
         "check_date": "2023-12-27"
       }
     },
@@ -4165,9 +4219,10 @@
       "properties": {
         "id": 2853291848,
         "osm_type": "node",
-        "name": "De Hunzebergen",
+        "name": "Fletcher Familiehotel De Hunzebergen",
         "tourism": "hotel",
-        "website": "https://www.hoteldehunzebergen.nl/"
+        "phone": "+31591549131",
+        "website": "https://www.hoteldehunzebergen.nl/nl/"
       }
     },
     {
@@ -4349,8 +4404,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.3599606,
-          52.8339035
+          6.3599084,
+          52.833794
         ]
       },
       "properties": {
@@ -4757,7 +4812,9 @@
         "id": 5676422127,
         "osm_type": "node",
         "name": "Fletcher Hotel-Restaurant ByZoo Emmen",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "phone": "+31591642002",
+        "website": "https://www.fletcherhotelbyzoo.nl/nl/"
       }
     },
     {
@@ -4973,24 +5030,6 @@
         "contact:phone": "+31 6 53340010",
         "website": "https://www.landgoedmariahoeve.com/",
         "contact:website": "https://www.mariahoeve-papenvoort.nl/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.364337,
-          52.8341315
-        ]
-      },
-      "properties": {
-        "id": 6381644005,
-        "osm_type": "node",
-        "name": "B&B An de Brink",
-        "tourism": "guest_house",
-        "contact:phone": "+31 521 852 395;+31 6 23382259",
-        "contact:website": "https://an-de-brink5.webnode.nl/"
       }
     },
     {
@@ -5282,6 +5321,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.676389,
+          52.9902262
+        ]
+      },
+      "properties": {
+        "id": 8185509406,
+        "osm_type": "node",
+        "name": "Boomhut Tolhek",
+        "tourism": "guest_house",
+        "phone": "+31 592 24 13 25",
+        "website": "https://boomhutdrenthe.nl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.5946451,
           52.8858217
         ]
@@ -5450,23 +5507,6 @@
         "tourism": "apartment",
         "phone": "+31 522 474 859",
         "website": "https://detoffepeer.nl"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.1506191,
-          52.7480189
-        ]
-      },
-      "properties": {
-        "id": 9558729306,
-        "osm_type": "node",
-        "name": "Puurderij",
-        "tourism": "guest_house",
-        "contact:website": "https://www.puurderij.nl/"
       }
     },
     {
@@ -5682,22 +5722,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.5516688,
-          52.7051054
-        ]
-      },
-      "properties": {
-        "id": 9900651843,
-        "osm_type": "node",
-        "name": "De Eikenhof",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.4275559,
           53.1083938
         ]
@@ -5800,8 +5824,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.5052437,
-          52.8918222
+          6.505219,
+          52.891823
         ]
       },
       "properties": {
@@ -5877,7 +5901,7 @@
       "properties": {
         "id": 10941842573,
         "osm_type": "node",
-        "name": "landhuis hotel restaurant De Jufferen Lunsingh",
+        "name": "De Jufferen Lunsingh",
         "tourism": "hotel",
         "phone": "+31 592 612 618",
         "website": "https://www.dejufferenlunsingh.nl/"
@@ -5963,22 +5987,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.4802756,
-          52.7281318
-        ]
-      },
-      "properties": {
-        "id": 11391671479,
-        "osm_type": "node",
-        "name": "Camperplaats Hoogeveen",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.6486972,
           52.7556161
         ]
@@ -5988,23 +5996,6 @@
         "osm_type": "node",
         "name": "De Bosuil",
         "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.6744593,
-          52.9014563
-        ]
-      },
-      "properties": {
-        "id": 11581534130,
-        "osm_type": "node",
-        "name": "Bij De Boswachter",
-        "tourism": "guest_house",
-        "website": "https://bijdeboswachter.com/"
       }
     },
     {
@@ -6057,7 +6048,8 @@
         "name": "B&B Stoet & Berre",
         "tourism": "guest_house",
         "contact:phone": "+31 6 51743774",
-        "contact:website": "https://www.stoetenberre.nl/"
+        "contact:website": "https://www.stoetenberre.nl/",
+        "check_date": "2026-07-06"
       }
     },
     {
@@ -6525,6 +6517,141 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.551787,
+          52.7055422
+        ]
+      },
+      "properties": {
+        "id": 13789178833,
+        "osm_type": "node",
+        "name": "Gasterij De Eikenhof",
+        "tourism": "chalet",
+        "website": "https://www.gasterijdeeikenhof.nl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8375771,
+          53.0526372
+        ]
+      },
+      "properties": {
+        "id": 13883214836,
+        "osm_type": "node",
+        "name": "villapark Aqualanda",
+        "tourism": "chalet",
+        "website": "https://www.aqualanda.nl/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3790146,
+          53.1010945
+        ]
+      },
+      "properties": {
+        "id": 13914660162,
+        "osm_type": "node",
+        "name": "Groepsaccomodatie El Rancho de Verano",
+        "tourism": "guest_house",
+        "website": "https://rancho-de-verano.nl/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4708467,
+          53.1680023
+        ]
+      },
+      "properties": {
+        "id": 14020161118,
+        "osm_type": "node",
+        "name": "B&B De Rode Beuk",
+        "tourism": "guest_house",
+        "contact:phone": "+31 6 460 750 99",
+        "contact:website": "https://bbderodebeuk.nl/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4139773,
+          53.1255478
+        ]
+      },
+      "properties": {
+        "id": 14085472045,
+        "osm_type": "node",
+        "name": "Groepsverblijf De Hullen",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7988152,
+          52.9502893
+        ]
+      },
+      "properties": {
+        "id": 14209087836,
+        "osm_type": "node",
+        "name": "Gastenverblijf De Hulshoek",
+        "tourism": "guest_house",
+        "phone": "+31 6 46 30 91 23",
+        "website": "https://www.gastenverblijfdehulshoek.nl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6412628,
+          52.9215133
+        ]
+      },
+      "properties": {
+        "id": 14330653925,
+        "osm_type": "node",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0766775,
+          52.8337553
+        ]
+      },
+      "properties": {
+        "id": 14495647374,
+        "osm_type": "node",
+        "name": "B&B de Turfsteker",
+        "tourism": "guest_house",
+        "phone": "+31 653317424"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.7740826,
           52.6759203
         ]
@@ -6561,8 +6688,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.7405421,
-          52.9454048
+          6.7400778,
+          52.9455176
         ]
       },
       "properties": {
@@ -6571,7 +6698,8 @@
         "name": "Natuurkampeerterrein Borger",
         "tourism": "camp_site",
         "tents": "yes",
-        "website": "https://www.logerenbijdeboswachter.nl/natuurkampeerterreinen/borger"
+        "website": "https://www.logerenbijdeboswachter.nl/natuurkampeerterreinen/borger",
+        "check_date": "2026-07-15"
       }
     },
     {
@@ -6626,7 +6754,8 @@
         "name": "Natuurvriendenhuis Het Hunehuis",
         "tourism": "guest_house",
         "phone": "+31 6 25393116",
-        "website": "https://nivon.nl/accommodaties/hunehuis/"
+        "website": "https://nivon.nl/accommodaties/hunehuis/",
+        "check_date": "2026-09-30"
       }
     },
     {
@@ -6785,10 +6914,9 @@
         "osm_type": "way",
         "name": "Camping 't Haantje",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+31 6 51276072",
-        "contact:phone": "+31 591 512 302",
-        "website": "https://www.despelthoeve.nl/camping-t-haantje",
-        "contact:website": "https://www.thaantje.com"
+        "website": "https://www.despelthoeve.nl/camping-t-haantje"
       }
     },
     {
@@ -6964,6 +7092,7 @@
         "osm_type": "way",
         "name": "Natuurkampeerterrein Het Hunehuis",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+31 6 25393116",
         "website": "https://nivon.nl/accommodaties/hunehuis/"
       }
@@ -7274,6 +7403,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.7944877,
+          52.7927577
+        ]
+      },
+      "properties": {
+        "id": 89199097,
+        "osm_type": "way",
+        "name": "Minicamping de Kalverweide",
+        "tourism": "camp_site",
+        "opening_hours": "Apr-Oct",
+        "tents": "yes",
+        "phone": "+31 6 1027 8917",
+        "website": "https://dekalverweide.nl",
+        "check_date": "2026-05-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.7541779,
           52.813226
         ]
@@ -7388,15 +7538,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.5452988,
+          6.5452758,
           52.7502599
         ]
       },
       "properties": {
         "id": 89710055,
         "osm_type": "way",
-        "name": "Min camping Hygge Veen",
-        "tourism": "camp_site"
+        "name": "Natuurkampeerterrein Hygge Veen",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+31 6 30659840",
+        "website": "https://hyggeveen.nl"
       }
     },
     {
@@ -7646,8 +7799,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.2903434,
-          52.7997357
+          6.2901943,
+          52.7996265
         ]
       },
       "properties": {
@@ -7655,6 +7808,8 @@
         "osm_type": "way",
         "name": "Boerdam",
         "tourism": "camp_site",
+        "opening_hours": "Apr-Sep",
+        "tents": "yes",
         "contact:phone": "+31 521 351 543",
         "contact:website": "https://www.svr-campingboerdam.nl/"
       }
@@ -7782,11 +7937,11 @@
       "properties": {
         "id": 96541967,
         "osm_type": "way",
-        "name": "Camping de Holbargen",
+        "name": "Camping Willemshoeve",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+31 594 512 450",
-        "website": "https://www.svrcampingdeholbargen.nl"
+        "phone": "+31 6 520 013 14",
+        "website": "https://camping-willemshoeve.nl"
       }
     },
     {
@@ -7821,8 +7976,8 @@
         "osm_type": "way",
         "name": "Camping Ot en Sien",
         "tourism": "camp_site",
-        "phone": "+31 50 501 7943",
-        "website": "https://www.freewebs.com/camping-ot-en-sien/"
+        "phone": "+31 6 25 06 06 07",
+        "website": "https://camping-otensien.nl"
       }
     },
     {
@@ -7841,7 +7996,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+31 6 22450096;+31 6 50272925",
-        "website": "http://www.delindehoeve.com"
+        "website": "https://www.delindehoeve.com/"
       }
     },
     {
@@ -7849,8 +8004,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.3684794,
-          53.1005856
+          6.3681348,
+          53.1003974
         ]
       },
       "properties": {
@@ -7868,8 +8023,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.4557694,
-          53.0670425
+          6.4557675,
+          53.0670458
         ]
       },
       "properties": {
@@ -7878,7 +8033,7 @@
         "name": "Camping Het Centrum Norg",
         "tourism": "camp_site",
         "tents": "yes",
-        "contact:phone": "+31 592 613 378",
+        "contact:phone": "+31 625455220",
         "contact:website": "https://www.campingnorg.nl/"
       }
     },
@@ -8324,7 +8479,9 @@
         "osm_type": "way",
         "name": "Boerderijcamping Doortenshof",
         "tourism": "camp_site",
-        "tents": "yes"
+        "tents": "yes",
+        "phone": "+31 6 2549 4586",
+        "website": "https://sites.google.com/site/teneweelba"
       }
     },
     {
@@ -8839,8 +8996,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.733476,
-          52.8610093
+          6.7335448,
+          52.8609524
         ]
       },
       "properties": {
@@ -8848,7 +9005,7 @@
         "osm_type": "way",
         "name": "Natuurkampeerterrein De Kijl",
         "tourism": "camp_site",
-        "opening_hours": "Summer season",
+        "opening_hours": "Mar Fr[4]-Oct Tu[4] 00:00-24:00",
         "tents": "yes",
         "website": "https://www.logerenbijdeboswachter.nl/kamperen/de-kijl"
       }
@@ -9054,24 +9211,6 @@
         "tents": "yes",
         "contact:phone": "+31 6 18 75 75 31",
         "contact:website": "https://www.campingdeappelhof.nl"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.3912568,
-          53.0760479
-        ]
-      },
-      "properties": {
-        "id": 179846349,
-        "osm_type": "way",
-        "name": "Mini-camping De Eshoeve",
-        "tourism": "camp_site",
-        "contact:phone": "+31 592 656 429",
-        "contact:website": "http://www.eshoeve.com/"
       }
     },
     {
@@ -9602,7 +9741,8 @@
         "name": "Hotel Bieze",
         "tourism": "hotel",
         "phone": "+31 599 234 321",
-        "website": "https://www.hotelbieze.nl"
+        "website": "https://www.hotelbieze.nl",
+        "check_date": "2026-08-26"
       }
     },
     {
@@ -9921,7 +10061,7 @@
         "type": "Point",
         "coordinates": [
           6.2264987,
-          52.7811789
+          52.7811715
         ]
       },
       "properties": {
@@ -10019,8 +10159,8 @@
         "osm_type": "way",
         "name": "Camping Beukenbos",
         "tourism": "camp_site",
-        "contact:phone": "+31 631514300",
-        "website": "https://www.campingbeukenbos.nl/"
+        "phone": "+31 6 31514300",
+        "website": "https://www.campingbeukenbos.nl"
       }
     },
     {
@@ -10146,7 +10286,8 @@
         "id": 399550968,
         "osm_type": "way",
         "name": "Recreatiepark 't Wit",
-        "tourism": "chalet"
+        "tourism": "chalet",
+        "website": "http://hetwit.nl"
       }
     },
     {
@@ -10154,7 +10295,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.6263444,
+          6.6263419,
           52.9933702
         ]
       },
@@ -10163,8 +10304,10 @@
         "osm_type": "way",
         "name": "Camping de Balloohoeve",
         "tourism": "camp_site",
-        "contact:phone": "+31 592 243 223",
-        "contact:website": "https://www.deballoohoeve.nl/camping"
+        "tents": "yes",
+        "phone": "+31 592 86 19 51",
+        "website": "https://www.deballoohoeve.nl/camping",
+        "check_date": "2026-05-07"
       }
     },
     {
@@ -10181,7 +10324,7 @@
         "osm_type": "way",
         "name": "Landgoed Tolhek",
         "tourism": "camp_site",
-        "opening_hours": "Apr-Sep: 09:00-18:00",
+        "opening_hours": "Apr-Sep: Mo-Su,PH 09:00-18:00",
         "tents": "yes",
         "phone": "+31 592 241 325",
         "website": "https://campingtolhekdrenthe.nl",
@@ -10505,7 +10648,7 @@
         "osm_type": "way",
         "name": "Camping Hunze Bulten",
         "tourism": "camp_site",
-        "opening_hours": "2026 Mar 30-2026 Oct 07: Mo-Su 08:00-19:00; PH off",
+        "opening_hours": "Mar Fr[-1]-Oct Su[1] Mo-Su 08:00-19:00",
         "tents": "yes",
         "phone": "+31 592 272 711",
         "website": "https://www.hunzebulten.nl",
@@ -10652,7 +10795,8 @@
         "name": "De Drentse Patrijs",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+31 6 51690667"
+        "phone": "+31 6 51690667",
+        "website": "https://www.campingdedrentsepatrijs.nl"
       }
     },
     {
@@ -10938,23 +11082,6 @@
         "id": 701774480,
         "osm_type": "way",
         "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.6525162,
-          53.0728539
-        ]
-      },
-      "properties": {
-        "id": 703140539,
-        "osm_type": "way",
-        "name": "Park de Zeegser Duinen",
-        "tourism": "chalet",
-        "check_date": "2025-11-09"
       }
     },
     {
@@ -11520,7 +11647,10 @@
         "id": 740010322,
         "osm_type": "way",
         "name": "Camping Hollandscheveld",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+31 6 22229442",
+        "website": "http://www.campinghollandscheveld.nl"
       }
     },
     {
@@ -11808,24 +11938,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.6763796,
-          52.9902298
-        ]
-      },
-      "properties": {
-        "id": 879972502,
-        "osm_type": "way",
-        "name": "Boomhut Tolhek",
-        "tourism": "guest_house",
-        "phone": "+31 592 24 13 25",
-        "website": "https://boomhutdrenthe.nl"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.5138213,
           52.9795732
         ]
@@ -12029,23 +12141,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.5618819,
-          53.0825016
-        ]
-      },
-      "properties": {
-        "id": 896252059,
-        "osm_type": "way",
-        "name": "Camping De Eswal",
-        "tourism": "camp_site",
-        "contact:phone": "+31 592 543 625"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.4666996,
           52.8409619
         ]
@@ -12194,8 +12289,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.6179968,
-          52.8687461
+          6.6177379,
+          52.8688197
         ]
       },
       "properties": {
@@ -12401,8 +12496,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.6632632,
-          53.0786394
+          6.6632892,
+          53.0784908
         ]
       },
       "properties": {
@@ -12772,25 +12867,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.5899957,
-          52.707896
-        ]
-      },
-      "properties": {
-        "id": 987129555,
-        "osm_type": "way",
-        "name": "Camping Hollandscheveld",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "phone": "+31 6 22229442",
-        "website": "http://www.campinghollandscheveld.nl"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.6927169,
           52.7786746
         ]
@@ -13060,8 +13136,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.6179195,
-          52.8665901
+          6.6179037,
+          52.8665904
         ]
       },
       "properties": {
@@ -13085,7 +13161,10 @@
         "id": 1183920844,
         "osm_type": "way",
         "name": "Minicamping Woldstek",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+31 522 452 155",
+        "website": "https://www.dewoldstek.nl/minicamping.php"
       }
     },
     {
@@ -13100,7 +13179,7 @@
       "properties": {
         "id": 1191578517,
         "osm_type": "way",
-        "name": "Kampeerterrein Lheederzand",
+        "name": "Natuurkampeerterrein Lheederzand",
         "tourism": "camp_site",
         "contact:phone": "+31 30 697 7749",
         "website": "https://www.logerenbijdeboswachter.nl/natuurkampeerterreinen/lheederzand",
@@ -13217,7 +13296,7 @@
         "osm_type": "way",
         "name": "Natuurkampeerterrein De Dennen",
         "tourism": "camp_site",
-        "opening_hours": "easter -3 days-Oct",
+        "opening_hours": "Mar Fr[4]-Oct Tu[4] 00:00-24:00",
         "tents": "yes",
         "phone": "+31 30 69 77 749",
         "website": "https://terreinzoeker.natuurkampeerterreinen.nl/terreinen/drenthe/de-dennen/",
@@ -13248,8 +13327,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.7952834,
-          52.9277052
+          6.7952904,
+          52.9277176
         ]
       },
       "properties": {
@@ -13557,22 +13636,6 @@
         "tourism": "caravan_site",
         "contact:phone": "+31 592 261 531",
         "website": "https://schaopvolte.nl/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.5520007,
-          52.7050289
-        ]
-      },
-      "properties": {
-        "id": 1267098711,
-        "osm_type": "way",
-        "name": "De Eikenhof",
-        "tourism": "camp_site"
       }
     },
     {
@@ -14218,25 +14281,8 @@
         "id": 1282810231,
         "osm_type": "way",
         "name": "Camperparkeerplaats Nolderwoud",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.7988172,
-          52.9502923
-        ]
-      },
-      "properties": {
-        "id": 1284365498,
-        "osm_type": "way",
-        "name": "Gastenverblijf De Hulshoek",
-        "tourism": "guest_house",
-        "phone": "+31 6 46 30 91 23",
-        "website": "https://www.gastenverblijfdehulshoek.nl"
+        "tourism": "caravan_site",
+        "website": "https://www.nolderwoud.nl"
       }
     },
     {
@@ -15348,6 +15394,7 @@
         "osm_type": "way",
         "name": "Camperplaats Westeinde",
         "tourism": "caravan_site",
+        "tents": "no",
         "website": "https://www.drenthe.nl/locaties/633976545/camperplaats-westeinde"
       }
     },
@@ -15356,8 +15403,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.3900132,
-          52.8284575
+          6.3894075,
+          52.8283384
         ]
       },
       "properties": {
@@ -15575,7 +15622,7 @@
         "tourism": "camp_site",
         "opening_hours": "Mo-Sa 00:00-24:00",
         "tents": "yes",
-        "phone": "+316 827 207 65",
+        "phone": "+31 6 827 207 65",
         "website": "https://minicampingterhorst.nl"
       }
     },
@@ -15613,6 +15660,223 @@
         "tents": "yes",
         "phone": "+31 6 15 83 57 27",
         "website": "https://www.camping-mooi-drenthe.nl/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6525116,
+          53.072857
+        ]
+      },
+      "properties": {
+        "id": 1511503021,
+        "osm_type": "way",
+        "name": "De Zeegser Duinen",
+        "tourism": "chalet",
+        "website": "https://www.dutchen.nl/bestemming/de-zeegser-duinen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.653019,
+          53.0730029
+        ]
+      },
+      "properties": {
+        "id": 1511503680,
+        "osm_type": "way",
+        "name": "Park de Zeegser Duinen",
+        "tourism": "chalet",
+        "check_date": "2025-11-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6521621,
+          53.0728375
+        ]
+      },
+      "properties": {
+        "id": 1511503681,
+        "osm_type": "way",
+        "name": "Park de Zeegser Duinen",
+        "tourism": "chalet",
+        "check_date": "2025-11-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3792923,
+          53.098397
+        ]
+      },
+      "properties": {
+        "id": 1526757607,
+        "osm_type": "way",
+        "name": "Meerzicht Lodge",
+        "tourism": "chalet",
+        "website": "https://ronostrand.nl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3772442,
+          53.100087
+        ]
+      },
+      "properties": {
+        "id": 1526757608,
+        "osm_type": "way",
+        "name": "Strandzicht",
+        "tourism": "chalet",
+        "website": "https://ronostrand.nl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3787416,
+          53.0992818
+        ]
+      },
+      "properties": {
+        "id": 1526757609,
+        "osm_type": "way",
+        "name": "Water Lodge",
+        "tourism": "chalet",
+        "website": "https://ronostrand.nl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3788867,
+          53.099104
+        ]
+      },
+      "properties": {
+        "id": 1526757610,
+        "osm_type": "way",
+        "name": "Water Lodge",
+        "tourism": "chalet",
+        "website": "https://ronostrand.nl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3789426,
+          53.0988646
+        ]
+      },
+      "properties": {
+        "id": 1526757611,
+        "osm_type": "way",
+        "name": "Water Lodge",
+        "tourism": "chalet",
+        "website": "https://ronostrand.nl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3792672,
+          53.0985569
+        ]
+      },
+      "properties": {
+        "id": 1526757612,
+        "osm_type": "way",
+        "name": "Meerzicht Lodge",
+        "tourism": "chalet",
+        "website": "https://ronostrand.nl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3710196,
+          53.1013175
+        ]
+      },
+      "properties": {
+        "id": 1527242925,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6317655,
+          53.0854888
+        ]
+      },
+      "properties": {
+        "id": 1549319455,
+        "osm_type": "way",
+        "name": "Villapark Akenveen",
+        "tourism": "chalet",
+        "website": "https://www.summio.nl/vakantiepark/drenthe/summio-villapark-akenveen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4801885,
+          52.7281295
+        ]
+      },
+      "properties": {
+        "id": 1567264653,
+        "osm_type": "way",
+        "name": "Camperplaats Hoogeveen",
+        "tourism": "caravan_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8057751,
+          52.7001003
+        ]
+      },
+      "properties": {
+        "id": 1568587065,
+        "osm_type": "way",
+        "tourism": "chalet"
       }
     },
     {

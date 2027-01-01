@@ -40,8 +40,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8333121,
-          56.2079746
+          14.8336199,
+          56.2078699
         ]
       },
       "properties": {
@@ -203,22 +203,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.2665725,
-          56.2088451
-        ]
-      },
-      "properties": {
-        "id": 2338299052,
-        "osm_type": "node",
-        "name": "Nya Espehallen",
-        "opening_hours": "Mo-Fr 09:00-19:00;Sa 09:00-15:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           15.2778547,
           56.2102256
         ]
@@ -260,7 +244,7 @@
         "osm_type": "node",
         "name": "Coop Hasslö",
         "brand": "Coop",
-        "opening_hours": "Mo-Fr 08:00-20:00; Sa 9:00-18:00; Su 9:00-18:00"
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-21:00; Su 09:00-21:00"
       }
     },
     {
@@ -285,8 +269,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.8640824,
-          56.1703863
+          14.8641229,
+          56.1704274
         ]
       },
       "properties": {
@@ -458,7 +442,7 @@
         "osm_type": "way",
         "name": "Lidl",
         "brand": "Lidl",
-        "opening_hours": "mo-fr 09:00-20:00; sa 09:00-18:00; su 10:00-18:00"
+        "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-18:00; Su 10:00-18:00"
       }
     },
     {
@@ -491,7 +475,8 @@
         "osm_type": "way",
         "name": "Lidl",
         "brand": "Lidl",
-        "opening_hours": "Mo-Fr 08:00-20:00, Sa 08:00-18:00, Su 09:00-18:00"
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su 09:00-19:00",
+        "check_date": "2026-11-01"
       }
     },
     {
@@ -574,7 +559,7 @@
         "osm_type": "way",
         "name": "Willy:s Ronneby C",
         "brand": "Willys",
-        "opening_hours": "mo-fr 07:00-21:00; sa-su 08:00-21:00"
+        "opening_hours": "Mo-Fr 07:00-21:00; Sa-Su 08:00-21:00"
       }
     },
     {
@@ -625,7 +610,7 @@
         "osm_type": "way",
         "name": "ICA Nära Torhallen",
         "brand": "ICA Nära",
-        "opening_hours": "Mo-Su 09:00-20:00"
+        "opening_hours": "Mo-Fr 09:00-19:00; Sa,Su 09:00-17:00"
       }
     },
     {
@@ -690,7 +675,7 @@
         "osm_type": "way",
         "name": "Tempo Holmsjö",
         "brand": "Tempo",
-        "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-21:00; Su 10:00-19:00"
+        "opening_hours": "Mo-Fr 09:00-19:00; Sa-Su 10:00-19:00"
       }
     },
     {
@@ -708,23 +693,6 @@
         "name": "ICA Supermarket Jämjöhallen",
         "brand": "ICA Supermarket",
         "opening_hours": "06:00-23:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.8813231,
-          56.1670332
-        ]
-      },
-      "properties": {
-        "id": 740828562,
-        "osm_type": "way",
-        "name": "Coop Konsum Österport",
-        "brand": "Coop",
-        "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-21:00; Su 08:00-21:00"
       }
     },
     {
@@ -757,7 +725,8 @@
         "id": 870280963,
         "osm_type": "way",
         "name": "Maxi ICA Stormarknad Olofström",
-        "brand": "ICA Maxi"
+        "brand": "ICA Maxi",
+        "opening_hours": "Mo-Su 07:00-22:00"
       }
     },
     {
@@ -925,6 +894,23 @@
         "name": "Coop Rödeby",
         "brand": "Coop",
         "opening_hours": "Mo-Su 08:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8815761,
+          56.1664712
+        ]
+      },
+      "properties": {
+        "id": 1589906055,
+        "osm_type": "way",
+        "name": "Coop Konsum Österport",
+        "brand": "Coop",
+        "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-21:00; Su 08:00-21:00"
       }
     }
   ]

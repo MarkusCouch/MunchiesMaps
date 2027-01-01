@@ -182,12 +182,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          35.8289751,
+          40.6499499
+        ]
+      },
+      "properties": {
+        "id": 13853654602,
+        "osm_type": "node",
+        "name": "Zirve Döner",
+        "phone": "2125544",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6468644,
+          40.8334285
+        ]
+      },
+      "properties": {
+        "id": 14075569119,
+        "osm_type": "node",
+        "name": "Komagene",
+        "brand": "Komagene",
+        "brand:wikidata": "Q108919263",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6551094,
+          40.8224892
+        ]
+      },
+      "properties": {
+        "id": 14076502167,
+        "osm_type": "node",
+        "name": "Çiğköftem",
+        "brand": "Çiğköftem",
+        "brand:wikidata": "Q106597459",
+        "cuisine": "turkish",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           35.8088247,
           40.6489127
         ]
       },
       "properties": {
         "id": 1346621663,
+        "osm_type": "way",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6519804,
+          40.826238
+        ]
+      },
+      "properties": {
+        "id": 1547850978,
+        "osm_type": "way",
+        "name": "Acil FastFood",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6444304,
+          40.8343728
+        ]
+      },
+      "properties": {
+        "id": 1553277483,
         "osm_type": "way",
         "chain": "unknown"
       }

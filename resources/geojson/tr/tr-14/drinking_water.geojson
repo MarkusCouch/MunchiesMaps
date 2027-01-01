@@ -564,6 +564,52 @@
         "id": 13057899301,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.6691455,
+          40.3170898
+        ]
+      },
+      "properties": {
+        "id": 14157635810,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.5991207,
+          40.7319607
+        ]
+      },
+      "properties": {
+        "id": 14423913129,
+        "osm_type": "node",
+        "operator": "Sekizler Çeşmesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.600556,
+          40.7303745
+        ]
+      },
+      "properties": {
+        "id": 14423913367,
+        "osm_type": "node",
+        "operator": "Kökez Suyu"
+      }
     }
   ]
 }

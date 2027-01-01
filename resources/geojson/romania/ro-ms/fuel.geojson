@@ -115,22 +115,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.9516252,
-          46.2423304
-        ]
-      },
-      "properties": {
-        "id": 253090500,
-        "osm_type": "node",
-        "name": "Lukoil",
-        "brand": "Lukoil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.5714311,
           46.5337314
         ]
@@ -658,6 +642,23 @@
       "properties": {
         "id": 11893607886,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.5189615,
+          46.5100271
+        ]
+      },
+      "properties": {
+        "id": 13922021982,
+        "osm_type": "node",
+        "name": "OMV",
+        "brand": "OMV",
+        "opening_hours": "24/7"
       }
     },
     {

@@ -137,6 +137,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.9330169,
+          44.6622632
+        ]
+      },
+      "properties": {
+        "id": 13895360501,
+        "osm_type": "node",
+        "name": "Točak",
+        "opening_hours": "Mo-Su 08:00-0:00",
+        "phone": "+381 26 642400",
+        "check_date": "2026-05-23",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.916332,
+          44.6578196
+        ]
+      },
+      "properties": {
+        "id": 14263750175,
+        "osm_type": "node",
+        "name": "Крај Приче Fast Food",
+        "phone": "+381 61 4363993",
+        "cuisine": "sandwich",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.0797174,
           44.3435007
         ]

@@ -285,6 +285,40 @@
         "name": "Cantina Moisil",
         "chain": "unknown"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.594488,
+          44.8980777
+        ]
+      },
+      "properties": {
+        "id": 1475645356,
+        "osm_type": "way",
+        "name": "Fast Food & Pizza Sfântu Gheorghe",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "phone": "+40755062717",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1350963,
+          45.243049
+        ]
+      },
+      "properties": {
+        "id": 1551495821,
+        "osm_type": "way",
+        "chain": "unknown"
+      }
     }
   ]
 }

@@ -14,7 +14,8 @@
         "id": 250351295,
         "osm_type": "node",
         "name": "Petrom",
-        "brand": "Petrom"
+        "brand": "Petrom",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -207,23 +208,6 @@
         "osm_type": "node",
         "name": "Lukoil",
         "brand": "Lukoil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.7916797,
-          44.2042242
-        ]
-      },
-      "properties": {
-        "id": 3080586533,
-        "osm_type": "node",
-        "name": "Petrom Ghimpați",
-        "brand": "Petrom",
-        "opening_hours": "24/7"
       }
     },
     {
@@ -592,6 +576,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.9624729,
+          43.8989288
+        ]
+      },
+      "properties": {
+        "id": 14295122737,
+        "osm_type": "node",
+        "name": "TSV",
+        "brand": "TSV"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9618888,
+          43.8952989
+        ]
+      },
+      "properties": {
+        "id": 14295122738,
+        "osm_type": "node",
+        "name": "TSV",
+        "brand": "TSV"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.9722181,
           43.9141146
         ]
@@ -634,7 +650,8 @@
         "id": 1009389002,
         "osm_type": "way",
         "name": "Petrom",
-        "brand": "Petrom"
+        "brand": "Petrom",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -659,13 +676,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.0450319,
-          44.2501325
+          26.0450569,
+          44.2501426
         ]
       },
       "properties": {
         "id": 1110389412,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "Peco"
       }
     },
     {
@@ -699,21 +717,6 @@
         "name": "Petrom",
         "brand": "Petrom",
         "opening_hours": "24/7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.9618102,
-          43.895117
-        ]
-      },
-      "properties": {
-        "id": 1366290262,
-        "osm_type": "way",
-        "name": "Benzinarie TSV"
       }
     },
     {

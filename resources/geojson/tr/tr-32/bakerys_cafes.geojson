@@ -181,6 +181,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          30.8694329,
+          37.883359
+        ]
+      },
+      "properties": {
+        "id": 9764028265,
+        "osm_type": "node",
+        "name": "Vinly Records"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           30.8556539,
           37.8775503
         ]
@@ -204,21 +219,6 @@
         "id": 9766537346,
         "osm_type": "node",
         "name": "Eski Eğirdir Evi Cafe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.8515935,
-          37.8756725
-        ]
-      },
-      "properties": {
-        "id": 9766537363,
-        "osm_type": "node",
-        "name": "Keyf-i Alâ Cafe Bistro"
       }
     },
     {
@@ -940,7 +940,7 @@
       "properties": {
         "id": 13371842890,
         "osm_type": "node",
-        "name": "Funny Kids Cafe"
+        "name": "Papatya Cafe"
       }
     },
     {
@@ -956,21 +956,6 @@
         "id": 13382240494,
         "osm_type": "node",
         "name": "Kahveci Mühendislik-Emlak-İnşaat"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.5483678,
-          37.761701
-        ]
-      },
-      "properties": {
-        "id": 13443881699,
-        "osm_type": "node",
-        "name": "Yayla Kıraathanesi"
       }
     },
     {
@@ -1013,7 +998,8 @@
       },
       "properties": {
         "id": 13582959016,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Gar Kafe"
       }
     },
     {
@@ -1044,6 +1030,231 @@
         "id": 13656994943,
         "osm_type": "node",
         "name": "Kotanak Unlu Mamülleri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5435209,
+          37.7627731
+        ]
+      },
+      "properties": {
+        "id": 14247677473,
+        "osm_type": "node",
+        "name": "Duru Fırın Cadde"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5420502,
+          37.7638192
+        ]
+      },
+      "properties": {
+        "id": 14247677726,
+        "osm_type": "node",
+        "name": "Yayla Kahvesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5422927,
+          37.7721377
+        ]
+      },
+      "properties": {
+        "id": 14269892130,
+        "osm_type": "node",
+        "name": "Yedişehitler Fırını"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5393912,
+          37.7732418
+        ]
+      },
+      "properties": {
+        "id": 14269892131,
+        "osm_type": "node",
+        "name": "Yeşil Yayla Fırını"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5339839,
+          37.7668871
+        ]
+      },
+      "properties": {
+        "id": 14269892136,
+        "osm_type": "node",
+        "name": "Gülistan Taş Fırını"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5444967,
+          37.7585756
+        ]
+      },
+      "properties": {
+        "id": 14269892149,
+        "osm_type": "node",
+        "name": "Burç Fırın Mahalle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5377485,
+          37.7667899
+        ]
+      },
+      "properties": {
+        "id": 14294246284,
+        "osm_type": "node",
+        "name": "Kıraathane"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8230253,
+          37.8787143
+        ]
+      },
+      "properties": {
+        "id": 14426686801,
+        "osm_type": "node",
+        "name": "Hamoni Pastanesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.555143,
+          37.7668983
+        ]
+      },
+      "properties": {
+        "id": 14486031751,
+        "osm_type": "node",
+        "name": "Belçika Waffle"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5550451,
+          37.7664524
+        ]
+      },
+      "properties": {
+        "id": 14486031782,
+        "osm_type": "node",
+        "name": "Cartoon Art Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5556403,
+          37.7662841
+        ]
+      },
+      "properties": {
+        "id": 14486031786,
+        "osm_type": "node",
+        "name": "Fırın Kafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5588581,
+          37.7674545
+        ]
+      },
+      "properties": {
+        "id": 14489565166,
+        "osm_type": "node",
+        "name": "Cafeland Aura"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5594772,
+          37.7682072
+        ]
+      },
+      "properties": {
+        "id": 14489565167,
+        "osm_type": "node",
+        "name": "The Soul Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5583292,
+          37.7680212
+        ]
+      },
+      "properties": {
+        "id": 14489565206,
+        "osm_type": "node",
+        "name": "Non Coffee & Patisserie"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5595657,
+          37.7686154
+        ]
+      },
+      "properties": {
+        "id": 14489570104,
+        "osm_type": "node",
+        "name": "Fit Fil Cafe"
       }
     },
     {
@@ -1148,6 +1359,20 @@
         "name": "Starbucks",
         "brand": "Starbucks",
         "takeaway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.207506,
+          37.4343182
+        ]
+      },
+      "properties": {
+        "id": 1590613235,
+        "osm_type": "way"
       }
     }
   ]

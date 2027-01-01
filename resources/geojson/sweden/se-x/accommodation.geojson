@@ -116,7 +116,8 @@
         "osm_type": "node",
         "name": "Engeltofta Sea Lodge Hotel",
         "tourism": "hotel",
-        "website": "https://www.engeltofta.se/"
+        "website": "https://www.engeltofta.se/",
+        "check_date": "2026-08-09"
       }
     },
     {
@@ -378,24 +379,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.60712,
-          61.8569165
-        ]
-      },
-      "properties": {
-        "id": 620548523,
-        "osm_type": "node",
-        "name": "Norra Dellen Familjecamping",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "website": "https://norra-dellen-camping.se/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.5793301,
           61.2231249
         ]
@@ -449,8 +432,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.0782117,
-          61.7425858
+          17.0781183,
+          61.7426059
         ]
       },
       "properties": {
@@ -459,7 +442,7 @@
         "name": "Hotell Glada Hudik",
         "tourism": "hotel",
         "opening_hours": "Mo-Fr 06:00-24:00; Sa-Su 08:00-22:00",
-        "phone": "+46 650-93725",
+        "phone": "+46 650 937 25",
         "website": "http://www.hotellgladahudik.se"
       }
     },
@@ -509,26 +492,8 @@
         "osm_type": "node",
         "name": "Best Western Hotell SöderH",
         "tourism": "hotel",
-        "phone": "+46 270-26 62 00",
+        "phone": "+46 270 26 62 00",
         "website": "https://www.bestwestern.com/en_US/book/hotels-in-soderhamn/best-western-hotell-soderh/propertyCode.88146.html"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.7054897,
-          60.8884883
-        ]
-      },
-      "properties": {
-        "id": 1373270041,
-        "osm_type": "node",
-        "name": "Caravan Club Ockelbo",
-        "tourism": "camp_site",
-        "contact:phone": "+46 70 6653492",
-        "contact:website": "https://caravanclub.se/camping/ockelbo/"
       }
     },
     {
@@ -730,8 +695,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.1057164,
-          61.6678386
+          16.1057263,
+          61.6677973
         ]
       },
       "properties": {
@@ -785,9 +750,9 @@
       "properties": {
         "id": 2283483370,
         "osm_type": "node",
-        "name": "Grand Hotel",
+        "name": "Elite Grand Hotel Gävle",
         "tourism": "hotel",
-        "phone": "+46 (26) 400 73 00",
+        "phone": "+46 26 400 73 00",
         "website": "https://www.elite.se/sv/node/2511",
         "check_date": "2024-04-06"
       }
@@ -855,21 +820,6 @@
         "osm_type": "node",
         "name": "Top Resort Järvsö",
         "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.7286215,
-          60.7753296
-        ]
-      },
-      "properties": {
-        "id": 2879048504,
-        "osm_type": "node",
-        "tourism": "camp_site"
       }
     },
     {
@@ -1194,9 +1144,10 @@
       "properties": {
         "id": 4505732469,
         "osm_type": "node",
-        "name": "Hamra Konferens & Vildmarkscenter",
+        "name": "Hamra Stugby - Nature Adventures",
         "tourism": "camp_site",
-        "website": "https://www.hamravild.com/"
+        "tents": "yes",
+        "website": "https://www.hamrastugby.com"
       }
     },
     {
@@ -1263,7 +1214,7 @@
         "osm_type": "node",
         "name": "Hotell Gästisbacken",
         "tourism": "hotel",
-        "phone": "+46271-12010",
+        "phone": "+46 271 120 10",
         "website": "https://www.gastisbacken.se/hotell"
       }
     },
@@ -1281,7 +1232,7 @@
         "osm_type": "node",
         "name": "Hassela Vandrarhem",
         "tourism": "hostel",
-        "phone": "+460730879079",
+        "phone": "+46 73 087 90 79",
         "website": "https://www.hasselavandrarhem.com/",
         "check_date": "2025-12-12"
       }
@@ -1475,7 +1426,7 @@
         "osm_type": "node",
         "name": "Wild Nordic",
         "tourism": "guest_house",
-        "phone": "0736550157",
+        "phone": "+46 73 655 01 57",
         "website": "https://www.wildnordic.se/"
       }
     },
@@ -1628,7 +1579,7 @@
         "osm_type": "node",
         "name": "Mellanfjärden",
         "tourism": "hotel",
-        "phone": "+46-70-202 18 93",
+        "phone": "+46 70 202 18 93",
         "website": "https://www.mellanfjarden.se/hotell/"
       }
     },
@@ -1704,23 +1655,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.1883031,
-          61.7070783
-        ]
-      },
-      "properties": {
-        "id": 13052664569,
-        "osm_type": "node",
-        "name": "Barnens Stenegård",
-        "tourism": "caravan_site",
-        "website": "https://stenegard.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.4951581,
           60.7595929
         ]
@@ -1737,8 +1671,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.9945191,
-          61.7857419
+          16.9944189,
+          61.7858198
         ]
       },
       "properties": {
@@ -1746,7 +1680,7 @@
         "osm_type": "node",
         "name": "Lintjärnen",
         "tourism": "caravan_site",
-        "tents": "no",
+        "tents": "yes",
         "website": "https://www.hudiksvall.se/Sidor/Uppleva-och-gora/Bada/Kommunala-badplatser.html"
       }
     },
@@ -1763,6 +1697,74 @@
         "id": 13420770972,
         "osm_type": "node",
         "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7213503,
+          61.95975
+        ]
+      },
+      "properties": {
+        "id": 13787548291,
+        "osm_type": "node",
+        "name": "Strömbacka B&B",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1882461,
+          61.7070768
+        ]
+      },
+      "properties": {
+        "id": 13990761384,
+        "osm_type": "node",
+        "name": "Barnens Stenegård",
+        "tourism": "caravan_site",
+        "website": "https://stenegard.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1682869,
+          61.667327
+        ]
+      },
+      "properties": {
+        "id": 14103387567,
+        "osm_type": "node",
+        "name": "Mines Camping",
+        "tourism": "camp_site",
+        "opening_hours": "24/7",
+        "tents": "yes",
+        "check_date": "2026-08-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3964077,
+          61.3476426
+        ]
+      },
+      "properties": {
+        "id": 14292346279,
+        "osm_type": "node",
+        "name": "Grand Hotel",
+        "tourism": "hotel"
       }
     },
     {
@@ -1794,7 +1796,8 @@
         "id": 39247064,
         "osm_type": "way",
         "name": "Ställplats Gavleån",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -1827,22 +1830,6 @@
         "osm_type": "way",
         "name": "Harmångers Bad & Camping",
         "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.8849484,
-          60.2892939
-        ]
-      },
-      "properties": {
-        "id": 114342983,
-        "osm_type": "way",
-        "name": "Gysinge Bruk",
-        "tourism": "hotel"
       }
     },
     {
@@ -1900,7 +1887,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.1788251,
+          17.1787966,
           61.7196452
         ]
       },
@@ -2083,6 +2070,7 @@
       "properties": {
         "id": 184629910,
         "osm_type": "way",
+        "name": "Stenö Havsbad & Camping (northern part)",
         "tourism": "camp_site"
       }
     },
@@ -2205,17 +2193,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.7287363,
-          60.7754152
+          16.728653,
+          60.7753706
         ]
       },
       "properties": {
         "id": 284147681,
         "osm_type": "way",
-        "name": "Medskogssjön",
+        "name": "Medskogssjöns camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "0290-60040;070-9525546",
+        "phone": "+46 290 600 40;+46 70 952 55 46",
         "website": "https://www.medskogssjon.se/"
       }
     },
@@ -2340,7 +2328,7 @@
         "osm_type": "way",
         "name": "Bollnäs Camping",
         "tourism": "camp_site",
-        "website": "http://www.bollnascamping.se/"
+        "website": "https://www.bollnascamping.se/"
       }
     },
     {
@@ -2538,6 +2526,51 @@
         "tents": "yes",
         "contact:phone": "+46 270 32050",
         "website": "https://www.skarsacamping.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1540183,
+          61.7268378
+        ]
+      },
+      "properties": {
+        "id": 449172828,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1537772,
+          61.7268615
+        ]
+      },
+      "properties": {
+        "id": 449172833,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1535241,
+          61.726885
+        ]
+      },
+      "properties": {
+        "id": 449172856,
+        "osm_type": "way",
+        "tourism": "chalet"
       }
     },
     {
@@ -3315,7 +3348,7 @@
         "osm_type": "way",
         "name": "Hus Balans",
         "tourism": "guest_house",
-        "phone": "0703998665",
+        "phone": "+46 70 399 86 65",
         "website": "https://www.mattonsbnb.com/"
       }
     },
@@ -3616,7 +3649,10 @@
       "properties": {
         "id": 877901580,
         "osm_type": "way",
-        "tourism": "camp_site"
+        "name": "Caravan Club Ockelbo",
+        "tourism": "camp_site",
+        "contact:phone": "+46 70 6653492",
+        "contact:website": "https://caravanclub.se/camping/ockelbo/"
       }
     },
     {
@@ -3698,7 +3734,7 @@
         "osm_type": "way",
         "name": "STF Vandrarhem Edsbyn",
         "tourism": "hostel",
-        "phone": "+46-706880434"
+        "phone": "+46 70 688 04 34"
       }
     },
     {
@@ -3850,6 +3886,23 @@
         "name": "Hassela Ski Resort Vintercamping",
         "tourism": "caravan_site",
         "website": "https://hasselaski.se/camping/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5466987,
+          61.8943257
+        ]
+      },
+      "properties": {
+        "id": 1115689307,
+        "osm_type": "way",
+        "name": "Ylvagården",
+        "tourism": "guest_house",
+        "opening_hours": "closed"
       }
     },
     {
@@ -4529,7 +4582,7 @@
         "osm_type": "way",
         "name": "Slätterne Gård B&B",
         "tourism": "guest_house",
-        "phone": "0702340243"
+        "phone": "+46 70 234 02 43"
       }
     },
     {
@@ -4681,6 +4734,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.6022345,
+          60.6079508
+        ]
+      },
+      "properties": {
+        "id": 1261995219,
+        "osm_type": "way",
+        "name": "Kungsgården BnB",
+        "tourism": "guest_house",
+        "phone": "+46 76 900 04 68",
+        "website": "https://www.kungsgardenbnb.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           16.5361931,
           60.572459
         ]
@@ -4706,24 +4777,9 @@
         "osm_type": "way",
         "name": "The Old Mill",
         "tourism": "hotel",
-        "opening_hours": "We-Fr: 17:30-23.00; Sa 13:00-23:00",
-        "phone": "+46761428722",
+        "opening_hours": "We-Fr 17:30-23:00; Sa 13:00-23:00",
+        "phone": "+46 76 142 87 22",
         "website": "https://www.gamlakvarn.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.7342036,
-          60.6114099
-        ]
-      },
-      "properties": {
-        "id": 1265707165,
-        "osm_type": "way",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -4931,7 +4987,7 @@
         "osm_type": "way",
         "name": "Nordicbo",
         "tourism": "hotel",
-        "phone": "0708120714",
+        "phone": "+46 70 812 07 14",
         "website": "https://www.nordicbo.com/"
       }
     },
@@ -4965,7 +5021,7 @@
         "name": "Färila IF Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46 0651-233 34",
+        "phone": "+46 651 233 34",
         "website": "https://www.facebook.com/farilaifcamping/"
       }
     },
@@ -5015,7 +5071,7 @@
         "osm_type": "way",
         "name": "Best Western Hedåsen",
         "tourism": "hotel",
-        "phone": "026-251200",
+        "phone": "+46 26 25 12 00",
         "website": "https://hotellhedasen.se"
       }
     },
@@ -5921,7 +5977,8 @@
         "id": 1383918865,
         "osm_type": "way",
         "name": "Husbil ställplats Östernäs",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -6134,7 +6191,8 @@
         "osm_type": "way",
         "name": "Hybosjön",
         "tourism": "caravan_site",
-        "tents": "no"
+        "tents": "no",
+        "check_date": "2026-07-26"
       }
     },
     {
@@ -6196,8 +6254,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.109193,
-          61.7367946
+          17.1091671,
+          61.7368092
         ]
       },
       "properties": {
@@ -6250,15 +6308,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.8764808,
-          61.8150717
+          16.8764666,
+          61.8150683
         ]
       },
       "properties": {
         "id": 1450755750,
         "osm_type": "way",
         "name": "Hallboviken",
-        "tourism": "camp_site",
+        "tourism": "caravan_site",
         "opening_hours": "24/7",
         "tents": "no"
       }
@@ -6311,7 +6369,7 @@
       "properties": {
         "id": 1450923939,
         "osm_type": "way",
-        "name": "Skäråssjön",
+        "name": "Sylkvarn",
         "tourism": "caravan_site",
         "opening_hours": "24/7",
         "tents": "no"
@@ -6551,6 +6609,116 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.1574539,
+          61.0482574
+        ]
+      },
+      "properties": {
+        "id": 1530798094,
+        "osm_type": "way",
+        "name": "Axmarbrygga",
+        "tourism": "caravan_site",
+        "phone": "+46 297 32 002",
+        "website": "https://axmarbrygga.se/sv/stallplatser/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7275626,
+          60.7754297
+        ]
+      },
+      "properties": {
+        "id": 1535600019,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7276294,
+          60.7752926
+        ]
+      },
+      "properties": {
+        "id": 1535600020,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7276599,
+          60.7751469
+        ]
+      },
+      "properties": {
+        "id": 1535600021,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7274287,
+          60.7755968
+        ]
+      },
+      "properties": {
+        "id": 1535600022,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9349334,
+          61.7377829
+        ]
+      },
+      "properties": {
+        "id": 1548301255,
+        "osm_type": "way",
+        "name": "Private camping",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7335458,
+          61.6981107
+        ]
+      },
+      "properties": {
+        "id": 1561753685,
+        "osm_type": "way",
+        "name": "Tandsjöfarm Camping",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.7417091,
           61.696186
         ]
@@ -6696,7 +6864,7 @@
         "osm_type": "relation",
         "name": "Sörfjärdens Camping",
         "tourism": "camp_site",
-        "opening_hours": "8:00-21:00"
+        "opening_hours": "08:00-21:00"
       }
     },
     {
@@ -6733,6 +6901,21 @@
         "name": "Ramsjö camping",
         "tourism": "camp_site",
         "website": "https://www.ramsjocamping.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7342036,
+          60.6114099
+        ]
+      },
+      "properties": {
+        "id": 22867146,
+        "osm_type": "relation",
+        "tourism": "caravan_site"
       }
     }
   ]

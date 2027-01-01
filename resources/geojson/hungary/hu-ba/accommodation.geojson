@@ -389,22 +389,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.3086565,
-          46.2339086
-        ]
-      },
-      "properties": {
-        "id": 1882171500,
-        "osm_type": "node",
-        "name": "Camping Máré Vára",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.284734,
           46.0511451
         ]
@@ -464,7 +448,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+36 72 521 110",
-        "website": "http://www.forrascamping.hu/?lang=hu"
+        "website": "https://www.forrascamping.hu/?lang=hu"
       }
     },
     {
@@ -879,7 +863,7 @@
         "name": "Vitényi Pince-Panzió",
         "tourism": "motel",
         "phone": "+36 72 492 095",
-        "website": "http://www.vitenyi-pince.hu/"
+        "website": "https://vitenyi-pince.hu/"
       }
     },
     {
@@ -1169,8 +1153,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.53231,
-          46.22189
+          18.5323462,
+          46.2218946
         ]
       },
       "properties": {
@@ -2143,7 +2127,7 @@
         "osm_type": "node",
         "name": "Természetbarátok Háza",
         "tourism": "hostel",
-        "website": "http://www.varatabor.hu/?tart=23"
+        "website": "https://www.varatabor.hu/?tart=23"
       }
     },
     {
@@ -2234,14 +2218,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.836417,
-          46.18275
+          17.840013,
+          46.1712589
         ]
       },
       "properties": {
         "id": 3461967480,
         "osm_type": "node",
-        "name": "Horgásztanya Kemping",
+        "name": "Horgásztanya-Kemping",
         "tourism": "camp_site",
         "phone": "+36 73 702 003"
       }
@@ -2286,8 +2270,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.7924,
-          46.0575
+          17.7927621,
+          46.0572739
         ]
       },
       "properties": {
@@ -2797,6 +2781,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.3437189,
+          46.1925094
+        ]
+      },
+      "properties": {
+        "id": 3551964065,
+        "osm_type": "node",
+        "name": "Csengő-lak",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.233983,
           46.158917
         ]
@@ -2889,7 +2889,9 @@
         "osm_type": "node",
         "name": "Révkapu Panzió",
         "tourism": "hotel",
-        "contact:phone": "+36 20 807 5151"
+        "contact:phone": "+36 20 807 5151;+36 69 510 011",
+        "website": "https://revkapu-panzio.hu/",
+        "check_date": "2026-07-25"
       }
     },
     {
@@ -3125,8 +3127,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.4127518,
-          46.1599956
+          18.412781,
+          46.1600059
         ]
       },
       "properties": {
@@ -3515,24 +3517,6 @@
         "tourism": "hotel",
         "contact:phone": "+36 72 221 110",
         "contact:website": "http://www.szinbadhotel.hu/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.850072,
-          45.8789836
-        ]
-      },
-      "properties": {
-        "id": 6782810165,
-        "osm_type": "node",
-        "name": "Harsfa Kemping",
-        "tourism": "camp_site",
-        "phone": "+36 30 436 8140",
-        "website": "http://www.harsfacamping.hu"
       }
     },
     {
@@ -4216,7 +4200,8 @@
         "id": 12843833836,
         "osm_type": "node",
         "name": "Petri György zarándokszállás",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "contact:website": "https://pecsipuspokseg.hu/szallas/mariakemendi-zarandokszallas/"
       }
     },
     {
@@ -4315,7 +4300,94 @@
         "osm_type": "node",
         "name": "Kovács Panzió és Étterem",
         "tourism": "guest_house",
-        "check_date": "2026-02-14"
+        "website": "https://revngo.com/kovacs-panzio-es-etterem-mohacs",
+        "check_date": "2026-07-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.2371384,
+          46.0767101
+        ]
+      },
+      "properties": {
+        "id": 13945315396,
+        "osm_type": "node",
+        "name": "Garden Apartman",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3766961,
+          46.2739894
+        ]
+      },
+      "properties": {
+        "id": 14024662160,
+        "osm_type": "node",
+        "name": "Szent Anna zarándokház",
+        "tourism": "hostel",
+        "contact:website": "https://szaszvariplebania.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.7984811,
+          46.0468907
+        ]
+      },
+      "properties": {
+        "id": 14040127338,
+        "osm_type": "node",
+        "name": "City Inn Szigetvár",
+        "tourism": "guest_house",
+        "website": "https://cityinnszigetvar.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6957538,
+          45.9824205
+        ]
+      },
+      "properties": {
+        "id": 14048972402,
+        "osm_type": "node",
+        "name": "Rajczi Apartman Mohács",
+        "tourism": "hostel",
+        "website": "https://revngo.com/rajczi-apartman-mohacs",
+        "check_date": "2026-07-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.691417,
+          45.9928139
+        ]
+      },
+      "properties": {
+        "id": 14048972801,
+        "osm_type": "node",
+        "name": "KultúrKikötő Hostel Mohács",
+        "tourism": "hostel",
+        "website": "https://szallas.hu/kulturkikoto-hostel-mohacs",
+        "check_date": "2026-07-25"
       }
     },
     {
@@ -4517,7 +4589,7 @@
         "name": "Biobia Porta Pajta Szálló",
         "tourism": "guest_house",
         "phone": "+36 30 437 2340",
-        "website": "http://www.biobia.hu/"
+        "website": "https://biobia.hu/"
       }
     },
     {
@@ -4797,6 +4869,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.4568834,
+          45.867554
+        ]
+      },
+      "properties": {
+        "id": 293337815,
+        "osm_type": "way",
+        "name": "Rita vendégház",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4502593,
+          45.8662437
+        ]
+      },
+      "properties": {
+        "id": 293349016,
+        "osm_type": "way",
+        "name": "Urszics Családi Panzió",
+        "tourism": "guest_house",
+        "contact:website": "https://www.urszicscsaladipanzio.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.4470847,
           45.8670386
         ]
@@ -4937,6 +5042,22 @@
         "tourism": "chalet",
         "contact:phone": "+36 72 490 007",
         "website": "https://www.youtube.com/watch?v=dpAtCk-Sq9Y"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3698013,
+          46.2101115
+        ]
+      },
+      "properties": {
+        "id": 337423271,
+        "osm_type": "way",
+        "name": "Fullerné vendégháza",
+        "tourism": "chalet"
       }
     },
     {
@@ -5228,8 +5349,9 @@
       "properties": {
         "id": 368335724,
         "osm_type": "way",
-        "name": "Kumilla Hotel",
-        "tourism": "hotel"
+        "name": "Lumina Thermal Panzió",
+        "tourism": "hotel",
+        "website": "https://www.luminapanzio.hu/"
       }
     },
     {
@@ -5244,8 +5366,10 @@
       "properties": {
         "id": 370062941,
         "osm_type": "way",
-        "name": "Oroszlán Hotel",
-        "tourism": "hotel"
+        "name": "Hotel Oroszlán",
+        "tourism": "hotel",
+        "phone": "+36 73 310 116",
+        "website": "https://hoteloroszlan.hu/"
       }
     },
     {
@@ -5262,7 +5386,8 @@
         "osm_type": "way",
         "name": "Lenzl's Panzió",
         "tourism": "motel",
-        "phone": "+36 73 413 045"
+        "phone": "+36 73 413 045",
+        "website": "https://panzioszigetvar.hu/"
       }
     },
     {
@@ -5295,40 +5420,6 @@
         "osm_type": "way",
         "name": "Király Vendégház",
         "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.1150078,
-          46.1381625
-        ]
-      },
-      "properties": {
-        "id": 391804456,
-        "osm_type": "way",
-        "name": "Abaliget Panzió",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.1148087,
-          46.1375513
-        ]
-      },
-      "properties": {
-        "id": 391804457,
-        "osm_type": "way",
-        "name": "Credo Apartman",
-        "tourism": "guest_house",
-        "contact:phone": "+36 30 901 0430",
-        "website": "https://apartman.hu/credo-apartmanhaz-abaliget/"
       }
     },
     {
@@ -5377,8 +5468,8 @@
         "osm_type": "way",
         "name": "Cseppkő Panzió",
         "tourism": "guest_house",
-        "phone": "+3672498636",
-        "website": "https://www.abaliget.hu/onkormanyzat/hivatalos-szallashelyek/"
+        "contact:phone": "+36 72 498 636",
+        "contact:website": "https://www.abaliget.hu/onkormanyzat/hivatalos-szallashelyek/"
       }
     },
     {
@@ -5395,8 +5486,8 @@
         "osm_type": "way",
         "name": "Várhegy turistaszálló",
         "tourism": "hostel",
-        "phone": "+72598001",
-        "website": "http://www.abaliget.hu/szallashelyek/item/varhegy-turistaszallo?category_id=1"
+        "contact:phone": "+36 72 598 001",
+        "contact:website": "http://www.abaliget.hu/szallashelyek/item/varhegy-turistaszallo?category_id=1"
       }
     },
     {
@@ -6046,21 +6137,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.2546916,
-          45.8545567
-        ]
-      },
-      "properties": {
-        "id": 696007158,
-        "osm_type": "way",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.2498327,
           45.8522516
         ]
@@ -6371,8 +6447,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.2135491,
-          46.1653715
+          18.2135436,
+          46.1653676
         ]
       },
       "properties": {
@@ -6622,22 +6698,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.1606784,
-          46.1921792
-        ]
-      },
-      "properties": {
-        "id": 1162872813,
-        "osm_type": "way",
-        "name": "Gazda-Sped Kemping",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.1532288,
           46.1896913
         ]
@@ -6754,7 +6814,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.1186629,
+          18.2894323,
+          46.0478902
+        ]
+      },
+      "properties": {
+        "id": 1442907104,
+        "osm_type": "way",
+        "name": "Piroska vendégház",
+        "tourism": "guest_house",
+        "contact:website": "https://piroskavendeghazmisleny.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3097723,
+          46.2334329
+        ]
+      },
+      "properties": {
+        "id": 1544216488,
+        "osm_type": "way",
+        "name": "Camping Máré Vára",
+        "tourism": "camp_site",
+        "contact:website": "https://www.mare-vara.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1186627,
           46.1374749
         ]
       },
@@ -6764,7 +6858,7 @@
         "name": "Autós kemping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+3672598001"
+        "contact:phone": "+36 72 598 001"
       }
     },
     {
@@ -6833,6 +6927,40 @@
         "id": 14159423,
         "osm_type": "relation",
         "name": "Sikondai Gyermektábor",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.849362,
+          45.8789118
+        ]
+      },
+      "properties": {
+        "id": 21036885,
+        "osm_type": "relation",
+        "name": "Harsfa Kemping",
+        "tourism": "camp_site",
+        "contact:phone": "+36 20 371 96 06",
+        "website": "https://www.harsfakemping.hu/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1606784,
+          46.1921625
+        ]
+      },
+      "properties": {
+        "id": 21182570,
+        "osm_type": "relation",
+        "name": "Gazda-Sped Kemping",
         "tourism": "camp_site"
       }
     }

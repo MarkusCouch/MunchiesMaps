@@ -47,7 +47,7 @@
         "osm_type": "node",
         "name": "Selma SPA",
         "tourism": "hotel",
-        "phone": "+46 (0)565-166 00",
+        "phone": "+46 565 166 00",
         "website": "https://www.selmaspa.se/",
         "check_date": "2024-07-13"
       }
@@ -173,39 +173,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.8855426,
-          59.0829316
-        ]
-      },
-      "properties": {
-        "id": 431825651,
-        "osm_type": "node",
-        "name": "Duse Udde Camping",
-        "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.03025,
-          60.09182
-        ]
-      },
-      "properties": {
-        "id": 431825660,
-        "osm_type": "node",
-        "name": "Torsby Camping",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.0415124,
           60.3060412
         ]
@@ -240,21 +207,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.3857499,
-          59.503998
-        ]
-      },
-      "properties": {
-        "id": 464170515,
-        "osm_type": "node",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.98812,
           60.14349
         ]
@@ -264,7 +216,7 @@
         "osm_type": "node",
         "name": "Valbergsängen",
         "tourism": "hotel",
-        "website": "http://www.valbergsangen.se/"
+        "website": "https://valbergsangen.se/"
       }
     },
     {
@@ -280,7 +232,8 @@
         "id": 476277205,
         "osm_type": "node",
         "name": "Björnidet",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-05-30"
       }
     },
     {
@@ -295,7 +248,7 @@
       "properties": {
         "id": 506799088,
         "osm_type": "node",
-        "name": "Sandviken Garden",
+        "name": "Sandvikengården",
         "tourism": "hostel",
         "website": "https://sandvikengarden.se/"
       }
@@ -396,7 +349,7 @@
         "osm_type": "node",
         "name": "Mariebergs Vandrarhem",
         "tourism": "hostel",
-        "contact:phone": "+46 550-14660",
+        "contact:phone": "+46 550 146 60",
         "contact:website": "www.lusaskens.com"
       }
     },
@@ -588,7 +541,8 @@
         "osm_type": "node",
         "name": "Carlstad City Hostel",
         "tourism": "hotel",
-        "website": "http://www.carlstadcity.se/"
+        "website": "http://www.carlstadcity.se/",
+        "check_date": "2026-05-26"
       }
     },
     {
@@ -720,7 +674,7 @@
         "osm_type": "node",
         "name": "Värdshuset Klardalälven",
         "tourism": "guest_house",
-        "phone": "+46-72 557 06 57",
+        "phone": "+46 72 557 06 57",
         "website": "https://wardshusetklaralvdalen.se"
       }
     },
@@ -1122,15 +1076,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.0083949,
-          60.330584
+          13.0114127,
+          60.3316997
         ]
       },
       "properties": {
         "id": 3054321213,
         "osm_type": "node",
-        "name": "Knuts Camping",
-        "tourism": "camp_site"
+        "name": "Camping Fristad",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "website": "https://campingfristad.com/"
       }
     },
     {
@@ -1194,7 +1150,7 @@
         "osm_type": "node",
         "name": "Solakoop B&B",
         "tourism": "hotel",
-        "check_date": "2023-04-12"
+        "check_date": "2026-08-27"
       }
     },
     {
@@ -1227,7 +1183,8 @@
       "properties": {
         "id": 4317999335,
         "osm_type": "node",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -1297,7 +1254,7 @@
         "osm_type": "node",
         "name": "Klaraborg",
         "tourism": "hostel",
-        "website": "http://www.klaraborg.info/"
+        "website": "https://www.klaraborg.info/"
       }
     },
     {
@@ -1546,7 +1503,7 @@
         "osm_type": "node",
         "name": "Berga gård",
         "tourism": "hostel",
-        "contact:phone": "+46 0565 80400",
+        "contact:phone": "+46 565 804 00",
         "contact:website": "http://www.bergagard.com"
       }
     },
@@ -1846,7 +1803,7 @@
         "osm_type": "node",
         "name": "Hammarö vandrarhem",
         "tourism": "hostel",
-        "phone": "0721996700",
+        "phone": "+46 72 199 67 00",
         "website": "https://hammarovandrarhem.com/"
       }
     },
@@ -1898,7 +1855,7 @@
         "osm_type": "node",
         "name": "Krokstad Herrgård",
         "tourism": "hotel",
-        "website": "http://krokstadherrgard.se/"
+        "website": "https://krokstadherrgard.se/"
       }
     },
     {
@@ -1915,7 +1872,7 @@
         "osm_type": "node",
         "name": "Villa Billerud B&B",
         "tourism": "guest_house",
-        "website": "http://www.villabillerud.se/"
+        "website": "https://www.villabillerud.se/"
       }
     },
     {
@@ -1949,36 +1906,6 @@
         "osm_type": "node",
         "name": "Svaneholm Hotel",
         "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.48882,
-          59.3717826
-        ]
-      },
-      "properties": {
-        "id": 9907194370,
-        "osm_type": "node",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.489264,
-          59.371704
-        ]
-      },
-      "properties": {
-        "id": 9907194371,
-        "osm_type": "node",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -2028,7 +1955,7 @@
         "osm_type": "node",
         "name": "Hotell Bro",
         "tourism": "hotel",
-        "phone": "+46 550-173 40",
+        "phone": "+46 550 173 40",
         "website": "https://hotellbro.se"
       }
     },
@@ -2070,23 +1997,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.371065,
-          59.5072793
-        ]
-      },
-      "properties": {
-        "id": 10770763042,
-        "osm_type": "node",
-        "name": "Tältplats",
-        "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.3628869,
           59.5169566
         ]
@@ -2096,44 +2006,8 @@
         "osm_type": "node",
         "name": "Glaskogens Camping",
         "tourism": "camp_site",
-        "phone": "+46570-440 70",
+        "phone": "+46 570 440 70",
         "website": "https://www.glaskogen.se/en/camping/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.3670252,
-          59.510669
-        ]
-      },
-      "properties": {
-        "id": 10775510956,
-        "osm_type": "node",
-        "name": "Glaskogens Camping",
-        "tourism": "camp_site",
-        "phone": "+46570-440 70",
-        "website": "https://www.glaskogen.se/en/camping/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.9423153,
-          60.6486896
-        ]
-      },
-      "properties": {
-        "id": 10810944547,
-        "osm_type": "node",
-        "name": "Lohyllan 59 - HYRSTIB.SE",
-        "tourism": "apartment",
-        "contact:phone": "+46 706-57 29 87",
-        "website": "https://hyrstib.se"
       }
     },
     {
@@ -2377,7 +2251,7 @@
         "id": 12122509584,
         "osm_type": "node",
         "tourism": "chalet",
-        "phone": "079-3404403",
+        "phone": "+46 79 340 44 03",
         "website": "https://bighilllodge.se"
       }
     },
@@ -2425,22 +2299,6 @@
         "osm_type": "node",
         "name": "Järnvägshotell",
         "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.2768401,
-          59.960551
-        ]
-      },
-      "properties": {
-        "id": 12877969601,
-        "osm_type": "node",
-        "name": "Mogrevsände",
-        "tourism": "camp_site"
       }
     },
     {
@@ -2576,6 +2434,55 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.5477068,
+          59.8459243
+        ]
+      },
+      "properties": {
+        "id": 14024248001,
+        "osm_type": "node",
+        "name": "Munkfors Ställplats Husbilar",
+        "tourism": "caravan_site",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.8291906,
+          59.7388152
+        ]
+      },
+      "properties": {
+        "id": 14029146701,
+        "osm_type": "node",
+        "name": "Mangwoodin",
+        "tourism": "camp_site",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1633424,
+          59.1017763
+        ]
+      },
+      "properties": {
+        "id": 14085376803,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.6074069,
           59.6227024
         ]
@@ -2649,6 +2556,24 @@
         "name": "Royal Hotel",
         "tourism": "hotel",
         "website": "https://royal.se/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0711553,
+          59.2099318
+        ]
+      },
+      "properties": {
+        "id": 122291464,
+        "osm_type": "way",
+        "name": "Hult Sommerhem Ställplatser för Husbil",
+        "tourism": "caravan_site",
+        "phone": "+46702354116",
+        "website": "https://www.visitvarmland.com/kristinehamn/boende/stallplatser/stallplats-pa-hults-sommarhem"
       }
     },
     {
@@ -2837,6 +2762,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.9339182,
+          59.4139897
+        ]
+      },
+      "properties": {
+        "id": 245194875,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.8564871,
           59.5031153
         ]
@@ -2853,8 +2793,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.9607652,
-          60.6628949
+          12.9614215,
+          60.6625553
         ]
       },
       "properties": {
@@ -2863,6 +2803,21 @@
         "name": "Camping Branäs",
         "tourism": "camp_site",
         "website": "http://www.branas.se/boende/omraden/camping-2/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.042914,
+          60.1573149
+        ]
+      },
+      "properties": {
+        "id": 273721064,
+        "osm_type": "way",
+        "tourism": "chalet"
       }
     },
     {
@@ -3291,7 +3246,6 @@
       "properties": {
         "id": 368289730,
         "osm_type": "way",
-        "name": "Knuts Camping",
         "tourism": "caravan_site"
       }
     },
@@ -3309,7 +3263,7 @@
         "osm_type": "way",
         "name": "Perrongen Guesthouse",
         "tourism": "guest_house",
-        "phone": "+46 73-175 88 86",
+        "phone": "+46 73 175 88 86",
         "website": "https://www.perrongen-munkfors.com"
       }
     },
@@ -3327,7 +3281,7 @@
         "osm_type": "way",
         "name": "Hotell Marieberg",
         "tourism": "hotel",
-        "phone": "+46 550-173 40",
+        "phone": "+46 550 173 40",
         "website": "https://www.hotellmarieberg.se/"
       }
     },
@@ -3360,7 +3314,8 @@
         "id": 417064220,
         "osm_type": "way",
         "name": "Stadshotellet",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-09-19"
       }
     },
     {
@@ -3588,8 +3543,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.2330965,
-          58.8963102
+          13.233118,
+          58.8963016
         ]
       },
       "properties": {
@@ -3646,24 +3601,7 @@
         "osm_type": "way",
         "name": "Hovfjällstoppens stugby",
         "tourism": "chalet",
-        "check_date": "2024-04-30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.9661558,
-          60.2976364
-        ]
-      },
-      "properties": {
-        "id": 522278228,
-        "osm_type": "way",
-        "name": "Husvagnscamping",
-        "tourism": "camp_site",
-        "tents": "no"
+        "check_date": "2026-06-05"
       }
     },
     {
@@ -3679,7 +3617,8 @@
         "id": 522281864,
         "osm_type": "way",
         "name": "Centrumhuset",
-        "tourism": "chalet"
+        "tourism": "chalet",
+        "check_date": "2026-06-05"
       }
     },
     {
@@ -3696,7 +3635,7 @@
         "osm_type": "way",
         "name": "Rävgården",
         "tourism": "chalet",
-        "phone": "0046 76 050 6394",
+        "phone": "+46 76 050 63 94",
         "website": "http://www.kilazweden.nl/"
       }
     },
@@ -3714,7 +3653,7 @@
         "osm_type": "way",
         "name": "Kilazweden",
         "tourism": "chalet",
-        "phone": "0046 76 050 6394",
+        "phone": "+46 76 050 63 94",
         "website": "http://www.kilazweden.nl/"
       }
     },
@@ -3985,6 +3924,7 @@
         "osm_type": "way",
         "name": "Nya Skogsgården Camping",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+46 560 52005",
         "website": "https://www.nya-skogsgarden.com"
       }
@@ -4056,7 +3996,7 @@
         "osm_type": "way",
         "name": "Esperanto-Gården Vandrarhem",
         "tourism": "hostel",
-        "phone": "+46-590-30909",
+        "phone": "+46 590 309 09",
         "website": "https://esperantogarden.se"
       }
     },
@@ -4158,7 +4098,7 @@
         "name": "Camping 45",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46-560-31169",
+        "phone": "+46 560 311 69",
         "website": "https://www.camping45.com/"
       }
     },
@@ -4191,41 +4131,6 @@
       "properties": {
         "id": 1158164191,
         "osm_type": "way",
-        "name": "Tältplats",
-        "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.3855083,
-          59.5038532
-        ]
-      },
-      "properties": {
-        "id": 1158175304,
-        "osm_type": "way",
-        "name": "Trångstad Tältplats",
-        "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.3838192,
-          59.5044267
-        ]
-      },
-      "properties": {
-        "id": 1158175305,
-        "osm_type": "way",
-        "name": "Trångstad Tältplats",
         "tourism": "camp_site",
         "tents": "yes"
       }
@@ -4244,7 +4149,7 @@
         "osm_type": "way",
         "name": "Finndammsudden",
         "tourism": "camp_site",
-        "phone": "+46570-440 70",
+        "phone": "+46 570 440 70",
         "website": "https://www.glaskogen.se/en/camping/"
       }
     },
@@ -5450,7 +5355,7 @@
         "osm_type": "way",
         "name": "Adventure Guesthouse Sweden",
         "tourism": "guest_house",
-        "phone": "+31 (0)6 - 53 92 82 52",
+        "phone": "+31 6 53928252",
         "website": "https://adventure-guesthouse.com/stuga/"
       }
     },
@@ -5500,6 +5405,24 @@
         "osm_type": "way",
         "tourism": "camp_site",
         "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.2518573,
+          60.2057095
+        ]
+      },
+      "properties": {
+        "id": 1418620637,
+        "osm_type": "way",
+        "name": "Lärarbostaden",
+        "tourism": "chalet",
+        "phone": "+49 173 281 72 82",
+        "website": "http://ferienhaus-vaermland.com/"
       }
     },
     {
@@ -5570,6 +5493,156 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.9331902,
+          59.4148401
+        ]
+      },
+      "properties": {
+        "id": 1533311902,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9339794,
+          59.4152352
+        ]
+      },
+      "properties": {
+        "id": 1533311911,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9346634,
+          59.4144395
+        ]
+      },
+      "properties": {
+        "id": 1533311913,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9344796,
+          59.4143816
+        ]
+      },
+      "properties": {
+        "id": 1533311914,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9334456,
+          59.4145116
+        ]
+      },
+      "properties": {
+        "id": 1533311915,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9337574,
+          59.4144832
+        ]
+      },
+      "properties": {
+        "id": 1533311916,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9336616,
+          59.4141045
+        ]
+      },
+      "properties": {
+        "id": 1533311917,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9331928,
+          59.4141305
+        ]
+      },
+      "properties": {
+        "id": 1533311918,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9329515,
+          59.4142199
+        ]
+      },
+      "properties": {
+        "id": 1533311919,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.489063,
+          59.3717407
+        ]
+      },
+      "properties": {
+        "id": 1563067784,
+        "osm_type": "way",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.9933387,
           59.8214057
         ]
@@ -5596,7 +5669,8 @@
         "name": "Glaskogens Camping",
         "tourism": "camp_site",
         "tents": "no",
-        "website": "http://glaskogen.se/en/accomodation/camping.html"
+        "phone": "+46 570 440 70",
+        "website": "https://www.glaskogen.se/en/camping/"
       }
     },
     {
@@ -5629,6 +5703,40 @@
         "osm_type": "relation",
         "name": "Haganäset - Charlottenberg Camping & Stugor",
         "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.384807,
+          59.5041028
+        ]
+      },
+      "properties": {
+        "id": 21256380,
+        "osm_type": "relation",
+        "name": "Trångstad Tältplats",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.9661558,
+          60.2976364
+        ]
+      },
+      "properties": {
+        "id": 22896684,
+        "osm_type": "relation",
+        "name": "Husvagnscamping",
+        "tourism": "camp_site",
+        "tents": "no"
       }
     }
   ]

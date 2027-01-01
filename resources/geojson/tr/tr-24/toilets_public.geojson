@@ -34,6 +34,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          39.193558,
+          39.617343
+        ]
+      },
+      "properties": {
+        "id": 13987750101,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.490385,
+          39.7354562
+        ]
+      },
+      "properties": {
+        "id": 14206999696,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           39.3213704,
           39.6026876
         ]

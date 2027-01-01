@@ -71,6 +71,22 @@
         "id": 5102528521,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0058827,
+          45.1796356
+        ]
+      },
+      "properties": {
+        "id": 14333223259,
+        "osm_type": "node",
+        "access": "yes",
+        "check_date": "2026-10-30"
+      }
     }
   ]
 }

@@ -94,7 +94,8 @@
         "id": 8922326913,
         "osm_type": "node",
         "name": "Scouts",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "website": "https://scoutsdeceuta.scout.es"
       }
     },
     {
@@ -153,6 +154,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.3362056,
+          35.8796595
+        ]
+      },
+      "properties": {
+        "id": 14045368391,
+        "osm_type": "node",
+        "name": "Hostal Almadraba",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.3488713,
           35.8934755
         ]
@@ -160,8 +177,10 @@
       "properties": {
         "id": 378677380,
         "osm_type": "way",
-        "name": "Cabañas de Luque",
-        "tourism": "apartment"
+        "name": "Complejo Rural Miguel de Luque",
+        "tourism": "apartment",
+        "phone": "+34956507803",
+        "website": "https://www.migueldeluque.com"
       }
     },
     {

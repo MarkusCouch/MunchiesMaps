@@ -21,13 +21,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.2518947,
-          45.4622951
+          15.2519215,
+          45.4622991
         ]
       },
       "properties": {
         "id": 11051654033,
         "osm_type": "node",
+        "name": "domače... za na pot",
+        "cuisine": "coffee_shop;cake;regional",
         "chain": "unknown"
       }
     },
@@ -53,8 +55,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1540644,
-          45.8147373
+          15.1555043,
+          45.8220613
+        ]
+      },
+      "properties": {
+        "id": 14505747602,
+        "osm_type": "node",
+        "name": "Vibe",
+        "cuisine": "barbecue;beef_bowl;burger;chicken;coffee_shop;greek;sandwich",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.154096,
+          45.8147376
         ]
       },
       "properties": {
@@ -62,6 +81,7 @@
         "osm_type": "way",
         "name": "McDonald's",
         "brand": "McDonald's",
+        "opening_hours": "Mo-Su 08:00-02:00",
         "website": "https://mcdonalds.si/restavracije/novo-mesto",
         "operator": "McDonald's",
         "brand:wikidata": "Q38076",
@@ -74,8 +94,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1545511,
-          45.8151864
+          15.1545561,
+          45.8151881
         ]
       },
       "properties": {
@@ -92,8 +112,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.1556571,
-          45.8125443
+          15.1556551,
+          45.8125508
         ]
       },
       "properties": {
@@ -101,6 +121,25 @@
         "osm_type": "way",
         "cuisine": "burger",
         "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.182352,
+          45.826302
+        ]
+      },
+      "properties": {
+        "id": 1524376971,
+        "osm_type": "way",
+        "name": "McDonald's",
+        "brand": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "cuisine": "burger",
+        "chain": "mcdonalds"
       }
     }
   ]

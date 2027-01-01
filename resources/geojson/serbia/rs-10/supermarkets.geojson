@@ -64,7 +64,8 @@
         "id": 6420237886,
         "osm_type": "node",
         "name": "Maxi",
-        "brand": "Maxi"
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-15:00"
       }
     },
     {
@@ -127,22 +128,9 @@
       "properties": {
         "id": 13426794201,
         "osm_type": "node",
-        "name": "IDEA"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          20.9364266,
-          44.6578966
-        ]
-      },
-      "properties": {
-        "id": 13426794301,
-        "osm_type": "node",
-        "name": "Gomex"
+        "name": "IDEA",
+        "brand": "IDEA",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-15:00"
       }
     },
     {
@@ -177,6 +165,39 @@
         "name": "Univerexport",
         "brand": "Univerexport",
         "opening_hours": "Mo-Su 07:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9101289,
+          44.631024
+        ]
+      },
+      "properties": {
+        "id": 13987625230,
+        "osm_type": "node",
+        "name": "Mere",
+        "opening_hours": "Mo-Su 08:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9479135,
+          44.6469933
+        ]
+      },
+      "properties": {
+        "id": 14430168981,
+        "osm_type": "node",
+        "name": "Maxi",
+        "brand": "Maxi",
+        "opening_hours": "Mo-Su 08:00-21:00"
       }
     },
     {

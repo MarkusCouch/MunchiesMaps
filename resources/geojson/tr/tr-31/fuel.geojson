@@ -535,7 +535,9 @@
       },
       "properties": {
         "id": 5030677078,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Kirmit Petrol",
+        "check_date": "2026-10-16"
       }
     },
     {
@@ -549,7 +551,9 @@
       },
       "properties": {
         "id": 5030677082,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Ülkümen Petrol",
+        "check_date": "2026-10-16"
       }
     },
     {
@@ -1492,7 +1496,9 @@
       },
       "properties": {
         "id": 6963885975,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Vural Petrol",
+        "brand": "Petrol Ofisi"
       }
     },
     {
@@ -2903,7 +2909,9 @@
       },
       "properties": {
         "id": 10536249406,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Vural Petrol İsalı Şubesi",
+        "brand": "Petrol Ofisi"
       }
     },
     {
@@ -2932,21 +2940,6 @@
       "properties": {
         "id": 10899338024,
         "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          36.1728752,
-          36.5897661
-        ]
-      },
-      "properties": {
-        "id": 11137633968,
-        "osm_type": "node",
-        "name": "Tarhan Petrol"
       }
     },
     {

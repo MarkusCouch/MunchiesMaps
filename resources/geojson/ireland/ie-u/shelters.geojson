@@ -280,13 +280,45 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -7.058338,
+          53.9771667
+        ]
+      },
+      "properties": {
+        "id": 1177218389,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0574664,
+          53.9773366
+        ]
+      },
+      "properties": {
+        "id": 1177218390,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -8.0109106,
           55.011925
         ]
       },
       "properties": {
         "id": 1206912831,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "The Deer Stalkers Hut (bothy)",
+        "fee": "no"
       }
     },
     {

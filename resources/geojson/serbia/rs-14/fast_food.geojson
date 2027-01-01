@@ -230,23 +230,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.1003023,
-          44.0769687
-        ]
-      },
-      "properties": {
-        "id": 7644464866,
-        "osm_type": "node",
-        "name": "Colosseo",
-        "phone": "063-8084508; 030-434299",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.1008327,
           44.0754514
         ]
@@ -256,6 +239,25 @@
         "osm_type": "node",
         "name": "ABC Ribarnica",
         "cuisine": "fish_and_chips",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.0991809,
+          44.0722216
+        ]
+      },
+      "properties": {
+        "id": 7644467809,
+        "osm_type": "node",
+        "name": "Maxiburger",
+        "opening_hours": "Mo-Sa 07:00-22:00; Su 08:00-13:00",
+        "phone": "+381 61 2016466",
+        "operator": "Goran Rajković",
         "chain": "unknown"
       }
     },
@@ -409,7 +411,8 @@
       "properties": {
         "id": 11563420451,
         "osm_type": "node",
-        "name": "Pink Negotin",
+        "name": "Grill Druga Priča",
+        "cuisine": "barbecue;grill;pizza",
         "chain": "unknown"
       }
     },
@@ -456,7 +459,7 @@
       "properties": {
         "id": 11575459221,
         "osm_type": "node",
-        "name": "KebaBurger",
+        "name": "Leskovački roštilj",
         "opening_hours": "Mo-Su 13:00-22:00",
         "phone": "0629607447",
         "chain": "unknown"
@@ -492,9 +495,9 @@
       "properties": {
         "id": 12855153140,
         "osm_type": "node",
-        "name": "Gyros Zeus",
-        "opening_hours": "Mo-Th 09:00-24:00; Fr 09:00-01:00; Sa 15:00-01:00; Su 15:00-24:00",
-        "operator": "Pavle Lazarević",
+        "name": "Gilbert",
+        "opening_hours": "Mo-Fr 08:00-24:00; Sa 09:00-01:00; Su 12:00-24:00",
+        "operator": "Jelena Aritonović",
         "cuisine": "greek",
         "chain": "unknown"
       }
@@ -534,6 +537,41 @@
         "phone": "+38169750999",
         "operator": "Dinić Ivan",
         "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1519869,
+          44.4646292
+        ]
+      },
+      "properties": {
+        "id": 13796237719,
+        "osm_type": "node",
+        "name": "Grill Bekan",
+        "opening_hours": "Mo-Su 07:00-23:00",
+        "cuisine": "regional;balkan",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.0983897,
+          44.0679008
+        ]
+      },
+      "properties": {
+        "id": 14030417395,
+        "osm_type": "node",
+        "name": "Golub030",
+        "opening_hours": "Su-Th 08:00-23:00; Fr-Sa 08:00-03:00",
         "chain": "unknown"
       }
     },

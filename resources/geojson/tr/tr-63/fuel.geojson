@@ -236,7 +236,7 @@
       "properties": {
         "id": 2334369630,
         "osm_type": "node",
-        "name": "Euroil"
+        "name": "Petroturk"
       }
     },
     {
@@ -3494,8 +3494,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          38.332329,
-          37.0564339
+          38.3322582,
+          37.0563303
         ]
       },
       "properties": {
@@ -3921,6 +3921,34 @@
       },
       "properties": {
         "id": 13299314232,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.3164725,
+          37.2251585
+        ]
+      },
+      "properties": {
+        "id": 13971691602,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.1504492,
+          37.056281
+        ]
+      },
+      "properties": {
+        "id": 14239349966,
         "osm_type": "node"
       }
     }

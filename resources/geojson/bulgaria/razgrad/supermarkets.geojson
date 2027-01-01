@@ -34,13 +34,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.5208583,
-          43.5180208
+          26.5209267,
+          43.5180477
         ]
       },
       "properties": {
         "id": 2843481515,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Т-Маркет",
+        "brand": "Т-Маркет"
       }
     },
     {
@@ -177,7 +179,7 @@
         "osm_type": "way",
         "name": "Kaufland",
         "brand": "Kaufland",
-        "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-21:00"
+        "opening_hours": "Mo-Sa 07:00-21:30; Su 08:00-21:00"
       }
     },
     {
@@ -235,6 +237,67 @@
         "id": 584417858,
         "osm_type": "way",
         "name": "Босмит"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8364646,
+          43.7098568
+        ]
+      },
+      "properties": {
+        "id": 1582192413,
+        "osm_type": "way",
+        "name": "Т-Маркет",
+        "brand": "Т-Маркет"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8338734,
+          43.7236679
+        ]
+      },
+      "properties": {
+        "id": 1582192416,
+        "osm_type": "way",
+        "name": "Супермаркет Лозана"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8320325,
+          43.7155791
+        ]
+      },
+      "properties": {
+        "id": 1582192417,
+        "osm_type": "way",
+        "name": "Супермаркет Лозана"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8320564,
+          43.7202671
+        ]
+      },
+      "properties": {
+        "id": 1582192418,
+        "osm_type": "way",
+        "name": "Супермаркет Лозана"
       }
     }
   ]

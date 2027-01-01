@@ -6,6 +6,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.6529372,
+          44.6249575
+        ]
+      },
+      "properties": {
+        "id": 2587129815,
+        "osm_type": "node",
+        "name": "Queens",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.6515399,
           44.6316914
         ]
@@ -13,7 +29,7 @@
       "properties": {
         "id": 2587147946,
         "osm_type": "node",
-        "name": "Petru"
+        "name": "Petruț"
       }
     },
     {
@@ -139,6 +155,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.651927,
+          44.6317626
+        ]
+      },
+      "properties": {
+        "id": 11221245112,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.6615347,
           44.6367905
         ]
@@ -168,8 +198,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6536819,
-          44.625852
+          22.6537248,
+          44.6257995
         ]
       },
       "properties": {
@@ -177,7 +207,8 @@
         "osm_type": "node",
         "name": "5 to go",
         "brand": "5 to go",
-        "takeaway": "yes"
+        "takeaway": "yes",
+        "outdoor_seating": "yes"
       }
     },
     {
@@ -193,6 +224,164 @@
         "id": 13571830553,
         "osm_type": "node",
         "name": "View Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6601334,
+          44.6324753
+        ]
+      },
+      "properties": {
+        "id": 13910035007,
+        "osm_type": "node",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6503052,
+          44.6319261
+        ]
+      },
+      "properties": {
+        "id": 13912316958,
+        "osm_type": "node",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6516258,
+          44.6325672
+        ]
+      },
+      "properties": {
+        "id": 13912871187,
+        "osm_type": "node",
+        "name": "La Greta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6391482,
+          44.6350349
+        ]
+      },
+      "properties": {
+        "id": 13912889016,
+        "osm_type": "node",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.654306,
+          44.6320659
+        ]
+      },
+      "properties": {
+        "id": 13912889021,
+        "osm_type": "node",
+        "name": "Clipa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6516545,
+          44.6324058
+        ]
+      },
+      "properties": {
+        "id": 13912889027,
+        "osm_type": "node",
+        "name": "Denver",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.651846,
+          44.6427489
+        ]
+      },
+      "properties": {
+        "id": 13912986133,
+        "osm_type": "node",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6492768,
+          44.6416108
+        ]
+      },
+      "properties": {
+        "id": 13912986147,
+        "osm_type": "node",
+        "name": "Toledo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6499561,
+          44.6375798
+        ]
+      },
+      "properties": {
+        "id": 13913030995,
+        "osm_type": "node",
+        "name": "Toledo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6505178,
+          44.6376748
+        ]
+      },
+      "properties": {
+        "id": 13913060102,
+        "osm_type": "node",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes"
       }
     },
     {
@@ -221,7 +410,9 @@
       },
       "properties": {
         "id": 286452532,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "Letty's Lounge",
+        "outdoor_seating": "yes"
       }
     },
     {
@@ -251,7 +442,7 @@
       "properties": {
         "id": 289911288,
         "osm_type": "way",
-        "name": "Hotel Clipa"
+        "name": "Clipa"
       }
     },
     {

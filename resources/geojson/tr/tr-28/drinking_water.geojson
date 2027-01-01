@@ -234,13 +234,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          38.448794,
-          40.9148081
+          38.4485861,
+          40.914698
         ]
       },
       "properties": {
         "id": 6333250345,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Feridunoğlu Tevhide Hanım ve İsmail Bey Hayratı (2010)",
+        "access": "yes",
+        "fee": "no"
       }
     },
     {
@@ -354,6 +357,52 @@
       "properties": {
         "id": 12059585328,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.43835,
+          40.9080578
+        ]
+      },
+      "properties": {
+        "id": 14124960678,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3886913,
+          40.9098037
+        ]
+      },
+      "properties": {
+        "id": 14128843453,
+        "osm_type": "node",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3828423,
+          40.9114857
+        ]
+      },
+      "properties": {
+        "id": 14166223714,
+        "osm_type": "node",
+        "fee": "no"
       }
     }
   ]

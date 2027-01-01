@@ -296,7 +296,8 @@
         "id": 1252663770,
         "osm_type": "node",
         "name": "Hotel 525",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-12"
       }
     },
     {
@@ -578,7 +579,8 @@
         "id": 2058422847,
         "osm_type": "node",
         "name": "La Ribeira",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-04"
       }
     },
     {
@@ -704,7 +706,8 @@
         "id": 2087452765,
         "osm_type": "node",
         "name": "Hotel Trabuco",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-04"
       }
     },
     {
@@ -1053,7 +1056,8 @@
         "id": 3915001002,
         "osm_type": "node",
         "name": "Casa Emilio",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-31"
       }
     },
     {
@@ -1286,23 +1290,8 @@
         "id": 4882896683,
         "osm_type": "node",
         "name": "Albergue Juvenil San Pedro del Pinatar",
-        "tourism": "hostel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.8298772,
-          37.6812865
-        ]
-      },
-      "properties": {
-        "id": 4956566983,
-        "osm_type": "node",
-        "name": "Hotel Restaurante Sol y Mar",
-        "tourism": "hotel"
+        "tourism": "hostel",
+        "check_date": "2026-10-19"
       }
     },
     {
@@ -1670,21 +1659,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.870534,
-          37.7280217
-        ]
-      },
-      "properties": {
-        "id": 5838921285,
-        "osm_type": "node",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -0.9758571,
           37.7909417
         ]
@@ -1924,6 +1898,7 @@
       "properties": {
         "id": 7083934887,
         "osm_type": "node",
+        "name": "los llanos",
         "tourism": "caravan_site"
       }
     },
@@ -2263,7 +2238,7 @@
         "osm_type": "node",
         "name": "Ibis Budget Huerta De Murcia",
         "tourism": "hotel",
-        "check_date": "2025-10-08"
+        "check_date": "2026-06-23"
       }
     },
     {
@@ -2876,8 +2851,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.0034306,
-          37.6536855
+          -1.0033559,
+          37.6534273
         ]
       },
       "properties": {
@@ -2886,6 +2861,7 @@
         "name": "Área de Autocaravanas Cartagena",
         "tourism": "caravan_site",
         "opening_hours": "Mo-Su 09:00-20:00",
+        "tents": "no",
         "phone": "+34662326412",
         "website": "https://areaautocaravanas.com/"
       }
@@ -2895,8 +2871,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.8642898,
-          38.1101673
+          -1.8645533,
+          38.110222
         ]
       },
       "properties": {
@@ -2932,22 +2908,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.6878747,
-          37.6740328
-        ]
-      },
-      "properties": {
-        "id": 13372401027,
-        "osm_type": "node",
-        "name": "Área de Autocaravanas de Lorca",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -1.0813985,
           37.6902693
         ]
@@ -2975,7 +2935,94 @@
         "tourism": "caravan_site",
         "opening_hours": "Mo-Su 08:00-20:00",
         "phone": "+34603105599",
-        "website": "http://www.camperpark-reylobo.es"
+        "website": "https://www.camperpark-reylobo.es/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0466623,
+          38.0631189
+        ]
+      },
+      "properties": {
+        "id": 13919721010,
+        "osm_type": "node",
+        "name": "Hotel Santos",
+        "tourism": "hotel",
+        "phone": "+34 968 865 211",
+        "website": "https://hotelsantos.es/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3106131,
+          38.1255971
+        ]
+      },
+      "properties": {
+        "id": 14122528832,
+        "osm_type": "node",
+        "name": "Eagle Owl Apartment",
+        "tourism": "apartment",
+        "phone": "+34 664 201483",
+        "check_date": "2026-08-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8327835,
+          37.8374786
+        ]
+      },
+      "properties": {
+        "id": 14242817901,
+        "osm_type": "node",
+        "name": "Jacarandas",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3183528,
+          37.5968428
+        ]
+      },
+      "properties": {
+        "id": 14484411801,
+        "osm_type": "node",
+        "name": "CASA EL CASTILLO",
+        "tourism": "apartment",
+        "phone": "624259058"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7162633,
+          37.6291912
+        ]
+      },
+      "properties": {
+        "id": 14522435343,
+        "osm_type": "node",
+        "name": "La Estancia del Rincón",
+        "tourism": "guest_house",
+        "phone": "+34636972327",
+        "website": "https://www.laestanciadelrincon.es/"
       }
     },
     {
@@ -3097,15 +3144,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.1267028,
-          37.9830801
+          -1.1267094,
+          37.9830741
         ]
       },
       "properties": {
         "id": 105621297,
         "osm_type": "way",
-        "name": "Hotel Arco de San Juan",
-        "tourism": "hotel"
+        "name": "Hotel Palacio de San Juan",
+        "tourism": "hotel",
+        "website": "https://www.barcelo.com/es-es/palacio-de-san-juan-a-royal-hideaway-hotel/"
       }
     },
     {
@@ -3179,6 +3227,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.7452713,
+          37.7724135
+        ]
+      },
+      "properties": {
+        "id": 116418978,
+        "osm_type": "way",
+        "name": "Aldeas de Taray Club",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.0679057,
           37.5840593
         ]
@@ -3186,10 +3250,11 @@
       "properties": {
         "id": 124540464,
         "osm_type": "way",
-        "name": "Camping El Portús",
+        "name": "TAIGA Costa Cálida",
         "tourism": "camp_site",
         "tents": "yes",
-        "website": "http://www.elportus.com/"
+        "phone": "+34 951 20 45 31",
+        "website": "https://www.taigaresorts.com"
       }
     },
     {
@@ -3692,15 +3757,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.869442,
-          37.727765
+          -0.8695028,
+          37.7277902
         ]
       },
       "properties": {
         "id": 211266012,
         "osm_type": "way",
-        "name": "Senator Mar Menor Hotel",
-        "tourism": "hotel"
+        "name": "Mar Menor Bliss",
+        "tourism": "apartment",
+        "website": "https://www.marmenorbliss.com/Photos/"
       }
     },
     {
@@ -4164,8 +4230,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.5506209,
-          37.4256434
+          -1.5506261,
+          37.4256263
         ]
       },
       "properties": {
@@ -4462,23 +4528,9 @@
         "osm_type": "way",
         "name": "Camper Park La Ribera",
         "tourism": "caravan_site",
+        "tents": "no",
         "phone": "+34 968 19 19 11",
         "website": "https://camperparklaribera.com/en/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.161273,
-          38.5177025
-        ]
-      },
-      "properties": {
-        "id": 548360589,
-        "osm_type": "way",
-        "tourism": "hotel"
       }
     },
     {
@@ -4605,6 +4657,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.74386,
+          37.7774259
+        ]
+      },
+      "properties": {
+        "id": 709661332,
+        "osm_type": "way",
+        "name": "Veneziola Golf II",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.6167082,
           37.3887329
         ]
@@ -4645,7 +4713,8 @@
         "id": 718177317,
         "osm_type": "way",
         "name": "Area Narejos",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -5429,6 +5498,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.2814766,
+          37.5695923
+        ]
+      },
+      "properties": {
+        "id": 1248298996,
+        "osm_type": "way",
+        "name": "Camping Bahía Mazarrón",
+        "tourism": "camp_site",
+        "website": "https://www.campingbahiamazarron.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.1098096,
           38.2143871
         ]
@@ -5472,7 +5558,7 @@
         "osm_type": "way",
         "name": "Ona Hacienda del Álamo",
         "tourism": "hotel",
-        "phone": "+34868 48 06 90",
+        "phone": "+34 868 48 06 90",
         "website": "https://www.onahotels.com/apart-hotel-hacienda-del-alamo.html"
       }
     },
@@ -5588,8 +5674,9 @@
       "properties": {
         "id": 1353525179,
         "osm_type": "way",
-        "name": "Occidental Mar Menor",
-        "tourism": "hotel"
+        "name": "Occidental Mar Menor / Edificio principal",
+        "tourism": "hotel",
+        "website": "https://www.barcelo.com/es-es/occidental-mar-menor/"
       }
     },
     {
@@ -5704,6 +5791,57 @@
         "id": 1501145255,
         "osm_type": "way",
         "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1205471,
+          37.638717
+        ]
+      },
+      "properties": {
+        "id": 1552402703,
+        "osm_type": "way",
+        "name": "La Casona de Piedra",
+        "tourism": "chalet",
+        "website": "https://lacasonadepiedra.es/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8256695,
+          37.6695876
+        ]
+      },
+      "properties": {
+        "id": 1558399181,
+        "osm_type": "way",
+        "name": "Occidental Mar Menor / edificio anexo",
+        "tourism": "hotel",
+        "website": "https://www.barcelo.com/es-es/occidental-mar-menor/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.545621,
+          37.7285493
+        ]
+      },
+      "properties": {
+        "id": 1577415640,
+        "osm_type": "way",
+        "name": "Área de Servicio Agetrans 24h",
+        "tourism": "caravan_site",
+        "phone": "+34 600 732036"
       }
     },
     {

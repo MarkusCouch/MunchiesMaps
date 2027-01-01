@@ -354,21 +354,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.2473321,
-          39.0008834
-        ]
-      },
-      "properties": {
-        "id": 2420850559,
-        "osm_type": "node",
-        "brand": "Silkoil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           23.3573549,
           38.9713416
         ]
@@ -600,8 +585,9 @@
       "properties": {
         "id": 2721439147,
         "osm_type": "node",
-        "name": "AEGEAN",
-        "brand": "Aegean"
+        "name": "Aegean",
+        "brand": "Aegean",
+        "check_date": "2026-09-03"
       }
     },
     {
@@ -1727,8 +1713,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.4883867,
-          38.8995222
+          22.4882742,
+          38.8995366
         ]
       },
       "properties": {
@@ -1791,8 +1777,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.4484176,
-          38.9004565
+          22.4483483,
+          38.9004721
         ]
       },
       "properties": {
@@ -1855,8 +1841,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.4187889,
-          38.9280774
+          22.418669,
+          38.9280972
         ]
       },
       "properties": {
@@ -1951,8 +1937,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.427106,
-          38.9175975
+          22.4270775,
+          38.9176165
         ]
       },
       "properties": {
@@ -2079,6 +2065,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.7661295,
+          38.396319
+        ]
+      },
+      "properties": {
+        "id": 4284109506,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.1851616,
           38.9468931
         ]
@@ -2141,8 +2141,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.8219758,
-          38.5728174
+          23.8219716,
+          38.5728302
         ]
       },
       "properties": {
@@ -3491,7 +3491,7 @@
       "properties": {
         "id": 7886693785,
         "osm_type": "node",
-        "name": "avin",
+        "name": "AVIN",
         "brand": "Avin"
       }
     },
@@ -4300,8 +4300,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.7060785,
-          38.5785275
+          23.7060637,
+          38.5785464
         ]
       },
       "properties": {
@@ -5710,15 +5710,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.4451529,
-          38.8272912
+          22.4450763,
+          38.8272655
         ]
       },
       "properties": {
         "id": 9161462516,
         "osm_type": "node",
-        "name": "SILKOIL",
-        "brand": "SILKOIL"
+        "name": "Silk Oil",
+        "brand": "Silk Oil"
       }
     },
     {

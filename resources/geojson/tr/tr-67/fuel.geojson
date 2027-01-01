@@ -90,8 +90,8 @@
       "properties": {
         "id": 2715619504,
         "osm_type": "node",
-        "name": "Total",
-        "brand": "Total"
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi"
       }
     },
     {
@@ -185,14 +185,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.1006715,
-          41.4987346
+          32.1006795,
+          41.4988451
         ]
       },
       "properties": {
         "id": 4677688291,
         "osm_type": "node",
-        "name": "GULF PETROL"
+        "name": "Türkiye Petrolleri",
+        "brand": "Türkiye Petrolleri"
       }
     },
     {
@@ -344,7 +345,8 @@
       "properties": {
         "id": 4871703331,
         "osm_type": "node",
-        "brand": "Alpet"
+        "name": "Sunpet",
+        "brand": "Sunpet"
       }
     },
     {
@@ -481,7 +483,9 @@
       },
       "properties": {
         "id": 5629626133,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "TOTAL",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -495,7 +499,9 @@
       },
       "properties": {
         "id": 5629626134,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "SHELL",
+        "brand": "Shell"
       }
     },
     {
@@ -509,7 +515,9 @@
       },
       "properties": {
         "id": 5629626139,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "petrol ofisi",
+        "brand": "Petrol Ofisi"
       }
     },
     {
@@ -523,7 +531,9 @@
       },
       "properties": {
         "id": 5629626140,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "TotalEnergies İstasyonu",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -822,14 +832,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.8374777,
-          41.4918208
+          31.8375455,
+          41.4918923
         ]
       },
       "properties": {
         "id": 7073122102,
         "osm_type": "node",
-        "brand": "Total"
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -1215,21 +1226,6 @@
         "osm_type": "node",
         "name": "Türkiye Petrolleri",
         "brand": "Türkiye Petrolleri"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.4054175,
-          41.2402139
-        ]
-      },
-      "properties": {
-        "id": 12294239493,
-        "osm_type": "node",
-        "name": "Bpet"
       }
     },
     {

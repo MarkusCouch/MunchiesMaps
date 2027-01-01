@@ -513,6 +513,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.0941956,
+          40.6517213
+        ]
+      },
+      "properties": {
+        "id": 13912329301,
+        "osm_type": "node",
+        "name": "Corral"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.3490334,
           40.2268539
         ]
@@ -848,6 +863,21 @@
       },
       "properties": {
         "id": 813945791,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0698874,
+          40.0196704
+        ]
+      },
+      "properties": {
+        "id": 818897813,
         "osm_type": "way",
         "shelter_type": "weather_shelter"
       }
@@ -1964,6 +1994,72 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.2944288,
+          40.3147939
+        ]
+      },
+      "properties": {
+        "id": 1240543145,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Barraca de pedra seca."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3302087,
+          40.2982516
+        ]
+      },
+      "properties": {
+        "id": 1241498091,
+        "osm_type": "way",
+        "name": "Caseta dels Clots",
+        "shelter_type": "weather_shelter",
+        "description": "Barraca de pedra seca."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3260373,
+          40.2856908
+        ]
+      },
+      "properties": {
+        "id": 1241757595,
+        "osm_type": "way",
+        "name": "Caseta de Pere Bou",
+        "shelter_type": "weather_shelter",
+        "description": "Barraca de pedra seca."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.31927,
+          40.309466
+        ]
+      },
+      "properties": {
+        "id": 1242332946,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Barraca de pedra seca."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.0618203,
           40.0624734
         ]
@@ -2005,6 +2101,7 @@
       "properties": {
         "id": 1302142969,
         "osm_type": "way",
+        "name": "Caseta del Tio Wenceslao",
         "shelter_type": "weather_shelter",
         "description": "Barraca de pedra seca per a pastors."
       }
@@ -2039,6 +2136,22 @@
         "osm_type": "way",
         "name": "Barraca del Catxo",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2923138,
+          40.3183151
+        ]
+      },
+      "properties": {
+        "id": 1324246484,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Barraca de pedra seca."
       }
     },
     {
@@ -2441,6 +2554,215 @@
         "name": "Agua Tomás",
         "access": "yes",
         "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3028906,
+          40.2913171
+        ]
+      },
+      "properties": {
+        "id": 1539871664,
+        "osm_type": "way",
+        "name": "Caseta de l'Escola",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3320452,
+          40.2990325
+        ]
+      },
+      "properties": {
+        "id": 1543045646,
+        "osm_type": "way",
+        "name": "Caseta de la Graïda",
+        "shelter_type": "weather_shelter",
+        "description": "Barraca de pedra seca."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2906237,
+          40.2635181
+        ]
+      },
+      "properties": {
+        "id": 1545525629,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Caseta de pedra seca."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3255559,
+          40.2927947
+        ]
+      },
+      "properties": {
+        "id": 1546318762,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Caseta de pedra seca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3574519,
+          40.3021136
+        ]
+      },
+      "properties": {
+        "id": 1546429390,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Caseta de pedra seca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3298387,
+          40.3014304
+        ]
+      },
+      "properties": {
+        "id": 1547514253,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Caseta de pedra seca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3471608,
+          40.2835568
+        ]
+      },
+      "properties": {
+        "id": 1547565129,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Caseta de pedra seca."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3019245,
+          40.2863697
+        ]
+      },
+      "properties": {
+        "id": 1547575593,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Caseta de pedra seca."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3316825,
+          40.3104329
+        ]
+      },
+      "properties": {
+        "id": 1548011111,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Caseta de pedra seca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3315113,
+          40.3178224
+        ]
+      },
+      "properties": {
+        "id": 1548703755,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Caseta de pedra seca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.2680377,
+          40.5716282
+        ]
+      },
+      "properties": {
+        "id": 1568314053,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Caseta de pedra seca."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0101982,
+          40.4675685
+        ]
+      },
+      "properties": {
+        "id": 1584562329,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "description": "Barraca de pedra seca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4880323,
+          39.5232284
+        ]
+      },
+      "properties": {
+        "id": 1595105012,
+        "osm_type": "way",
+        "name": "Caseta del Carbonero",
+        "shelter_type": "weather_shelter"
       }
     }
   ]

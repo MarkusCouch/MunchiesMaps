@@ -165,7 +165,9 @@
         "osm_type": "node",
         "name": "Røyrivannskoia",
         "capacity": "6",
-        "operator": "DNT Oslo og Omegn"
+        "fee": "yes",
+        "operator": "DNT Oslo og Omegn",
+        "check_date": "2026-08-09"
       }
     },
     {
@@ -244,7 +246,8 @@
         "osm_type": "node",
         "name": "Bøvelstad",
         "capacity": "17",
-        "operator": "DNT Oslo og Omegn"
+        "operator": "DNT Oslo og Omegn",
+        "check_date": "2026-08-09"
       }
     },
     {
@@ -556,23 +559,6 @@
         "osm_type": "node",
         "name": "Bjønnebete",
         "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.9728401,
-          60.1332906
-        ]
-      },
-      "properties": {
-        "id": 1312365256,
-        "osm_type": "node",
-        "name": "Nybergshytta",
-        "shelter_type": "basic_hut",
-        "operator": "Romeriks-almenningene"
       }
     },
     {
@@ -1104,21 +1090,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.0064398,
-          60.1270678
-        ]
-      },
-      "properties": {
-        "id": 2565429827,
-        "osm_type": "node",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           10.8724645,
           59.7967389
         ]
@@ -1247,22 +1218,6 @@
       "properties": {
         "id": 3614563716,
         "osm_type": "node",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.466009,
-          59.9383002
-        ]
-      },
-      "properties": {
-        "id": 3676852634,
-        "osm_type": "node",
-        "name": "Kikut gapahuk",
         "shelter_type": "lean_to"
       }
     },
@@ -1438,6 +1393,7 @@
       "properties": {
         "id": 4442738473,
         "osm_type": "node",
+        "name": "Gapahuk",
         "shelter_type": "lean_to",
         "operator": "Lions Club Bærums Verk"
       }
@@ -1888,7 +1844,9 @@
         "id": 9013925710,
         "osm_type": "node",
         "name": "Stallen",
-        "operator": "DNT Oslo og Omegn"
+        "fee": "yes",
+        "operator": "DNT Oslo og Omegn",
+        "check_date": "2026-08-09"
       }
     },
     {
@@ -1981,21 +1939,6 @@
         "osm_type": "node",
         "name": "Steinbuhytta",
         "shelter_type": "basic_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.2999863,
-          60.3413894
-        ]
-      },
-      "properties": {
-        "id": 9833914329,
-        "osm_type": "node",
-        "shelter_type": "lean_to"
       }
     },
     {
@@ -2200,12 +2143,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.4659073,
-          59.9383159
+          11.2063173,
+          60.1346057
         ]
       },
       "properties": {
-        "id": 13408298234,
+        "id": 14097715653,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3989634,
+          59.7789045
+        ]
+      },
+      "properties": {
+        "id": 14216196091,
         "osm_type": "node",
         "shelter_type": "lean_to"
       }
@@ -2711,6 +2669,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          10.9728193,
+          60.1333595
+        ]
+      },
+      "properties": {
+        "id": 1006506968,
+        "osm_type": "way",
+        "name": "Nybergshytta",
+        "shelter_type": "basic_hut",
+        "operator": "Romeriks-almenningene"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.7940065,
           59.7175157
         ]
@@ -2777,6 +2752,82 @@
       },
       "properties": {
         "id": 1456540002,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0064062,
+          60.1270598
+        ]
+      },
+      "properties": {
+        "id": 1519547227,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.006532,
+          60.1270214
+        ]
+      },
+      "properties": {
+        "id": 1519547228,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6137238,
+          59.8167378
+        ]
+      },
+      "properties": {
+        "id": 1544666510,
+        "osm_type": "way",
+        "access": "yes",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5392002,
+          59.9354526
+        ]
+      },
+      "properties": {
+        "id": 1563910189,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2999968,
+          60.3413936
+        ]
+      },
+      "properties": {
+        "id": 1583897974,
         "osm_type": "way",
         "shelter_type": "lean_to"
       }

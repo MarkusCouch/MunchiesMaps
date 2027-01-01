@@ -70,7 +70,8 @@
         "id": 3508766150,
         "osm_type": "node",
         "name": "Maxi",
-        "brand": "Maxi"
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-22:00; Su 08:00-22:00"
       }
     },
     {
@@ -86,7 +87,8 @@
         "id": 3718469218,
         "osm_type": "node",
         "name": "Maxi",
-        "brand": "Maxi"
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-22:00; Su 08:00-22:00"
       }
     },
     {
@@ -209,6 +211,97 @@
         "osm_type": "node",
         "name": "DTL Leon",
         "opening_hours": "Mo-Su 07:30-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3286809,
+          43.5825278
+        ]
+      },
+      "properties": {
+        "id": 13932029784,
+        "osm_type": "node",
+        "name": "Univerexport",
+        "brand": "Univerexport",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3515022,
+          43.5784925
+        ]
+      },
+      "properties": {
+        "id": 14335936264,
+        "osm_type": "node",
+        "name": "Светофор"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2508899,
+          43.5866898
+        ]
+      },
+      "properties": {
+        "id": 14335936265,
+        "osm_type": "node",
+        "name": "Светофор"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.99895,
+          43.6296319
+        ]
+      },
+      "properties": {
+        "id": 14335936266,
+        "osm_type": "node",
+        "name": "Светофор"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3681021,
+          43.7243949
+        ]
+      },
+      "properties": {
+        "id": 14528151179,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3681279,
+          43.7243086
+        ]
+      },
+      "properties": {
+        "id": 14528151180,
+        "osm_type": "node",
+        "name": "Đukić"
       }
     },
     {
@@ -360,21 +453,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.9989583,
-          43.6295218
-        ]
-      },
-      "properties": {
-        "id": 1198251352,
-        "osm_type": "way",
-        "name": "Светофор"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           21.3124811,
           43.5847991
         ]
@@ -383,7 +461,8 @@
         "id": 1231072110,
         "osm_type": "way",
         "name": "Maxi",
-        "brand": "Maxi"
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-15:00"
       }
     },
     {

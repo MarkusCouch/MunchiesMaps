@@ -167,7 +167,8 @@
         "osm_type": "node",
         "name": "Rantatalo B&B",
         "tourism": "hotel",
-        "phone": "+79643388659;+358400613659"
+        "phone": "+358 40 0613659",
+        "website": "https://savitaipale-stay.preview.emergentagent.com"
       }
     },
     {
@@ -345,8 +346,9 @@
       "properties": {
         "id": 5136184293,
         "osm_type": "node",
-        "name": "Aalto",
-        "tourism": "hostel"
+        "name": "Vuoksen Aalto Oy",
+        "tourism": "hostel",
+        "phone": "+358465220970"
       }
     },
     {
@@ -493,7 +495,8 @@
         "tourism": "hotel",
         "opening_hours": "24/7",
         "phone": "+358 20 710 0502",
-        "website": "https://www.imatrankylpyla.fi/"
+        "website": "https://www.imatrankylpyla.fi/",
+        "check_date": "2026-07-28"
       }
     },
     {
@@ -523,8 +526,10 @@
       "properties": {
         "id": 6514605385,
         "osm_type": "node",
+        "name": "Pallonlahden matkaparkki",
         "tourism": "caravan_site",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "tents": "no"
       }
     },
     {
@@ -736,7 +741,7 @@
         "osm_type": "node",
         "name": "CitiMotel",
         "tourism": "motel",
-        "website": "http://www.citimotel.fi/"
+        "website": "https://www.citimotel.fi/"
       }
     },
     {
@@ -788,23 +793,6 @@
         "name": "Taipalsaaren Karhupirtit",
         "tourism": "chalet",
         "website": "https://www.karhupirtit.fi/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6958864,
-          61.1952596
-        ]
-      },
-      "properties": {
-        "id": 8959620400,
-        "osm_type": "node",
-        "name": "Saimaa Marina Garden Apartments",
-        "tourism": "chalet",
-        "website": "https://saimaagardens.com/accomodations/marina-village/"
       }
     },
     {
@@ -878,6 +866,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          28.6943096,
+          61.1924885
+        ]
+      },
+      "properties": {
+        "id": 13970014436,
+        "osm_type": "node",
+        "name": "Holiday Club Saimaa",
+        "tourism": "hotel",
+        "phone": "+358 306 861 002",
+        "website": "https://www.holidayclubresorts.com/fi/kohteet/saimaa/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           28.1835845,
           61.0612241
         ]
@@ -914,21 +920,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.695285,
-          61.1950376
-        ]
-      },
-      "properties": {
-        "id": 124759979,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           28.8898988,
           61.2395303
         ]
@@ -955,7 +946,7 @@
         "osm_type": "way",
         "name": "Kägöne",
         "tourism": "hotel",
-        "opening_hours": "Mo-Fr 9-18; Sa 9-17; Su 10-17"
+        "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-17:00"
       }
     },
     {
@@ -1144,369 +1135,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.6941998,
-          61.1923175
-        ]
-      },
-      "properties": {
-        "id": 203318199,
-        "osm_type": "way",
-        "name": "Holiday Club Saimaa",
-        "tourism": "hotel",
-        "phone": "+358 306 861 002",
-        "website": "https://www.holidayclubresorts.com/fi/kohteet/saimaa/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6963433,
-          61.1951088
-        ]
-      },
-      "properties": {
-        "id": 203318201,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6953904,
-          61.1953226
-        ]
-      },
-      "properties": {
-        "id": 203318202,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6964362,
-          61.1953611
-        ]
-      },
-      "properties": {
-        "id": 203318203,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6953507,
-          61.1952182
-        ]
-      },
-      "properties": {
-        "id": 203318204,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6953246,
-          61.195142
-        ]
-      },
-      "properties": {
-        "id": 203318205,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6963568,
-          61.1951441
-        ]
-      },
-      "properties": {
-        "id": 203318206,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6954303,
-          61.1954357
-        ]
-      },
-      "properties": {
-        "id": 203318207,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6964095,
-          61.195291
-        ]
-      },
-      "properties": {
-        "id": 203318208,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6963043,
-          61.1949983
-        ]
-      },
-      "properties": {
-        "id": 203318209,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6954169,
-          61.1954004
-        ]
-      },
-      "properties": {
-        "id": 203318210,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.69637,
-          61.1951789
-        ]
-      },
-      "properties": {
-        "id": 203318211,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6963831,
-          61.1952133
-        ]
-      },
-      "properties": {
-        "id": 203318212,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.696291,
-          61.1949635
-        ]
-      },
-      "properties": {
-        "id": 203318213,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6954567,
-          61.1955047
-        ]
-      },
-      "properties": {
-        "id": 203318214,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6964229,
-          61.1953263
-        ]
-      },
-      "properties": {
-        "id": 203318215,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6953774,
-          61.1952882
-        ]
-      },
-      "properties": {
-        "id": 203318216,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6953116,
-          61.1951076
-        ]
-      },
-      "properties": {
-        "id": 203318217,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6963173,
-          61.1950327
-        ]
-      },
-      "properties": {
-        "id": 203318218,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6954436,
-          61.1954704
-        ]
-      },
-      "properties": {
-        "id": 203318219,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6952984,
-          61.1950729
-        ]
-      },
-      "properties": {
-        "id": 203318220,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6964493,
-          61.1953954
-        ]
-      },
-      "properties": {
-        "id": 203318221,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6962775,
-          61.1949283
-        ]
-      },
-      "properties": {
-        "id": 203318222,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6953641,
-          61.1952535
-        ]
-      },
-      "properties": {
-        "id": 203318223,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           28.723611,
           61.2061987
         ]
@@ -1570,8 +1198,8 @@
         "name": "Pulsan asema",
         "tourism": "guest_house",
         "opening_hours": "Mo-Su 12:00 - 16:00",
-        "phone": "+358405950093",
-        "website": "https://www.pulsanasema.fi/"
+        "contact:phone": "+358 40 595 0093",
+        "contact:website": "https://www.pulsanasema.fi/"
       }
     },
     {
@@ -1659,7 +1287,7 @@
         "osm_type": "way",
         "name": "Saimaa Life Apartments",
         "tourism": "hotel",
-        "phone": "+358-50-4335480",
+        "phone": "+358 50 4335480",
         "website": "https://www.saimaa-life.com/"
       }
     },
@@ -1946,98 +1574,8 @@
         "osm_type": "way",
         "name": "Lomakeskus Saimaanranta",
         "tourism": "chalet",
-        "phone": "+358(40)173-0700",
+        "phone": "+358 40 1730700",
         "website": "http://www.saimaanranta.fi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6971421,
-          61.1948809
-        ]
-      },
-      "properties": {
-        "id": 555441167,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6971588,
-          61.1949222
-        ]
-      },
-      "properties": {
-        "id": 555441168,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6971751,
-          61.1949628
-        ]
-      },
-      "properties": {
-        "id": 555441169,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6971909,
-          61.1950035
-        ]
-      },
-      "properties": {
-        "id": 555441170,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6972075,
-          61.1950442
-        ]
-      },
-      "properties": {
-        "id": 555441171,
-        "osm_type": "way",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.6972239,
-          61.1950851
-        ]
-      },
-      "properties": {
-        "id": 555441172,
-        "osm_type": "way",
-        "tourism": "chalet"
       }
     },
     {
@@ -2205,6 +1743,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.6718899,
+          61.2007375
+        ]
+      },
+      "properties": {
+        "id": 1531621099,
+        "osm_type": "way",
+        "name": "Olkkola Camping & Caravan",
+        "tourism": "caravan_site",
+        "tents": "yes",
+        "website": "https://olkkolanhovi.fi/majoitus/caravan/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.4978491,
           61.5558293
         ]
@@ -2215,6 +1771,23 @@
         "name": "Matkaparkki Parikkala",
         "tourism": "caravan_site",
         "website": "https://matkaparkki.com/matkaparkit/parikkalan-matkaparkki-sahkopaikka/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6962635,
+          61.1952309
+        ]
+      },
+      "properties": {
+        "id": 21037333,
+        "osm_type": "relation",
+        "name": "Saimaa Marina Garden Apartments",
+        "tourism": "chalet",
+        "website": "https://saimaagardens.com/accomodations/marina-village/"
       }
     }
   ]

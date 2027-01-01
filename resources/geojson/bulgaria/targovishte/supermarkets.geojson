@@ -87,7 +87,8 @@
         "id": 6819939488,
         "osm_type": "node",
         "name": "Т-Маркет",
-        "brand": "Т-Маркет"
+        "brand": "Т-Маркет",
+        "opening_hours": "Mo-Su 08:00-21:00"
       }
     },
     {
@@ -148,6 +149,7 @@
         "id": 10688403775,
         "osm_type": "node",
         "name": "BulMag",
+        "brand": "Булмаг",
         "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-21:00"
       }
     },
@@ -164,6 +166,7 @@
         "id": 10688403776,
         "osm_type": "node",
         "name": "BulMag",
+        "brand": "Булмаг",
         "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-21:00"
       }
     },
@@ -180,6 +183,7 @@
         "id": 10688403777,
         "osm_type": "node",
         "name": "BulMag",
+        "brand": "Булмаг",
         "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-21:00"
       }
     },
@@ -195,7 +199,8 @@
       "properties": {
         "id": 13302785100,
         "osm_type": "node",
-        "name": "BulMag"
+        "name": "BulMag",
+        "brand": "Булмаг"
       }
     },
     {
@@ -225,6 +230,7 @@
         "id": 177783831,
         "osm_type": "way",
         "name": "BulMag",
+        "brand": "Булмаг",
         "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-21:00"
       }
     },
@@ -242,7 +248,7 @@
         "osm_type": "way",
         "name": "Kaufland",
         "brand": "Kaufland",
-        "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-21:00"
+        "opening_hours": "Mo-Sa 07:00-21:30; Su 08:00-21:00"
       }
     },
     {
@@ -250,7 +256,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.5548084,
+          26.5548028,
           43.2481755
         ]
       },

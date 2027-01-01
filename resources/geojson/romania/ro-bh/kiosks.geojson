@@ -597,6 +597,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          21.9800639,
+          46.9892202
+        ]
+      },
+      "properties": {
+        "id": 6615554217,
+        "osm_type": "node",
+        "name": "Carrefour Express",
+        "brand": "Carrefour Express"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.6601254,
           46.8023902
         ]
@@ -737,7 +753,7 @@
       "properties": {
         "id": 9919354701,
         "osm_type": "node",
-        "name": "MyAuchan",
+        "name": "My Auchan",
         "brand": "My Auchan"
       }
     },
@@ -761,8 +777,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.9373,
-          47.0604486
+          21.9372319,
+          47.0605541
         ]
       },
       "properties": {
@@ -951,7 +967,7 @@
         "id": 11569814060,
         "osm_type": "node",
         "name": "Best",
-        "opening_hours": "Mo-Fr 07:00-21:00 Sa 08:00-13:00"
+        "opening_hours": "Mo-Fr 07:00-21:00; Sa 08:00-13:00"
       }
     },
     {
@@ -1035,6 +1051,267 @@
         "osm_type": "node",
         "name": "Carrefour Market",
         "brand": "Carrefour Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9365275,
+          47.0596424
+        ]
+      },
+      "properties": {
+        "id": 14089614730,
+        "osm_type": "node",
+        "name": "Annabella",
+        "brand": "Annabella"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9345991,
+          47.0586653
+        ]
+      },
+      "properties": {
+        "id": 14089615345,
+        "osm_type": "node",
+        "name": "ABC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9546707,
+          47.064707
+        ]
+      },
+      "properties": {
+        "id": 14091167471,
+        "osm_type": "node",
+        "name": "Mini Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9197364,
+          47.0715065
+        ]
+      },
+      "properties": {
+        "id": 14091210494,
+        "osm_type": "node",
+        "name": "Magazin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9299995,
+          47.0540456
+        ]
+      },
+      "properties": {
+        "id": 14091318800,
+        "osm_type": "node",
+        "name": "ABC Non Stop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9064867,
+          47.0552897
+        ]
+      },
+      "properties": {
+        "id": 14091332584,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9564848,
+          47.0334803
+        ]
+      },
+      "properties": {
+        "id": 14091337519,
+        "osm_type": "node",
+        "name": "Olma Trade"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9245801,
+          47.0761094
+        ]
+      },
+      "properties": {
+        "id": 14091398317,
+        "osm_type": "node",
+        "name": "Denada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9087036,
+          47.0734367
+        ]
+      },
+      "properties": {
+        "id": 14091398324,
+        "osm_type": "node",
+        "name": "ABC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8877634,
+          47.1035429
+        ]
+      },
+      "properties": {
+        "id": 14091399776,
+        "osm_type": "node",
+        "name": "Garage ABC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9115763,
+          47.0537195
+        ]
+      },
+      "properties": {
+        "id": 14091412274,
+        "osm_type": "node",
+        "name": "Carrefour Express",
+        "brand": "Carrefour Express",
+        "opening_hours": "Mo-Fr 07:00-22:00, Sa 07:00-22:00, Su 06:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.967742,
+          47.0461073
+        ]
+      },
+      "properties": {
+        "id": 14091416598,
+        "osm_type": "node",
+        "name": "ABC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9479275,
+          47.0317923
+        ]
+      },
+      "properties": {
+        "id": 14091419702,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9461969,
+          47.0301007
+        ]
+      },
+      "properties": {
+        "id": 14091419789,
+        "osm_type": "node",
+        "name": "Profi Go",
+        "brand": "Profi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8927829,
+          47.0999449
+        ]
+      },
+      "properties": {
+        "id": 14091435937,
+        "osm_type": "node",
+        "name": "ABC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9239936,
+          47.0663042
+        ]
+      },
+      "properties": {
+        "id": 14305669811,
+        "osm_type": "node",
+        "name": "Profi Go",
+        "brand": "Profi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9800871,
+          46.9894678
+        ]
+      },
+      "properties": {
+        "id": 14368320101,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
       }
     },
     {
@@ -1254,7 +1531,7 @@
       "properties": {
         "id": 389914103,
         "osm_type": "way",
-        "opening_hours": "6:00-22:00"
+        "opening_hours": "06:00-22:00"
       }
     },
     {

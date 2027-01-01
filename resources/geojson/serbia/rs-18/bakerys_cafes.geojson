@@ -21,8 +21,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.8125796,
-          43.2840106
+          20.8125212,
+          43.2840514
         ]
       },
       "properties": {
@@ -85,7 +85,9 @@
       },
       "properties": {
         "id": 608849305,
-        "osm_type": "node"
+        "osm_type": "node",
+        "outdoor_seating": "yes",
+        "check_date": "2026-09-03"
       }
     },
     {
@@ -100,7 +102,8 @@
       "properties": {
         "id": 610467301,
         "osm_type": "node",
-        "name": "излаз"
+        "name": "Exit",
+        "opening_hours": "Mo-Su 08:00-00:00"
       }
     },
     {
@@ -485,22 +488,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.8096264,
-          43.2846507
-        ]
-      },
-      "properties": {
-        "id": 7637667285,
-        "osm_type": "node",
-        "name": "Kafe - picerija „Centar”",
-        "opening_hours": "Mo-Su 08:00-01:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.314986,
           43.2890562
         ]
@@ -676,21 +663,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.5164111,
-          43.145648
-        ]
-      },
-      "properties": {
-        "id": 11745217422,
-        "osm_type": "node",
-        "name": "Akord"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.5173505,
           43.142027
         ]
@@ -762,6 +734,100 @@
         "id": 11863020275,
         "osm_type": "node",
         "name": "Dori"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8902003,
+          43.6214624
+        ]
+      },
+      "properties": {
+        "id": 13915126049,
+        "osm_type": "node",
+        "name": "Guliver",
+        "opening_hours": "Mo-Sa 06:00-20:00; Su 06:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4716974,
+          43.1411166
+        ]
+      },
+      "properties": {
+        "id": 14231058366,
+        "osm_type": "node",
+        "name": "Naš Caffe",
+        "opening_hours": "Mo-Su 09:00-01:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5234506,
+          43.1411231
+        ]
+      },
+      "properties": {
+        "id": 14247685257,
+        "osm_type": "node",
+        "name": "Home bakery"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5206782,
+          43.1484054
+        ]
+      },
+      "properties": {
+        "id": 14352946086,
+        "osm_type": "node",
+        "name": "Caffe Flex",
+        "opening_hours": "Mo-Su 07:00-00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5239671,
+          43.1522447
+        ]
+      },
+      "properties": {
+        "id": 14353344105,
+        "osm_type": "node",
+        "name": "Pekara ARENA-NP",
+        "opening_hours": "Mo-Su 05:30-00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5301215,
+          43.1547366
+        ]
+      },
+      "properties": {
+        "id": 14355087814,
+        "osm_type": "node",
+        "name": "Sara Cafe"
       }
     },
     {
@@ -922,8 +988,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.6945314,
-          43.716524
+          20.6944876,
+          43.7165161
         ]
       },
       "properties": {
@@ -968,8 +1034,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.5247247,
-          43.1453737
+          20.5247582,
+          43.1453526
         ]
       },
       "properties": {
@@ -985,8 +1051,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.5203875,
-          43.1451339
+          20.5202856,
+          43.1451472
         ]
       },
       "properties": {

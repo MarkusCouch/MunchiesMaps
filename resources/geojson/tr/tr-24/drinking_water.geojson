@@ -1054,6 +1054,23 @@
         "id": 12916860777,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4715139,
+          39.7025473
+        ]
+      },
+      "properties": {
+        "id": 14212674394,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no"
+      }
     }
   ]
 }

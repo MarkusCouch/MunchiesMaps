@@ -104,6 +104,21 @@
         "osm_type": "way",
         "name": "Gave"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.2891633,
+          37.2752743
+        ]
+      },
+      "properties": {
+        "id": 1596747388,
+        "osm_type": "way",
+        "name": "Köy Kahvehanesi"
+      }
     }
   ]
 }

@@ -171,21 +171,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.6510607,
-          42.3033326
-        ]
-      },
-      "properties": {
-        "id": 10154822061,
-        "osm_type": "node",
-        "name": "Demax company"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           21.7399765,
           42.4736412
         ]
@@ -211,6 +196,36 @@
         "name": "IDEA",
         "brand": "IDEA",
         "opening_hours": "Mo-Su 08:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7669944,
+          42.4582713
+        ]
+      },
+      "properties": {
+        "id": 13947963303,
+        "osm_type": "node",
+        "name": "DTL Leon",
+        "opening_hours": "Mo-Su 07:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8605328,
+          42.442436
+        ]
+      },
+      "properties": {
+        "id": 14130578101,
+        "osm_type": "node"
       }
     },
     {

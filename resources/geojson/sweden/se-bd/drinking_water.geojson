@@ -6,8 +6,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.9733936,
-          66.2875833
+          22.9736672,
+          66.2876135
         ]
       },
       "properties": {
@@ -323,6 +323,34 @@
         "id": 13143717966,
         "osm_type": "node",
         "name": "Wasserhahn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8536577,
+          65.9993183
+        ]
+      },
+      "properties": {
+        "id": 13895512718,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8537086,
+          66.0001943
+        ]
+      },
+      "properties": {
+        "id": 13895512719,
+        "osm_type": "node"
       }
     },
     {

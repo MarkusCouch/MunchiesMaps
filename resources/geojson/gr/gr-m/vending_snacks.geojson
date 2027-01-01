@@ -15,7 +15,8 @@
         "osm_type": "node",
         "name": "Pick me!!!",
         "opening_hours": "24/7",
-        "vending": "drinks;sweets;sex_toys;gifts"
+        "vending": "drinks;sweets;sex_toys;gifts",
+        "check_date": "2026-09-08"
       }
     },
     {
@@ -76,6 +77,36 @@
         "id": 13043041814,
         "osm_type": "node",
         "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9877021,
+          35.5102378
+        ]
+      },
+      "properties": {
+        "id": 13930817878,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2813548,
+          35.333217
+        ]
+      },
+      "properties": {
+        "id": 14184730156,
+        "osm_type": "node",
+        "vending": "food"
       }
     }
   ]

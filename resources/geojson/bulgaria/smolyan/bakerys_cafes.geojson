@@ -226,35 +226,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.1605851,
-          41.6506192
-        ]
-      },
-      "properties": {
-        "id": 4441664993,
-        "osm_type": "node",
-        "name": "Марсилия"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.1590832,
-          41.6440525
-        ]
-      },
-      "properties": {
-        "id": 4442908694,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.4267174,
           41.846092
         ]
@@ -300,15 +271,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.4006797,
-          41.7421342
+          24.4004968,
+          41.7421198
         ]
       },
       "properties": {
         "id": 5824861395,
         "osm_type": "node",
         "name": "Fornetti",
-        "brand": "Fornetti"
+        "brand": "Fornetti",
+        "takeaway": "only",
+        "outdoor_seating": "no"
       }
     },
     {
@@ -398,21 +371,6 @@
       "properties": {
         "id": 6721517056,
         "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.0913411,
-          41.3838707
-        ]
-      },
-      "properties": {
-        "id": 6742096397,
-        "osm_type": "node",
-        "name": "Закуски"
       }
     },
     {
@@ -682,7 +640,8 @@
       "properties": {
         "id": 11914953704,
         "osm_type": "node",
-        "name": "Мечта при Зотев"
+        "name": "Мечта при Зотев",
+        "check_date": "2026-09-06"
       }
     },
     {
@@ -722,6 +681,98 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.8477323,
+          41.4857998
+        ]
+      },
+      "properties": {
+        "id": 14040034397,
+        "osm_type": "node",
+        "name": "Милина"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8473105,
+          41.4862249
+        ]
+      },
+      "properties": {
+        "id": 14050038226,
+        "osm_type": "node",
+        "name": "Топли закуски"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.849373,
+          41.4908452
+        ]
+      },
+      "properties": {
+        "id": 14056094407,
+        "osm_type": "node",
+        "name": "Комплекс Дуда",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8476272,
+          41.4849443
+        ]
+      },
+      "properties": {
+        "id": 14062510211,
+        "osm_type": "node",
+        "name": "ВИЛТ",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8485423,
+          41.485896
+        ]
+      },
+      "properties": {
+        "id": 14079029028,
+        "osm_type": "node",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6921493,
+          41.5789477
+        ]
+      },
+      "properties": {
+        "id": 14182382596,
+        "osm_type": "node",
+        "check_date": "2022-05-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.0871433,
           41.3870724
         ]
@@ -751,8 +802,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.1312336,
-          41.4237616
+          25.1312524,
+          41.4237273
         ]
       },
       "properties": {
@@ -765,8 +816,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.1314871,
-          41.423749
+          25.1315155,
+          41.4237223
         ]
       },
       "properties": {
@@ -779,13 +830,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.400787,
-          41.7421781
+          24.1589896,
+          41.6440599
         ]
       },
       "properties": {
-        "id": 615614686,
-        "osm_type": "way"
+        "id": 1314031973,
+        "osm_type": "way",
+        "name": "Menar"
       }
     },
     {
@@ -793,14 +845,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.6922435,
-          41.5789389
+          24.1606051,
+          41.6506418
         ]
       },
       "properties": {
-        "id": 1064545308,
+        "id": 1557328863,
         "osm_type": "way",
-        "name": "Кафе, алкохол, цигари, захарни изделия, ядки и др."
+        "name": "Марсилия"
       }
     }
   ]

@@ -187,6 +187,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.8847072,
+          44.8653845
+        ]
+      },
+      "properties": {
+        "id": 6934809935,
+        "osm_type": "node",
+        "name": "Noodle Pack",
+        "brand": "Noodle Pack",
+        "brand:wikidata": "Q141806816",
+        "cuisine": "noodle",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.8844438,
           44.865254
         ]
@@ -262,6 +281,9 @@
       "properties": {
         "id": 7899581087,
         "osm_type": "node",
+        "name": "Lucky",
+        "opening_hours": "Mo-Fr 08:00-19:00; Sa-Su 09:00-18:00",
+        "phone": "+40757144842",
         "chain": "unknown"
       }
     },
@@ -270,8 +292,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.8733322,
-          44.856343
+          24.8734291,
+          44.8563848
         ]
       },
       "properties": {
@@ -316,6 +338,23 @@
         "id": 9810257109,
         "osm_type": "node",
         "name": "Burgărie Drive In",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9386128,
+          44.956994
+        ]
+      },
+      "properties": {
+        "id": 9919589228,
+        "osm_type": "node",
+        "name": "Dino Good Food Shop",
+        "cuisine": "burger",
         "chain": "unknown"
       }
     },
@@ -381,9 +420,12 @@
         "id": 11559429485,
         "osm_type": "node",
         "name": "Spartan",
+        "brand": "Spartan",
         "opening_hours": "Mo-Su 09:30-21:30",
         "phone": "+40 753 818 887",
         "website": "https://spartan.ro",
+        "brand:wikidata": "Q25467338",
+        "cuisine": "greek",
         "chain": "unknown"
       }
     },
@@ -495,10 +537,12 @@
         "id": 11830875117,
         "osm_type": "node",
         "name": "Spartan",
+        "brand": "Spartan",
         "opening_hours": "Mo-Su 10:00-22:00",
         "phone": "+40 755 269 447",
         "website": "https://spartan.ro",
-        "cuisine": "kebab",
+        "brand:wikidata": "Q25467338",
+        "cuisine": "greek",
         "chain": "unknown"
       }
     },
@@ -515,6 +559,8 @@
         "id": 11830875118,
         "osm_type": "node",
         "name": "Fryday",
+        "brand": "Fryday",
+        "brand:wikidata": "Q141807354",
         "cuisine": "burger",
         "chain": "unknown"
       }
@@ -532,6 +578,9 @@
         "id": 11830875119,
         "osm_type": "node",
         "name": "Cartofisserie",
+        "brand": "Cartofisserie",
+        "brand:wikidata": "Q141806783",
+        "cuisine": "fries",
         "chain": "unknown"
       }
     },
@@ -733,9 +782,12 @@
         "id": 13121015885,
         "osm_type": "node",
         "name": "Spartan",
+        "brand": "Spartan",
         "opening_hours": "Mo-Su 10:00-22:00",
         "phone": "+40 746 710 624",
         "website": "https://spartan.ro",
+        "brand:wikidata": "Q25467338",
+        "cuisine": "greek",
         "chain": "unknown"
       }
     },
@@ -760,6 +812,172 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.0473584,
+          45.2746947
+        ]
+      },
+      "properties": {
+        "id": 13820918811,
+        "osm_type": "node",
+        "name": "Ador Kebab",
+        "opening_hours": "Mo-Sa 09:00-22:00; Su 14:00-20:00",
+        "phone": "+40753617890",
+        "website": "https://www.adorkebab.ro/",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0464736,
+          45.2730297
+        ]
+      },
+      "properties": {
+        "id": 13820918813,
+        "osm_type": "node",
+        "name": "Babai Doner",
+        "phone": "+40792253388",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0432766,
+          45.2679076
+        ]
+      },
+      "properties": {
+        "id": 13822397494,
+        "osm_type": "node",
+        "name": "Crispy Food",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "phone": "+40772274779",
+        "website": "https://crispyfood.ro/",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.2286609,
+          44.7005882
+        ]
+      },
+      "properties": {
+        "id": 13855450304,
+        "osm_type": "node",
+        "name": "Fresh Corner",
+        "opening_hours": "24/7",
+        "check_date": "2026-05-23",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0470472,
+          45.2743344
+        ]
+      },
+      "properties": {
+        "id": 13861037595,
+        "osm_type": "node",
+        "name": "Good Urban Food",
+        "opening_hours": "Mo-Fr 08:00-22:00; Sa-Su 10:00-19:00",
+        "phone": "+40745431110",
+        "cuisine": "kebab;chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9351105,
+          44.9555827
+        ]
+      },
+      "properties": {
+        "id": 13894067399,
+        "osm_type": "node",
+        "name": "Street Food Sicilia",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0485913,
+          45.2867053
+        ]
+      },
+      "properties": {
+        "id": 13921353006,
+        "osm_type": "node",
+        "name": "Fast Food Elisei",
+        "opening_hours": "Mo-Fr 08:00-22:00; Sa 10:00-22:00",
+        "phone": "+40734932953",
+        "cuisine": "shawarma;burger;sandwich;kebab;chicken;fries",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0500812,
+          45.2891091
+        ]
+      },
+      "properties": {
+        "id": 13921353007,
+        "osm_type": "node",
+        "name": "King's Garden - EFE",
+        "phone": "+40743129766",
+        "cuisine": "shawarma;regional;chicken;fries;soup;grill",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.043459,
+          45.2694857
+        ]
+      },
+      "properties": {
+        "id": 13923693230,
+        "osm_type": "node",
+        "name": "OMNI Gyros",
+        "opening_hours": "Mo-Fr 10:00-00:00; Sa-Su 11:00-00:00",
+        "phone": "+40734685402",
+        "cuisine": "shawarma;gyros;kebab;burger",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.8229473,
           44.8907495
         ]
@@ -769,25 +987,6 @@
         "osm_type": "way",
         "name": "la Maroc",
         "cuisine": "american",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.8828521,
-          44.8679611
-        ]
-      },
-      "properties": {
-        "id": 491443272,
-        "osm_type": "way",
-        "name": "Subway",
-        "brand": "Subway",
-        "brand:wikidata": "Q244457",
-        "cuisine": "sandwich",
         "chain": "unknown"
       }
     },
@@ -822,11 +1021,12 @@
         "osm_type": "way",
         "name": "McDonald's",
         "brand": "McDonald's",
-        "opening_hours": "24/7",
+        "opening_hours": "07:00-24:00",
         "phone": "0372 934 917",
         "website": "https://www.mcdonalds.ro/",
         "brand:wikidata": "Q38076",
         "cuisine": "burger",
+        "check_date": "2026-05-20",
         "chain": "mcdonalds"
       }
     },
@@ -879,6 +1079,75 @@
         "id": 1454361774,
         "osm_type": "way",
         "name": "Grill la Moșu",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8508194,
+          44.8502949
+        ]
+      },
+      "properties": {
+        "id": 1547707649,
+        "osm_type": "way",
+        "name": "Gogoserie Trivale",
+        "opening_hours": "Mo-Fr 15:30-19:30",
+        "cuisine": "donut",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.850887,
+          44.8503213
+        ]
+      },
+      "properties": {
+        "id": 1547707650,
+        "osm_type": "way",
+        "name": "Shaorma House",
+        "cuisine": "shawarma;burger;kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8481187,
+          44.8492235
+        ]
+      },
+      "properties": {
+        "id": 1584581088,
+        "osm_type": "way",
+        "name": "Gogosarie",
+        "cuisine": "donut",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8480958,
+          44.8492981
+        ]
+      },
+      "properties": {
+        "id": 1584581089,
+        "osm_type": "way",
+        "name": "Aroma",
+        "cuisine": "hot_dog;bubble_tea;juice;pancake;toast",
         "chain": "unknown"
       }
     }

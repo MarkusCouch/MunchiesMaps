@@ -38,22 +38,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.3143926,
-          45.7509761
-        ]
-      },
-      "properties": {
-        "id": 4296086863,
-        "osm_type": "node",
-        "name": "Koča Kožlek",
-        "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.2310559,
           45.8404092
         ]
@@ -86,8 +70,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.0645505,
-          45.8332592
+          14.0645457,
+          45.8332687
         ]
       },
       "properties": {
@@ -134,8 +118,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.0638795,
-          45.8278154
+          14.0638852,
+          45.8278125
         ]
       },
       "properties": {
@@ -143,21 +127,6 @@
         "osm_type": "way",
         "name": "Cetinova koča",
         "shelter_type": "basic_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.1068118,
-          45.5343841
-        ]
-      },
-      "properties": {
-        "id": 1251145103,
-        "osm_type": "way",
-        "name": "Lovska koča"
       }
     },
     {

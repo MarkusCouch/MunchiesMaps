@@ -85,23 +85,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.2401785,
-          39.4071935
-        ]
-      },
-      "properties": {
-        "id": 2178497233,
-        "osm_type": "node",
-        "name": "Corner",
-        "cuisine": "grill;greek;kebab",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.9974855,
           39.1567437
         ]
@@ -261,7 +244,7 @@
       "properties": {
         "id": 2683709258,
         "osm_type": "node",
-        "name": "Τακα Τακα Μαμ",
+        "name": "Τάκα Τάκα Μαμ",
         "opening_hours": "Mo-Sa 10:00-22:00",
         "cuisine": "regional",
         "chain": "unknown"
@@ -421,13 +404,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.4003639,
-          39.2851057
+          20.4005279,
+          39.2850952
         ]
       },
       "properties": {
         "id": 4903635040,
         "osm_type": "node",
+        "name": "Giro Giro ολοι",
         "chain": "unknown"
       }
     },
@@ -812,7 +796,7 @@
         "id": 6631694429,
         "osm_type": "node",
         "name": "Fistaria",
-        "phone": "26820 27896",
+        "phone": "+30 2682 027896",
         "chain": "unknown"
       }
     },
@@ -862,7 +846,7 @@
         "id": 9725131483,
         "osm_type": "node",
         "name": "Γυροτεχνήματα",
-        "phone": "2651 031114",
+        "phone": "+30 2651 031114",
         "chain": "unknown"
       }
     },
@@ -981,7 +965,7 @@
         "id": 9808574056,
         "osm_type": "node",
         "name": "Pizza Factory",
-        "phone": "2651300516",
+        "phone": "+30 2651 300516",
         "cuisine": "pizza",
         "chain": "unknown"
       }
@@ -1439,6 +1423,131 @@
       "properties": {
         "id": 13163341003,
         "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0839874,
+          39.1019036
+        ]
+      },
+      "properties": {
+        "id": 14031058902,
+        "osm_type": "node",
+        "name": "Το Πέτρινο",
+        "opening_hours": "Mo-Sa 09:00-12:00",
+        "cuisine": "coffee_shop;crepe;sandwich",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0214815,
+          39.0710135
+        ]
+      },
+      "properties": {
+        "id": 14031059402,
+        "osm_type": "node",
+        "name": "Ψητοπωλείο Mr.Food",
+        "opening_hours": "Mo-Su 18:00-23:30",
+        "phone": "+30 2681 087772",
+        "cuisine": "friture;greek;grill",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9814376,
+          39.1558456
+        ]
+      },
+      "properties": {
+        "id": 14031059505,
+        "osm_type": "node",
+        "name": "Μαγεύματα",
+        "opening_hours": "Mo-Su 17:00-13:00",
+        "phone": "+30 2681 078620",
+        "cuisine": "grill",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9814342,
+          39.1557459
+        ]
+      },
+      "properties": {
+        "id": 14031060101,
+        "osm_type": "node",
+        "name": "La Casa Di Café",
+        "opening_hours": "Su-Th 07:00-03:00; Fr-Sa 00:00-24:00",
+        "phone": "+30 2681 303004",
+        "cuisine": "coffee_shop;crepe;sandwich",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9852825,
+          39.1617298
+        ]
+      },
+      "properties": {
+        "id": 14148176893,
+        "osm_type": "node",
+        "name": "Κρεπερί Βανάκι",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9862477,
+          39.161226
+        ]
+      },
+      "properties": {
+        "id": 14148176894,
+        "osm_type": "node",
+        "name": "Parrot Κρέπες",
+        "phone": "+30 26810 24241",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0215137,
+          39.0710218
+        ]
+      },
+      "properties": {
+        "id": 14265674001,
+        "osm_type": "node",
+        "name": "Mr. Food",
+        "opening_hours": "Mo-Su 17:30-23:00",
         "chain": "unknown"
       }
     },

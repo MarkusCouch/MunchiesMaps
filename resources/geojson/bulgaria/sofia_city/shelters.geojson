@@ -293,7 +293,8 @@
       "properties": {
         "id": 426994826,
         "osm_type": "way",
-        "shelter_type": "basic_hut"
+        "shelter_type": "basic_hut",
+        "bench": "yes"
       }
     },
     {
@@ -431,6 +432,21 @@
         "id": 1336952411,
         "osm_type": "way",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2892202,
+          42.6716416
+        ]
+      },
+      "properties": {
+        "id": 1548812862,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
       }
     }
   ]

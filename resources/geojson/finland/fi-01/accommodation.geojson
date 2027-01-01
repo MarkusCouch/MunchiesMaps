@@ -64,7 +64,8 @@
         "id": 563298998,
         "osm_type": "node",
         "name": "Park Alandia",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-03"
       }
     },
     {
@@ -80,7 +81,8 @@
         "id": 563298999,
         "osm_type": "node",
         "name": "Pommern",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-03"
       }
     },
     {
@@ -97,7 +99,8 @@
         "osm_type": "node",
         "name": "Arkipelag",
         "tourism": "hotel",
-        "website": "https://www.hotellarkipelag.ax/"
+        "website": "https://www.hotellarkipelag.ax/",
+        "check_date": "2026-09-30"
       }
     },
     {
@@ -235,23 +238,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.5101302,
-          60.0602034
-        ]
-      },
-      "properties": {
-        "id": 1326652387,
-        "osm_type": "node",
-        "name": "CC Camping",
-        "tourism": "camp_site",
-        "website": "https://www.aland.travel/foglo-en/accommodation/cc-camping.html"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.3959195,
           60.0341276
         ]
@@ -277,7 +263,7 @@
         "osm_type": "node",
         "name": "Strandnäs Hotell",
         "tourism": "hotel",
-        "phone": "+358 (0)18 21 511",
+        "phone": "+358 18 21511",
         "website": "http://www.strandnashotell.ax/"
       }
     },
@@ -433,25 +419,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.5900375,
-          60.1714696
-        ]
-      },
-      "properties": {
-        "id": 2951404189,
-        "osm_type": "node",
-        "name": "Söderhagen Camping",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "phone": "+358 18 38596",
-        "website": "https://soderhagen.ax/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.6010292,
           60.2838234
         ]
@@ -478,23 +445,6 @@
         "id": 4255016910,
         "osm_type": "node",
         "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.0450395,
-          60.4246115
-        ]
-      },
-      "properties": {
-        "id": 4369536592,
-        "osm_type": "node",
-        "name": "Brändö Stugby",
-        "tourism": "camp_site",
-        "phone": "+3581856221"
       }
     },
     {
@@ -770,21 +720,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.8431094,
-          60.3849979
-        ]
-      },
-      "properties": {
-        "id": 9887370249,
-        "osm_type": "node",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.5583834,
           60.2234883
         ]
@@ -849,24 +784,6 @@
         "name": "Amalia Cafe & Logi",
         "tourism": "hotel",
         "website": "https://www.amalias.net/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          20.3870074,
-          60.0286932
-        ]
-      },
-      "properties": {
-        "id": 11876145886,
-        "osm_type": "node",
-        "name": "Carlsro Badhotell",
-        "tourism": "hotel",
-        "phone": "+358 40 839 8111",
-        "website": "https://www.carlsro.com/"
       }
     },
     {
@@ -1073,6 +990,42 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.6812792,
+          60.1105503
+        ]
+      },
+      "properties": {
+        "id": 14240588389,
+        "osm_type": "node",
+        "name": "B&B Hotel",
+        "tourism": "hotel",
+        "phone": "+358 40 589 8283",
+        "website": "https://www.strandhuggetbnb.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3869849,
+          60.0286671
+        ]
+      },
+      "properties": {
+        "id": 14456996722,
+        "osm_type": "node",
+        "name": "Carlsro Gästhem",
+        "tourism": "guest_house",
+        "phone": "+358  45 75300991",
+        "website": "https://www.facebook.com/p/Carlsro-G%C3%A4sthem-61591579152688/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.9150592,
           60.4209748
         ]
@@ -1117,7 +1070,8 @@
         "osm_type": "way",
         "name": "Söderö stugby",
         "tourism": "chalet",
-        "website": "www.sodero.ax"
+        "website": "www.sodero.ax",
+        "check_date": "2026-08-01"
       }
     },
     {
@@ -1168,10 +1122,10 @@
         "osm_type": "way",
         "name": "Savoy",
         "tourism": "hotel",
-        "opening_hours": "Mo-Su 00:00-24:00; 2024-10-27/2025-03-20 off; 2025-03-23/2025-04-24 Mo-Th off",
+        "opening_hours": "Mo-Su 00:00-24:00",
         "phone": "+358 18 15400",
         "website": "https://www.alandhotels.fi/sv/hotell-savoy",
-        "check_date": "2024-07-04"
+        "check_date": "2026-07-18"
       }
     },
     {
@@ -1204,7 +1158,7 @@
         "osm_type": "way",
         "name": "Cikada",
         "tourism": "hotel",
-        "phone": "+358 (0)18 16333",
+        "phone": "+358 18 16333",
         "website": "http://www.cikada.aland.fi",
         "check_date": "2024-09-14"
       }
@@ -1233,7 +1187,7 @@
         "type": "Point",
         "coordinates": [
           19.6911204,
-          60.1956755
+          60.1956792
         ]
       },
       "properties": {
@@ -1274,7 +1228,8 @@
         "id": 497012873,
         "osm_type": "way",
         "name": "Gästhem Kvarnberget",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-07-23"
       }
     },
     {
@@ -1316,8 +1271,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.5463595,
-          60.2352722
+          19.546413,
+          60.2352731
         ]
       },
       "properties": {
@@ -1332,8 +1287,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.5481222,
-          60.2335091
+          19.5476437,
+          60.2335003
         ]
       },
       "properties": {
@@ -1384,22 +1339,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.9823679,
-          60.4210279
-        ]
-      },
-      "properties": {
-        "id": 607408693,
-        "osm_type": "way",
-        "name": "Clobbsands Camping Bastuköp Stugor",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.9856291,
           60.1789766
         ]
@@ -1417,8 +1356,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.5450003,
-          60.2354117
+          19.5449768,
+          60.2354065
         ]
       },
       "properties": {
@@ -1432,8 +1371,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.5452961,
-          60.2354316
+          19.5452703,
+          60.235427
         ]
       },
       "properties": {
@@ -1447,13 +1386,104 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.5456206,
-          60.2354543
+          19.54559,
+          60.2354462
         ]
       },
       "properties": {
         "id": 636957001,
         "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6820918,
+          60.2180596
+        ]
+      },
+      "properties": {
+        "id": 637913341,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6801726,
+          60.2152246
+        ]
+      },
+      "properties": {
+        "id": 637913351,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6802304,
+          60.2146441
+        ]
+      },
+      "properties": {
+        "id": 637913353,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6802908,
+          60.2141383
+        ]
+      },
+      "properties": {
+        "id": 637913355,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6804146,
+          60.2135861
+        ]
+      },
+      "properties": {
+        "id": 637913357,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4809435,
+          60.2687119
+        ]
+      },
+      "properties": {
+        "id": 662228222,
+        "osm_type": "way",
+        "name": "Långöjen",
         "tourism": "chalet"
       }
     },
@@ -1507,7 +1537,8 @@
         "name": "Gröna uddens camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "website": "https://www.gronaudden.com"
+        "website": "https://www.gronaudden.com",
+        "check_date": "2025-08-17"
       }
     },
     {
@@ -1515,8 +1546,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.5960126,
-          60.1552861
+          19.5968036,
+          60.1555115
         ]
       },
       "properties": {
@@ -1585,8 +1616,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.540031,
-          60.2444775
+          19.5400698,
+          60.2444355
         ]
       },
       "properties": {
@@ -1645,6 +1676,96 @@
         "osm_type": "way",
         "name": "Björklidens Stugby",
         "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6405898,
+          60.2391682
+        ]
+      },
+      "properties": {
+        "id": 1237500891,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6398223,
+          60.2386463
+        ]
+      },
+      "properties": {
+        "id": 1237500893,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.641829,
+          60.2388676
+        ]
+      },
+      "properties": {
+        "id": 1237500894,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6411565,
+          60.2388993
+        ]
+      },
+      "properties": {
+        "id": 1237500895,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6413442,
+          60.2384724
+        ]
+      },
+      "properties": {
+        "id": 1237500896,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.642238,
+          60.2383364
+        ]
+      },
+      "properties": {
+        "id": 1237500897,
+        "osm_type": "way",
+        "tourism": "chalet"
       }
     },
     {
@@ -1818,6 +1939,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.6822419,
+          60.2162465
+        ]
+      },
+      "properties": {
+        "id": 1449323398,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6822347,
+          60.2166376
+        ]
+      },
+      "properties": {
+        "id": 1449323399,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.9058312,
           59.9202752
         ]
@@ -1841,7 +1992,7 @@
       "properties": {
         "id": 1479086831,
         "osm_type": "way",
-        "name": "Lillhop",
+        "name": "Brusta",
         "tourism": "chalet"
       }
     },
@@ -1850,8 +2001,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.6204113,
-          60.1928045
+          19.6218973,
+          60.1927935
         ]
       },
       "properties": {
@@ -1860,6 +2011,36 @@
         "name": "Notvikens Stugor & Camping",
         "tourism": "camp_site",
         "phone": "+358 18 38020"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5902619,
+          60.2251058
+        ]
+      },
+      "properties": {
+        "id": 1484174171,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5901126,
+          60.2248722
+        ]
+      },
+      "properties": {
+        "id": 1484174172,
+        "osm_type": "way",
+        "tourism": "chalet"
       }
     },
     {
@@ -1878,6 +2059,383 @@
         "tourism": "camp_site",
         "tents": "yes",
         "website": "https://puttescamping.ax/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9501005,
+          60.3268595
+        ]
+      },
+      "properties": {
+        "id": 1536225588,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9504062,
+          60.3272829
+        ]
+      },
+      "properties": {
+        "id": 1536225589,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9484547,
+          60.3260611
+        ]
+      },
+      "properties": {
+        "id": 1536225597,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.945583,
+          60.3287966
+        ]
+      },
+      "properties": {
+        "id": 1536566793,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9479237,
+          60.3288153
+        ]
+      },
+      "properties": {
+        "id": 1536566795,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9480525,
+          60.3292031
+        ]
+      },
+      "properties": {
+        "id": 1536566796,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9482068,
+          60.3296256
+        ]
+      },
+      "properties": {
+        "id": 1536566797,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7031712,
+          60.1775143
+        ]
+      },
+      "properties": {
+        "id": 1547337364,
+        "osm_type": "way",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5898759,
+          60.1651537
+        ]
+      },
+      "properties": {
+        "id": 1578727515,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5897985,
+          60.1645522
+        ]
+      },
+      "properties": {
+        "id": 1578727734,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5896256,
+          60.164271
+        ]
+      },
+      "properties": {
+        "id": 1578727752,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5901425,
+          60.1654307
+        ]
+      },
+      "properties": {
+        "id": 1578727915,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5899222,
+          60.164016
+        ]
+      },
+      "properties": {
+        "id": 1578727963,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5900039,
+          60.1648629
+        ]
+      },
+      "properties": {
+        "id": 1578728214,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5881498,
+          60.1703044
+        ]
+      },
+      "properties": {
+        "id": 1578728258,
+        "osm_type": "way",
+        "name": "Söderhagen Camping",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6014578,
+          60.2838081
+        ]
+      },
+      "properties": {
+        "id": 1582386126,
+        "osm_type": "way",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5997719,
+          60.2857438
+        ]
+      },
+      "properties": {
+        "id": 1582386127,
+        "osm_type": "way",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6227974,
+          60.1929435
+        ]
+      },
+      "properties": {
+        "id": 1590413505,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6227514,
+          60.1932041
+        ]
+      },
+      "properties": {
+        "id": 1590413517,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6225382,
+          60.1932872
+        ]
+      },
+      "properties": {
+        "id": 1590413522,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6227751,
+          60.1931139
+        ]
+      },
+      "properties": {
+        "id": 1590413534,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6226706,
+          60.1932614
+        ]
+      },
+      "properties": {
+        "id": 1590413566,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6228137,
+          60.1928528
+        ]
+      },
+      "properties": {
+        "id": 1590413581,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6227938,
+          60.1930371
+        ]
+      },
+      "properties": {
+        "id": 1590413593,
+        "osm_type": "way",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4742241,
+          60.270584
+        ]
+      },
+      "properties": {
+        "id": 1591308222,
+        "osm_type": "way",
+        "name": "Bergklint",
+        "tourism": "chalet"
       }
     }
   ]

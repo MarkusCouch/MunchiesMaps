@@ -1,4 +1,22 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.874713,
+          43.644069
+        ]
+      },
+      "properties": {
+        "id": 13923931385,
+        "osm_type": "node",
+        "name": "Милић",
+        "opening_hours": "24/7",
+        "vending": "milk"
+      }
+    }
+  ]
 }

@@ -68,6 +68,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.5859811,
+          43.1489216
+        ]
+      },
+      "properties": {
+        "id": 13983117683,
+        "osm_type": "node",
+        "name": "Youmart",
+        "opening_hours": "Mo-Su 09:00-17:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.58115,
           43.1547966
         ]
@@ -93,7 +109,8 @@
         "id": 617240267,
         "osm_type": "way",
         "name": "Roda",
-        "brand": "Roda"
+        "brand": "Roda",
+        "opening_hours": "Mo-Su 08:00-22:00"
       }
     },
     {
@@ -134,8 +151,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6003881,
-          43.1407698
+          22.6006379,
+          43.1405632
         ]
       },
       "properties": {

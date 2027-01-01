@@ -65,7 +65,7 @@
         "name": "Hotel del Oso",
         "tourism": "hotel",
         "phone": "+34 942 733 018",
-        "website": "http://www.hoteldeloso.es"
+        "website": "https://hoteldeloso.es/"
       }
     },
     {
@@ -176,8 +176,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.6816115,
-          43.1679867
+          -4.6815261,
+          43.1680134
         ]
       },
       "properties": {
@@ -309,15 +309,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.1066667,
-          43.3911667
+          -4.1068157,
+          43.3909995
         ]
       },
       "properties": {
         "id": 864007749,
         "osm_type": "node",
         "name": "Hotel Casa del Marques",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-25"
       }
     },
     {
@@ -325,14 +326,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.1068078,
-          43.3909882
+          -4.1071505,
+          43.3906905
         ]
       },
       "properties": {
         "id": 864007752,
         "osm_type": "node",
-        "name": "Posada Ansoria",
+        "name": "Posada Ansorena",
         "tourism": "hotel"
       }
     },
@@ -351,7 +352,8 @@
         "name": "Hotel Altamira",
         "tourism": "hotel",
         "contact:phone": "+34 942 81 80 25",
-        "website": "https://hotelaltamira.com/"
+        "website": "https://hotelaltamira.com/",
+        "check_date": "2026-07-25"
       }
     },
     {
@@ -766,15 +768,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.787051,
-          43.128504
+          -4.7870689,
+          43.1285081
         ]
       },
       "properties": {
         "id": 1393585651,
         "osm_type": "node",
         "name": "Nevandi",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-08-13"
       }
     },
     {
@@ -1038,22 +1041,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.9289204,
-          43.45986
-        ]
-      },
-      "properties": {
-        "id": 1676805667,
-        "osm_type": "node",
-        "name": "La Picota",
-        "tourism": "motel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.9293828,
           43.4626559
         ]
@@ -1215,7 +1202,7 @@
         "name": "Jardin Secreto",
         "tourism": "hostel",
         "phone": "+34 942070714",
-        "website": "http://www.jardinsecretosantander.com",
+        "website": "https://www.jardinsecretosantander.com/",
         "check_date": "2016-03-09"
       }
     },
@@ -1410,8 +1397,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.7875062,
-          43.1283299
+          -4.7875363,
+          43.1283152
         ]
       },
       "properties": {
@@ -1518,7 +1505,8 @@
         "osm_type": "node",
         "name": "Arha",
         "tourism": "hotel",
-        "website": "https://arhapotes.com/"
+        "website": "https://arhapotes.com/",
+        "check_date": "2026-06-09"
       }
     },
     {
@@ -1535,7 +1523,8 @@
         "osm_type": "node",
         "name": "Hostería La Antigua",
         "tourism": "guest_house",
-        "phone": "+34 649 71 81 82"
+        "phone": "+34 649 71 81 82",
+        "check_date": "2026-06-09"
       }
     },
     {
@@ -1702,7 +1691,7 @@
         "name": "Hotel Rural Sur de la Bahía",
         "tourism": "hotel",
         "phone": "+34 942501153",
-        "website": "http://www.surdelabahia.es"
+        "website": "https://www.surdelabahia.es/"
       }
     },
     {
@@ -1862,21 +1851,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.5605467,
-          43.469595
-        ]
-      },
-      "properties": {
-        "id": 2781081271,
-        "osm_type": "node",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -4.016203,
           43.147921
         ]
@@ -1952,7 +1926,7 @@
         "osm_type": "node",
         "name": "Albergue de peregrinos Clara Campoamor",
         "tourism": "hostel",
-        "phone": "+34 942583708"
+        "contact:phone": "+34 942 583 708"
       }
     },
     {
@@ -2259,26 +2233,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.70787,
-          43.1581283
-        ]
-      },
-      "properties": {
-        "id": 3045361102,
-        "osm_type": "node",
-        "name": "Casa Rural Las Cumbres II",
-        "tourism": "guest_house",
-        "phone": "+34 659201627",
-        "website": "http://lascumbrescasarural.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.7083487,
-          43.1582776
+          -4.7082814,
+          43.1582761
         ]
       },
       "properties": {
@@ -2337,8 +2293,8 @@
         "osm_type": "node",
         "name": "Viejo Lucas",
         "tourism": "hostel",
-        "phone": "+34 625483596",
-        "website": "https://albergueviejolucas.com/"
+        "contact:phone": "+34 625 483 596",
+        "contact:website": "https://albergueviejolucas.com/"
       }
     },
     {
@@ -2455,7 +2411,8 @@
         "id": 3667157536,
         "osm_type": "node",
         "name": "Posada Torre de la Quintana",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-08-06"
       }
     },
     {
@@ -2503,10 +2460,8 @@
       "properties": {
         "id": 3674103049,
         "osm_type": "node",
-        "name": "Albergue juvenil Gargantía",
-        "tourism": "hostel",
-        "phone": "+34 942 39 55 62",
-        "website": "https://reaj.com/albergues/juvenil-gargantia/"
+        "name": "Albergue juvenil Ruiloba",
+        "tourism": "hostel"
       }
     },
     {
@@ -2662,7 +2617,7 @@
         "osm_type": "node",
         "name": "Albergue de Peregrinos Santos Mártires",
         "tourism": "hostel",
-        "phone": "+34 942219747",
+        "contact:phone": "+34 942 21 97 47",
         "check_date": "2026-04-08"
       }
     },
@@ -2738,7 +2693,7 @@
         "tourism": "guest_house",
         "phone": "+34 942371100",
         "website": "https://www.estudiosaranzazu.com/",
-        "check_date": "2016-03-09"
+        "check_date": "2026-08-19"
       }
     },
     {
@@ -2885,7 +2840,7 @@
         "name": "Hostal San Fernando",
         "tourism": "hostel",
         "phone": "+34 942371984",
-        "website": "http://www.hostalsanfernando.es",
+        "website": "https://www.hostalsanfernando.es/",
         "check_date": "2016-03-09"
       }
     },
@@ -2903,8 +2858,8 @@
         "osm_type": "node",
         "name": "Hostel Santander",
         "tourism": "hostel",
-        "phone": "+34 942223986",
-        "website": "https://www.hostelsantander.es/",
+        "contact:phone": "+34 942 223 986",
+        "contact:website": "https://www.hostelsantander.es/",
         "check_date": "2026-02-21"
       }
     },
@@ -2942,7 +2897,7 @@
         "name": "Hotel Faranda Alisas Santander",
         "tourism": "hotel",
         "phone": "+34 942 13 61 42",
-        "check_date": "2024-05-11"
+        "check_date": "2026-07-22"
       }
     },
     {
@@ -2979,7 +2934,7 @@
         "name": "Hotel Mataleñas",
         "tourism": "hotel",
         "phone": "+34 942390348",
-        "website": "http://www.hotelmatalenas.com",
+        "website": "https://www.hotelmatalenas.com/",
         "check_date": "2025-10-19"
       }
     },
@@ -3147,7 +3102,7 @@
         "tourism": "hotel",
         "phone": "+34 942212950",
         "website": "https://www.plazapombo.com/",
-        "check_date": "2024-06-04"
+        "check_date": "2026-07-22"
       }
     },
     {
@@ -3306,7 +3261,8 @@
         "id": 4299663594,
         "osm_type": "node",
         "name": "Hostería Picos de Europa",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-08-06"
       }
     },
     {
@@ -3482,6 +3438,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.9619068,
+          43.3212692
+        ]
+      },
+      "properties": {
+        "id": 4769468984,
+        "osm_type": "node",
+        "name": "El Centro",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.9381995,
           43.4158485
         ]
@@ -3523,7 +3495,8 @@
         "id": 4847114758,
         "osm_type": "node",
         "name": "Albergue de Peregrinos Jesús Otero",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "contact:phone": "+34 942 840 198"
       }
     },
     {
@@ -3757,7 +3730,7 @@
         "name": "Hospedería El Puerto",
         "tourism": "hotel",
         "phone": "+34 942 650 160",
-        "website": "http://www.hospederiaelpuerto.com/"
+        "website": "https://www.hospederiaelpuerto.com/"
       }
     },
     {
@@ -3858,7 +3831,8 @@
         "name": "Casa Cayo",
         "tourism": "hotel",
         "phone": "+34 942 730 119",
-        "website": "https://casacayo.com"
+        "website": "https://casacayo.com",
+        "check_date": "2026-08-06"
       }
     },
     {
@@ -4000,15 +3974,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.2373773,
-          43.3046424
+          -4.2373542,
+          43.3046433
         ]
       },
       "properties": {
         "id": 5664309774,
         "osm_type": "node",
         "name": "Pensión Gades",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "phone": "+34 942701570",
+        "website": "http://www.pensiongades.com/"
       }
     },
     {
@@ -4091,7 +4067,7 @@
         "name": "Apartamentos Rurales Los Picos de Redo",
         "tourism": "chalet",
         "phone": "+34 942 73 31 26;+34 606 041 248",
-        "website": "http://www.lospicosderedo.com/"
+        "website": "https://www.lospicosderedo.com/"
       }
     },
     {
@@ -4163,22 +4139,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.3900251,
-          43.3916471
-        ]
-      },
-      "properties": {
-        "id": 5896326112,
-        "osm_type": "node",
-        "name": "Hotel Miramar",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -4.0658391,
           43.2527624
         ]
@@ -4219,7 +4179,8 @@
         "id": 6020238331,
         "osm_type": "node",
         "name": "Apartamentos La yosa de Arguebanes",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-08-19"
       }
     },
     {
@@ -4396,8 +4357,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.5227067,
-          43.4814096
+          -3.5223599,
+          43.481321
         ]
       },
       "properties": {
@@ -4477,7 +4438,8 @@
         "name": "La Magia del Camino",
         "tourism": "hostel",
         "phone": "+34942172571",
-        "website": "https://lamagiadelcamino.es"
+        "website": "https://lamagiadelcamino.es",
+        "check_date": "2026-06-18"
       }
     },
     {
@@ -5008,7 +4970,23 @@
         "id": 7653347709,
         "osm_type": "node",
         "name": "Posada de Seña",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-11-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.8161138,
+          43.4670952
+        ]
+      },
+      "properties": {
+        "id": 7679818882,
+        "osm_type": "node",
+        "tourism": "apartment"
       }
     },
     {
@@ -5092,7 +5070,7 @@
         "name": "El Balcón de la Lomba",
         "tourism": "chalet",
         "phone": "+34 626 26 32 49",
-        "website": "http://www.elbalcondelalomba.com/"
+        "website": "https://www.elbalcondelalomba.com/"
       }
     },
     {
@@ -5227,7 +5205,7 @@
         "id": 7877812081,
         "osm_type": "node",
         "name": "Posada de Fidel",
-        "tourism": "chalet",
+        "tourism": "hotel",
         "website": "https://posadadefidel.com/"
       }
     },
@@ -6081,7 +6059,7 @@
         "osm_type": "node",
         "name": "Albergue Público de Peregrinos de Santullán",
         "tourism": "hostel",
-        "phone": "+34 670 043 004"
+        "contact:phone": "+34 670 043 004"
       }
     },
     {
@@ -6629,7 +6607,10 @@
         "id": 9712431126,
         "osm_type": "node",
         "name": "Albergue El Convento",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "phone": "+34693816528",
+        "website": "https://albergueelconvento.com",
+        "check_date": "2026-06-18"
       }
     },
     {
@@ -6672,8 +6653,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.8031203,
-          43.4624653
+          -3.8034464,
+          43.4624293
         ]
       },
       "properties": {
@@ -6924,23 +6905,6 @@
         "name": "Apartamentos rurales Sobremazas",
         "tourism": "hostel",
         "phone": "+34 665 83 38 50"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.6383769,
-          43.0568039
-        ]
-      },
-      "properties": {
-        "id": 10277808017,
-        "osm_type": "node",
-        "name": "La Posada de Cucaya",
-        "tourism": "chalet",
-        "website": "https://laposadadecucayo.com/"
       }
     },
     {
@@ -7408,14 +7372,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.1320826,
-          42.9955611
+          -4.1320645,
+          42.9955118
         ]
       },
       "properties": {
         "id": 11240880439,
         "osm_type": "node",
-        "name": "El Golobar",
+        "name": "Hotel El Golobar",
         "tourism": "hotel",
         "website": "http://hotelelgolobar.com"
       }
@@ -7506,23 +7470,8 @@
         "osm_type": "node",
         "name": "Camping Csr Ruente",
         "tourism": "caravan_site",
+        "tents": "yes",
         "website": "https://areaspla.com/areas/ruente/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.2696049,
-          43.387866
-        ]
-      },
-      "properties": {
-        "id": 11646579004,
-        "osm_type": "node",
-        "name": "Área de autocaravanas Comillas-Ruiloba",
-        "tourism": "caravan_site"
       }
     },
     {
@@ -7570,10 +7519,10 @@
       "properties": {
         "id": 11843720453,
         "osm_type": "node",
-        "name": "Mirador de Enterrías",
-        "tourism": "chalet",
-        "phone": "+34 607530423",
-        "website": "https://www.miradordeenterrias.com/"
+        "name": "Miradores de Liébana",
+        "tourism": "hotel",
+        "phone": "+34 624026868",
+        "website": "https://miradoresdeliebana.com/"
       }
     },
     {
@@ -7605,7 +7554,8 @@
         "id": 11862550569,
         "osm_type": "node",
         "name": "Taberna de Treviso",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-08-19"
       }
     },
     {
@@ -7803,7 +7753,8 @@
         "id": 12045472171,
         "osm_type": "node",
         "name": "Apartamentos Mirador de Bareyo",
-        "tourism": "apartment"
+        "tourism": "apartment",
+        "check_date": "2026-08-08"
       }
     },
     {
@@ -8073,7 +8024,7 @@
         "osm_type": "node",
         "name": "Apartamentos Lares",
         "tourism": "apartment",
-        "phone": "+34656862224",
+        "phone": "+34 656862224",
         "website": "http://www.apartamentoslares.es/"
       }
     },
@@ -8542,7 +8493,8 @@
         "id": 13203625123,
         "osm_type": "node",
         "name": "El Sol",
-        "tourism": "apartment"
+        "tourism": "apartment",
+        "website": "https://apartamentosymas.com.es/apartamentos-el-sol/"
       }
     },
     {
@@ -8684,6 +8636,413 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.8010395,
+          43.4651367
+        ]
+      },
+      "properties": {
+        "id": 13896555499,
+        "osm_type": "node",
+        "name": "Central Suites Santander",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.3988768,
+          43.3912801
+        ]
+      },
+      "properties": {
+        "id": 13906446652,
+        "osm_type": "node",
+        "name": "Sanvi surf hostel",
+        "tourism": "hostel",
+        "phone": "+34697522808"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.8104,
+          43.4612735
+        ]
+      },
+      "properties": {
+        "id": 13949057901,
+        "osm_type": "node",
+        "name": "Isabel Rooms",
+        "tourism": "guest_house",
+        "phone": "+34668553281",
+        "check_date": "2026-06-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7093842,
+          43.1469234
+        ]
+      },
+      "properties": {
+        "id": 13980289502,
+        "osm_type": "node",
+        "name": "Casa Teresa",
+        "tourism": "apartment",
+        "phone": "+34 659 39 80 16",
+        "website": "https://www.mozello.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7102235,
+          43.1461009
+        ]
+      },
+      "properties": {
+        "id": 13982391701,
+        "osm_type": "node",
+        "name": "Apartamentos La Ventana de Mogrovejo",
+        "tourism": "apartment",
+        "phone": "+34 630 64 98 10",
+        "website": "http://laventanademogrovejo.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7096327,
+          43.145104
+        ]
+      },
+      "properties": {
+        "id": 13982475901,
+        "osm_type": "node",
+        "name": "Apartamentos Luarna",
+        "tourism": "apartment",
+        "phone": "+34 611 29 77 99",
+        "website": "http://apartamentosluarna.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5682027,
+          43.1213124
+        ]
+      },
+      "properties": {
+        "id": 14014082102,
+        "osm_type": "node",
+        "name": "Camping Liébana",
+        "tourism": "camp_site",
+        "phone": "+34 634 49 50 42",
+        "website": "https://www.campingliebana.es",
+        "check_date": "2026-07-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6125247,
+          43.4850873
+        ]
+      },
+      "properties": {
+        "id": 14071385001,
+        "osm_type": "node",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2107792,
+          43.3872614
+        ]
+      },
+      "properties": {
+        "id": 14082211918,
+        "osm_type": "node",
+        "name": "Área de Autocaravanas el Jardín de Cóbreces",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.6273134,
+          43.1535952
+        ]
+      },
+      "properties": {
+        "id": 14106940696,
+        "osm_type": "node",
+        "name": "Arha Apartamentos",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9597035,
+          43.3236403
+        ]
+      },
+      "properties": {
+        "id": 14108391101,
+        "osm_type": "node",
+        "name": "Posada Los Lienzos",
+        "tourism": "chalet",
+        "phone": "+34 667 06 67 58",
+        "website": "http://posadaloslienzos.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1697245,
+          43.3356031
+        ]
+      },
+      "properties": {
+        "id": 14109412855,
+        "osm_type": "node",
+        "name": "Hotel Boutique Palacio de Caranceja",
+        "tourism": "hotel",
+        "phone": "+34 722833136"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8327663,
+          43.180502
+        ]
+      },
+      "properties": {
+        "id": 14121221682,
+        "osm_type": "node",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8338236,
+          43.180137
+        ]
+      },
+      "properties": {
+        "id": 14121221683,
+        "osm_type": "node",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8355521,
+          43.1805438
+        ]
+      },
+      "properties": {
+        "id": 14121221684,
+        "osm_type": "node",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8336227,
+          43.1776021
+        ]
+      },
+      "properties": {
+        "id": 14121221686,
+        "osm_type": "node",
+        "tourism": "camp_site",
+        "tents": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.048544,
+          43.3495486
+        ]
+      },
+      "properties": {
+        "id": 14142750502,
+        "osm_type": "node",
+        "name": "Hostal Boutique Puerta del Sol",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0509723,
+          43.362747
+        ]
+      },
+      "properties": {
+        "id": 14184444957,
+        "osm_type": "node",
+        "name": "Albergue Óscar Freire",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.565285,
+          43.1798738
+        ]
+      },
+      "properties": {
+        "id": 14188767915,
+        "osm_type": "node",
+        "name": "Cabaña Los Tejos",
+        "tourism": "chalet",
+        "phone": "+34 655130715"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5653455,
+          43.1801031
+        ]
+      },
+      "properties": {
+        "id": 14188767916,
+        "osm_type": "node",
+        "name": "Casa Rural El Puente",
+        "tourism": "chalet",
+        "phone": "+34 619530572"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4402504,
+          43.2940016
+        ]
+      },
+      "properties": {
+        "id": 14249452302,
+        "osm_type": "node",
+        "name": "Apartamentos Baolafuente",
+        "tourism": "apartment",
+        "phone": "+34 6 8010 4343",
+        "website": "http://apartamentosbaolafuente.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4402504,
+          43.2940016
+        ]
+      },
+      "properties": {
+        "id": 14249570201,
+        "osm_type": "node",
+        "name": "Apartamentos Baolafuente",
+        "tourism": "apartment",
+        "phone": "+34 6 8010 4343"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.6008706,
+          43.1720994
+        ]
+      },
+      "properties": {
+        "id": 14306200052,
+        "osm_type": "node",
+        "name": "La Fragua Rural",
+        "tourism": "apartment",
+        "phone": "+34 659923312",
+        "website": "https://lafraguarural.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5683879,
+          43.0870846
+        ]
+      },
+      "properties": {
+        "id": 14505706616,
+        "osm_type": "node",
+        "name": "Casa Fidela",
+        "tourism": "hotel",
+        "phone": "+34 942 73 50 84",
+        "website": "https://casafidela.es/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.7350449,
           43.380318
         ]
@@ -8764,6 +9123,24 @@
         "osm_type": "way",
         "name": "Hotel Los Infantes",
         "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1080507,
+          43.3903056
+        ]
+      },
+      "properties": {
+        "id": 39380226,
+        "osm_type": "way",
+        "name": "Parador de Santillana Altamira",
+        "tourism": "hotel",
+        "contact:phone": "+34 942 028 028",
+        "website": "https://paradores.es/es/parador-de-santillana-del-mar"
       }
     },
     {
@@ -9047,7 +9424,7 @@
         "type": "Point",
         "coordinates": [
           -3.576446,
-          43.4976983
+          43.4974305
         ]
       },
       "properties": {
@@ -9055,6 +9432,7 @@
         "osm_type": "way",
         "name": "Camping Punta Marina",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+34 942 679349",
         "website": "https://www.campingpuntamarina.com/"
       }
@@ -9315,8 +9693,10 @@
       "properties": {
         "id": 140228403,
         "osm_type": "way",
-        "name": "Camping de Santillana",
-        "tourism": "camp_site"
+        "name": "Camping Santillana",
+        "tourism": "camp_site",
+        "phone": "+34 942 818 250",
+        "website": "https://www.campingsantillana.com/"
       }
     },
     {
@@ -9489,7 +9869,7 @@
         "name": "Posada El Solar",
         "tourism": "chalet",
         "phone": "+34 942505292",
-        "website": "http://www.posadaelsolar.es",
+        "website": "https://www.posadaelsolar.es/",
         "check_date": "2024-08-15"
       }
     },
@@ -9524,7 +9904,7 @@
         "name": "La Posada de Somo",
         "tourism": "hotel",
         "phone": "+34 942510292",
-        "website": "http://www.laposadadesomo.com"
+        "website": "https://www.laposadadesomo.com/"
       }
     },
     {
@@ -10189,7 +10569,7 @@
         "name": "Bungalows Costa San Juan",
         "tourism": "camp_site",
         "phone": "+34 942 579 580",
-        "website": "http://www.hotelcostasanjuan.com/"
+        "website": "https://www.hotelcostasanjuan.com/"
       }
     },
     {
@@ -10224,7 +10604,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+34 942504106",
-        "website": "https://www.campingloredo.com/"
+        "website": "https://www.campingderbymola.com/"
       }
     },
     {
@@ -10313,7 +10693,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+34 654 463 133",
-        "website": "http://www.campingramales.com"
+        "website": "https://www.campingramales.com/"
       }
     },
     {
@@ -10375,8 +10755,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.3333573,
-          43.3849681
+          -4.3334039,
+          43.384973
         ]
       },
       "properties": {
@@ -10443,15 +10823,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.447691,
-          43.413681
+          -3.4476904,
+          43.4136881
         ]
       },
       "properties": {
         "id": 230881053,
         "osm_type": "way",
         "name": "Camping Laredo",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "no"
       }
     },
     {
@@ -10823,7 +11204,8 @@
         "id": 276187376,
         "osm_type": "way",
         "name": "Posada el mirador",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-05-23"
       }
     },
     {
@@ -10916,6 +11298,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.7078707,
+          43.1581387
+        ]
+      },
+      "properties": {
+        "id": 300445649,
+        "osm_type": "way",
+        "name": "Casa Rural Las Cumbres II",
+        "tourism": "guest_house",
+        "phone": "+34 659201627",
+        "website": "http://lascumbrescasarural.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.6523724,
           43.1513193
         ]
@@ -10925,7 +11325,8 @@
         "osm_type": "way",
         "name": "Albergue Diocesano de Santo Toribio de Liébana",
         "tourism": "hostel",
-        "phone": "+34 696 313 733"
+        "phone": "+34 696 313 733",
+        "check_date": "2026-08-02"
       }
     },
     {
@@ -10943,7 +11344,26 @@
         "name": "Parador Nacional de Fuente Dé",
         "tourism": "hotel",
         "phone": "+34942736651",
-        "website": "http://www.parador.es"
+        "website": "http://www.parador.es",
+        "check_date": "2026-08-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6661461,
+          43.321569
+        ]
+      },
+      "properties": {
+        "id": 310695830,
+        "osm_type": "way",
+        "name": "Casa Rural El Salvijo",
+        "tourism": "chalet",
+        "phone": "+34 602 424 632",
+        "website": "https://elsalvijo.com/"
       }
     },
     {
@@ -11002,8 +11422,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.8113805,
-          43.1409871
+          -4.8114589,
+          43.1405051
         ]
       },
       "properties": {
@@ -11468,7 +11888,8 @@
         "id": 414757921,
         "osm_type": "way",
         "name": "Hospedaje Verdemar",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-07-13"
       }
     },
     {
@@ -12444,7 +12865,7 @@
       "properties": {
         "id": 571430423,
         "osm_type": "way",
-        "name": "Hotel Rubio",
+        "name": "Apartamentos Arenas Suites Potes",
         "tourism": "hotel"
       }
     },
@@ -12513,7 +12934,8 @@
         "osm_type": "way",
         "name": "Posada Rural Rosalía",
         "tourism": "guest_house",
-        "phone": "+34942862121"
+        "phone": "+34942862121",
+        "check_date": "2026-07-03"
       }
     },
     {
@@ -12817,7 +13239,8 @@
         "id": 675195196,
         "osm_type": "way",
         "name": "Apartamentos La Casa del Maestro",
-        "tourism": "apartment"
+        "tourism": "apartment",
+        "phone": "+34 606245574"
       }
     },
     {
@@ -13083,8 +13506,10 @@
       "properties": {
         "id": 684798484,
         "osm_type": "way",
-        "name": "Hotel Liber & Spa",
+        "name": "Hotel Liber  Spa",
         "tourism": "hotel",
+        "phone": "+34 942 63 14 61",
+        "website": "https://granhotelliberspa.es/",
         "check_date": "2025-06-14"
       }
     },
@@ -13239,7 +13664,8 @@
         "id": 704458804,
         "osm_type": "way",
         "name": "Albergue de peregrinos Saturnino Candina",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "contact:phone": "+34 682 074 723"
       }
     },
     {
@@ -13403,8 +13829,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.9626805,
-          43.3218961
+          -3.962681,
+          43.321897
         ]
       },
       "properties": {
@@ -13581,7 +14007,7 @@
         "tourism": "hotel",
         "phone": "+34 942319900",
         "website": "http://www.nh-hotels.es",
-        "check_date": "2016-03-09"
+        "check_date": "2026-05-31"
       }
     },
     {
@@ -13756,7 +14182,8 @@
         "id": 802927351,
         "osm_type": "way",
         "name": "Santemar",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-08-10"
       }
     },
     {
@@ -13815,8 +14242,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.4997117,
-          43.3747779
+          -4.4997132,
+          43.3748034
         ]
       },
       "properties": {
@@ -13859,7 +14286,8 @@
         "name": "Hotel Arillo",
         "tourism": "hotel",
         "phone": "+34 942 630 080",
-        "website": "https://www.hotelarillo.com/"
+        "website": "https://www.hotelarillo.com/",
+        "check_date": "2026-07-12"
       }
     },
     {
@@ -13877,7 +14305,7 @@
         "name": "Hotel Las Olas",
         "tourism": "hotel",
         "website": "https://www.hotellasolas.com",
-        "check_date": "2025-07-21"
+        "check_date": "2026-07-12"
       }
     },
     {
@@ -13986,7 +14414,8 @@
         "name": "Hotel Alfar",
         "tourism": "hotel",
         "phone": "+34 942 67 93 48;+34 942 67 93 60",
-        "contact:website": "http://alfarhotel.com/hotel.php"
+        "contact:website": "http://alfarhotel.com/hotel.php",
+        "check_date": "2026-07-20"
       }
     },
     {
@@ -14003,7 +14432,8 @@
         "osm_type": "way",
         "name": "Apartamentos De la Hoz",
         "tourism": "apartment",
-        "website": "https://apartamentosdelahoz.com/"
+        "website": "https://apartamentosdelahoz.com/",
+        "check_date": "2026-07-22"
       }
     },
     {
@@ -14021,7 +14451,8 @@
         "name": "Hotel Pelayo Isla",
         "tourism": "hotel",
         "contact:phone": "+34 942 67 96 01",
-        "contact:website": "http://www.hotelpelayoisla.com"
+        "contact:website": "http://www.hotelpelayoisla.com",
+        "check_date": "2026-07-22"
       }
     },
     {
@@ -14037,7 +14468,8 @@
         "id": 829905901,
         "osm_type": "way",
         "name": "Hotel La Huerta",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-22"
       }
     },
     {
@@ -14055,7 +14487,8 @@
         "name": "Hotel Astuy",
         "tourism": "hotel",
         "phone": "+34 942 67 95 40",
-        "website": "https://www.hotel-astuy.es/"
+        "website": "https://www.hotel-astuy.es/",
+        "check_date": "2026-07-22"
       }
     },
     {
@@ -14072,7 +14505,8 @@
         "osm_type": "way",
         "name": "Hotel Astuy",
         "tourism": "apartment",
-        "website": "https://www.hotel-astuy.es/"
+        "website": "https://www.hotel-astuy.es/",
+        "check_date": "2026-07-22"
       }
     },
     {
@@ -14080,8 +14514,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.7870923,
-          43.4732774
+          -3.7870843,
+          43.4732762
         ]
       },
       "properties": {
@@ -14126,7 +14560,8 @@
         "name": "Hostal La Flor de Quejo",
         "tourism": "hotel",
         "contact:phone": "+34 942 67 95 82",
-        "contact:website": "http://laflordequejo.com"
+        "contact:website": "http://laflordequejo.com",
+        "check_date": "2026-07-20"
       }
     },
     {
@@ -14144,7 +14579,8 @@
         "name": "Hotel Estrella del Norte",
         "tourism": "hotel",
         "phone": "+34 942 65 99 70;+34 951 20 44 31",
-        "contact:website": "http://www.estrelladelnorte.es/"
+        "contact:website": "http://www.estrelladelnorte.es/",
+        "check_date": "2026-07-20"
       }
     },
     {
@@ -14248,7 +14684,7 @@
       "properties": {
         "id": 837959394,
         "osm_type": "way",
-        "name": "Hotel Nuevo Benimar",
+        "name": "Hotel Benimar",
         "tourism": "hotel"
       }
     },
@@ -14461,7 +14897,8 @@
         "name": "Posada Rural El Hoyal",
         "tourism": "chalet",
         "phone": "+34 942 735 139",
-        "website": "https://www.elhoyal.com/"
+        "website": "https://www.elhoyal.com/",
+        "check_date": "2026-06-09"
       }
     },
     {
@@ -14608,8 +15045,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.2269752,
-          43.3221599
+          -4.2269613,
+          43.3220779
         ]
       },
       "properties": {
@@ -14633,7 +15070,8 @@
         "id": 946971222,
         "osm_type": "way",
         "name": "Hospedaje El Marinero",
-        "tourism": "guest_house"
+        "tourism": "guest_house",
+        "check_date": "2026-07-20"
       }
     },
     {
@@ -14681,7 +15119,8 @@
         "id": 947215775,
         "osm_type": "way",
         "name": "Los Arces de Isla Hotel/Apartamentos",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-07-23"
       }
     },
     {
@@ -14746,8 +15185,8 @@
         "osm_type": "way",
         "name": "Albergue de Cóbreces",
         "tourism": "hostel",
-        "phone": "+34 912 44 69 99",
-        "website": "https://alberguedecobreces.com/"
+        "contact:phone": "+34 912 446 999",
+        "contact:website": "https://alberguedecobreces.com/"
       }
     },
     {
@@ -14958,7 +15397,7 @@
         "name": "Hotel Costa San Juan",
         "tourism": "hotel",
         "phone": "+34 942 579 580",
-        "website": "http://www.hotelcostasanjuan.com/",
+        "website": "https://www.hotelcostasanjuan.com/",
         "check_date": "2025-02-15"
       }
     },
@@ -15296,7 +15735,7 @@
       "properties": {
         "id": 1082826657,
         "osm_type": "way",
-        "name": "ibis Styles Santander",
+        "name": "Ibis Styles",
         "tourism": "hotel",
         "phone": "+34 942945050",
         "website": "https://all.accor.com/hotel/C3X5/index.es.shtml"
@@ -15359,14 +15798,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.4644918,
-          43.1641248
+          -3.464492,
+          43.1641252
         ]
       },
       "properties": {
         "id": 1102394408,
         "osm_type": "way",
-        "name": "La cabaña de Maraí",
+        "name": "La Cabaña de Maraí",
         "tourism": "chalet"
       }
     },
@@ -15705,22 +16144,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.9495674,
-          43.4247406
-        ]
-      },
-      "properties": {
-        "id": 1211324609,
-        "osm_type": "way",
-        "name": "Aparthotel Playas de Liencres",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -4.0434498,
           43.430456
         ]
@@ -15737,8 +16160,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.9805069,
-          43.3187027
+          -3.9805075,
+          43.318703
         ]
       },
       "properties": {
@@ -15906,6 +16329,7 @@
         "name": "Autocaravanas Potes",
         "tourism": "caravan_site",
         "opening_hours": "24/7",
+        "tents": "no",
         "phone": "+34609919515",
         "website": "https://www.areaautocaravanaspotes.com/"
       }
@@ -15940,7 +16364,7 @@
       "properties": {
         "id": 1286825856,
         "osm_type": "way",
-        "name": "Cabaña deLedantes",
+        "name": "Cabaña de Ledantes",
         "tourism": "alpine_hut"
       }
     },
@@ -16028,7 +16452,8 @@
         "name": "Hotel Isabel",
         "tourism": "hotel",
         "phone": "+34 942679597",
-        "website": "http://www.isabelhotel.com"
+        "website": "http://www.isabelhotel.com",
+        "check_date": "2026-07-20"
       }
     },
     {
@@ -16233,7 +16658,7 @@
         "osm_type": "way",
         "name": "Posada de Ajo",
         "tourism": "chalet",
-        "website": "http://www.laposadadeajo.com/"
+        "website": "https://www.laposadadeajo.com/"
       }
     },
     {
@@ -16784,15 +17209,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.6301598,
-          43.1533538
+          -4.6302044,
+          43.1533528
         ]
       },
       "properties": {
         "id": 1423496986,
         "osm_type": "way",
         "name": "Vanventure Camper Park",
-        "tourism": "camp_site",
+        "tourism": "caravan_site",
+        "opening_hours": "24/7",
         "tents": "no",
         "phone": "+34 623545426",
         "website": "https://vanventurecamperpark.com"
@@ -16914,6 +17340,206 @@
         "id": 1501451461,
         "osm_type": "way",
         "name": "Hostal Isla Playa",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9495827,
+          43.4247858
+        ]
+      },
+      "properties": {
+        "id": 1539570015,
+        "osm_type": "way",
+        "name": "Aparthotel Playas de Liencres",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.292527,
+          43.3603565
+        ]
+      },
+      "properties": {
+        "id": 1540973187,
+        "osm_type": "way",
+        "name": "Posada Torre del Milano",
+        "tourism": "chalet",
+        "phone": "+34615074975",
+        "website": "https://www.torredelmilano.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.303447,
+          43.3785515
+        ]
+      },
+      "properties": {
+        "id": 1540978359,
+        "osm_type": "way",
+        "name": "Finca María Luisa",
+        "tourism": "hostel",
+        "phone": "+34667003888"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.305237,
+          43.3737325
+        ]
+      },
+      "properties": {
+        "id": 1540978375,
+        "osm_type": "way",
+        "name": "Hotel La Casería de la Mar",
+        "tourism": "hotel",
+        "phone": "+34 696044048;+34 646245863",
+        "website": "https://www.caseriadelamar.es/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1035824,
+          43.3508993
+        ]
+      },
+      "properties": {
+        "id": 1548644157,
+        "osm_type": "way",
+        "name": "Posada La Cotia",
+        "tourism": "guest_house",
+        "phone": "+34 942 838 341",
+        "website": "https://www.posadalacotia.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2350531,
+          43.387141
+        ]
+      },
+      "properties": {
+        "id": 1550103826,
+        "osm_type": "way",
+        "name": "Castro Park - Parking de autocaravanas",
+        "tourism": "caravan_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5333463,
+          43.4890719
+        ]
+      },
+      "properties": {
+        "id": 1550602648,
+        "osm_type": "way",
+        "name": "Hotel Los Juncos",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5336375,
+          43.4892136
+        ]
+      },
+      "properties": {
+        "id": 1550602649,
+        "osm_type": "way",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.6383554,
+          43.0568547
+        ]
+      },
+      "properties": {
+        "id": 1552091345,
+        "osm_type": "way",
+        "name": "La Posada de Cucaya",
+        "tourism": "chalet",
+        "website": "https://laposadadecucayo.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2701461,
+          43.387748
+        ]
+      },
+      "properties": {
+        "id": 1559060495,
+        "osm_type": "way",
+        "name": "Área de autocaravanas Comillas-Ruiloba",
+        "tourism": "caravan_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9351833,
+          43.3114445
+        ]
+      },
+      "properties": {
+        "id": 1560794285,
+        "osm_type": "way",
+        "name": "Área de autocaravanas de Castañeda",
+        "tourism": "caravan_site",
+        "tents": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7808455,
+          43.4713024
+        ]
+      },
+      "properties": {
+        "id": 1578541169,
+        "osm_type": "way",
         "tourism": "hotel"
       }
     },

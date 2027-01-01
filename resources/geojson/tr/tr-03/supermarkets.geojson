@@ -668,7 +668,24 @@
       "properties": {
         "id": 253063446,
         "osm_type": "way",
-        "name": "CarrefourSA"
+        "name": "CarrefourSA",
+        "brand": "CarrefourSA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4588879,
+          38.793154
+        ]
+      },
+      "properties": {
+        "id": 480583752,
+        "osm_type": "way",
+        "name": "Migros",
+        "brand": "Migros"
       }
     }
   ]

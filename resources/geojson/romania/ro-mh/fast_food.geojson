@@ -6,22 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6568596,
-          44.6304742
-        ]
-      },
-      "properties": {
-        "id": 3132968529,
-        "osm_type": "node",
-        "name": "Shaorma Magic",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.6529134,
           44.6377792
         ]
@@ -29,7 +13,8 @@
       "properties": {
         "id": 3168809902,
         "osm_type": "node",
-        "name": "El Greco",
+        "name": "Shaorma Orly",
+        "cuisine": "kebab",
         "chain": "unknown"
       }
     },
@@ -82,6 +67,8 @@
       "properties": {
         "id": 11185716873,
         "osm_type": "node",
+        "name": "Iskender Kebab",
+        "cuisine": "kebab",
         "chain": "unknown"
       }
     },
@@ -97,6 +84,8 @@
       "properties": {
         "id": 11190523409,
         "osm_type": "node",
+        "name": "Burger Mester",
+        "cuisine": "burger",
         "chain": "unknown"
       }
     },
@@ -127,6 +116,8 @@
       "properties": {
         "id": 11221245111,
         "osm_type": "node",
+        "name": "Dooby Doner",
+        "cuisine": "kebab;burger",
         "chain": "unknown"
       }
     },
@@ -135,13 +126,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.651927,
-          44.6317626
+          22.6536346,
+          44.6261102
         ]
       },
       "properties": {
-        "id": 11221245112,
+        "id": 12839829142,
         "osm_type": "node",
+        "name": "Altaglio",
+        "cuisine": "pizza",
         "chain": "unknown"
       }
     },
@@ -158,9 +151,127 @@
         "id": 13121015881,
         "osm_type": "node",
         "name": "Spartan",
+        "brand": "Spartan",
         "opening_hours": "Mo-Su 10:00-22:00",
         "phone": "+40 745 903 151",
         "website": "https://spartan.ro",
+        "brand:wikidata": "Q25467338",
+        "cuisine": "greek",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1940183,
+          44.6223423
+        ]
+      },
+      "properties": {
+        "id": 13909894017,
+        "osm_type": "node",
+        "name": "Iskender Kebab",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6525394,
+          44.62873
+        ]
+      },
+      "properties": {
+        "id": 13910365618,
+        "osm_type": "node",
+        "name": "La Ralu",
+        "cuisine": "kebab;sandwich",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6513232,
+          44.6316691
+        ]
+      },
+      "properties": {
+        "id": 13912316952,
+        "osm_type": "node",
+        "name": "Pui la Jar",
+        "cuisine": "chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6522207,
+          44.6291646
+        ]
+      },
+      "properties": {
+        "id": 13912419336,
+        "osm_type": "node",
+        "name": "Rustyx",
+        "cuisine": "regional",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6457666,
+          44.6401389
+        ]
+      },
+      "properties": {
+        "id": 13912986131,
+        "osm_type": "node",
+        "name": "Mici și Bere",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8138968,
+          44.9983753
+        ]
+      },
+      "properties": {
+        "id": 14054910604,
+        "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6616137,
+          44.6367882
+        ]
+      },
+      "properties": {
+        "id": 14121678401,
+        "osm_type": "node",
+        "name": "Shaorma TIME",
         "chain": "unknown"
       }
     },

@@ -311,6 +311,20 @@
         "osm_type": "way",
         "name": "Refugio de Valhondillo"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.0272119,
+          39.8338052
+        ]
+      },
+      "properties": {
+        "id": 1563902493,
+        "osm_type": "way"
+      }
     }
   ]
 }

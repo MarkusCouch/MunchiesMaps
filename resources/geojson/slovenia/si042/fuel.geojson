@@ -13,9 +13,10 @@
       "properties": {
         "id": 1359245467,
         "osm_type": "node",
-        "name": "LOGO - Tupaliče",
+        "name": "LOGO",
         "brand": "LOGO",
-        "opening_hours": "Mo-Sa 06:00-21:00; Su 07:00-20:00"
+        "opening_hours": "Mo-Sa 06:00-21:00; Su 07:00-22:00",
+        "check_date": "2026-11-21"
       }
     },
     {
@@ -46,25 +47,9 @@
       "properties": {
         "id": 5430881538,
         "osm_type": "node",
-        "name": "Hofer",
-        "brand": "Hofer Diskont"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.1901832,
-          46.3389727
-        ]
-      },
-      "properties": {
-        "id": 12348079873,
-        "osm_type": "node",
-        "name": "MOL",
-        "brand": "MOL",
-        "opening_hours": "24/7"
+        "name": "INA Pay&Go",
+        "opening_hours": "24/7",
+        "check_date": "2026-12-06"
       }
     },
     {
@@ -79,9 +64,10 @@
       "properties": {
         "id": 118964997,
         "osm_type": "way",
-        "name": "Petrol - Voklo Ac - Vzhod",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-11-21"
       }
     },
     {
@@ -89,8 +75,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.4861919,
-          46.2471273
+          14.4860747,
+          46.2471513
         ]
       },
       "properties": {
@@ -113,9 +99,10 @@
       "properties": {
         "id": 192427783,
         "osm_type": "way",
-        "name": "Petrol - Jesenice - Cesta železarjev",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Fr 06:00-22:00; Sa 07:00-22:15; Su 07:00-21:00"
+        "opening_hours": "Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su,PH 07:00-21:00",
+        "check_date": "2026-12-27"
       }
     },
     {
@@ -130,9 +117,10 @@
       "properties": {
         "id": 192558462,
         "osm_type": "way",
-        "name": "Petrol - Bled - Ljubljanska jug",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Sa 06:00-22:00; Su 07:00-22:00"
+        "opening_hours": "Mo-Sa 06:00-21:00; Su,PH 07:00-20:00",
+        "check_date": "2026-12-20"
       }
     },
     {
@@ -147,9 +135,10 @@
       "properties": {
         "id": 192558468,
         "osm_type": "way",
-        "name": "Petrol - Bohinjska Bistrica",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Sa 07:00-20:00; Su 08:00-19:00"
+        "opening_hours": "Mo-Sa 07:00-20:00; Su,PH 07:00-13:00,13:50-20:00",
+        "check_date": "2026-12-27"
       }
     },
     {
@@ -164,9 +153,10 @@
       "properties": {
         "id": 192558470,
         "osm_type": "way",
-        "name": "Petrol - Lesce",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Sa 07:00-20:00; Su 08:00-19:00"
+        "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-19:00; Su,PH 08:00-16:00",
+        "check_date": "2026-12-20"
       }
     },
     {
@@ -181,9 +171,10 @@
       "properties": {
         "id": 192558472,
         "osm_type": "way",
-        "name": "Petrol - Radovljica - Kranjska",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Fr 05:30-20:00; Sa 06:00-20:00; Su 08:00-19:00"
+        "opening_hours": "Mo-Fr 06:00-20:00; Sa 07:00-19:00; Su,PH 08:00-19:00",
+        "check_date": "2026-12-27"
       }
     },
     {
@@ -215,9 +206,10 @@
       "properties": {
         "id": 192819604,
         "osm_type": "way",
-        "name": "Petrol - Škofja Loka - Brode",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Sa 06:00-21:00; Su 08:00-21:00"
+        "opening_hours": "Mo-Sa 06:00-21:00; Su,PH 08:00-21:00",
+        "check_date": "2026-12-03"
       }
     },
     {
@@ -232,9 +224,10 @@
       "properties": {
         "id": 192819606,
         "osm_type": "way",
-        "name": "Petrol - Železniki",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Sa 06:00-19:00; Su 07:30-19:00"
+        "opening_hours": "Mo-Sa 06:00-19:00; Su,PH 07:00-12:15,13:00-19:00",
+        "check_date": "2026-12-03"
       }
     },
     {
@@ -249,26 +242,10 @@
       "properties": {
         "id": 192819607,
         "osm_type": "way",
-        "name": "Petrol - Žiri",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 07:00-18:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.3140076,
-          46.1667994
-        ]
-      },
-      "properties": {
-        "id": 192836927,
-        "osm_type": "way",
-        "name": "Petrol - Škofja Loka - Kidričeva jug",
-        "brand": "Petrol",
-        "opening_hours": "Mo-Fr 05:30-23:00; Sa 06:00-22:00; Su 07:00-22:00"
+        "opening_hours": "Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 07:00-18:00",
+        "check_date": "2026-12-03"
       }
     },
     {
@@ -283,9 +260,10 @@
       "properties": {
         "id": 192836928,
         "osm_type": "way",
-        "name": "Petrol - Škofja Loka - Trata",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Fr 06:00-20:00; Sa 07:00-14:00"
+        "opening_hours": "Mo-Fr 07:00-20:00; Sa 07:00-14:00; Su,PH off",
+        "check_date": "2026-12-20"
       }
     },
     {
@@ -327,8 +305,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.369618,
-          46.2437076
+          14.3696012,
+          46.2437069
         ]
       },
       "properties": {
@@ -344,8 +322,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.3691335,
-          46.2432928
+          14.3691355,
+          46.2432839
         ]
       },
       "properties": {
@@ -361,8 +339,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.3749282,
-          46.2418546
+          14.3749315,
+          46.2418512
         ]
       },
       "properties": {
@@ -419,9 +397,10 @@
       "properties": {
         "id": 193041664,
         "osm_type": "way",
-        "name": "Petrol - Voklo Ac - Zahod",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-11-21"
       }
     },
     {
@@ -436,9 +415,10 @@
       "properties": {
         "id": 196325366,
         "osm_type": "way",
-        "name": "MOL - Radovljica - jug",
+        "name": "MOL",
         "brand": "MOL",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-12-05"
       }
     },
     {
@@ -453,9 +433,10 @@
       "properties": {
         "id": 196325367,
         "osm_type": "way",
-        "name": "MOL - Radovljica - sever",
+        "name": "MOL",
         "brand": "MOL",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-12-05"
       }
     },
     {
@@ -463,16 +444,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.3712909,
-          46.2428444
+          14.3712995,
+          46.2428391
         ]
       },
       "properties": {
         "id": 196412484,
         "osm_type": "way",
-        "name": "MOL - Kranj",
+        "name": "MOL",
         "brand": "MOL",
-        "opening_hours": "24/7"
+        "opening_hours": "Mo-Sa 06:00-22:00; Su 07:00-20:00",
+        "check_date": "2026-12-06"
       }
     },
     {
@@ -487,9 +469,10 @@
       "properties": {
         "id": 196412500,
         "osm_type": "way",
-        "name": "OMV - Škofja loka",
-        "brand": "OMV",
-        "opening_hours": "Oct-Mar: Mo-Su 06:00-22:00; Apr-Sep: Mo-Su 06:00-22:30"
+        "name": "MOL",
+        "brand": "MOL",
+        "opening_hours": "Oct-Mar: Mo-Su 06:00-22:00; Apr-Sep: Mo-Su 06:00-22:30",
+        "check_date": "2026-12-06"
       }
     },
     {
@@ -497,8 +480,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.3775736,
-          46.2423703
+          14.3775522,
+          46.2423639
         ]
       },
       "properties": {
@@ -506,7 +489,8 @@
         "osm_type": "way",
         "name": "MAXEN - Kranj",
         "brand": "MAXEN",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-11-28"
       }
     },
     {
@@ -521,9 +505,10 @@
       "properties": {
         "id": 197370024,
         "osm_type": "way",
-        "name": "Shell - Šenčur",
+        "name": "Shell",
         "brand": "Shell",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-12-01"
       }
     },
     {
@@ -538,8 +523,10 @@
       "properties": {
         "id": 321336282,
         "osm_type": "way",
-        "name": "Logo",
-        "brand": "Logo"
+        "name": "LOGO",
+        "brand": "LOGO",
+        "opening_hours": "06:00-22:00",
+        "check_date": "2026-11-21"
       }
     },
     {
@@ -554,9 +541,10 @@
       "properties": {
         "id": 321454391,
         "osm_type": "way",
-        "name": "Petrol - Gorenja vas",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Sa 07:00-20:00; Su 08:00-19:00"
+        "opening_hours": "Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su,PH 08:00-19:00",
+        "check_date": "2026-12-03"
       }
     },
     {
@@ -564,16 +552,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.3692772,
-          46.230643
+          14.3692778,
+          46.2306416
         ]
       },
       "properties": {
         "id": 798002241,
         "osm_type": "way",
-        "name": "MOL - Kranj - Čirče",
+        "name": "MOL",
         "brand": "MOL",
-        "opening_hours": "Mo-Su 06:00-22:00"
+        "opening_hours": "Mo-Sa 06:00-22:00; Su 08:00-20:00",
+        "check_date": "2026-12-06"
       }
     },
     {
@@ -641,7 +630,8 @@
         "osm_type": "way",
         "name": "Petrol - Jesenice - maršala Tita",
         "brand": "Petrol",
-        "opening_hours": "Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 08:00-19:00"
+        "opening_hours": "Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 08:00-19:00",
+        "check_date": "2026-07-02"
       }
     },
     {
@@ -672,7 +662,10 @@
       },
       "properties": {
         "id": 1245657560,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "LOGO",
+        "opening_hours": "24/7",
+        "check_date": "2026-11-21"
       }
     },
     {
@@ -689,7 +682,8 @@
         "osm_type": "way",
         "name": "Petrol - Kranjska Gora",
         "brand": "Petrol",
-        "opening_hours": "Mo-Sa 06:00-23:00; Su 07:00-23:00"
+        "opening_hours": "Mo-Sa 06:00-22:00; Su,PH 07:00-20:00",
+        "check_date": "2026-07-02"
       }
     },
     {
@@ -723,7 +717,7 @@
         "osm_type": "way",
         "name": "Petrol - Rateče",
         "brand": "Petrol",
-        "opening_hours": "Mo-Sa 08:00-21:00; Su 08:30-20:00"
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su,PH 08:00-19:00"
       }
     },
     {
@@ -738,9 +732,10 @@
       "properties": {
         "id": 1272380002,
         "osm_type": "way",
-        "name": "Petrol - Tržič vzhod",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Sa 06:00-22:00; Su 08:00-19:30"
+        "opening_hours": "24/7",
+        "check_date": "2026-12-19"
       }
     },
     {
@@ -755,9 +750,10 @@
       "properties": {
         "id": 1272380004,
         "osm_type": "way",
-        "name": "Petrol - Tržič zahod",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Sa 06:00-21:00; Su 07:00-21:00"
+        "opening_hours": "Mo-Sa 06:00-21:00; Su 07:00-21:00",
+        "check_date": "2026-12-19"
       }
     },
     {
@@ -772,8 +768,9 @@
       "properties": {
         "id": 1272380138,
         "osm_type": "way",
-        "name": "Hofer",
-        "brand": "Hofer Diskont"
+        "name": "INA Pay&Go",
+        "opening_hours": "24/7",
+        "check_date": "2026-12-05"
       }
     },
     {
@@ -805,9 +802,10 @@
       "properties": {
         "id": 1288663320,
         "osm_type": "way",
-        "name": "MOL - Lesce",
+        "name": "MOL",
         "brand": "MOL",
-        "opening_hours": "Mo-Su 06:00-22:00"
+        "opening_hours": "Mo-Su 06:00-22:00",
+        "check_date": "2026-12-05"
       }
     },
     {
@@ -823,7 +821,9 @@
         "id": 1290040143,
         "osm_type": "way",
         "name": "Petrol",
-        "brand": "Petrol"
+        "brand": "Petrol",
+        "opening_hours": "Mo-Fr 07:00-20:00; Sa 07:00-09:30,10:00-16:00,16:30-20:00; Su off",
+        "check_date": "2026-12-19"
       }
     },
     {
@@ -839,7 +839,9 @@
         "id": 1295389785,
         "osm_type": "way",
         "name": "Petrol",
-        "brand": "Petrol"
+        "brand": "Petrol",
+        "opening_hours": "Mo-Su,PH 06:00-21:00",
+        "check_date": "2026-12-20"
       }
     },
     {
@@ -854,9 +856,10 @@
       "properties": {
         "id": 1296739010,
         "osm_type": "way",
-        "name": "Petrol - Šenčur",
+        "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "Mo-Sa 05:30-21:00; Su 07:00-20:00"
+        "opening_hours": "Mo-Sa 05:30-21:00; Su,PH 07:00-20:00",
+        "check_date": "2026-12-01"
       }
     },
     {
@@ -873,6 +876,24 @@
         "osm_type": "way",
         "name": "Petrol",
         "brand": "Petrol"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3138607,
+          46.1669013
+        ]
+      },
+      "properties": {
+        "id": 1596040920,
+        "osm_type": "way",
+        "name": "Petrol",
+        "brand": "Petrol",
+        "opening_hours": "24/7",
+        "check_date": "2026-12-20"
       }
     },
     {

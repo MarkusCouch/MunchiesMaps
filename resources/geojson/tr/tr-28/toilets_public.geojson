@@ -105,13 +105,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          38.3449407,
-          40.9136717
+          38.3451448,
+          40.9136209
         ]
       },
       "properties": {
         "id": 9765206343,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3459323,
+          40.9140444
+        ]
+      },
+      "properties": {
+        "id": 1550132044,
+        "osm_type": "way"
       }
     }
   ]

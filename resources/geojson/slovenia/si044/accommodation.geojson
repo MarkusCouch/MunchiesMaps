@@ -6,38 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.6066779,
-          45.5325414
-        ]
-      },
-      "properties": {
-        "id": 200583169,
-        "osm_type": "node",
-        "name": "Laguna",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.6024229,
-          45.5334242
-        ]
-      },
-      "properties": {
-        "id": 200583346,
-        "osm_type": "node",
-        "name": "Hotel Svoboda - Talaso Strunjan",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.5667836,
           45.5280022
         ]
@@ -118,8 +86,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.5929233,
-          45.5167251
+          13.5926844,
+          45.516721
         ]
       },
       "properties": {
@@ -339,23 +307,6 @@
         "opening_hours": "Mo-Fr 10:00-15:00,18:00-22:00; Tu 10:00-14:00; Sa 11:00-22:00; Su,PH 12:00-22:00",
         "phone": "+386 5 7346080",
         "website": "http://www.gostilnapridragici.si/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.628324,
-          45.5324288
-        ]
-      },
-      "properties": {
-        "id": 1909881766,
-        "osm_type": "node",
-        "name": "Kamp Belvedere",
-        "tourism": "camp_site",
-        "tents": "yes"
       }
     },
     {
@@ -641,24 +592,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.0248494,
-          45.6553339
-        ]
-      },
-      "properties": {
-        "id": 3869330178,
-        "osm_type": "node",
-        "name": "Dujčeva domačija",
-        "tourism": "camp_site",
-        "contact:phone": "+386 5 762 53 05",
-        "contact:website": "http://www.dujceva.si/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.7821256,
           45.771802
         ]
@@ -935,8 +868,10 @@
       "properties": {
         "id": 4975714324,
         "osm_type": "node",
-        "name": "Apartments MEDVED",
-        "tourism": "apartment"
+        "name": "Apartmaji Medved",
+        "tourism": "apartment",
+        "contact:phone": "386 (0)41 345 625",
+        "website": "https://www.apartments-medved.com/"
       }
     },
     {
@@ -976,24 +911,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.6335478,
-          45.5312277
-        ]
-      },
-      "properties": {
-        "id": 5007766875,
-        "osm_type": "node",
-        "name": "Kamp Belvedere",
-        "tourism": "camp_site",
-        "phone": "+386 5 660 51 00",
-        "website": "https://belvedere.si/de/kamp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           14.0702682,
           45.7341025
         ]
@@ -1005,6 +922,24 @@
         "tourism": "guest_house",
         "phone": "+386 40 196082",
         "website": "https://www.idilapodnanosom.si/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7939928,
+          45.5054322
+        ]
+      },
+      "properties": {
+        "id": 5024423106,
+        "osm_type": "node",
+        "name": "Casa Oasa",
+        "tourism": "guest_house",
+        "opening_hours": "Fr 17:00-22:00, Sa 13:00-22:00, Su 13:00-20:00",
+        "website": "https://casaoasa.com/"
       }
     },
     {
@@ -1181,23 +1116,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.5945895,
-          45.5041173
-        ]
-      },
-      "properties": {
-        "id": 5825370770,
-        "osm_type": "node",
-        "name": "Postajališče za avtodome Marina Portorož",
-        "tourism": "caravan_site",
-        "website": "https://avtokampi.si/kampi/kampi/pza-marina-portoroz"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.583374,
           45.517056
         ]
@@ -1342,21 +1260,6 @@
         "osm_type": "node",
         "name": "Red Farytaile",
         "tourism": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.7357029,
-          45.5781037
-        ]
-      },
-      "properties": {
-        "id": 6845224085,
-        "osm_type": "node",
-        "tourism": "camp_site"
       }
     },
     {
@@ -1933,8 +1836,10 @@
       "properties": {
         "id": 11114593505,
         "osm_type": "node",
+        "name": "Kmetija Jakomin",
         "tourism": "camp_site",
-        "website": "https://kmetijajakomin.si/"
+        "website": "https://kmetijajakomin.si/",
+        "check_date": "2026-10-26"
       }
     },
     {
@@ -1949,7 +1854,9 @@
       "properties": {
         "id": 11552596702,
         "osm_type": "node",
-        "tourism": "caravan_site"
+        "name": "Motorhome parking Divaca",
+        "tourism": "caravan_site",
+        "tents": "no"
       }
     },
     {
@@ -2376,8 +2283,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.5684401,
-          45.5290126
+          13.568459,
+          45.529049
         ]
       },
       "properties": {
@@ -2427,6 +2334,90 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.8694277,
+          45.7267566
+        ]
+      },
+      "properties": {
+        "id": 13834032601,
+        "osm_type": "node",
+        "name": "Apolonija",
+        "tourism": "hotel",
+        "phone": "+38641248722",
+        "website": "https://mojagostilna.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5683853,
+          45.5239726
+        ]
+      },
+      "properties": {
+        "id": 13917698854,
+        "osm_type": "node",
+        "name": "Apartments CLIFF",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7245818,
+          45.4662121
+        ]
+      },
+      "properties": {
+        "id": 14075604059,
+        "osm_type": "node",
+        "name": "Stone House",
+        "tourism": "caravan_site",
+        "check_date": "2026-08-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6568616,
+          45.5397936
+        ]
+      },
+      "properties": {
+        "id": 14293770095,
+        "osm_type": "node",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8111334,
+          45.5721796
+        ]
+      },
+      "properties": {
+        "id": 14520361559,
+        "osm_type": "node",
+        "name": "RIAD Apartments",
+        "tourism": "apartment",
+        "phone": "+386 30 696 161",
+        "website": "https://riadapartments.si/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.0275438,
           45.6546136
         ]
@@ -2435,23 +2426,8 @@
         "id": 27096870,
         "osm_type": "way",
         "name": "Camping Dujčeva Domačija",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.0262615,
-          45.6559294
-        ]
-      },
-      "properties": {
-        "id": 27096888,
-        "osm_type": "way",
-        "name": "Dujceva",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -2487,7 +2463,7 @@
         "osm_type": "way",
         "name": "Adria Ankaran - Convent",
         "tourism": "hotel",
-        "website": "http://www.adria-ankaran.si/"
+        "website": "https://www.adria-ankaran.si/"
       }
     },
     {
@@ -2495,8 +2471,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.5978027,
-          45.5242645
+          13.5977585,
+          45.5242213
         ]
       },
       "properties": {
@@ -2504,25 +2480,8 @@
         "osm_type": "way",
         "name": "Hotel Salinera",
         "tourism": "hotel",
-        "phone": "+386 5 6763100",
-        "website": "https://www.bernardingroup.si/de/resort/salinera/131/hotel/hotel-salinera/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.6310343,
-          45.531565
-        ]
-      },
-      "properties": {
-        "id": 131962635,
-        "osm_type": "way",
-        "name": "Kamp Belvedere",
-        "tourism": "camp_site",
-        "tents": "yes"
+        "phone": "+386 5 676 3100",
+        "website": "https://www.sava-hotels-resorts.com/sl/salinera-resort-strunjan/nastanitve/hotel-salinera/"
       }
     },
     {
@@ -2718,25 +2677,6 @@
         "osm_type": "way",
         "name": "Depandansa Park",
         "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.6283148,
-          45.5324684
-        ]
-      },
-      "properties": {
-        "id": 180563244,
-        "osm_type": "way",
-        "name": "Camping Belvedere",
-        "tourism": "camp_site",
-        "tents": "yes",
-        "contact:phone": "+386 5 66 05 100",
-        "contact:website": "https://belvedere.si/sl/kamp/predstavitev"
       }
     },
     {
@@ -3100,7 +3040,7 @@
         "name": "Apartmaji Štimec",
         "tourism": "guest_house",
         "contact:phone": "+386 5 6404014",
-        "contact:website": "www.stimec.eu"
+        "contact:website": "https://www.stimec.eu"
       }
     },
     {
@@ -3219,7 +3159,7 @@
         "id": 182201494,
         "osm_type": "way",
         "name": "Apartmaji Breda",
-        "tourism": "chalet",
+        "tourism": "guest_house",
         "phone": "+386 5 6419073"
       }
     },
@@ -3663,7 +3603,8 @@
         "osm_type": "way",
         "name": "Barbara",
         "tourism": "hotel",
-        "phone": "+38656179000"
+        "phone": "+38656179000",
+        "website": "https://eh.si/en/hotel-barbara/"
       }
     },
     {
@@ -3671,8 +3612,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.6026179,
-          45.5254697
+          13.6026366,
+          45.5254626
         ]
       },
       "properties": {
@@ -3680,8 +3621,8 @@
         "osm_type": "way",
         "name": "Hotel Lavender - Oleander Resort",
         "tourism": "hotel",
-        "phone": "+386 820 50095",
-        "website": "https://hotel-mirta.si/"
+        "phone": "+386 5 671 8100",
+        "website": "https://oleander.si/hotel-lavender/"
       }
     },
     {
@@ -3913,7 +3854,7 @@
         "osm_type": "way",
         "name": "Počitniški dom ROG",
         "tourism": "guest_house",
-        "website": "http://www.sindikatdob.si/strunjan/"
+        "website": "https://www.sindikatdob.si/strunjan/"
       }
     },
     {
@@ -3976,7 +3917,9 @@
         "id": 371881080,
         "osm_type": "way",
         "name": "Hotel Fiesa",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "phone": "+386 (0)41 316 151",
+        "website": "https://hotelfiesa.com/"
       }
     },
     {
@@ -3993,6 +3936,24 @@
         "osm_type": "way",
         "tourism": "apartment",
         "phone": "+386 31569448"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6066276,
+          45.5323727
+        ]
+      },
+      "properties": {
+        "id": 371881479,
+        "osm_type": "way",
+        "name": "Hotel Laguna - Talaso Strunjan",
+        "tourism": "hotel",
+        "phone": "+386 8 20 50 300",
+        "website": "https://www.terme-krka.com/sl/strunjan/nastanitve/hotel-svoboda"
       }
     },
     {
@@ -4070,8 +4031,10 @@
       "properties": {
         "id": 384169894,
         "osm_type": "way",
+        "name": "PZA Koper",
         "tourism": "caravan_site",
-        "tents": "no"
+        "tents": "no",
+        "check_date": "2026-10-20"
       }
     },
     {
@@ -4088,6 +4051,7 @@
         "osm_type": "way",
         "name": "Camp Fiesa",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+386 51 323975;+386 567 462 30",
         "contact:website": "https://www.avtokampi.si/campsites/camping-fiesa"
       }
@@ -4163,15 +4127,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.6038338,
-          45.5253015
+          13.6038443,
+          45.5252998
         ]
       },
       "properties": {
         "id": 430890459,
         "osm_type": "way",
-        "name": "Oleander",
-        "tourism": "hotel"
+        "name": "Hotel Oleander - Oleander Resort",
+        "tourism": "hotel",
+        "phone": "+386 5 671 8100",
+        "website": "https://oleander.si/hotel-oleander-3/"
       }
     },
     {
@@ -4275,22 +4241,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.7201541,
-          45.7818099
-        ]
-      },
-      "properties": {
-        "id": 442383494,
-        "osm_type": "way",
-        "name": "Apartmaji Hedera",
-        "tourism": "chalet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.7279477,
           45.582898
         ]
@@ -4385,7 +4335,7 @@
         "name": "Apartmaji Samec",
         "tourism": "guest_house",
         "contact:phone": "+386 5 6414370",
-        "contact:website": "www.sloveniaholidays.com/apartmaji-samec"
+        "contact:website": "https://www.sloveniaholidays.com/apartmaji-samec"
       }
     },
     {
@@ -4600,7 +4550,9 @@
       "properties": {
         "id": 612066149,
         "osm_type": "way",
-        "tourism": "caravan_site"
+        "name": "PZA Izola - Simonov zaliv",
+        "tourism": "caravan_site",
+        "check_date": "2026-10-20"
       }
     },
     {
@@ -4746,6 +4698,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.7349157,
+          45.5494228
+        ]
+      },
+      "properties": {
+        "id": 1026460086,
+        "osm_type": "way",
+        "name": "Veneziana",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.7993485,
           45.5063027
         ]
@@ -4778,8 +4746,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.6082572,
-          45.5248671
+          13.6082578,
+          45.524877
         ]
       },
       "properties": {
@@ -4794,15 +4762,16 @@
         "type": "Point",
         "coordinates": [
           13.9473677,
-          45.6059215
+          45.6059272
         ]
       },
       "properties": {
         "id": 1095321201,
         "osm_type": "way",
-        "name": "Camper Stop Hrpelje - PZA",
+        "name": "PZA Hrpelje",
         "tourism": "caravan_site",
-        "tents": "no"
+        "tents": "no",
+        "check_date": "2026-10-20"
       }
     },
     {
@@ -4819,6 +4788,25 @@
         "osm_type": "way",
         "name": "Hotel Grahor",
         "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6754999,
+          45.5407347
+        ]
+      },
+      "properties": {
+        "id": 1249119280,
+        "osm_type": "way",
+        "name": "P9 Ruda",
+        "tourism": "caravan_site",
+        "tents": "no",
+        "website": "https://www.komunala-izola.si/wp-content/uploads/2025/07/LETAK-2025.pdf",
+        "check_date": "2026-10-30"
       }
     },
     {
@@ -4866,9 +4854,9 @@
       "properties": {
         "id": 1273896175,
         "osm_type": "way",
-        "name": "Bio Hotel St. Daniel",
+        "name": "Hotel St. Daniel",
         "tourism": "hotel",
-        "phone": "+386 5 9976929",
+        "phone": "+38640785085",
         "website": "https://www.stdaniel.si/"
       }
     },
@@ -4910,8 +4898,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.6071566,
-          45.5247809
+          13.6076852,
+          45.5246042
         ]
       },
       "properties": {
@@ -4919,6 +4907,7 @@
         "osm_type": "way",
         "name": "Avtokamp Strunjan",
         "tourism": "camp_site",
+        "tents": "yes",
         "phone": "+386 5 678 20 76",
         "website": "https://www.amdpiran-drustvo.si/en/camp/"
       }
@@ -4988,7 +4977,8 @@
       "properties": {
         "id": 1426894207,
         "osm_type": "way",
-        "tourism": "camp_site"
+        "name": "Fiesa Camper Stop",
+        "tourism": "caravan_site"
       }
     },
     {
@@ -5020,7 +5010,94 @@
         "osm_type": "way",
         "name": "PZA Sežana",
         "tourism": "caravan_site",
+        "tents": "no",
         "website": "https://avtokampi.si/kampi/pza-sezana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6096984,
+          45.5250504
+        ]
+      },
+      "properties": {
+        "id": 1541221323,
+        "osm_type": "way",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6296594,
+          45.5319952
+        ]
+      },
+      "properties": {
+        "id": 1554329732,
+        "osm_type": "way",
+        "name": "Camping Belvedere",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "contact:phone": "+386 5 66 05 100",
+        "contact:website": "https://belvedere.si/sl/kamp/predstavitev"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6027255,
+          45.5332656
+        ]
+      },
+      "properties": {
+        "id": 1558379602,
+        "osm_type": "way",
+        "name": "Hotel Svoboda - Talaso Strunjan",
+        "tourism": "hotel",
+        "phone": "+386 8 20 50 300",
+        "website": "https://www.terme-krka.com/sl/strunjan/nastanitve/hotel-svoboda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7202584,
+          45.7818063
+        ]
+      },
+      "properties": {
+        "id": 1565647981,
+        "osm_type": "way",
+        "name": "Apartmaji Hedera",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5943888,
+          45.5041343
+        ]
+      },
+      "properties": {
+        "id": 1598823443,
+        "osm_type": "way",
+        "name": "PZA Marina Portorož",
+        "tourism": "caravan_site",
+        "website": "https://avtokampi.si/kampi/kampi/pza-marina-portoroz",
+        "check_date": "2026-10-20"
       }
     },
     {
@@ -5045,8 +5122,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.6073545,
-          45.5349641
+          13.6073596,
+          45.5349679
         ]
       },
       "properties": {
@@ -5060,8 +5137,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.8568458,
-          45.5707326
+          13.8568135,
+          45.5707089
         ]
       },
       "properties": {

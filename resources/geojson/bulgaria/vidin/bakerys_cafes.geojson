@@ -36,21 +36,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.7453553,
-          43.6581077
-        ]
-      },
-      "properties": {
-        "id": 3717752772,
-        "osm_type": "node",
-        "outdoor_seating": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.8861803,
           43.9919553
         ]
@@ -110,8 +95,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6816945,
-          43.6252854
+          22.6818205,
+          43.6252726
         ]
       },
       "properties": {
@@ -182,21 +167,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.7843443,
-          44.1615522
-        ]
-      },
-      "properties": {
-        "id": 11408615387,
-        "osm_type": "node",
-        "name": "При Гришата"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.7831821,
           44.1619233
         ]
@@ -241,6 +211,82 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.8766288,
+          43.9836957
+        ]
+      },
+      "properties": {
+        "id": 14014216877,
+        "osm_type": "node",
+        "name": "Гофредко",
+        "takeaway": "only",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6856029,
+          43.6255406
+        ]
+      },
+      "properties": {
+        "id": 14031516147,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8758014,
+          43.9877143
+        ]
+      },
+      "properties": {
+        "id": 14101622940,
+        "osm_type": "node",
+        "name": "Du Apt",
+        "opening_hours": "Mo-Sa 07:30-16:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8836211,
+          43.9913434
+        ]
+      },
+      "properties": {
+        "id": 14101635392,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8759825,
+          43.9987117
+        ]
+      },
+      "properties": {
+        "id": 27137342,
+        "osm_type": "way",
+        "name": "Испанеца"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.7477228,
           44.0328841
         ]
@@ -263,6 +309,34 @@
         "id": 1500668423,
         "osm_type": "way",
         "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8340651,
+          44.0309288
+        ]
+      },
+      "properties": {
+        "id": 1525761276,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.874283,
+          43.9974437
+        ]
+      },
+      "properties": {
+        "id": 1560896832,
+        "osm_type": "way"
       }
     }
   ]

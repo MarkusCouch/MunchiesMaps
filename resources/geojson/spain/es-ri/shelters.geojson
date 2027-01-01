@@ -145,6 +145,80 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.7595034,
+          42.1614329
+        ]
+      },
+      "properties": {
+        "id": 14101271481,
+        "osm_type": "node",
+        "name": "Refugio Penahincada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7162989,
+          42.5311148
+        ]
+      },
+      "properties": {
+        "id": 14103212829,
+        "osm_type": "node",
+        "name": "Casina de el rojo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.685365,
+          42.0676854
+        ]
+      },
+      "properties": {
+        "id": 14107603134,
+        "osm_type": "node",
+        "name": "Refugio Achichuelo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7162989,
+          42.5311148
+        ]
+      },
+      "properties": {
+        "id": 14107635275,
+        "osm_type": "node",
+        "name": "Casina de el rojo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2047063,
+          42.2547995
+        ]
+      },
+      "properties": {
+        "id": 14290080101,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.0752635,
           42.2061164
         ]
@@ -219,6 +293,22 @@
         "access": "yes",
         "capacity": "4",
         "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9546836,
+          42.3243454
+        ]
+      },
+      "properties": {
+        "id": 492135902,
+        "osm_type": "way",
+        "name": "Refugio Choza Costanarros",
+        "shelter_type": "basic_hut"
       }
     },
     {
@@ -638,6 +728,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.3779584,
+          42.1443072
+        ]
+      },
+      "properties": {
+        "id": 1434828174,
+        "osm_type": "way",
+        "name": "Refugio del Hayedo de Santiago",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.0707299,
           42.0532101
         ]
@@ -647,6 +753,36 @@
         "osm_type": "way",
         "name": "Refugio de Santa Ana",
         "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2253597,
+          42.2580498
+        ]
+      },
+      "properties": {
+        "id": 1564332395,
+        "osm_type": "way",
+        "name": "Refugio Cabimonteros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9652661,
+          42.5460229
+        ]
+      },
+      "properties": {
+        "id": 1584621170,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
       }
     }
   ]

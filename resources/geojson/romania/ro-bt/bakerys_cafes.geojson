@@ -231,8 +231,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3991346,
-          47.9524423
+          26.3991271,
+          47.9524035
         ]
       },
       "properties": {
@@ -240,7 +240,8 @@
         "osm_type": "node",
         "name": "Magica patiserie",
         "opening_hours": "Mo-Su 07:00-21:00",
-        "takeaway": "yes"
+        "takeaway": "yes",
+        "outdoor_seating": "yes"
       }
     },
     {
@@ -255,7 +256,9 @@
       "properties": {
         "id": 11304325646,
         "osm_type": "node",
-        "name": "Five to GO"
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes"
       }
     },
     {
@@ -319,6 +322,96 @@
         "name": "5 to go",
         "brand": "5 to go",
         "takeaway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3969113,
+          47.9526161
+        ]
+      },
+      "properties": {
+        "id": 14520743701,
+        "osm_type": "node",
+        "name": "Zireto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3973759,
+          47.9514546
+        ]
+      },
+      "properties": {
+        "id": 14520793901,
+        "osm_type": "node",
+        "name": "CAF"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3999289,
+          47.9506236
+        ]
+      },
+      "properties": {
+        "id": 14520831102,
+        "osm_type": "node",
+        "name": "Ony & Andy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3997997,
+          47.9511472
+        ]
+      },
+      "properties": {
+        "id": 14520831401,
+        "osm_type": "node",
+        "name": "Sarorette"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3999617,
+          47.9504229
+        ]
+      },
+      "properties": {
+        "id": 14520833104,
+        "osm_type": "node",
+        "name": "Kalimera"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4004874,
+          47.9502812
+        ]
+      },
+      "properties": {
+        "id": 14520841501,
+        "osm_type": "node",
+        "name": "LUCA"
       }
     },
     {

@@ -106,12 +106,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9115344,
-          63.8342232
+          26.756052,
+          63.2334462
         ]
       },
       "properties": {
-        "id": 9714486455,
+        "id": 12120483081,
         "osm_type": "node"
       }
     },
@@ -120,13 +120,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.756052,
-          63.2334462
+          27.6977047,
+          62.8856364
         ]
       },
       "properties": {
-        "id": 12120483081,
-        "osm_type": "node"
+        "id": 14008328451,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
       }
     }
   ]

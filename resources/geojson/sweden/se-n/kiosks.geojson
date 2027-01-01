@@ -176,21 +176,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.8579659,
-          56.6799332
-        ]
-      },
-      "properties": {
-        "id": 1050831620,
-        "osm_type": "node",
-        "name": "Norra Vägens Livs"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.8581948,
           56.6795383
         ]
@@ -450,21 +435,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.0615143,
-          56.5031946
-        ]
-      },
-      "properties": {
-        "id": 4825582284,
-        "osm_type": "node",
-        "name": "Hamadas livs och pizzeria"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.9440735,
           56.590351
         ]
@@ -599,22 +569,6 @@
       },
       "properties": {
         "id": 6071263324,
-        "osm_type": "node",
-        "name": "Pressbyrån",
-        "brand": "Pressbyrån"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.0837876,
-          57.5136619
-        ]
-      },
-      "properties": {
-        "id": 7098463295,
         "osm_type": "node",
         "name": "Pressbyrån",
         "brand": "Pressbyrån"
@@ -852,6 +806,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.8717932,
+          56.6663308
+        ]
+      },
+      "properties": {
+        "id": 299641657,
+        "osm_type": "way",
+        "name": "Daily Livs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.8479613,
           56.6805296
         ]
@@ -899,8 +868,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.5624546,
-          57.3042502
+          12.5624408,
+          57.3042515
         ]
       },
       "properties": {
@@ -985,23 +954,6 @@
         "name": "ICA Nära Målet",
         "brand": "ICA Nära",
         "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-13:00; Su 13:00-18:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.6509518,
-          56.9780641
-        ]
-      },
-      "properties": {
-        "id": 539733359,
-        "osm_type": "way",
-        "name": "ICA Nära Vessige",
-        "brand": "ICA Nära",
-        "opening_hours": "Mo-Su 08:00-21:00"
       }
     },
     {
@@ -1118,29 +1070,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.1179671,
-          56.4931549
-        ]
-      },
-      "properties": {
-        "id": 1092037142,
-        "osm_type": "way",
-        "name": "ICA Nära Ysbyhallen",
-        "brand": "ICA Nära"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           12.3940048,
           56.9804858
         ]
       },
       "properties": {
         "id": 1147862824,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "Morups Lanthandel",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -1246,6 +1184,20 @@
         "osm_type": "way",
         "name": "AutoMat",
         "opening_hours": "Mo-Su,PH 05:00-24:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.9182154,
+          56.4556966
+        ]
+      },
+      "properties": {
+        "id": 1543236200,
+        "osm_type": "way"
       }
     },
     {

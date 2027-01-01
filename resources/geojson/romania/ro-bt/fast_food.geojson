@@ -140,9 +140,11 @@
         "id": 6438498996,
         "osm_type": "node",
         "name": "Spartan",
+        "brand": "Spartan",
         "opening_hours": "Mo-Fr 10:00-21:00; Sa-Su 10:00-22:00",
         "phone": "+40 747 647 853",
         "website": "https://spartan.ro",
+        "brand:wikidata": "Q25467338",
         "cuisine": "greek",
         "chain": "unknown"
       }
@@ -213,6 +215,38 @@
         "id": 13580356367,
         "osm_type": "node",
         "name": "La Grasutu",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3950633,
+          47.9524387
+        ]
+      },
+      "properties": {
+        "id": 14520775001,
+        "osm_type": "node",
+        "name": "Aroma Pizzerie",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3999061,
+          47.9508121
+        ]
+      },
+      "properties": {
+        "id": 14520830702,
+        "osm_type": "node",
+        "name": "Fabi Food",
         "chain": "unknown"
       }
     },

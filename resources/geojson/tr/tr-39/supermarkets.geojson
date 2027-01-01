@@ -525,7 +525,8 @@
       "properties": {
         "id": 9131900176,
         "osm_type": "node",
-        "name": "Onur Süpermarket"
+        "name": "Onur Market",
+        "brand": "Onur Market"
       }
     },
     {
@@ -1222,7 +1223,8 @@
       "properties": {
         "id": 11403441554,
         "osm_type": "node",
-        "name": "BIM"
+        "name": "BİM",
+        "brand": "BİM"
       }
     },
     {
@@ -1236,7 +1238,9 @@
       },
       "properties": {
         "id": 11601268076,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
       }
     },
     {
@@ -1783,7 +1787,8 @@
       "properties": {
         "id": 13057783017,
         "osm_type": "node",
-        "name": "A101"
+        "name": "A101",
+        "brand": "A101"
       }
     },
     {
@@ -1791,14 +1796,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.2188029,
-          41.7253702
+          27.2188512,
+          41.7253618
         ]
       },
       "properties": {
         "id": 13057796820,
         "osm_type": "node",
-        "name": "File Market"
+        "name": "File Market",
+        "brand": "File Market"
       }
     },
     {
@@ -1860,6 +1866,176 @@
         "id": 13619663884,
         "osm_type": "node",
         "name": "BIM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5246546,
+          41.6214659
+        ]
+      },
+      "properties": {
+        "id": 13903398609,
+        "osm_type": "node",
+        "name": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.513276,
+          41.6273215
+        ]
+      },
+      "properties": {
+        "id": 13903398616,
+        "osm_type": "node",
+        "name": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2110924,
+          41.7371769
+        ]
+      },
+      "properties": {
+        "id": 14243636200,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2113383,
+          41.7371905
+        ]
+      },
+      "properties": {
+        "id": 14243650238,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2169638,
+          41.7412953
+        ]
+      },
+      "properties": {
+        "id": 14243777381,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2220284,
+          41.7342092
+        ]
+      },
+      "properties": {
+        "id": 14249319766,
+        "osm_type": "node",
+        "name": "Türkiye Tarım Kredi Kooperatif Market",
+        "brand": "Türkiye Tarım Kredi Kooperatif Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2170557,
+          41.7415646
+        ]
+      },
+      "properties": {
+        "id": 14255952924,
+        "osm_type": "node",
+        "name": "Şok",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2153087,
+          41.7266676
+        ]
+      },
+      "properties": {
+        "id": 14457219101,
+        "osm_type": "node",
+        "name": "Bim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2149119,
+          41.7262085
+        ]
+      },
+      "properties": {
+        "id": 14457221201,
+        "osm_type": "node",
+        "name": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2146467,
+          41.7259708
+        ]
+      },
+      "properties": {
+        "id": 14457221501,
+        "osm_type": "node",
+        "name": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2143712,
+          41.7257069
+        ]
+      },
+      "properties": {
+        "id": 14457221601,
+        "osm_type": "node",
+        "name": "Bim"
       }
     },
     {

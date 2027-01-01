@@ -16,7 +16,8 @@
         "name": "Jahtihovi",
         "tourism": "hotel",
         "phone": "+358 17 2644 400",
-        "website": "https://www.jahtihovi.fi/"
+        "website": "https://www.jahtihovi.fi/",
+        "check_date": "2026-06-20"
       }
     },
     {
@@ -89,7 +90,7 @@
         "tourism": "hotel",
         "phone": "+358 300 8704 23",
         "website": "https://www.scandichotels.fi/hotellit/suomi/kuopio/scandic-atlas",
-        "check_date": "2024-05-09"
+        "check_date": "2026-06-20"
       }
     },
     {
@@ -164,22 +165,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.6983675,
-          62.9744488
-        ]
-      },
-      "properties": {
-        "id": 722390840,
-        "osm_type": "node",
-        "name": "Kylpylähotelli Kunnonpaikka",
-        "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.989469,
           63.7385502
         ]
@@ -226,7 +211,8 @@
         "osm_type": "node",
         "name": "Break Sokos Hotel Tahko",
         "tourism": "hotel",
-        "website": "https://www.sokoshotels.fi/en/tahkovuori/sokos-hotel-tahko"
+        "website": "https://www.sokoshotels.fi/en/tahkovuori/sokos-hotel-tahko",
+        "check_date": "2026-08-29"
       }
     },
     {
@@ -259,7 +245,8 @@
         "id": 1345513297,
         "osm_type": "node",
         "name": "Koseva telttailualue",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -391,23 +378,10 @@
       "properties": {
         "id": 2689922867,
         "osm_type": "node",
-        "name": "Myllykosken kievari",
-        "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.0511468,
-          62.6660788
-        ]
-      },
-      "properties": {
-        "id": 2712714680,
-        "osm_type": "node",
-        "tourism": "caravan_site"
+        "name": "Myllykosken Kievari Oy",
+        "tourism": "guest_house",
+        "phone": "+358 400186003",
+        "website": "https://myllykoskenkievari.com/"
       }
     },
     {
@@ -707,7 +681,7 @@
         "osm_type": "node",
         "name": "Cottage \"ELSA\"",
         "tourism": "chalet",
-        "phone": "044 4777703",
+        "phone": "+358 44 4777703",
         "website": "https://www.nettimokki.com/pohjois-savo/karttula"
       }
     },
@@ -741,7 +715,7 @@
       "properties": {
         "id": 7392153634,
         "osm_type": "node",
-        "name": "Kauraniemi leirikeskus",
+        "name": "Ruokoniemen leirikeskus",
         "tourism": "camp_site"
       }
     },
@@ -776,22 +750,6 @@
         "id": 9124045688,
         "osm_type": "node",
         "tourism": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.8320485,
-          62.6162864
-        ]
-      },
-      "properties": {
-        "id": 9130357860,
-        "osm_type": "node",
-        "tourism": "caravan_site",
-        "website": "https://www.ramakka.com"
       }
     },
     {
@@ -948,7 +906,8 @@
         "id": 10117335103,
         "osm_type": "node",
         "name": "Majatalo Rautalampi",
-        "tourism": "hostel"
+        "tourism": "hostel",
+        "check_date": "2026-06-19"
       }
     },
     {
@@ -1001,21 +960,6 @@
         "osm_type": "node",
         "name": "Bella Lake resort",
         "tourism": "motel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.6524603,
-          62.9049632
-        ]
-      },
-      "properties": {
-        "id": 12877645601,
-        "osm_type": "node",
-        "tourism": "apartment"
       }
     },
     {
@@ -1138,6 +1082,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.6951009,
+          62.9546865
+        ]
+      },
+      "properties": {
+        "id": 14069066034,
+        "osm_type": "node",
+        "name": "Villa Havukka",
+        "tourism": "chalet",
+        "phone": "+358400611672",
+        "website": "https://www.villahavukka.fi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1962992,
+          63.5619365
+        ]
+      },
+      "properties": {
+        "id": 14232320522,
+        "osm_type": "node",
+        "name": "Sawo Hostel",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           28.0301765,
           63.2869451
         ]
@@ -1156,8 +1134,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.6475321,
-          62.8672885
+          27.6474162,
+          62.8672693
         ]
       },
       "properties": {
@@ -1165,7 +1143,7 @@
         "osm_type": "way",
         "name": "Kylpylähotelli Rauhalahti",
         "tourism": "hotel",
-        "phone": "030 60830",
+        "phone": "+358 3 060830",
         "website": "https://www.rauhalahti.fi/"
       }
     },
@@ -1723,8 +1701,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.8307566,
-          62.6159217
+          26.8307142,
+          62.6158821
         ]
       },
       "properties": {
@@ -1779,6 +1757,24 @@
         "id": 988201359,
         "osm_type": "way",
         "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8315106,
+          62.6160396
+        ]
+      },
+      "properties": {
+        "id": 989337358,
+        "osm_type": "way",
+        "name": "Rämäkkä Holidays",
+        "tourism": "caravan_site",
+        "tents": "no",
+        "website": "https://www.ramakka.com"
       }
     },
     {
@@ -1963,7 +1959,8 @@
         "name": "Matkailukeskus Rauhalahti",
         "tourism": "camp_site",
         "tents": "yes",
-        "website": "https://visitrauhalahti.fi/"
+        "website": "https://visitrauhalahti.fi/",
+        "check_date": "2025-07-21"
       }
     },
     {
@@ -1996,7 +1993,8 @@
         "id": 1157262503,
         "osm_type": "way",
         "name": "Lohirannan lomakylä",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -2253,6 +2251,7 @@
       "properties": {
         "id": 1318466449,
         "osm_type": "way",
+        "name": "Hirvi",
         "tourism": "chalet"
       }
     },
@@ -2268,6 +2267,7 @@
       "properties": {
         "id": 1318466451,
         "osm_type": "way",
+        "name": "Susi",
         "tourism": "chalet"
       }
     },
@@ -2283,6 +2283,7 @@
       "properties": {
         "id": 1318466452,
         "osm_type": "way",
+        "name": "Karhu",
         "tourism": "chalet"
       }
     },
@@ -2298,6 +2299,7 @@
       "properties": {
         "id": 1318466453,
         "osm_type": "way",
+        "name": "Susi",
         "tourism": "chalet"
       }
     },
@@ -2313,6 +2315,7 @@
       "properties": {
         "id": 1318466454,
         "osm_type": "way",
+        "name": "Karhu",
         "tourism": "chalet"
       }
     },
@@ -2328,6 +2331,7 @@
       "properties": {
         "id": 1318466455,
         "osm_type": "way",
+        "name": "Susi",
         "tourism": "chalet"
       }
     },
@@ -2343,6 +2347,7 @@
       "properties": {
         "id": 1318466456,
         "osm_type": "way",
+        "name": "Karhu",
         "tourism": "chalet"
       }
     },
@@ -2358,6 +2363,7 @@
       "properties": {
         "id": 1318466457,
         "osm_type": "way",
+        "name": "Susi",
         "tourism": "chalet"
       }
     },
@@ -2373,6 +2379,7 @@
       "properties": {
         "id": 1318466458,
         "osm_type": "way",
+        "name": "Karhu",
         "tourism": "chalet"
       }
     },
@@ -2388,6 +2395,7 @@
       "properties": {
         "id": 1318466459,
         "osm_type": "way",
+        "name": "Susi",
         "tourism": "chalet"
       }
     },
@@ -2660,6 +2668,85 @@
         "tourism": "chalet",
         "phone": "+358 300 870 787",
         "website": "https://www.tahkolakeside.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4029611,
+          63.6282391
+        ]
+      },
+      "properties": {
+        "id": 1516915995,
+        "osm_type": "way",
+        "name": "Riipirtti",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4013546,
+          63.6288969
+        ]
+      },
+      "properties": {
+        "id": 1516916797,
+        "osm_type": "way",
+        "name": "Oriaho",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1262552,
+          62.9039066
+        ]
+      },
+      "properties": {
+        "id": 1516917537,
+        "osm_type": "way",
+        "name": "Jyrkänne",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0676051,
+          62.5960351
+        ]
+      },
+      "properties": {
+        "id": 1533437269,
+        "osm_type": "way",
+        "name": "Villa Rääpys",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0509948,
+          62.6660639
+        ]
+      },
+      "properties": {
+        "id": 1561750192,
+        "osm_type": "way",
+        "tourism": "camp_site"
       }
     }
   ]

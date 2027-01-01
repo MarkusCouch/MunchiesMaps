@@ -77,22 +77,8 @@
       "properties": {
         "id": 11391772750,
         "osm_type": "node",
-        "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.0483539,
-          41.7643168
-        ]
-      },
-      "properties": {
-        "id": 366690010,
-        "osm_type": "way",
-        "name": "Abrigo de Lagoa"
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
       }
     },
     {
@@ -153,6 +139,36 @@
       },
       "properties": {
         "id": 1207975626,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.4887096,
+          41.3713948
+        ]
+      },
+      "properties": {
+        "id": 1391157343,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.4883774,
+          41.3714417
+        ]
+      },
+      "properties": {
+        "id": 1391157344,
         "osm_type": "way",
         "shelter_type": "weather_shelter"
       }

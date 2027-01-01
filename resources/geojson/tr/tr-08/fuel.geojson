@@ -340,6 +340,21 @@
         "name": "Petrol Ofisi",
         "brand": "Petrol Ofisi"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.528206,
+          40.8107347
+        ]
+      },
+      "properties": {
+        "id": 14103459802,
+        "osm_type": "node",
+        "name": "Petrol Ofisi"
+      }
     }
   ]
 }

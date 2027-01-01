@@ -1378,6 +1378,22 @@
         "id": 13258099275,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8102369,
+          38.63504
+        ]
+      },
+      "properties": {
+        "id": 14115753904,
+        "osm_type": "node",
+        "name": "Temiz su ile dokunun",
+        "check_date": "2026-08-23"
+      }
     }
   ]
 }

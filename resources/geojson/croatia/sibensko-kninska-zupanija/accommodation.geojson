@@ -273,7 +273,8 @@
         "id": 1500783536,
         "osm_type": "node",
         "name": "Park",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-06-23"
       }
     },
     {
@@ -726,8 +727,9 @@
       "properties": {
         "id": 2513732564,
         "osm_type": "node",
-        "name": "\"Dinbo\"",
-        "tourism": "guest_house"
+        "name": "\"Dino's Apartmets\"",
+        "tourism": "guest_house",
+        "website": "https://dinosapartments.com"
       }
     },
     {
@@ -1174,8 +1176,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.798748,
-          43.7245416
+          15.7987478,
+          43.7245486
         ]
       },
       "properties": {
@@ -1903,7 +1905,7 @@
       "properties": {
         "id": 4831538623,
         "osm_type": "node",
-        "name": "\"Apartmani Erak\"",
+        "name": "Apartmani Erak",
         "tourism": "guest_house"
       }
     },
@@ -1922,7 +1924,7 @@
         "name": "Guesthoust Ankora",
         "tourism": "guest_house",
         "phone": "+385 95 910 7068",
-        "website": "http://guesthouseankora.com/"
+        "website": "https://guesthouseankora.com/"
       }
     },
     {
@@ -1985,6 +1987,7 @@
       "properties": {
         "id": 5095425222,
         "osm_type": "node",
+        "name": "Kamp Vrata Krke",
         "tourism": "camp_site",
         "opening_hours": "24/7",
         "phone": "+385 22 778 092",
@@ -2821,7 +2824,7 @@
         "name": "Oaza",
         "tourism": "apartment",
         "phone": "+38522571233",
-        "website": "http://www.oaza-primosten.com/"
+        "website": "https://www.oaza-primosten.com/"
       }
     },
     {
@@ -3144,7 +3147,8 @@
         "osm_type": "node",
         "name": "Nino",
         "tourism": "guest_house",
-        "phone": "+385 95 9098902"
+        "phone": "+385 95 9098902",
+        "check_date": "2026-07-30"
       }
     },
     {
@@ -3160,9 +3164,10 @@
         "id": 10091327470,
         "osm_type": "node",
         "name": "Villa Bonaca",
-        "tourism": "apartment",
+        "tourism": "hotel",
+        "opening_hours": "Mo-Su 07:00 - 22:00",
         "phone": "+385 22 661284",
-        "website": "www.villabonaca.co.com"
+        "website": "https://www.villabonaca.com/"
       }
     },
     {
@@ -3283,7 +3288,7 @@
         "tourism": "camp_site",
         "tents": "no",
         "phone": "+385 95 915 7206",
-        "website": "https://www.vodice.hr/hr/smjestaj/kampovi/kamp-perla/3975"
+        "website": "https://www.islandexperience.hr/usepodase/mini-kamp-perla/"
       }
     },
     {
@@ -4624,8 +4629,141 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6084959,
-          43.7953744
+          15.7817584,
+          43.7610591
+        ]
+      },
+      "properties": {
+        "id": 13966880199,
+        "osm_type": "node",
+        "name": "Autokamp Ivona",
+        "tourism": "caravan_site",
+        "website": "https://autocamp-ivona.com/",
+        "check_date": "2026-06-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9119099,
+          43.8254374
+        ]
+      },
+      "properties": {
+        "id": 13966989718,
+        "osm_type": "node",
+        "name": "Apartman Skradin",
+        "tourism": "apartment",
+        "check_date": "2026-06-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8332225,
+          43.729408
+        ]
+      },
+      "properties": {
+        "id": 14001866602,
+        "osm_type": "node",
+        "name": "Camping Resort Šibenik",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8900803,
+          43.7354454
+        ]
+      },
+      "properties": {
+        "id": 14041518401,
+        "osm_type": "node",
+        "name": "Apartmani Bella",
+        "tourism": "apartment",
+        "check_date": "2026-07-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7935982,
+          43.7245471
+        ]
+      },
+      "properties": {
+        "id": 14184071914,
+        "osm_type": "node",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.968695,
+          43.636418
+        ]
+      },
+      "properties": {
+        "id": 14202838201,
+        "osm_type": "node",
+        "name": "Jerko Bačelič",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8971773,
+          43.7336287
+        ]
+      },
+      "properties": {
+        "id": 14284295901,
+        "osm_type": "node",
+        "name": "Old Šibenik Cozy Design Apartment",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7096667,
+          43.6881409
+        ]
+      },
+      "properties": {
+        "id": 14512437690,
+        "osm_type": "node",
+        "name": "The Moments Cottage",
+        "tourism": "chalet",
+        "phone": "+43 677 62182621",
+        "website": "https://www.themomentscottage.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6083105,
+          43.7953285
         ]
       },
       "properties": {
@@ -5346,7 +5484,8 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+385 22 332 811",
-        "website": "https://camp-barinica.com/"
+        "website": "https://camp-barinica.com/",
+        "check_date": "2026-09-20"
       }
     },
     {
@@ -5589,6 +5728,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.9198012,
+          43.6252248
+        ]
+      },
+      "properties": {
+        "id": 374242650,
+        "osm_type": "way",
+        "name": "Apartmani Fenix",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7799811,
+          43.7691275
+        ]
+      },
+      "properties": {
+        "id": 374400078,
+        "osm_type": "way",
+        "name": "Apartmani Moj Mir",
+        "tourism": "apartment",
+        "contact:phone": "+385 99 4681 338",
+        "contact:website": "https://www.apartmani-mojmir.com/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.9765856,
           43.9047813
         ]
@@ -5778,7 +5951,7 @@
         "name": "Appartements Mate Veic",
         "tourism": "apartment",
         "phone": "00491739267560",
-        "website": "http://www.urlaub-anbieter.com/Ferinentraum-Kroatien.htm"
+        "website": "https://www.urlaub-anbieter.com/Ferinentraum-Kroatien.htm"
       }
     },
     {
@@ -5830,7 +6003,7 @@
         "tourism": "camp_site",
         "tents": "yes",
         "phone": "+385 22 434 205",
-        "website": "http://www.murter-slanica.hr"
+        "website": "https://www.murter-slanica.hr/"
       }
     },
     {
@@ -5915,7 +6088,9 @@
         "osm_type": "way",
         "name": "Camp Marina",
         "tourism": "camp_site",
-        "website": "http://www.camp-marina.hr"
+        "tents": "yes",
+        "website": "http://www.camp-marina.hr",
+        "check_date": "2026-05-10"
       }
     },
     {
@@ -5963,7 +6138,7 @@
         "osm_type": "way",
         "name": "Olympia",
         "tourism": "hotel",
-        "website": "http://www.olympiavodice.hr"
+        "website": "https://olympiavodice.hr/"
       }
     },
     {
@@ -6027,24 +6202,6 @@
         "id": 545758491,
         "osm_type": "way",
         "tourism": "guest_house"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.787634,
-          43.7319915
-        ]
-      },
-      "properties": {
-        "id": 545758537,
-        "osm_type": "way",
-        "name": "apartman Barbi 2+2",
-        "tourism": "guest_house",
-        "phone": "+385 91 570 77 80",
-        "website": "https://www.apartmanija.hr/apartmani/prvic/apartman-barbi-/24430"
       }
     },
     {
@@ -6118,8 +6275,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.7850285,
-          43.7350457
+          15.7850329,
+          43.7350486
         ]
       },
       "properties": {
@@ -6995,8 +7152,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.7977666,
-          43.7249893
+          15.7977622,
+          43.7249975
         ]
       },
       "properties": {
@@ -7067,7 +7224,8 @@
         "osm_type": "way",
         "name": "Hotel Niko",
         "tourism": "hotel",
-        "website": "https://www.amadriapark.com/hr/hotel/hotel-niko-ex-solaris-sibenik"
+        "website": "https://www.amadriapark.com/hr/hotel/hotel-niko-ex-solaris-sibenik",
+        "check_date": "2026-08-30"
       }
     },
     {
@@ -7351,7 +7509,7 @@
         "osm_type": "way",
         "name": "Stella Maris",
         "tourism": "camp_site",
-        "website": "http://www.autocamp-stellamaris.com/"
+        "website": "https://www.autocamp-stellamaris.com/"
       }
     },
     {
@@ -7421,6 +7579,56 @@
         "tourism": "hotel",
         "contact:phone": "+385 22 444 173",
         "contact:website": "http://www.hotelkristina.net/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7875502,
+          43.7320445
+        ]
+      },
+      "properties": {
+        "id": 1524154843,
+        "osm_type": "way",
+        "name": "apartman Barbi 2+2",
+        "tourism": "guest_house",
+        "phone": "+385 91 570 7780",
+        "website": "https://www.apartmanija.hr/apartmani/prvic/apartman-barbi-/24430"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9726829,
+          43.5065079
+        ]
+      },
+      "properties": {
+        "id": 1547616557,
+        "osm_type": "way",
+        "name": "Apartmani SARA",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7853141,
+          43.7618105
+        ]
+      },
+      "properties": {
+        "id": 1551384302,
+        "osm_type": "way",
+        "name": "Hotel Vodice",
+        "tourism": "hotel"
       }
     },
     {

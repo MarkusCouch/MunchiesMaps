@@ -57,6 +57,64 @@
         "id": 12182205117,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.1772568,
+          39.2124154
+        ]
+      },
+      "properties": {
+        "id": 14251809701,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.3184576,
+          39.0316263
+        ]
+      },
+      "properties": {
+        "id": 14253023001,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.2626758,
+          38.9389846
+        ]
+      },
+      "properties": {
+        "id": 14257229101,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.3269888,
+          39.0864103
+        ]
+      },
+      "properties": {
+        "id": 14275331415,
+        "osm_type": "node",
+        "access": "no",
+        "operator": "karapapak Çeşmesi"
+      }
     }
   ]
 }

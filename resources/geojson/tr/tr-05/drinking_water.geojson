@@ -20,8 +20,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.8242238,
-          40.6495955
+          35.8242145,
+          40.6496163
         ]
       },
       "properties": {
@@ -156,6 +156,93 @@
         "id": 13057677075,
         "osm_type": "node",
         "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8257063,
+          40.6487056
+        ]
+      },
+      "properties": {
+        "id": 13987825859,
+        "osm_type": "node",
+        "name": "Torumtay Sokağı Çeşmesi",
+        "access": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8288722,
+          40.6482168
+        ]
+      },
+      "properties": {
+        "id": 13989545700,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.1398091,
+          40.5548781
+        ]
+      },
+      "properties": {
+        "id": 13990476760,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.1425367,
+          40.5560259
+        ]
+      },
+      "properties": {
+        "id": 13990476761,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.1653281,
+          40.5455323
+        ]
+      },
+      "properties": {
+        "id": 13990476762,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5786123,
+          40.7911115
+        ]
+      },
+      "properties": {
+        "id": 14107389037,
+        "osm_type": "node",
+        "fee": "no"
       }
     }
   ]

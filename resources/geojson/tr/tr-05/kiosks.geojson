@@ -66,20 +66,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.6319106,
-          40.8398139
-        ]
-      },
-      "properties": {
-        "id": 5356947722,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           35.6498995,
           40.8231799
         ]
@@ -259,13 +245,247 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35.6489739,
-          40.8285133
+          35.6484564,
+          40.8273303
         ]
       },
       "properties": {
-        "id": 11109063789,
+        "id": 14074718134,
         "osm_type": "node",
+        "name": "Suluova Yurt Et"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6513917,
+          40.8276799
+        ]
+      },
+      "properties": {
+        "id": 14075554686,
+        "osm_type": "node",
+        "name": "Başkan Büfe 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6465856,
+          40.8332725
+        ]
+      },
+      "properties": {
+        "id": 14075569122,
+        "osm_type": "node",
+        "name": "Şeref Kuruyemiş"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6492414,
+          40.8333309
+        ]
+      },
+      "properties": {
+        "id": 14075569197,
+        "osm_type": "node",
+        "name": "Serpil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6516707,
+          40.8244041
+        ]
+      },
+      "properties": {
+        "id": 14076351715,
+        "osm_type": "node",
+        "name": "SEÇ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.655258,
+          40.822873
+        ]
+      },
+      "properties": {
+        "id": 14076502169,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6456847,
+          40.8347757
+        ]
+      },
+      "properties": {
+        "id": 14076513282,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6464276,
+          40.8350685
+        ]
+      },
+      "properties": {
+        "id": 14076513283,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6448353,
+          40.8361211
+        ]
+      },
+      "properties": {
+        "id": 14076513303,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6585615,
+          40.8189774
+        ]
+      },
+      "properties": {
+        "id": 14076513323,
+        "osm_type": "node",
+        "name": "Seç"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6589458,
+          40.8191364
+        ]
+      },
+      "properties": {
+        "id": 14076513324,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6472112,
+          40.8268937
+        ]
+      },
+      "properties": {
+        "id": 14101753003,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6570266,
+          40.8222156
+        ]
+      },
+      "properties": {
+        "id": 14107389053,
+        "osm_type": "node",
+        "name": "En Güzel Kuruyemiş"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6547919,
+          40.822896
+        ]
+      },
+      "properties": {
+        "id": 14107389074,
+        "osm_type": "node",
+        "name": "Bereket Kuruyemiş"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6593798,
+          40.8170561
+        ]
+      },
+      "properties": {
+        "id": 14109923816,
+        "osm_type": "node",
+        "name": "Aşk Kuruyemiş"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6352314,
+          40.8402869
+        ]
+      },
+      "properties": {
+        "id": 14139700120,
+        "osm_type": "node",
+        "name": "Sizin Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6488579,
+          40.8284977
+        ]
+      },
+      "properties": {
+        "id": 504244876,
+        "osm_type": "way",
         "name": "Akça Gıda"
       }
     },
@@ -398,6 +618,78 @@
       },
       "properties": {
         "id": 1422807817,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8129707,
+          40.6326366
+        ]
+      },
+      "properties": {
+        "id": 1544403611,
+        "osm_type": "way",
+        "name": "Dumlu Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6477862,
+          40.8299792
+        ]
+      },
+      "properties": {
+        "id": 1547786781,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.645134,
+          40.8323999
+        ]
+      },
+      "properties": {
+        "id": 1547786798,
+        "osm_type": "way",
+        "name": "Kantin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5787901,
+          40.7906044
+        ]
+      },
+      "properties": {
+        "id": 1551045809,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6553549,
+          40.8332218
+        ]
+      },
+      "properties": {
+        "id": 1556553398,
         "osm_type": "way"
       }
     }

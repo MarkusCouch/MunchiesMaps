@@ -608,13 +608,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          28.852957,
+          39.1562234
+        ]
+      },
+      "properties": {
+        "id": 13979836396,
+        "osm_type": "node",
+        "name": "Boğazköy Kahvesi",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.0168598,
           39.1114198
         ]
       },
       "properties": {
         "id": 297538655,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "Gırgır Cafe"
       }
     },
     {

@@ -144,8 +144,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.9539843,
-          44.0268571
+          22.9540658,
+          44.0268077
         ]
       },
       "properties": {
@@ -362,8 +362,8 @@
       "properties": {
         "id": 11254872974,
         "osm_type": "node",
-        "name": "Петрол",
-        "brand": "Petrol",
+        "name": "OMV",
+        "brand": "OMV",
         "opening_hours": "24/7"
       }
     },
@@ -394,7 +394,8 @@
         "id": 94168099,
         "osm_type": "way",
         "name": "Shell",
-        "brand": "Shell"
+        "brand": "Shell",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -410,7 +411,8 @@
         "id": 225767776,
         "osm_type": "way",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 00:00-24:00"
       }
     },
     {
@@ -426,7 +428,8 @@
         "id": 234245286,
         "osm_type": "way",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 06:00-22:00"
       }
     },
     {
@@ -448,14 +451,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.8922886,
-          44.0262075
+          22.8923263,
+          44.0260827
         ]
       },
       "properties": {
         "id": 437849182,
         "osm_type": "way",
-        "name": "Petrol Prom"
+        "name": "Petrol Prom",
+        "brand": "Петрол"
       }
     },
     {
@@ -471,7 +475,8 @@
         "id": 437849183,
         "osm_type": "way",
         "name": "Петрол",
-        "brand": "Петрол"
+        "brand": "Петрол",
+        "opening_hours": "Mo-Su 06:00-22:00"
       }
     },
     {
@@ -513,6 +518,48 @@
       },
       "properties": {
         "id": 1308597517,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9399565,
+          44.0202161
+        ]
+      },
+      "properties": {
+        "id": 1545225360,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9542174,
+          44.0267789
+        ]
+      },
+      "properties": {
+        "id": 1552639044,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9502207,
+          44.0285299
+        ]
+      },
+      "properties": {
+        "id": 1564965007,
         "osm_type": "way"
       }
     }

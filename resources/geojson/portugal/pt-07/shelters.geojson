@@ -60,6 +60,21 @@
         "osm_type": "way",
         "shelter_type": "weather_shelter"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.4100238,
+          38.7830295
+        ]
+      },
+      "properties": {
+        "id": 1531895654,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
     }
   ]
 }

@@ -94,20 +94,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -6.9420619,
-          41.0278689
-        ]
-      },
-      "properties": {
-        "id": 5076012382,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -6.9401981,
           41.026611
         ]
@@ -320,6 +306,35 @@
       "properties": {
         "id": 13587382958,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.5251335,
+          40.4030369
+        ]
+      },
+      "properties": {
+        "id": 14089794234,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.782255,
+          40.35734
+        ]
+      },
+      "properties": {
+        "id": 14123806544,
+        "osm_type": "node",
+        "check_date": "2026-08-25"
       }
     },
     {

@@ -102,7 +102,8 @@
         "id": 665104794,
         "osm_type": "node",
         "name": "Carrefour Market",
-        "brand": "Carrefour Market"
+        "brand": "Carrefour Market",
+        "opening_hours": "Mo-Su 07:00-22:00"
       }
     },
     {
@@ -461,6 +462,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.9059993,
+          47.1777064
+        ]
+      },
+      "properties": {
+        "id": 14045781922,
+        "osm_type": "node",
+        "name": "Delice Pan Magazin Alimentar",
+        "opening_hours": "Mo-Su 08:30-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.2931938,
           46.7796163
         ]
@@ -520,6 +537,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.0162249,
+          47.2448038
+        ]
+      },
+      "properties": {
+        "id": 753695523,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.0644625,
           47.1713123
         ]
@@ -529,7 +560,7 @@
         "osm_type": "way",
         "name": "La Doi Pași",
         "brand": "La Doi Pași",
-        "opening_hours": "Mo-Sa 06:30-22:00, Su: 08:00-20:00"
+        "opening_hours": "Mo-Sa 06:30-22:00, Su 08:00-20:00"
       }
     }
   ]

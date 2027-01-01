@@ -85,22 +85,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.3568034,
-          46.2823911
-        ]
-      },
-      "properties": {
-        "id": 2701101518,
-        "osm_type": "node",
-        "name": "Šilec",
-        "opening_hours": "24/7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           16.1381266,
           46.2298907
         ]
@@ -195,7 +179,7 @@
         "osm_type": "way",
         "name": "Petrol",
         "brand": "Petrol",
-        "opening_hours": "24/7"
+        "opening_hours": "Mo-Su,PH 05:00-23:00"
       }
     },
     {
@@ -203,8 +187,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.369531,
-          46.3059686
+          16.3695236,
+          46.3059657
         ]
       },
       "properties": {
@@ -212,7 +196,8 @@
         "osm_type": "way",
         "name": "Crodux",
         "brand": "Crodux",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-05-29"
       }
     },
     {
@@ -271,8 +256,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.0310605,
-          46.2068592
+          16.0311158,
+          46.206841
         ]
       },
       "properties": {
@@ -349,23 +334,6 @@
         "name": "INA Varaždinske toplice",
         "brand": "INA",
         "opening_hours": "Mo-Sa 06:00-20:00; Su 06:00-13:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.2532378,
-          46.2869842
-        ]
-      },
-      "properties": {
-        "id": 342357500,
-        "osm_type": "way",
-        "name": "INA Vidovec",
-        "brand": "INA",
-        "opening_hours": "Mo-Sa 06:00-22:00; Su 06:00-14:00"
       }
     },
     {
@@ -450,6 +418,22 @@
         "name": "Shell",
         "brand": "Shell",
         "opening_hours": "Mo-Su 05:00-24:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3567909,
+          46.2823672
+        ]
+      },
+      "properties": {
+        "id": 888343277,
+        "osm_type": "way",
+        "name": "Šilec",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -545,7 +529,26 @@
         "id": 1460228611,
         "osm_type": "way",
         "name": "Petrol",
-        "brand": "Petrol"
+        "brand": "Petrol",
+        "opening_hours": "Mo-Fr 05:00-21:00; Sa-Su 07:00-21:00",
+        "check_date": "2026-10-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2534031,
+          46.2870614
+        ]
+      },
+      "properties": {
+        "id": 1560248755,
+        "osm_type": "way",
+        "name": "INA Vidovec",
+        "brand": "INA",
+        "opening_hours": "Mo-Sa 06:00-22:00; Su 06:00-14:00"
       }
     }
   ]

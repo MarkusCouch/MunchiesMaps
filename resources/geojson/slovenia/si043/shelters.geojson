@@ -117,22 +117,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.965,
-          46.1602
-        ]
-      },
-      "properties": {
-        "id": 4347161208,
-        "osm_type": "node",
-        "name": "Lovska koča LD Otavnik",
-        "shelter_type": "weather_shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.79424,
           46.39604
         ]
@@ -254,6 +238,7 @@
         "osm_type": "way",
         "name": "Bivak na prevalu Globoko",
         "shelter_type": "weather_shelter",
+        "bench": "yes",
         "operator": "PD Tolmin"
       }
     },
@@ -280,8 +265,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.7560253,
-          46.2423476
+          13.7560272,
+          46.2423456
         ]
       },
       "properties": {
@@ -334,6 +319,24 @@
         "osm_type": "way",
         "shelter_type": "weather_shelter",
         "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0247734,
+          45.7913376
+        ]
+      },
+      "properties": {
+        "id": 485004848,
+        "osm_type": "way",
+        "name": "Podraška bajta",
+        "access": "permissive",
+        "capacity": "4",
+        "fee": "no"
       }
     },
     {
@@ -493,6 +496,36 @@
         "osm_type": "way",
         "shelter_type": "weather_shelter",
         "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6085802,
+          45.841535
+        ]
+      },
+      "properties": {
+        "id": 1507470336,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5430211,
+          46.3632157
+        ]
+      },
+      "properties": {
+        "id": 1524341692,
+        "osm_type": "way"
       }
     }
   ]

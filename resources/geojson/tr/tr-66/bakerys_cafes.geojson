@@ -207,6 +207,21 @@
         "osm_type": "node",
         "name": "Starbucks"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2452522,
+          39.1922947
+        ]
+      },
+      "properties": {
+        "id": 14224753302,
+        "osm_type": "node",
+        "name": "Önderoğlu Pastanasi"
+      }
     }
   ]
 }

@@ -123,6 +123,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.311643,
+          43.2178636
+        ]
+      },
+      "properties": {
+        "id": 11247679030,
+        "osm_type": "node",
+        "name": "Hot grill AM",
+        "cuisine": "barbecue",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.3148498,
           43.2199598
         ]

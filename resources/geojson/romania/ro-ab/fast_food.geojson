@@ -6,23 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.5587875,
-          46.0739272
-        ]
-      },
-      "properties": {
-        "id": 707387014,
-        "osm_type": "node",
-        "name": "Turkish Kebab",
-        "cuisine": "kebab",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           23.718352,
           46.3104349
         ]
@@ -32,6 +15,24 @@
         "osm_type": "node",
         "name": "Fast-Food Chideanu",
         "cuisine": "regional",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9172311,
+          46.176779
+        ]
+      },
+      "properties": {
+        "id": 2119874633,
+        "osm_type": "node",
+        "name": "Tsipras",
+        "opening_hours": "Su-Th 09:00-02:30; Fr-Sa 09:00-04:00",
+        "phone": "+40 744 999 911",
         "chain": "unknown"
       }
     },
@@ -194,7 +195,9 @@
         "id": 8297552667,
         "osm_type": "node",
         "name": "Spartan",
-        "cuisine": "kebab;greek",
+        "brand": "Spartan",
+        "brand:wikidata": "Q25467338",
+        "cuisine": "greek",
         "chain": "unknown"
       }
     },
@@ -312,6 +315,9 @@
         "id": 11166434363,
         "osm_type": "node",
         "name": "Fryday",
+        "brand": "Fryday",
+        "brand:wikidata": "Q141807354",
+        "cuisine": "burger",
         "chain": "unknown"
       }
     },
@@ -347,6 +353,9 @@
         "id": 11166434366,
         "osm_type": "node",
         "name": "Spartan",
+        "brand": "Spartan",
+        "brand:wikidata": "Q25467338",
+        "cuisine": "greek",
         "chain": "unknown"
       }
     },
@@ -400,6 +409,22 @@
         "id": 13439968659,
         "osm_type": "node",
         "name": "Unic Burger",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1737966,
+          46.1463793
+        ]
+      },
+      "properties": {
+        "id": 13897438533,
+        "osm_type": "node",
+        "name": "Fast food \"La Carita Dona\"",
         "chain": "unknown"
       }
     },

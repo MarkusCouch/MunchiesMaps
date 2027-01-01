@@ -129,8 +129,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.1830354,
-          45.6989423
+          27.1828494,
+          45.6989411
         ]
       },
       "properties": {
@@ -155,6 +155,22 @@
         "osm_type": "node",
         "name": "Luca",
         "brand": "Luca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1848718,
+          45.7095202
+        ]
+      },
+      "properties": {
+        "id": 14272745047,
+        "osm_type": "node",
+        "name": "Brutăria Mihălceni",
+        "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-17:00; Su 08:00-14:00"
       }
     },
     {

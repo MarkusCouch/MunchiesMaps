@@ -6,8 +6,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.3276474,
-          42.1831813
+          24.3276485,
+          42.1831697
         ]
       },
       "properties": {
@@ -44,8 +44,7 @@
       "properties": {
         "id": 4411384712,
         "osm_type": "node",
-        "name": "Кафе машина",
-        "vending": "drinks"
+        "vending": "coffee;drinks"
       }
     },
     {
@@ -99,21 +98,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.9880803,
-          42.1920402
-        ]
-      },
-      "properties": {
-        "id": 11233209781,
-        "osm_type": "node",
-        "vending": "coffee"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           23.9880941,
           42.3324235
         ]
@@ -129,8 +113,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.3299082,
-          42.1814494
+          24.3299138,
+          42.1814205
         ]
       },
       "properties": {
@@ -144,8 +128,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.3276224,
-          42.1829919
+          24.3275869,
+          42.1830156
         ]
       },
       "properties": {
@@ -159,8 +143,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.3276058,
-          42.1829771
+          24.3275639,
+          42.1829913
         ]
       },
       "properties": {
@@ -174,8 +158,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.3298066,
-          42.1986702
+          24.3297178,
+          42.1986983
         ]
       },
       "properties": {
@@ -241,6 +225,716 @@
       },
       "properties": {
         "id": 13647590205,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1882367,
+          42.5051682
+        ]
+      },
+      "properties": {
+        "id": 14051774844,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1882623,
+          42.505272
+        ]
+      },
+      "properties": {
+        "id": 14051774845,
+        "osm_type": "node",
+        "vending": "coffee",
+        "operator": "Тремол ООД Фувас"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1882679,
+          42.5053135
+        ]
+      },
+      "properties": {
+        "id": 14051774846,
+        "osm_type": "node",
+        "vending": "ice_cream"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1882726,
+          42.5053268
+        ]
+      },
+      "properties": {
+        "id": 14051774847,
+        "osm_type": "node",
+        "vending": "ice_cream"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1910535,
+          42.5054271
+        ]
+      },
+      "properties": {
+        "id": 14051820532,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1898142,
+          42.5108505
+        ]
+      },
+      "properties": {
+        "id": 14051898351,
+        "osm_type": "node",
+        "vending": "food",
+        "operator": "si vending spot"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1898131,
+          42.5108573
+        ]
+      },
+      "properties": {
+        "id": 14051898352,
+        "osm_type": "node",
+        "vending": "coffee",
+        "operator": "si vending spot"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1883774,
+          42.5098932
+        ]
+      },
+      "properties": {
+        "id": 14056618082,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1883878,
+          42.5098861
+        ]
+      },
+      "properties": {
+        "id": 14056627327,
+        "osm_type": "node",
+        "vending": "food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1883664,
+          42.5099001
+        ]
+      },
+      "properties": {
+        "id": 14056627379,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9885664,
+          42.0187724
+        ]
+      },
+      "properties": {
+        "id": 14060596778,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-07-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9888676,
+          42.0176867
+        ]
+      },
+      "properties": {
+        "id": 14060596793,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-08-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9888762,
+          42.0177111
+        ]
+      },
+      "properties": {
+        "id": 14060596794,
+        "osm_type": "node",
+        "vending": "drinks;snacks",
+        "check_date": "2026-08-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1851843,
+          42.5049117
+        ]
+      },
+      "properties": {
+        "id": 14062875910,
+        "osm_type": "node",
+        "vending": "food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1881521,
+          42.505288
+        ]
+      },
+      "properties": {
+        "id": 14062875920,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1893983,
+          42.5093468
+        ]
+      },
+      "properties": {
+        "id": 14062875971,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1871035,
+          42.5048999
+        ]
+      },
+      "properties": {
+        "id": 14062875993,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1884437,
+          42.5047186
+        ]
+      },
+      "properties": {
+        "id": 14062885625,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1881089,
+          42.5052897
+        ]
+      },
+      "properties": {
+        "id": 14062885630,
+        "osm_type": "node",
+        "vending": "food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1891686,
+          42.5080371
+        ]
+      },
+      "properties": {
+        "id": 14062885640,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.188131,
+          42.5052879
+        ]
+      },
+      "properties": {
+        "id": 14062885641,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1851753,
+          42.5049272
+        ]
+      },
+      "properties": {
+        "id": 14062885682,
+        "osm_type": "node",
+        "vending": "food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1867143,
+          42.5043144
+        ]
+      },
+      "properties": {
+        "id": 14062885730,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1867152,
+          42.5042942
+        ]
+      },
+      "properties": {
+        "id": 14062885771,
+        "osm_type": "node",
+        "vending": "food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1867142,
+          42.5043341
+        ]
+      },
+      "properties": {
+        "id": 14062885774,
+        "osm_type": "node",
+        "vending": "drinks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9863045,
+          42.012097
+        ]
+      },
+      "properties": {
+        "id": 14064377793,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-10-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1897906,
+          42.511443
+        ]
+      },
+      "properties": {
+        "id": 14065747578,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1854064,
+          42.5068373
+        ]
+      },
+      "properties": {
+        "id": 14065747582,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1835229,
+          42.4987374
+        ]
+      },
+      "properties": {
+        "id": 14065758510,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3156562,
+          42.271031
+        ]
+      },
+      "properties": {
+        "id": 14065803698,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.977265,
+          42.0004396
+        ]
+      },
+      "properties": {
+        "id": 14067517322,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-08-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9878792,
+          42.0069585
+        ]
+      },
+      "properties": {
+        "id": 14074061081,
+        "osm_type": "node",
+        "vending": "coffee"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9829733,
+          42.0053585
+        ]
+      },
+      "properties": {
+        "id": 14074066439,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-08-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.995309,
+          42.0231215
+        ]
+      },
+      "properties": {
+        "id": 14124199322,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-08-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.99511,
+          42.023775
+        ]
+      },
+      "properties": {
+        "id": 14294207625,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-10-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3338073,
+          42.1971469
+        ]
+      },
+      "properties": {
+        "id": 14320521385,
+        "osm_type": "node",
+        "vending": "drinks;coffee;food",
+        "operator": "Vending Zone"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9864813,
+          42.0134258
+        ]
+      },
+      "properties": {
+        "id": 14331625233,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-10-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9862787,
+          42.0104028
+        ]
+      },
+      "properties": {
+        "id": 14331625234,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-10-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9882563,
+          42.0227709
+        ]
+      },
+      "properties": {
+        "id": 14336872170,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-10-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9839829,
+          42.0282324
+        ]
+      },
+      "properties": {
+        "id": 14336872177,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-10-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9932933,
+          42.0322938
+        ]
+      },
+      "properties": {
+        "id": 14336872187,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-10-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9854126,
+          42.0143641
+        ]
+      },
+      "properties": {
+        "id": 14392845456,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9877644,
+          42.0154869
+        ]
+      },
+      "properties": {
+        "id": 14405083201,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-11-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9930576,
+          42.024874
+        ]
+      },
+      "properties": {
+        "id": 14405083204,
+        "osm_type": "node",
+        "vending": "coffee",
+        "check_date": "2026-11-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9960497,
+          42.0247389
+        ]
+      },
+      "properties": {
+        "id": 14520754204,
+        "osm_type": "node",
+        "vending": "drinks;snacks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.996043,
+          42.024722
+        ]
+      },
+      "properties": {
+        "id": 14520754205,
         "osm_type": "node",
         "vending": "coffee"
       }

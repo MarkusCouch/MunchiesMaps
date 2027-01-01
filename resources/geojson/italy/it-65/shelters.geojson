@@ -107,7 +107,7 @@
       "properties": {
         "id": 2277020190,
         "osm_type": "node",
-        "name": "Addiaccio della chiesa",
+        "name": "Addiaccio della Chiesa",
         "shelter_type": "weather_shelter"
       }
     },
@@ -192,8 +192,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.129047,
-          42.0305228
+          13.1291131,
+          42.0303537
         ]
       },
       "properties": {
@@ -601,22 +601,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          13.4235865,
-          42.6504685
-        ]
-      },
-      "properties": {
-        "id": 424727374,
-        "osm_type": "way",
-        "name": "Rifugio Cavata",
-        "description": "chiuso"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           13.9246361,
           41.7978758
         ]
@@ -705,6 +689,43 @@
         "osm_type": "way",
         "name": "Rifugio Paolo Barrasso",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4799965,
+          42.136299
+        ]
+      },
+      "properties": {
+        "id": 474904366,
+        "osm_type": "way",
+        "name": "Rifugio Telespazio",
+        "operator": "CAI Avezzano",
+        "description": "Ritiro chiavi presso la sezione CAI di Avezzano. Accessi: da Ovindoli sentiero 2,30h; da valico fonte Capo la Maina per fonte Tavoloni sentiero 3,30h."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0864095,
+          42.0862877
+        ]
+      },
+      "properties": {
+        "id": 477865345,
+        "osm_type": "way",
+        "name": "Bivacco Cesare Mario Pelino",
+        "shelter_type": "basic_hut",
+        "bench": "yes",
+        "fee": "no",
+        "operator": "CAI",
+        "description": "A partire da 19/8/2025, il Bivacco Pelino sulla cima del Monte Amaro (2.793 m), vetta più elevata del massiccio della Maiella, non risulterà più utilizzabile. Sarà a breve smantellato per lasciare il posto a una nuova struttura.https://www.loscarpone.cai."
       }
     },
     {
@@ -1250,7 +1271,7 @@
       "properties": {
         "id": 1455480447,
         "osm_type": "way",
-        "name": "Rifugio \"Danilo Gargano\""
+        "name": "Rifugio Danilo Gargano"
       }
     }
   ]

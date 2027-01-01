@@ -369,6 +369,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.5896888,
+          46.7222845
+        ]
+      },
+      "properties": {
+        "id": 11626193177,
+        "osm_type": "node",
+        "name": "Corner Gyros",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.5961897,
           46.7222481
         ]
@@ -526,6 +542,22 @@
         "id": 13087333977,
         "osm_type": "node",
         "name": "Lángos",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1838584,
+          46.472496
+        ]
+      },
+      "properties": {
+        "id": 13787603372,
+        "osm_type": "node",
+        "name": "Kürtős Langos",
         "chain": "unknown"
       }
     },

@@ -147,8 +147,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3485968,
-          46.9351764
+          26.3486237,
+          46.9351695
         ]
       },
       "properties": {
@@ -185,8 +185,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9230713,
-          46.9380664
+          26.9223051,
+          46.9381231
         ]
       },
       "properties": {
@@ -223,33 +223,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9225252,
-          46.9378027
+          26.922342,
+          46.9380064
         ]
       },
       "properties": {
         "id": 9293132896,
         "osm_type": "node",
         "name": "Spartan",
+        "brand": "Spartan",
         "opening_hours": "Mo-Su 10:00-22:00",
         "phone": "+40 745 843 160",
         "website": "https://spartan.ro",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.9227992,
-          46.9228248
-        ]
-      },
-      "properties": {
-        "id": 9373424028,
-        "osm_type": "node",
-        "name": "Prăvălia lui Mihai",
+        "brand:wikidata": "Q25467338",
+        "cuisine": "greek",
         "chain": "unknown"
       }
     },
@@ -282,7 +269,7 @@
         "id": 10065766291,
         "osm_type": "node",
         "name": "Da Madlen",
-        "opening_hours": "Mo-Fr 10:30-19:30: Sa 10:30-14:30",
+        "opening_hours": "Mo-Fr 10:30-19:30, Sa 10:30-14:30",
         "phone": "+40749466992",
         "cuisine": "pizza",
         "chain": "unknown"
@@ -357,15 +344,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9315296,
-          46.9265002
+          26.9315239,
+          46.9264899
         ]
       },
       "properties": {
         "id": 13120357601,
         "osm_type": "node",
-        "name": "Shaorma Coressy",
-        "website": "https://coressy.com",
+        "name": "Go'ssip5",
+        "check_date": "2026-09-12",
         "chain": "unknown"
       }
     },
@@ -390,17 +377,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3487446,
-          46.9353616
+          26.3487614,
+          46.9354029
         ]
       },
       "properties": {
         "id": 13121015878,
         "osm_type": "node",
         "name": "Spartan",
+        "brand": "Spartan",
         "opening_hours": "Mo-Su 10:00-22:00",
         "phone": "+40 745 901 366",
         "website": "https://spartan.ro",
+        "brand:wikidata": "Q25467338",
+        "cuisine": "greek",
         "chain": "unknown"
       }
     },
@@ -409,52 +399,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4166908,
-          46.9007941
-        ]
-      },
-      "properties": {
-        "id": 13265440026,
-        "osm_type": "node",
-        "name": "KFC",
-        "brand": "KFC",
-        "brand:wikidata": "Q524757",
-        "cuisine": "chicken",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.4168426,
-          46.9007918
-        ]
-      },
-      "properties": {
-        "id": 13265440027,
-        "osm_type": "node",
-        "name": "Burger King",
-        "brand": "Burger King",
-        "brand:wikidata": "Q177054",
-        "cuisine": "burger",
-        "chain": "burger_king"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.9228906,
-          46.9381949
+          26.9224503,
+          46.9381436
         ]
       },
       "properties": {
         "id": 13295983325,
         "osm_type": "node",
         "name": "Rimmini Pizza",
+        "cuisine": "pizza;burger",
         "chain": "unknown"
       }
     },
@@ -513,6 +466,145 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.3508618,
+          46.9380466
+        ]
+      },
+      "properties": {
+        "id": 13859556852,
+        "osm_type": "node",
+        "name": "Băieții cu' ciolanu",
+        "phone": "0757309866",
+        "cuisine": "romanian;american",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3529785,
+          46.9384925
+        ]
+      },
+      "properties": {
+        "id": 13859556853,
+        "osm_type": "node",
+        "name": "Burguesia Van",
+        "opening_hours": "Mo-Fr 12:00-20:00",
+        "phone": "0752877182",
+        "cuisine": "burger",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5212092,
+          47.18104
+        ]
+      },
+      "properties": {
+        "id": 13928973901,
+        "osm_type": "node",
+        "name": "Moara Veche",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3489689,
+          47.0779832
+        ]
+      },
+      "properties": {
+        "id": 14051428201,
+        "osm_type": "node",
+        "name": "Pizzeria Aurelio",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9227186,
+          46.9381815
+        ]
+      },
+      "properties": {
+        "id": 14325007801,
+        "osm_type": "node",
+        "name": "KungFood",
+        "cuisine": "chinese",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9225924,
+          46.9381637
+        ]
+      },
+      "properties": {
+        "id": 14325008101,
+        "osm_type": "node",
+        "name": "Malena",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9223628,
+          46.9379404
+        ]
+      },
+      "properties": {
+        "id": 14325044801,
+        "osm_type": "node",
+        "name": "Mesopotamia",
+        "brand": "Mesopotamia",
+        "brand:wikidata": "Q130717694",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9290482,
+          46.9269483
+        ]
+      },
+      "properties": {
+        "id": 14325236201,
+        "osm_type": "node",
+        "name": "GialloRosso",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.3874798,
           46.9191638
         ]
@@ -540,7 +632,7 @@
       "properties": {
         "id": 340082020,
         "osm_type": "way",
-        "name": "La Gară",
+        "name": "Moara cu foc",
         "cuisine": "regional",
         "chain": "unknown"
       }

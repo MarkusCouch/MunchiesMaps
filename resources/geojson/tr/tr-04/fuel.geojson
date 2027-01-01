@@ -1124,6 +1124,22 @@
         "id": 10928852998,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0815574,
+          39.5482998
+        ]
+      },
+      "properties": {
+        "id": 14112164501,
+        "osm_type": "node",
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi"
+      }
     }
   ]
 }

@@ -228,6 +228,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.4529402,
+          44.2661431
+        ]
+      },
+      "properties": {
+        "id": 10313577238,
+        "osm_type": "node",
+        "name": "Seoska česma",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.0159364,
           44.004344
         ]
@@ -265,6 +283,37 @@
         "osm_type": "node",
         "access": "yes",
         "operator": "Česma Radiše Janković"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5107835,
+          44.2773024
+        ]
+      },
+      "properties": {
+        "id": 14143791848,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "seasonal": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6845035,
+          44.2476146
+        ]
+      },
+      "properties": {
+        "id": 14177701502,
+        "osm_type": "node"
       }
     }
   ]

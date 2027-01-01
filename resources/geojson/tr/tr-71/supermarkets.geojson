@@ -313,6 +313,66 @@
         "name": "Migros",
         "brand": "Migros"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.4559572,
+          39.8695588
+        ]
+      },
+      "properties": {
+        "id": 14134287001,
+        "osm_type": "node",
+        "name": "Bim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.4555529,
+          39.8682762
+        ]
+      },
+      "properties": {
+        "id": 14134309702,
+        "osm_type": "node",
+        "name": "A101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.4566958,
+          39.8679953
+        ]
+      },
+      "properties": {
+        "id": 14134310001,
+        "osm_type": "node",
+        "name": "Seç Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.4644303,
+          39.8717218
+        ]
+      },
+      "properties": {
+        "id": 14134312201,
+        "osm_type": "node",
+        "name": "Bim"
+      }
     }
   ]
 }

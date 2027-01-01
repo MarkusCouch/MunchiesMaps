@@ -281,22 +281,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.5156247,
-          63.9062359
-        ]
-      },
-      "properties": {
-        "id": 275245917,
-        "osm_type": "node",
-        "name": "ABC S-Market Sievi",
-        "brand": "ABC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.323025,
           63.748823
         ]
@@ -501,7 +485,8 @@
       "properties": {
         "id": 323166977,
         "osm_type": "node",
-        "name": "Shell Express Jääli",
+        "name": "ST1 Express Jääli",
+        "brand": "St1",
         "opening_hours": "24/7"
       }
     },
@@ -566,7 +551,8 @@
         "osm_type": "node",
         "name": "Neste Express Oulunsalo",
         "brand": "Neste",
-        "opening_hours": "24/7"
+        "opening_hours": "24/7",
+        "check_date": "2026-07-14"
       }
     },
     {
@@ -718,8 +704,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.9568572,
-          64.2522359
+          23.9567263,
+          64.2522386
         ]
       },
       "properties": {
@@ -773,8 +759,8 @@
       "properties": {
         "id": 603509233,
         "osm_type": "node",
-        "name": "Shell Siikalatva Piippola",
-        "brand": "Shell"
+        "name": "SEO Piippola",
+        "brand": "SEO"
       }
     },
     {
@@ -805,7 +791,9 @@
       "properties": {
         "id": 676800273,
         "osm_type": "node",
-        "name": "SEO Kuusamo"
+        "name": "SEO Kuusamo",
+        "opening_hours": "24/7",
+        "check_date": "2026-12-26"
       }
     },
     {
@@ -853,23 +841,8 @@
         "id": 713463195,
         "osm_type": "node",
         "name": "ABC Kiiminki",
-        "brand": "ABC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.7410111,
-          65.0192047
-        ]
-      },
-      "properties": {
-        "id": 734453820,
-        "osm_type": "node",
-        "name": "SEO Hailuoto",
-        "opening_hours": "Mo-Fr 08:00-16:00; Sa, Su 09:00-16:00"
+        "brand": "ABC",
+        "opening_hours": "Mo-Su,PH 00:00-24:00"
       }
     },
     {
@@ -1152,8 +1125,8 @@
       "properties": {
         "id": 1685894858,
         "osm_type": "node",
-        "name": "Kestilän TB-huoltamo",
-        "brand": "Teboil"
+        "name": "SEO",
+        "brand": "SEO"
       }
     },
     {
@@ -1193,14 +1166,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.1467973,
-          66.2998974
+          29.1467546,
+          66.2998851
         ]
       },
       "properties": {
         "id": 1700760325,
         "osm_type": "node",
-        "name": "ABC Käylä Autom",
+        "name": "ABC Sale Käylä",
         "brand": "ABC"
       }
     },
@@ -1278,8 +1251,8 @@
       "properties": {
         "id": 2191018189,
         "osm_type": "node",
-        "name": "Shell Kalajoki",
-        "brand": "Shell",
+        "name": "St1 Kalajoki",
+        "brand": "St1",
         "opening_hours": "24/7"
       }
     },
@@ -1460,22 +1433,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.7680237,
-          65.1269301
-        ]
-      },
-      "properties": {
-        "id": 2841470939,
-        "osm_type": "node",
-        "name": "Teboil Kiiminki Express",
-        "brand": "Teboil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.4214937,
           64.7616763
         ]
@@ -1532,22 +1489,6 @@
         "name": "ABC S-market Ylikiiminki autom",
         "brand": "ABC",
         "opening_hours": "24/7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.3534124,
-          64.1422785
-        ]
-      },
-      "properties": {
-        "id": 4579397814,
-        "osm_type": "node",
-        "name": "Teboil Haapavesi",
-        "brand": "Teboil"
       }
     },
     {
@@ -1740,22 +1681,6 @@
         "osm_type": "node",
         "name": "Teboil automaattiasema Raahe Kinnapotintie",
         "brand": "Teboil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.087258,
-          64.4018297
-        ]
-      },
-      "properties": {
-        "id": 9223820874,
-        "osm_type": "node",
-        "name": "Neste Pyhäjoki Yppäri",
-        "brand": "Neste"
       }
     },
     {
@@ -2005,6 +1930,70 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.7651202,
+          64.8139689
+        ]
+      },
+      "properties": {
+        "id": 13970892475,
+        "osm_type": "node",
+        "name": "ABC Siikajoki",
+        "brand": "ABC",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7652018,
+          64.8139444
+        ]
+      },
+      "properties": {
+        "id": 14021658853,
+        "osm_type": "node",
+        "name": "ABC!"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4304573,
+          64.800908
+        ]
+      },
+      "properties": {
+        "id": 14096706876,
+        "osm_type": "node",
+        "name": "ABC Liminka",
+        "brand": "ABC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.20777,
+          64.0742633
+        ]
+      },
+      "properties": {
+        "id": 14308830046,
+        "osm_type": "node",
+        "name": "SEO Rautio",
+        "brand": "SEO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.4661891,
           65.0386018
         ]
@@ -2223,7 +2212,9 @@
       },
       "properties": {
         "id": 156728180,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "St1 Ii",
+        "brand": "St1"
       }
     },
     {
@@ -2272,8 +2263,27 @@
       "properties": {
         "id": 173478061,
         "osm_type": "way",
-        "name": "Shell Kuusamo",
-        "brand": "Shell"
+        "name": "St1  Kuusamo",
+        "brand": "St1",
+        "opening_hours": "24/7",
+        "check_date": "2026-12-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7410144,
+          65.0192014
+        ]
+      },
+      "properties": {
+        "id": 180440461,
+        "osm_type": "way",
+        "name": "SEO Hailuoto",
+        "brand": "SEO",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -2425,22 +2435,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.1846595,
-          65.9631153
-        ]
-      },
-      "properties": {
-        "id": 415039226,
-        "osm_type": "way",
-        "name": "Teboil Kuusamo",
-        "brand": "Teboil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.333673,
           63.7496943
         ]
@@ -2529,7 +2523,8 @@
       },
       "properties": {
         "id": 618487443,
-        "osm_type": "way"
+        "osm_type": "way",
+        "brand": "St1"
       }
     },
     {
@@ -2658,8 +2653,8 @@
       "properties": {
         "id": 983270152,
         "osm_type": "way",
-        "name": "Shell Oulu Truck Oritkari",
-        "brand": "Shell",
+        "name": "St1  Oulu Truck Oritkari",
+        "brand": "St1",
         "opening_hours": "24/7"
       }
     },
@@ -2767,15 +2762,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.5091779,
-          64.0725145
+          24.5092303,
+          64.0725455
         ]
       },
       "properties": {
         "id": 1298062829,
         "osm_type": "way",
         "name": "ABC Joutsentie Ylivieska",
-        "brand": "ABC"
+        "brand": "ABC",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -2824,7 +2820,8 @@
         "id": 1460662232,
         "osm_type": "way",
         "name": "ABC S-market Kastelli Oulu",
-        "brand": "ABC"
+        "brand": "ABC",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -2842,6 +2839,37 @@
         "name": "ABC",
         "brand": "ABC",
         "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9566758,
+          64.2522363
+        ]
+      },
+      "properties": {
+        "id": 1510955350,
+        "osm_type": "way",
+        "name": "abc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.515616,
+          63.9062129
+        ]
+      },
+      "properties": {
+        "id": 1546066949,
+        "osm_type": "way",
+        "name": "ABC S-Market Sievi",
+        "brand": "ABC"
       }
     }
   ]

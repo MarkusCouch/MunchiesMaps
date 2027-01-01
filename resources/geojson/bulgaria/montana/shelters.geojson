@@ -32,6 +32,39 @@
         "shelter_type": "weather_shelter",
         "bench": "yes"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.45621,
+          43.2198452
+        ]
+      },
+      "properties": {
+        "id": 13854139970,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2087509,
+          43.1507134
+        ]
+      },
+      "properties": {
+        "id": 14300678794,
+        "osm_type": "node",
+        "access": "yes",
+        "shelter_type": "lean_to",
+        "bench": "yes"
+      }
     }
   ]
 }

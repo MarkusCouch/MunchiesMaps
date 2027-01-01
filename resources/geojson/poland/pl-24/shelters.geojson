@@ -217,21 +217,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.4463013,
-          50.1950244
-        ]
-      },
-      "properties": {
-        "id": 4187762075,
-        "osm_type": "node",
-        "shelter_type": "basic_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.6534136,
           50.4166898
         ]
@@ -255,7 +240,8 @@
       "properties": {
         "id": 4190367163,
         "osm_type": "node",
-        "shelter_type": "weather_shelter"
+        "shelter_type": "weather_shelter",
+        "check_date": "2026-10-07"
       }
     },
     {
@@ -371,51 +357,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.4462162,
-          50.1945953
-        ]
-      },
-      "properties": {
-        "id": 5184361904,
-        "osm_type": "node",
-        "shelter_type": "basic_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.4464691,
-          50.1947312
-        ]
-      },
-      "properties": {
-        "id": 5184361905,
-        "osm_type": "node",
-        "shelter_type": "basic_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.44615,
-          50.1949923
-        ]
-      },
-      "properties": {
-        "id": 5184361906,
-        "osm_type": "node",
-        "shelter_type": "basic_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.3414381,
           49.9350636
         ]
@@ -464,8 +405,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.9224817,
-          50.1088246
+          18.9224925,
+          50.1087692
         ]
       },
       "properties": {
@@ -850,8 +791,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.8547579,
-          50.6777767
+          18.8550757,
+          50.6779557
         ]
       },
       "properties": {
@@ -1047,51 +988,6 @@
         "shelter_type": "lean_to",
         "bench": "yes",
         "table": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.446013,
-          50.1949659
-        ]
-      },
-      "properties": {
-        "id": 11750041757,
-        "osm_type": "node",
-        "shelter_type": "basic_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.4458951,
-          50.1948384
-        ]
-      },
-      "properties": {
-        "id": 11750041758,
-        "osm_type": "node",
-        "shelter_type": "basic_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.4459642,
-          50.1946679
-        ]
-      },
-      "properties": {
-        "id": 11750041759,
-        "osm_type": "node",
-        "shelter_type": "basic_hut"
       }
     },
     {
@@ -1365,6 +1261,51 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.1887788,
+          49.7570796
+        ]
+      },
+      "properties": {
+        "id": 13806138401,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5293016,
+          50.8239161
+        ]
+      },
+      "properties": {
+        "id": 13904614863,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6257565,
+          50.5745728
+        ]
+      },
+      "properties": {
+        "id": 14099295250,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.1484073,
           50.2460669
         ]
@@ -1601,13 +1542,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.1282884,
-          50.0142283
+          18.1282931,
+          50.014224
         ]
       },
       "properties": {
         "id": 504454706,
         "osm_type": "way",
+        "name": "Krzanowice Południowe",
         "shelter_type": "weather_shelter"
       }
     },
@@ -1915,6 +1857,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.0362166,
+          49.4875118
+        ]
+      },
+      "properties": {
+        "id": 1090207183,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.2716626,
           50.2276927
         ]
@@ -2092,6 +2050,38 @@
         "id": 1359293023,
         "osm_type": "way",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2587142,
+          50.7535831
+        ]
+      },
+      "properties": {
+        "id": 1549426023,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "covered": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6257721,
+          50.5746544
+        ]
+      },
+      "properties": {
+        "id": 1550171377,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
       }
     }
   ]

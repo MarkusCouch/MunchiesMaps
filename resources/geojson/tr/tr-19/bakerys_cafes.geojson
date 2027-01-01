@@ -385,6 +385,23 @@
         "id": 1312038480,
         "osm_type": "way"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.4756498,
+          40.7296952
+        ]
+      },
+      "properties": {
+        "id": 1508402208,
+        "osm_type": "way",
+        "name": "İskilip Belediyesi Şelale Sosyal Tesisleri",
+        "opening_hours": "Mo-Su 10:00-23:00",
+        "outdoor_seating": "yes"
+      }
     }
   ]
 }

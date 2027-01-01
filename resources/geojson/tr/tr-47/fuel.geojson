@@ -586,7 +586,8 @@
       "properties": {
         "id": 4763761983,
         "osm_type": "node",
-        "name": "Türkiye Petrolleri"
+        "name": "Türkiye Petrolleri",
+        "brand": "Türkiye Petrolleri"
       }
     },
     {
@@ -616,7 +617,8 @@
       "properties": {
         "id": 4763762041,
         "osm_type": "node",
-        "name": "Sunpet"
+        "name": "Sunpet",
+        "brand": "Sunpet"
       }
     },
     {
@@ -849,7 +851,8 @@
       "properties": {
         "id": 4832181253,
         "osm_type": "node",
-        "name": "Alpet"
+        "name": "Alpet",
+        "brand": "Alpet"
       }
     },
     {
@@ -1089,7 +1092,8 @@
       "properties": {
         "id": 4854055789,
         "osm_type": "node",
-        "name": "Petrotürk"
+        "name": "Türkiye Petrolleri",
+        "brand": "Türkiye Petrolleri"
       }
     },
     {
@@ -1532,7 +1536,7 @@
       "properties": {
         "id": 5435853733,
         "osm_type": "node",
-        "name": "Bpet"
+        "name": "GO - Mardin Nusaybin"
       }
     },
     {
@@ -1603,23 +1607,6 @@
       "properties": {
         "id": 6514071579,
         "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          41.2258026,
-          37.0845203
-        ]
-      },
-      "properties": {
-        "id": 6612299073,
-        "osm_type": "node",
-        "name": "Lukoil",
-        "brand": "Lukoil",
-        "opening_hours": "closed"
       }
     },
     {
@@ -1768,8 +1755,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          40.7306415,
-          37.3199513
+          40.7306394,
+          37.3199088
         ]
       },
       "properties": {
@@ -2001,6 +1988,21 @@
       "properties": {
         "id": 13657831154,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.7549687,
+          37.3160848
+        ]
+      },
+      "properties": {
+        "id": 14209416089,
+        "osm_type": "node",
+        "name": "Shell"
       }
     },
     {

@@ -36,21 +36,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.0592989,
-          46.6724891
-        ]
-      },
-      "properties": {
-        "id": 2188728242,
-        "osm_type": "node",
-        "name": "Cafe Noir"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           28.0598794,
           46.6719429
         ]
@@ -218,8 +203,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.0821882,
-          46.6720435
+          28.0821802,
+          46.6720326
         ]
       },
       "properties": {
@@ -241,6 +226,121 @@
         "id": 13109163911,
         "osm_type": "node",
         "name": "Brutărie"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.728066,
+          46.6284848
+        ]
+      },
+      "properties": {
+        "id": 14387062907,
+        "osm_type": "node",
+        "name": "famisso coffee",
+        "check_date": "2026-12-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7277589,
+          46.6286708
+        ]
+      },
+      "properties": {
+        "id": 14387065101,
+        "osm_type": "node",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes",
+        "check_date": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7298238,
+          46.6313421
+        ]
+      },
+      "properties": {
+        "id": 14387102801,
+        "osm_type": "node",
+        "name": "Dimineti",
+        "check_date": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7297228,
+          46.6327815
+        ]
+      },
+      "properties": {
+        "id": 14387530102,
+        "osm_type": "node",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes",
+        "check_date": "2026-11-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0822257,
+          46.6720501
+        ]
+      },
+      "properties": {
+        "id": 14506018137,
+        "osm_type": "node",
+        "name": "Luca",
+        "brand": "Luca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.065894,
+          46.6745489
+        ]
+      },
+      "properties": {
+        "id": 14506018149,
+        "osm_type": "node",
+        "name": "Iris"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0636087,
+          46.6732178
+        ]
+      },
+      "properties": {
+        "id": 14506291929,
+        "osm_type": "node",
+        "name": "Luca",
+        "brand": "Luca"
       }
     },
     {
@@ -271,6 +371,23 @@
         "id": 995263868,
         "osm_type": "way",
         "name": "Brutărie Mopan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0555988,
+          46.6743585
+        ]
+      },
+      "properties": {
+        "id": 1595967577,
+        "osm_type": "way",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes"
       }
     }
   ]

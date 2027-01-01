@@ -6,23 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.4080872,
-          41.770971
-        ]
-      },
-      "properties": {
-        "id": 298755674,
-        "osm_type": "node",
-        "name": "з.Казана",
-        "shelter_type": "basic_hut",
-        "description": "4x4 m. Wooden hut. Unserviced."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           23.3825089,
           41.7874519
         ]
@@ -196,22 +179,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.755443,
-          41.9728798
-        ]
-      },
-      "properties": {
-        "id": 5857845487,
-        "osm_type": "node",
-        "name": "Заслон Велиица",
-        "shelter_type": "basic_hut"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           23.3713994,
           41.81504
         ]
@@ -291,36 +258,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.3654659,
-          41.7754377
-        ]
-      },
-      "properties": {
-        "id": 9811805517,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.0232951,
-          41.6275001
-        ]
-      },
-      "properties": {
-        "id": 10016906146,
-        "osm_type": "node",
-        "shelter_type": "lean_to",
-        "bench": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.0042335,
           41.7017759
         ]
@@ -346,6 +283,21 @@
         "name": "Каракачански колиби",
         "capacity": "8",
         "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.4603806,
+          41.7720708
+        ]
+      },
+      "properties": {
+        "id": 14367135601,
+        "osm_type": "node",
+        "name": "Zaslon Karamanitsa"
       }
     },
     {
@@ -481,6 +433,85 @@
         "id": 1183698969,
         "osm_type": "way",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0232814,
+          41.6275117
+        ]
+      },
+      "properties": {
+        "id": 1533256952,
+        "osm_type": "way",
+        "shelter_type": "lean_to",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8226678,
+          41.6710428
+        ]
+      },
+      "properties": {
+        "id": 1537970770,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7554358,
+          41.9728969
+        ]
+      },
+      "properties": {
+        "id": 1547003589,
+        "osm_type": "way",
+        "name": "Заслон Велиица",
+        "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3654576,
+          41.7754413
+        ]
+      },
+      "properties": {
+        "id": 1553231032,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.408081,
+          41.7709505
+        ]
+      },
+      "properties": {
+        "id": 1571402878,
+        "osm_type": "way",
+        "name": "з.Казана",
+        "access": "yes",
+        "shelter_type": "basic_hut",
+        "bench": "yes",
+        "description": "4x4 m. Wooden hut. Unserviced."
       }
     }
   ]

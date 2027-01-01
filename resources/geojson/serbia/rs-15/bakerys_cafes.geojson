@@ -58,7 +58,7 @@
       "properties": {
         "id": 4356282692,
         "osm_type": "node",
-        "name": "Caffe de Libre"
+        "name": "De Libre"
       }
     },
     {
@@ -88,7 +88,7 @@
       "properties": {
         "id": 6125047751,
         "osm_type": "node",
-        "name": "Caffe Fresh",
+        "name": "Fresh",
         "outdoor_seating": "yes"
       }
     },
@@ -208,8 +208,9 @@
       "properties": {
         "id": 10659805035,
         "osm_type": "node",
-        "name": "Caffe Square",
-        "opening_hours": "Mo-Su 07:30-00:00"
+        "name": "Сквер",
+        "opening_hours": "Mo-Su 07:30-00:00",
+        "outdoor_seating": "yes"
       }
     },
     {
@@ -316,20 +317,6 @@
         "id": 10762032728,
         "osm_type": "node",
         "name": "Pčela"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.2788541,
-          43.9022334
-        ]
-      },
-      "properties": {
-        "id": 10934210806,
-        "osm_type": "node"
       }
     },
     {
@@ -483,15 +470,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.2761469,
-          43.9035357
+          21.8764066,
+          43.6442409
         ]
       },
       "properties": {
-        "id": 13663643190,
+        "id": 13923931386,
         "osm_type": "node",
-        "name": "Uganda Connect",
-        "opening_hours": "07:00-23:00"
+        "name": "Бајс"
       }
     },
     {
@@ -499,8 +485,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.62438,
-          43.3745751
+          21.8761874,
+          43.6445004
+        ]
+      },
+      "properties": {
+        "id": 13923931394,
+        "osm_type": "node",
+        "name": "Мистер",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6243803,
+          43.3745749
         ]
       },
       "properties": {
@@ -569,6 +571,22 @@
         "osm_type": "way",
         "name": "бели јоргован",
         "opening_hours": "Mo-Su 05:00-00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2761467,
+          43.9035356
+        ]
+      },
+      "properties": {
+        "id": 1157273927,
+        "osm_type": "way",
+        "name": "Uganda Connect",
+        "opening_hours": "07:00-23:00"
       }
     }
   ]

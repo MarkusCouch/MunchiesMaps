@@ -52,23 +52,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.3469691,
-          43.8915878
-        ]
-      },
-      "properties": {
-        "id": 1148433851,
-        "osm_type": "node",
-        "name": "Лорд",
-        "opening_hours": "Mo-Sa 07:00-01:00",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.3495482,
           43.8913295
         ]
@@ -215,8 +198,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.227467,
-          43.5827618
+          20.2274853,
+          43.5827822
         ]
       },
       "properties": {
@@ -249,15 +232,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.3712327,
-          43.8906501
+          20.3547959,
+          43.8781446
         ]
       },
       "properties": {
-        "id": 13649858236,
+        "id": 13649858275,
         "osm_type": "node",
-        "name": "Walter",
-        "opening_hours": "Mo-Su 09:00-22:00",
         "chain": "unknown"
       }
     },
@@ -266,13 +247,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.3547959,
-          43.8781446
+          20.4077888,
+          43.9149685
         ]
       },
       "properties": {
-        "id": 13649858275,
+        "id": 14029850723,
         "osm_type": "node",
+        "name": "Fenix",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.370251,
+          43.8892498
+        ]
+      },
+      "properties": {
+        "id": 14126977605,
+        "osm_type": "node",
+        "name": "McDonald's",
+        "brand": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "cuisine": "burger",
+        "check_date": "2026-09-21",
+        "chain": "mcdonalds"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3708409,
+          43.8892819
+        ]
+      },
+      "properties": {
+        "id": 14126977609,
+        "osm_type": "node",
+        "name": "KFC",
+        "brand": "KFC",
+        "brand:wikidata": "Q524757",
+        "cuisine": "chicken",
+        "check_date": "2026-09-21",
         "chain": "unknown"
       }
     },
@@ -304,6 +326,40 @@
         "id": 1258253998,
         "osm_type": "way",
         "cuisine": "sandwich",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3696716,
+          43.8904953
+        ]
+      },
+      "properties": {
+        "id": 1540216190,
+        "osm_type": "way",
+        "name": "Burrito Madre",
+        "opening_hours": "Mo-Su 09:00-22:00",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3698098,
+          43.8903988
+        ]
+      },
+      "properties": {
+        "id": 1540216191,
+        "osm_type": "way",
+        "name": "Walter",
+        "opening_hours": "Mo-Su 09:00-22:00",
         "chain": "unknown"
       }
     }

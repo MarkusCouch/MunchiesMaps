@@ -153,14 +153,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          42.7331033,
-          38.8008806
+          42.7330396,
+          38.8009302
         ]
       },
       "properties": {
         "id": 8329475742,
         "osm_type": "node",
         "name": "Komagene",
+        "brand": "Komagene",
+        "brand:wikidata": "Q108919263",
+        "cuisine": "kebab",
         "chain": "unknown"
       }
     },

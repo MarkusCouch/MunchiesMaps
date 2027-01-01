@@ -363,6 +363,21 @@
         "id": 1302833445,
         "osm_type": "way"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.2730346,
+          37.1600933
+        ]
+      },
+      "properties": {
+        "id": 1597123386,
+        "osm_type": "way",
+        "name": "Baylan"
+      }
     }
   ]
 }

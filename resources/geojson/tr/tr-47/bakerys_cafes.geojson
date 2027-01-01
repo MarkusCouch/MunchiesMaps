@@ -1340,6 +1340,250 @@
         "osm_type": "node",
         "name": "Sadık Künefe"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.7237448,
+          37.5451686
+        ]
+      },
+      "properties": {
+        "id": 14096931202,
+        "osm_type": "node",
+        "name": "Çirok Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.7234912,
+          37.5453978
+        ]
+      },
+      "properties": {
+        "id": 14096931203,
+        "osm_type": "node",
+        "name": "Lara Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.7241923,
+          37.545033
+        ]
+      },
+      "properties": {
+        "id": 14096934206,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.3756418,
+          37.4105924
+        ]
+      },
+      "properties": {
+        "id": 14134685602,
+        "osm_type": "node",
+        "name": "Bella Vista Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.7219877,
+          37.3202839
+        ]
+      },
+      "properties": {
+        "id": 14201401284,
+        "osm_type": "node",
+        "name": "Coffee in Madre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.727847,
+          37.3135611
+        ]
+      },
+      "properties": {
+        "id": 14203553347,
+        "osm_type": "node",
+        "name": "Artukbey Kahve"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.7278867,
+          37.3136292
+        ]
+      },
+      "properties": {
+        "id": 14203587650,
+        "osm_type": "node",
+        "name": "Espressolab"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.735712,
+          37.313206
+        ]
+      },
+      "properties": {
+        "id": 14204365210,
+        "osm_type": "node",
+        "name": "Artukbey Kahve"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.727963,
+          37.3137872
+        ]
+      },
+      "properties": {
+        "id": 14206868572,
+        "osm_type": "node",
+        "name": "Coffy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.7380649,
+          37.581577
+        ]
+      },
+      "properties": {
+        "id": 14302103801,
+        "osm_type": "node",
+        "name": "Çay Evi",
+        "check_date": "2026-10-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.7375024,
+          37.5822283
+        ]
+      },
+      "properties": {
+        "id": 14308813201,
+        "osm_type": "node",
+        "name": "Poyraz",
+        "check_date": "2026-10-22"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2004729,
+          37.0899865
+        ]
+      },
+      "properties": {
+        "id": 14412285606,
+        "osm_type": "node",
+        "name": "Dalins Kitabevi",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2008175,
+          37.0894323
+        ]
+      },
+      "properties": {
+        "id": 14412410508,
+        "osm_type": "node",
+        "name": "Birtat Künefe",
+        "outdoor_seating": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2018478,
+          37.0883113
+        ]
+      },
+      "properties": {
+        "id": 14412453215,
+        "osm_type": "node",
+        "name": "WAFFLY WAFFLE & COFFEE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.7473553,
+          37.3147671
+        ]
+      },
+      "properties": {
+        "id": 14474963457,
+        "osm_type": "node",
+        "name": "Merlin Konağı Cafe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2052683,
+          37.0818765
+        ]
+      },
+      "properties": {
+        "id": 14528473263,
+        "osm_type": "node",
+        "name": "Central Cafe",
+        "outdoor_seating": "no"
+      }
     }
   ]
 }

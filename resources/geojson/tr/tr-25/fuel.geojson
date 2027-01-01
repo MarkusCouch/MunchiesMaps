@@ -170,7 +170,8 @@
       },
       "properties": {
         "id": 2541022660,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Aytemiz"
       }
     },
     {
@@ -184,7 +185,8 @@
       },
       "properties": {
         "id": 2541022661,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "OPET"
       }
     },
     {
@@ -214,7 +216,8 @@
       },
       "properties": {
         "id": 2541022663,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Aytemiz"
       }
     },
     {
@@ -228,7 +231,8 @@
       },
       "properties": {
         "id": 2541022664,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Total energines"
       }
     },
     {
@@ -554,7 +558,7 @@
       "properties": {
         "id": 4699023897,
         "osm_type": "node",
-        "name": "Opet Yakutiye",
+        "name": "Petrol ofisi",
         "brand": "Opet"
       }
     },
@@ -683,7 +687,8 @@
       },
       "properties": {
         "id": 4957122859,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Aytemiz"
       }
     },
     {
@@ -697,7 +702,8 @@
       },
       "properties": {
         "id": 4969744757,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Aytemiz"
       }
     },
     {
@@ -711,7 +717,8 @@
       },
       "properties": {
         "id": 4969744764,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "SHELL"
       }
     },
     {
@@ -844,7 +851,7 @@
       "properties": {
         "id": 5076736046,
         "osm_type": "node",
-        "name": "Shell",
+        "name": "Petrol Ofisi",
         "brand": "Shell"
       }
     },
@@ -1880,6 +1887,51 @@
       "properties": {
         "id": 13063049111,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2668892,
+          39.9118141
+        ]
+      },
+      "properties": {
+        "id": 14206239404,
+        "osm_type": "node",
+        "name": "Petrol Ofisi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.8069654,
+          39.7652955
+        ]
+      },
+      "properties": {
+        "id": 14238734001,
+        "osm_type": "node",
+        "name": "Aytemız",
+        "check_date": "2026-10-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.5467168,
+          40.2952038
+        ]
+      },
+      "properties": {
+        "id": 1562934700,
+        "osm_type": "way"
       }
     }
   ]

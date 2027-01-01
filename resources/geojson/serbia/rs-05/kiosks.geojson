@@ -276,7 +276,10 @@
       },
       "properties": {
         "id": 4969723120,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 06:30-20:00"
       }
     },
     {
@@ -423,7 +426,8 @@
         "id": 5646169907,
         "osm_type": "node",
         "name": "Gomex",
-        "brand": "Gomex"
+        "brand": "Gomex",
+        "opening_hours": "Mo-Su 07:00-21:00"
       }
     },
     {
@@ -446,6 +450,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.2599958,
+          45.5080192
+        ]
+      },
+      "properties": {
+        "id": 5654746939,
+        "osm_type": "node",
+        "name": "Дуцко",
+        "opening_hours": "Mo-Sa 06:00-22:00; Su 06:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.5269322,
           45.6129361
         ]
@@ -453,7 +473,8 @@
       "properties": {
         "id": 5775833600,
         "osm_type": "node",
-        "name": "Трафика"
+        "name": "Трафика",
+        "check_date": "2026-12-24"
       }
     },
     {
@@ -587,7 +608,9 @@
         "id": 5844866748,
         "osm_type": "node",
         "name": "IDEA",
-        "brand": "IDEA"
+        "brand": "IDEA",
+        "opening_hours": "07:30-21:30",
+        "check_date": "2026-12-24"
       }
     },
     {
@@ -811,7 +834,10 @@
       },
       "properties": {
         "id": 9795253233,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Univerexport",
+        "brand": "Univerexport",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-13:00"
       }
     },
     {
@@ -1084,7 +1110,8 @@
         "id": 10554944696,
         "osm_type": "node",
         "name": "IDEA",
-        "brand": "IDEA"
+        "brand": "IDEA",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-14:00"
       }
     },
     {
@@ -1109,8 +1136,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.1144481,
-          45.7731816
+          19.1207993,
+          45.7675353
         ]
       },
       "properties": {
@@ -1131,7 +1158,10 @@
       },
       "properties": {
         "id": 12091355129,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Univerexport",
+        "brand": "Univerexport",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-13:00"
       }
     },
     {
@@ -1175,7 +1205,8 @@
         "id": 12351081031,
         "osm_type": "node",
         "name": "Gomex",
-        "brand": "Gomex"
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 06:30-20:00"
       }
     },
     {
@@ -1190,23 +1221,6 @@
       "properties": {
         "id": 13226739133,
         "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.1243926,
-          45.7644451
-        ]
-      },
-      "properties": {
-        "id": 13612756541,
-        "osm_type": "node",
-        "name": "Мој киоск",
-        "brand": "Мој киоск",
-        "opening_hours": "Mo-Su 09:00-21:00"
       }
     },
     {
@@ -1265,6 +1279,880 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.2657792,
+          45.6162856
+        ]
+      },
+      "properties": {
+        "id": 13788988298,
+        "osm_type": "node",
+        "name": "Brnela",
+        "opening_hours": "Mo-Su 06:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2748366,
+          45.6145775
+        ]
+      },
+      "properties": {
+        "id": 13789151945,
+        "osm_type": "node",
+        "name": "Marković",
+        "opening_hours": "Mo-Sa 06:00-21:00; Su 07:00-12:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2691148,
+          45.6158555
+        ]
+      },
+      "properties": {
+        "id": 13789151966,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Su 07:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2694817,
+          45.6157187
+        ]
+      },
+      "properties": {
+        "id": 13789151971,
+        "osm_type": "node",
+        "name": "DTL Podunavlje",
+        "opening_hours": "Mo-Sa 06:00-21:00; Su 06:30-19:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3259881,
+          45.553321
+        ]
+      },
+      "properties": {
+        "id": 13789152010,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3213634,
+          45.5581105
+        ]
+      },
+      "properties": {
+        "id": 13789152034,
+        "osm_type": "node",
+        "name": "Šalom",
+        "opening_hours": "Mo-Su 07:00-20:00; Su 08:00-12:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3217487,
+          45.5554056
+        ]
+      },
+      "properties": {
+        "id": 13789152039,
+        "osm_type": "node",
+        "name": "Ares",
+        "opening_hours": "Mo-Su 06:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3229569,
+          45.5524889
+        ]
+      },
+      "properties": {
+        "id": 13789152044,
+        "osm_type": "node",
+        "name": "Ares",
+        "opening_hours": "Mo-Su 06:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3273868,
+          45.5564306
+        ]
+      },
+      "properties": {
+        "id": 13789152058,
+        "osm_type": "node",
+        "name": "Božić",
+        "opening_hours": "Mo-Su 07:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1876477,
+          45.4942188
+        ]
+      },
+      "properties": {
+        "id": 13789640674,
+        "osm_type": "node",
+        "name": "Univerexport",
+        "brand": "Univerexport",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 07:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2016887,
+          45.4990284
+        ]
+      },
+      "properties": {
+        "id": 13789640681,
+        "osm_type": "node",
+        "name": "MD komerc",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3645464,
+          45.5202417
+        ]
+      },
+      "properties": {
+        "id": 13789640695,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1972312,
+          45.5628051
+        ]
+      },
+      "properties": {
+        "id": 13789640826,
+        "osm_type": "node",
+        "name": "Ducko",
+        "opening_hours": "Mo-Sa 06:00-21:30; Su 07:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2019599,
+          45.5586157
+        ]
+      },
+      "properties": {
+        "id": 13789640841,
+        "osm_type": "node",
+        "name": "Ducko",
+        "opening_hours": "Mo-Sa 06:30-21:00; Su 07:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2017272,
+          45.558802
+        ]
+      },
+      "properties": {
+        "id": 13789640846,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 07:00-20:00; Su 08:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9785401,
+          45.6716192
+        ]
+      },
+      "properties": {
+        "id": 13850435307,
+        "osm_type": "node",
+        "name": "Aleksandar",
+        "opening_hours": "Mo-Sa 08:00-20:00; Su 08:00-14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0872523,
+          45.6754174
+        ]
+      },
+      "properties": {
+        "id": 13858788232,
+        "osm_type": "node",
+        "name": "PerSu",
+        "brand": "PerSu",
+        "opening_hours": "Mo-Sa 06:30-21:30; Su 07:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1006923,
+          45.5942322
+        ]
+      },
+      "properties": {
+        "id": 13858788262,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 07:00-20:00; Su 07:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0621895,
+          45.6499256
+        ]
+      },
+      "properties": {
+        "id": 13858788299,
+        "osm_type": "node",
+        "name": "PerSu",
+        "brand": "PerSu",
+        "opening_hours": "Mo-Sa 06:30-21:30; Su 07:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.381557,
+          45.7013793
+        ]
+      },
+      "properties": {
+        "id": 13867774323,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 08:00-21:00; Su 08:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3700264,
+          45.6143011
+        ]
+      },
+      "properties": {
+        "id": 13867774350,
+        "osm_type": "node",
+        "name": "Mlc market",
+        "opening_hours": "Mo-Su 07:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1204098,
+          45.7589114
+        ]
+      },
+      "properties": {
+        "id": 13872285495,
+        "osm_type": "node",
+        "name": "PerSu",
+        "brand": "PerSu",
+        "opening_hours": "Mo-Sa 06:30-21:30; Su 07:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2793251,
+          45.7715144
+        ]
+      },
+      "properties": {
+        "id": 13872323419,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2756689,
+          45.7678859
+        ]
+      },
+      "properties": {
+        "id": 13872323433,
+        "osm_type": "node",
+        "name": "PerSu",
+        "brand": "PerSu",
+        "opening_hours": "Mo-Sa 06:30-21:30; Su 07:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2838437,
+          45.7688859
+        ]
+      },
+      "properties": {
+        "id": 13872323443,
+        "osm_type": "node",
+        "name": "PerSu",
+        "brand": "PerSu",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3793422,
+          45.7972328
+        ]
+      },
+      "properties": {
+        "id": 13872323446,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3827081,
+          45.793878
+        ]
+      },
+      "properties": {
+        "id": 13872323449,
+        "osm_type": "node",
+        "name": "Bogdo",
+        "opening_hours": "Mo-Su 06:30-21:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9247686,
+          45.888202
+        ]
+      },
+      "properties": {
+        "id": 13872323457,
+        "osm_type": "node",
+        "name": "Amis",
+        "opening_hours": "Mo-Su 07:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.203786,
+          45.8517078
+        ]
+      },
+      "properties": {
+        "id": 13872323497,
+        "osm_type": "node",
+        "name": "Blic plus",
+        "opening_hours": "Mo-Sa 08:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2007192,
+          45.6644728
+        ]
+      },
+      "properties": {
+        "id": 13872323505,
+        "osm_type": "node",
+        "name": "IDEA",
+        "brand": "IDEA",
+        "opening_hours": "Mo-Su 07:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2009046,
+          45.6640852
+        ]
+      },
+      "properties": {
+        "id": 13872323507,
+        "osm_type": "node",
+        "name": "Grutini press",
+        "opening_hours": "Mo-Sa 07:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2505808,
+          45.8062282
+        ]
+      },
+      "properties": {
+        "id": 13872323538,
+        "osm_type": "node",
+        "name": "Bogdo",
+        "opening_hours": "Mo-Su 06:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2486556,
+          45.8124312
+        ]
+      },
+      "properties": {
+        "id": 13872323546,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2472165,
+          45.8124067
+        ]
+      },
+      "properties": {
+        "id": 13872323549,
+        "osm_type": "node",
+        "name": "Rano jutro",
+        "opening_hours": "Mo-Su 05:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1129152,
+          45.9927152
+        ]
+      },
+      "properties": {
+        "id": 13873158653,
+        "osm_type": "node",
+        "name": "Kod Vagića"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3310229,
+          45.9298104
+        ]
+      },
+      "properties": {
+        "id": 13873158678,
+        "osm_type": "node",
+        "name": "Bogodo",
+        "opening_hours": "Mo-Su 06:00-20:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3361228,
+          45.9257858
+        ]
+      },
+      "properties": {
+        "id": 13873158680,
+        "osm_type": "node",
+        "name": "Bogodo",
+        "opening_hours": "Mo-Su 06:00-20:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3330112,
+          45.9251084
+        ]
+      },
+      "properties": {
+        "id": 13873158684,
+        "osm_type": "node",
+        "name": "Bogodo",
+        "opening_hours": "Mo-Su 06:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.165633,
+          45.9353223
+        ]
+      },
+      "properties": {
+        "id": 13873189021,
+        "osm_type": "node",
+        "name": "IDEA",
+        "brand": "IDEA",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1664094,
+          45.9336935
+        ]
+      },
+      "properties": {
+        "id": 13873189028,
+        "osm_type": "node",
+        "name": "PerSu",
+        "brand": "PerSu",
+        "opening_hours": "Mo-Sa 06:30-21:30; Su 07:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9233258,
+          45.8528771
+        ]
+      },
+      "properties": {
+        "id": 13873189036,
+        "osm_type": "node",
+        "name": "Bogodo",
+        "opening_hours": "Mo-Su 06:00-21:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9223706,
+          45.8528443
+        ]
+      },
+      "properties": {
+        "id": 13873189038,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-14:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9271704,
+          45.7951168
+        ]
+      },
+      "properties": {
+        "id": 13873189049,
+        "osm_type": "node",
+        "name": "Gomex",
+        "brand": "Gomex",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-13:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.011024,
+          45.7374689
+        ]
+      },
+      "properties": {
+        "id": 13905432093,
+        "osm_type": "node",
+        "name": "New bambi",
+        "opening_hours": "Mo-Sa 06:00-20:00; Su 07:00-18:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0157401,
+          45.7402917
+        ]
+      },
+      "properties": {
+        "id": 13905432094,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0968992,
+          45.5945268
+        ]
+      },
+      "properties": {
+        "id": 13974695501,
+        "osm_type": "node",
+        "name": "Gomex"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0977257,
+          45.5954001
+        ]
+      },
+      "properties": {
+        "id": 14051522503,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1049951,
+          45.5984086
+        ]
+      },
+      "properties": {
+        "id": 14051522601,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0963927,
+          45.5942363
+        ]
+      },
+      "properties": {
+        "id": 14051522602,
+        "osm_type": "node",
+        "name": "Gomex"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5314279,
+          45.6105234
+        ]
+      },
+      "properties": {
+        "id": 14508211208,
+        "osm_type": "node",
+        "check_date": "2026-12-21"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5311604,
+          45.6086973
+        ]
+      },
+      "properties": {
+        "id": 14518329437,
+        "osm_type": "node",
+        "name": "Moj Kiosk",
+        "check_date": "2026-12-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5327088,
+          45.609717
+        ]
+      },
+      "properties": {
+        "id": 14518771862,
+        "osm_type": "node",
+        "name": "Medium S",
+        "check_date": "2026-12-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5232281,
+          45.6100977
+        ]
+      },
+      "properties": {
+        "id": 14518893486,
+        "osm_type": "node",
+        "name": "Jutro Fant",
+        "check_date": "2026-12-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5179309,
+          45.621313
+        ]
+      },
+      "properties": {
+        "id": 14520524436,
+        "osm_type": "node",
+        "name": "Prelepo Plus",
+        "check_date": "2026-12-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.248032,
           45.5162312
         ]
@@ -1274,6 +2162,23 @@
         "osm_type": "way",
         "name": "Fresh Corner",
         "brand": "Fresh Corner"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1243632,
+          45.7644929
+        ]
+      },
+      "properties": {
+        "id": 1541368028,
+        "osm_type": "way",
+        "name": "Мој киоск",
+        "brand": "Мој киоск",
+        "opening_hours": "Mo-Su 09:00-21:00"
       }
     }
   ]

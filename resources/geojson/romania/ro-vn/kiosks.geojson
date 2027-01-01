@@ -275,14 +275,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.2702859,
-          46.0725933
+          27.2684795,
+          46.0779065
         ]
       },
       "properties": {
-        "id": 7944498620,
-        "osm_type": "node",
-        "name": "Magazin"
+        "id": 7944448117,
+        "osm_type": "node"
       }
     },
     {
@@ -290,12 +289,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.2718886,
-          46.0753472
+          27.2702859,
+          46.0725933
         ]
       },
       "properties": {
-        "id": 7944498621,
+        "id": 7944498620,
         "osm_type": "node",
         "name": "Magazin"
       }
@@ -335,6 +334,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          27.0887531,
+          45.9072948
+        ]
+      },
+      "properties": {
+        "id": 10551597967,
+        "osm_type": "node",
+        "name": "Lexana Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0874961,
+          45.9083466
+        ]
+      },
+      "properties": {
+        "id": 10551597969,
+        "osm_type": "node",
+        "name": "Victor Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           27.4114066,
           45.6190861
         ]
@@ -356,7 +385,8 @@
       },
       "properties": {
         "id": 11139879711,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Profi"
       }
     },
     {
@@ -371,21 +401,6 @@
       "properties": {
         "id": 11139879712,
         "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.1825429,
-          45.7099168
-        ]
-      },
-      "properties": {
-        "id": 11459163908,
-        "osm_type": "node",
-        "name": "Magazin Mixt"
       }
     },
     {
@@ -415,6 +430,189 @@
       "properties": {
         "id": 12899569442,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1857717,
+          46.0998314
+        ]
+      },
+      "properties": {
+        "id": 13955591140,
+        "osm_type": "node",
+        "name": "Arvom",
+        "check_date": "2026-06-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.190536,
+          46.0978484
+        ]
+      },
+      "properties": {
+        "id": 13955591143,
+        "osm_type": "node",
+        "name": "La Maria",
+        "check_date": "2026-06-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5724674,
+          45.9516023
+        ]
+      },
+      "properties": {
+        "id": 14335917802,
+        "osm_type": "node",
+        "name": "La Rita acasă",
+        "check_date": "2026-10-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5728579,
+          45.9515779
+        ]
+      },
+      "properties": {
+        "id": 14335921901,
+        "osm_type": "node",
+        "name": "Bun de tot",
+        "check_date": "2026-10-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4918029,
+          45.9472277
+        ]
+      },
+      "properties": {
+        "id": 14339046064,
+        "osm_type": "node",
+        "name": "Mix"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7505682,
+          46.0345101
+        ]
+      },
+      "properties": {
+        "id": 14339046069,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7633895,
+          46.0268734
+        ]
+      },
+      "properties": {
+        "id": 14339046070,
+        "osm_type": "node",
+        "name": "Profi Loco"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.960285,
+          45.976635
+        ]
+      },
+      "properties": {
+        "id": 14339046079,
+        "osm_type": "node",
+        "name": "Magazin Mixt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0554054,
+          45.9288049
+        ]
+      },
+      "properties": {
+        "id": 14339046093,
+        "osm_type": "node",
+        "name": "Magazin Mixt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0791654,
+          45.9198262
+        ]
+      },
+      "properties": {
+        "id": 14339046094,
+        "osm_type": "node",
+        "name": "Magazin Mixt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4200511,
+          45.6209667
+        ]
+      },
+      "properties": {
+        "id": 14339046095,
+        "osm_type": "node",
+        "name": "Profi Loco"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5008544,
+          45.5513988
+        ]
+      },
+      "properties": {
+        "id": 14339046096,
+        "osm_type": "node",
+        "name": "Top Market"
       }
     },
     {
@@ -471,34 +669,6 @@
       },
       "properties": {
         "id": 850111303,
-        "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.2718896,
-          46.0753488
-        ]
-      },
-      "properties": {
-        "id": 850127584,
-        "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.2702819,
-          46.0725951
-        ]
-      },
-      "properties": {
-        "id": 850133264,
         "osm_type": "way"
       }
     },
@@ -593,13 +763,59 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.0727721,
-          45.8402008
+          27.0727745,
+          45.8402032
         ]
       },
       "properties": {
         "id": 1481760499,
         "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0701027,
+          45.6724634
+        ]
+      },
+      "properties": {
+        "id": 1547515283,
+        "osm_type": "way",
+        "name": "FAVIMAD",
+        "opening_hours": "Mo-Sa 08:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2703178,
+          46.0725777
+        ]
+      },
+      "properties": {
+        "id": 1589043494,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.243683,
+          46.125015
+        ]
+      },
+      "properties": {
+        "id": 1595524558,
+        "osm_type": "way",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
       }
     }
   ]

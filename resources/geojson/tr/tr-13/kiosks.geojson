@@ -36,8 +36,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          42.5828057,
-          38.4268729
+          42.582634,
+          38.4268869
         ]
       },
       "properties": {
@@ -242,22 +242,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          42.2843237,
-          38.4993106
-        ]
-      },
-      "properties": {
-        "id": 12707464881,
-        "osm_type": "node",
-        "name": "BİM",
-        "brand": "BİM"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           42.2846638,
           38.4988864
         ]
@@ -325,6 +309,20 @@
         "id": 12825966966,
         "osm_type": "node",
         "name": "Hizmet Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.7413235,
+          38.7973545
+        ]
+      },
+      "properties": {
+        "id": 14121801413,
+        "osm_type": "node"
       }
     }
   ]

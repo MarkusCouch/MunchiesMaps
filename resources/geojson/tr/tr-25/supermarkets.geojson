@@ -28,7 +28,7 @@
       "properties": {
         "id": 3627194417,
         "osm_type": "node",
-        "name": "Üniversite Market"
+        "name": "Güvendik Market"
       }
     },
     {
@@ -921,6 +921,66 @@
         "osm_type": "node",
         "name": "Türkiye Tarım Kredi Kooperatif Market",
         "brand": "Türkiye Tarım Kredi Kooperatif Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2953455,
+          39.8951771
+        ]
+      },
+      "properties": {
+        "id": 14206259802,
+        "osm_type": "node",
+        "name": "Halk Pazarı"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2935344,
+          39.897683
+        ]
+      },
+      "properties": {
+        "id": 14206259902,
+        "osm_type": "node",
+        "name": "Bim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2934395,
+          39.8979372
+        ]
+      },
+      "properties": {
+        "id": 14206260001,
+        "osm_type": "node",
+        "name": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2933864,
+          39.8983537
+        ]
+      },
+      "properties": {
+        "id": 14206260101,
+        "osm_type": "node",
+        "name": "A101"
       }
     },
     {

@@ -1984,34 +1984,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          33.0122169,
-          40.4831762
-        ]
-      },
-      "properties": {
-        "id": 13235600185,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          33.0159548,
-          40.4902127
-        ]
-      },
-      "properties": {
-        "id": 13235600485,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           32.7405025,
           39.9620066
         ]
@@ -2026,13 +1998,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.9593236,
-          40.3669991
+          33.1124553,
+          39.9380963
         ]
       },
       "properties": {
-        "id": 222454597,
-        "osm_type": "way"
+        "id": 13909247509,
+        "osm_type": "node"
       }
     },
     {
@@ -2040,13 +2012,273 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.9592091,
-          40.366995
+          33.1121173,
+          39.9378814
         ]
       },
       "properties": {
-        "id": 222454756,
-        "osm_type": "way"
+        "id": 13909247510,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8530742,
+          39.9196893
+        ]
+      },
+      "properties": {
+        "id": 14017846851,
+        "osm_type": "node",
+        "access": "yes",
+        "opening_hours": "24/7",
+        "operator": "Ankara Büyükşehir Belediyesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8540234,
+          39.9413036
+        ]
+      },
+      "properties": {
+        "id": 14017848880,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "operator": "Ankara Büyükşehir Belediyesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8533045,
+          39.9206472
+        ]
+      },
+      "properties": {
+        "id": 14017876223,
+        "osm_type": "node",
+        "access": "yes",
+        "operator": "Ankara Büyükşehir Belediyesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9530972,
+          39.9295888
+        ]
+      },
+      "properties": {
+        "id": 14023777229,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no",
+        "operator": "T.C. Mamak Belediyesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.668363,
+          39.9474813
+        ]
+      },
+      "properties": {
+        "id": 14040067508,
+        "osm_type": "node",
+        "name": "Atatürk Çeşmesi",
+        "access": "yes",
+        "operator": "Etimesgut Belediyesi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.5292805,
+          40.1866904
+        ]
+      },
+      "properties": {
+        "id": 14209139376,
+        "osm_type": "node",
+        "fee": "no",
+        "check_date": "2026-09-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.5297761,
+          40.2009249
+        ]
+      },
+      "properties": {
+        "id": 14209179247,
+        "osm_type": "node",
+        "name": "suçıkan çeşmesi",
+        "fee": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.4724363,
+          40.1051556
+        ]
+      },
+      "properties": {
+        "id": 14209371632,
+        "osm_type": "node",
+        "fee": "no",
+        "check_date": "2026-08-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6914769,
+          39.3664807
+        ]
+      },
+      "properties": {
+        "id": 14370223239,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.6218109,
+          38.9447259
+        ]
+      },
+      "properties": {
+        "id": 14380496493,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.6889074,
+          38.8761648
+        ]
+      },
+      "properties": {
+        "id": 14380507359,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.6179033,
+          38.9487364
+        ]
+      },
+      "properties": {
+        "id": 14380535552,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7149267,
+          38.8641543
+        ]
+      },
+      "properties": {
+        "id": 14380538976,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.753371,
+          38.840671
+        ]
+      },
+      "properties": {
+        "id": 14380602227,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7494072,
+          38.8424491
+        ]
+      },
+      "properties": {
+        "id": 14380624481,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7496804,
+          39.8666663
+        ]
+      },
+      "properties": {
+        "id": 14433383099,
+        "osm_type": "node",
+        "indoor": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7493972,
+          39.8669591
+        ]
+      },
+      "properties": {
+        "id": 14451899685,
+        "osm_type": "node",
+        "indoor": "yes"
       }
     }
   ]

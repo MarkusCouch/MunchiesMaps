@@ -263,7 +263,8 @@
       "properties": {
         "id": 2219146701,
         "osm_type": "node",
-        "name": "Total"
+        "name": "TotalEnergies",
+        "brand": "TotalEnergies"
       }
     },
     {
@@ -615,14 +616,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.53128,
-          38.76683
+          30.5314727,
+          38.7668186
         ]
       },
       "properties": {
         "id": 4699018071,
         "osm_type": "node",
-        "name": "Opet Afyonkarahisar Merkez",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -638,7 +639,7 @@
       "properties": {
         "id": 4699018267,
         "osm_type": "node",
-        "name": "Opet Dinar",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -654,7 +655,7 @@
       "properties": {
         "id": 4699018438,
         "osm_type": "node",
-        "name": "Opet Sinanpaşa",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -670,7 +671,7 @@
       "properties": {
         "id": 4699018457,
         "osm_type": "node",
-        "name": "Opet Sinanpaşa",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -718,7 +719,7 @@
       "properties": {
         "id": 4699019333,
         "osm_type": "node",
-        "name": "Opet Emirdağ",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -734,7 +735,8 @@
       "properties": {
         "id": 4699019340,
         "osm_type": "node",
-        "name": "Opet Çay"
+        "name": "Opet",
+        "brand": "Opet"
       }
     },
     {
@@ -749,7 +751,7 @@
       "properties": {
         "id": 4699020192,
         "osm_type": "node",
-        "name": "Opet Sandıklı",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -758,14 +760,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.2209728,
-          38.5232431
+          30.2210995,
+          38.523337
         ]
       },
       "properties": {
         "id": 4699020251,
         "osm_type": "node",
-        "name": "Opet Sandıklı",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -781,7 +783,7 @@
       "properties": {
         "id": 4699020258,
         "osm_type": "node",
-        "name": "Opet Dinar",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -797,7 +799,7 @@
       "properties": {
         "id": 4699020272,
         "osm_type": "node",
-        "name": "Opet Afyonkarahisar Merkez",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -813,7 +815,7 @@
       "properties": {
         "id": 4699020918,
         "osm_type": "node",
-        "name": "Opet Emirdağ",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -829,7 +831,7 @@
       "properties": {
         "id": 4699020919,
         "osm_type": "node",
-        "name": "Opet Bolvadin",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -845,7 +847,8 @@
       "properties": {
         "id": 4699020920,
         "osm_type": "node",
-        "name": "Opet Sandıklı"
+        "name": "Opet",
+        "brand": "Opet"
       }
     },
     {
@@ -860,7 +863,7 @@
       "properties": {
         "id": 4699020922,
         "osm_type": "node",
-        "name": "Opet Çay",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -891,7 +894,7 @@
       "properties": {
         "id": 4699023931,
         "osm_type": "node",
-        "name": "Opet Afyonkarahisar Merkez",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -907,7 +910,7 @@
       "properties": {
         "id": 4699023936,
         "osm_type": "node",
-        "name": "Opet Sinanpaşa",
+        "name": "Opet",
         "brand": "Opet"
       }
     },
@@ -2802,7 +2805,7 @@
       "properties": {
         "id": 9078844819,
         "osm_type": "node",
-        "name": "Total",
+        "name": "TotalEnergies",
         "brand": "TotalEnergies"
       }
     },
@@ -3785,6 +3788,20 @@
       "properties": {
         "id": 13330332380,
         "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8646332,
+          37.9187292
+        ]
+      },
+      "properties": {
+        "id": 715389665,
+        "osm_type": "way"
       }
     }
   ]

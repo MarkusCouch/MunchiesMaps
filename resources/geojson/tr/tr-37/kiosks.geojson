@@ -183,8 +183,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.4627698,
-          41.6257352
+          34.4631153,
+          41.6256165
         ]
       },
       "properties": {
@@ -246,6 +246,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          33.7690755,
+          41.3649683
+        ]
+      },
+      "properties": {
+        "id": 14141784138,
+        "osm_type": "node",
+        "name": "Murat Gıda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7791722,
+          41.3778153
+        ]
+      },
+      "properties": {
+        "id": 14166430990,
+        "osm_type": "node",
+        "name": "Kebeci Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7849007,
+          41.3998777
+        ]
+      },
+      "properties": {
+        "id": 14209722471,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           34.0127851,
           41.9602189
         ]
@@ -269,6 +315,67 @@
       "properties": {
         "id": 941116724,
         "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.7778206,
+          41.4178425
+        ]
+      },
+      "properties": {
+        "id": 1554625869,
+        "osm_type": "way",
+        "name": "Ultramarket"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.773299,
+          41.3182534
+        ]
+      },
+      "properties": {
+        "id": 1561809781,
+        "osm_type": "way",
+        "name": "Shell Select",
+        "brand": "Shell Select"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0034584,
+          41.8921209
+        ]
+      },
+      "properties": {
+        "id": 1564903449,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0044081,
+          41.8921036
+        ]
+      },
+      "properties": {
+        "id": 1564903505,
+        "osm_type": "way",
+        "name": "A101",
+        "brand": "A101"
       }
     }
   ]

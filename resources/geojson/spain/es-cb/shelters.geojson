@@ -97,6 +97,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.8406307,
+          43.1297813
+        ]
+      },
+      "properties": {
+        "id": 14299309764,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.1603511,
           43.1978459
         ]
@@ -457,7 +472,7 @@
       "properties": {
         "id": 354299020,
         "osm_type": "way",
-        "name": "Cabaña de la Cuenca",
+        "name": "Cabaña de Cuenca Proaño",
         "shelter_type": "weather_shelter"
       }
     },
@@ -875,6 +890,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.8273435,
+          43.1331976
+        ]
+      },
+      "properties": {
+        "id": 849448398,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.5731706,
           43.1531777
         ]
@@ -954,8 +984,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.2493381,
-          43.121044
+          -4.2493362,
+          43.1210353
         ]
       },
       "properties": {
@@ -1116,6 +1146,36 @@
       "properties": {
         "id": 1488546480,
         "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8406299,
+          43.1297421
+        ]
+      },
+      "properties": {
+        "id": 1550402168,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7161055,
+          43.022815
+        ]
+      },
+      "properties": {
+        "id": 1551474182,
+        "osm_type": "way",
+        "shelter_type": "basic_hut"
       }
     }
   ]

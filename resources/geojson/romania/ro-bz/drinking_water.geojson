@@ -21,14 +21,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.5468451,
-          45.2355967
+          26.5468752,
+          45.2355395
         ]
       },
       "properties": {
         "id": 877310041,
         "osm_type": "node",
-        "name": "Fântâna"
+        "name": "Fântâna",
+        "check_date": "2026-10-26"
       }
     },
     {
@@ -36,13 +37,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.5472297,
-          45.2363263
+          26.5472533,
+          45.2362684
         ]
       },
       "properties": {
         "id": 1935895967,
-        "osm_type": "node"
+        "osm_type": "node",
+        "operator": "Fântână",
+        "check_date": "2026-10-27"
       }
     },
     {

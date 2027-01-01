@@ -30,6 +30,22 @@
         "osm_type": "node",
         "vending": "coffee"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0993223,
+          62.5537604
+        ]
+      },
+      "properties": {
+        "id": 14406056413,
+        "osm_type": "node",
+        "vending": "coffee",
+        "operator": "Korsumäen Auto Ky"
+      }
     }
   ]
 }

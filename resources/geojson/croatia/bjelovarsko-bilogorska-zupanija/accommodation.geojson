@@ -6,8 +6,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.2282231,
-          45.5974398
+          17.2282309,
+          45.5973769
         ]
       },
       "properties": {
@@ -470,6 +470,54 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          16.8500663,
+          45.9112458
+        ]
+      },
+      "properties": {
+        "id": 13968575941,
+        "osm_type": "node",
+        "name": "Apartman Murić - Ena",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8551436,
+          45.9101639
+        ]
+      },
+      "properties": {
+        "id": 14207557397,
+        "osm_type": "node",
+        "name": "Place 4 You",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8604085,
+          45.9072733
+        ]
+      },
+      "properties": {
+        "id": 14400151631,
+        "osm_type": "node",
+        "name": "Eleco Apartments",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.2233152,
           45.5922067
         ]
@@ -559,38 +607,6 @@
         "osm_type": "way",
         "name": "Motel Ana",
         "tourism": "motel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.8551436,
-          45.9101639
-        ]
-      },
-      "properties": {
-        "id": 1036247386,
-        "osm_type": "way",
-        "name": "Place 4 You",
-        "tourism": "apartment"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.8500493,
-          45.9112402
-        ]
-      },
-      "properties": {
-        "id": 1036269493,
-        "osm_type": "way",
-        "name": "Apartman Murić - Ena",
-        "tourism": "apartment"
       }
     },
     {
@@ -782,6 +798,22 @@
         "id": 1160621248,
         "osm_type": "way",
         "name": "Happiness",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7676008,
+          45.8628313
+        ]
+      },
+      "properties": {
+        "id": 1196826126,
+        "osm_type": "way",
+        "name": "Kuća za odmor Car",
         "tourism": "apartment"
       }
     },

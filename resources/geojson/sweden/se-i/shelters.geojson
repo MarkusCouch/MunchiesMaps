@@ -15,6 +15,22 @@
         "osm_type": "node",
         "shelter_type": "lean_to"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6983566,
+          57.2251135
+        ]
+      },
+      "properties": {
+        "id": 14072388486,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "description": "Rock wind shelter, does not have any sort of roof."
+      }
     }
   ]
 }

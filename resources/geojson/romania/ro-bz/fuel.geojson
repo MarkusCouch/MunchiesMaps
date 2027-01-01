@@ -883,21 +883,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.8337097,
-          45.1562503
-        ]
-      },
-      "properties": {
-        "id": 11263876595,
-        "osm_type": "node",
-        "name": "TDV GAS STATION BROSTENI"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.9945589,
           44.9156435
         ]
@@ -1063,6 +1048,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.8807364,
+          45.2902241
+        ]
+      },
+      "properties": {
+        "id": 14134751555,
+        "osm_type": "node",
+        "name": "Stație Carburanți - Drivers Vio"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1171117,
+          44.8219878
+        ]
+      },
+      "properties": {
+        "id": 14318632242,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.806221,
+          45.1815487
+        ]
+      },
+      "properties": {
+        "id": 14339058381,
+        "osm_type": "node",
+        "name": "TDV"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.6874207,
           44.8723784
         ]
@@ -1215,21 +1244,6 @@
       "properties": {
         "id": 904786631,
         "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.7138292,
-          45.2374183
-        ]
-      },
-      "properties": {
-        "id": 905932437,
-        "osm_type": "way",
-        "name": "Statie GPL S.C. Ana Com S.R.L."
       }
     },
     {

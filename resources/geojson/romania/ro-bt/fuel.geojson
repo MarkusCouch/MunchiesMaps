@@ -457,13 +457,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.3718245,
-          47.8130023
+          26.4086355,
+          47.939198
         ]
       },
       "properties": {
-        "id": 240324621,
-        "osm_type": "way"
+        "id": 13682002115,
+        "osm_type": "node",
+        "name": "Petrom",
+        "brand": "Petrom",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -471,14 +474,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4085847,
-          47.939265
+          26.3718245,
+          47.8130023
         ]
       },
       "properties": {
-        "id": 304366053,
-        "osm_type": "way",
-        "name": "Petrom"
+        "id": 240324621,
+        "osm_type": "way"
       }
     },
     {
@@ -645,8 +647,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4126535,
-          47.9501674
+          26.4127045,
+          47.9501162
         ]
       },
       "properties": {

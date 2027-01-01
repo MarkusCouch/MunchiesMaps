@@ -185,6 +185,9 @@
         "id": 7594814590,
         "osm_type": "node",
         "name": "Komagene",
+        "brand": "Komagene",
+        "brand:wikidata": "Q108919263",
+        "cuisine": "kebab",
         "chain": "unknown"
       }
     },
@@ -678,39 +681,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.3694493,
-          40.7985574
-        ]
-      },
-      "properties": {
-        "id": 10778053894,
-        "osm_type": "node",
-        "name": "Ozzy Burger",
-        "cuisine": "burger",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.369286,
-          40.7985154
-        ]
-      },
-      "properties": {
-        "id": 10778053895,
-        "osm_type": "node",
-        "name": "Matbah",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           30.3236739,
           40.8631745
         ]
@@ -770,7 +740,7 @@
         "id": 12091745075,
         "osm_type": "node",
         "name": "Diver Street Food",
-        "website": "diverstreetfood.com",
+        "website": "https://diverstreetfood.com/",
         "cuisine": "burger",
         "chain": "unknown"
       }
@@ -886,6 +856,193 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          30.6565357,
+          40.627896
+        ]
+      },
+      "properties": {
+        "id": 13907802508,
+        "osm_type": "node",
+        "name": "Centilmen Aperatif",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.657405,
+          40.6288571
+        ]
+      },
+      "properties": {
+        "id": 13907802532,
+        "osm_type": "node",
+        "name": "Adıyaman Çiğköfte",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.3680982,
+          40.8004303
+        ]
+      },
+      "properties": {
+        "id": 14105587173,
+        "osm_type": "node",
+        "name": "McDonald's",
+        "brand": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "cuisine": "burger",
+        "chain": "mcdonalds"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.3845372,
+          40.7925185
+        ]
+      },
+      "properties": {
+        "id": 14105593656,
+        "osm_type": "node",
+        "name": "Burger King",
+        "brand": "Burger King",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
+        "chain": "burger_king"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.3847431,
+          40.7925825
+        ]
+      },
+      "properties": {
+        "id": 14105593657,
+        "osm_type": "node",
+        "name": "Popeyes",
+        "brand": "Popeyes",
+        "brand:wikidata": "Q1330910",
+        "cuisine": "chicken",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8526749,
+          41.0764924
+        ]
+      },
+      "properties": {
+        "id": 14226008434,
+        "osm_type": "node",
+        "name": "Domino's",
+        "brand": "Domino's",
+        "brand:wikidata": "Q839466",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.6716254,
+          41.1095734
+        ]
+      },
+      "properties": {
+        "id": 14246272029,
+        "osm_type": "node",
+        "name": "McDonald's",
+        "brand": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "cuisine": "burger",
+        "check_date": "2026-10-03",
+        "chain": "mcdonalds"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4140799,
+          40.7454328
+        ]
+      },
+      "properties": {
+        "id": 14391486082,
+        "osm_type": "node",
+        "name": "Burger King",
+        "brand": "Burger King",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
+        "check_date": "2025-11-25",
+        "chain": "burger_king"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.413937,
+          40.7453376
+        ]
+      },
+      "properties": {
+        "id": 14391486083,
+        "osm_type": "node",
+        "name": "Popeyes",
+        "brand": "Popeyes",
+        "brand:wikidata": "Q1330910",
+        "cuisine": "chicken",
+        "check_date": "2025-11-25",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.3687341,
+          40.7802665
+        ]
+      },
+      "properties": {
+        "id": 14490108668,
+        "osm_type": "node",
+        "name": "Komagene",
+        "brand": "Komagene",
+        "brand:wikidata": "Q108919263",
+        "cuisine": "kebab",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           30.3277324,
           40.7436489
         ]
@@ -925,6 +1082,24 @@
       "properties": {
         "id": 389702281,
         "osm_type": "way",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.3606104,
+          40.7633317
+        ]
+      },
+      "properties": {
+        "id": 909001017,
+        "osm_type": "way",
+        "name": "Polatlar Sultan Seki Lahmacun",
+        "operator": "Polatlar Sultan Seki",
+        "cuisine": "kebab;salad",
         "chain": "unknown"
       }
     },
@@ -1010,6 +1185,42 @@
       "properties": {
         "id": 1435275840,
         "osm_type": "way",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.846286,
+          41.068488
+        ]
+      },
+      "properties": {
+        "id": 1565533224,
+        "osm_type": "way",
+        "name": "Ekşioğlu Özlem Alabalık",
+        "operator": "Ekşioğlu Özlem Alabalık",
+        "cuisine": "fish_and_chips",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.853221,
+          41.0557809
+        ]
+      },
+      "properties": {
+        "id": 1565719720,
+        "osm_type": "way",
+        "name": "Kardeşler Balıkçılık",
+        "operator": "Kardeşler Balıkçılık",
+        "cuisine": "fish_and_chips",
         "chain": "unknown"
       }
     }

@@ -213,7 +213,9 @@
       },
       "properties": {
         "id": 5292110541,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "A101",
+        "opening_hours": "Mo-Su 09:00-21:00"
       }
     },
     {
@@ -314,6 +316,21 @@
         "id": 10116400051,
         "osm_type": "node",
         "name": "Gözleme Bazlama"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.4580153,
+          39.865526
+        ]
+      },
+      "properties": {
+        "id": 14134309901,
+        "osm_type": "node",
+        "name": "Ciğerci Hacı Ustam"
       }
     },
     {

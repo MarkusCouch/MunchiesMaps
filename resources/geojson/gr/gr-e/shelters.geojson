@@ -157,6 +157,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.3080821,
+          40.1215552
+        ]
+      },
+      "properties": {
+        "id": 8806355518,
+        "osm_type": "node",
+        "name": "Ορειβατικό Καταφύγιο Ανάγκης Σαλατούρα"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.7503008,
           39.8064323
         ]
@@ -278,6 +293,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.3359428,
+          40.0720234
+        ]
+      },
+      "properties": {
+        "id": 787082504,
+        "osm_type": "way",
+        "name": "Ορειβατικό Καταφύγιο Ανάγκης Χριστάκη"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3361004,
+          40.0720328
+        ]
+      },
+      "properties": {
+        "id": 787087025,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.5491038,
           39.7272972
         ]
@@ -299,7 +343,8 @@
       },
       "properties": {
         "id": 1318325163,
-        "osm_type": "way"
+        "osm_type": "way",
+        "name": "Ορειβατικό Καταφύγιο Ανάγκης \"Κώστας Μιγκοτζίδης\""
       }
     }
   ]

@@ -208,7 +208,9 @@
       },
       "properties": {
         "id": 415631513,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Apet",
+        "check_date": "2026-11-14"
       }
     },
     {
@@ -757,7 +759,8 @@
       "properties": {
         "id": 4699018928,
         "osm_type": "node",
-        "name": "Opet Ürgüp"
+        "name": "Opet Ürgüp",
+        "brand": "Opet"
       }
     },
     {
@@ -1109,7 +1112,8 @@
       "properties": {
         "id": 6169266941,
         "osm_type": "node",
-        "name": "Türkiye Petrolleri"
+        "name": "Sunpet",
+        "brand": "Sunpet"
       }
     },
     {
@@ -1537,8 +1541,8 @@
       "properties": {
         "id": 9963096025,
         "osm_type": "node",
-        "name": "Türkiye Petrolleri",
-        "brand": "Türkiye Petrolleri"
+        "name": "Aytemiz",
+        "brand": "Aytemiz"
       }
     },
     {
@@ -1835,8 +1839,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.6941805,
-          38.6116331
+          34.694456,
+          38.6114871
         ]
       },
       "properties": {
@@ -1876,6 +1880,65 @@
         "osm_type": "node",
         "name": "Bpet",
         "brand": "Bpet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7015937,
+          38.5677148
+        ]
+      },
+      "properties": {
+        "id": 13962258698,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7418415,
+          38.5400295
+        ]
+      },
+      "properties": {
+        "id": 13962258724,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8961722,
+          38.7414443
+        ]
+      },
+      "properties": {
+        "id": 13979631901,
+        "osm_type": "node",
+        "name": "Milangaz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8002766,
+          38.6116718
+        ]
+      },
+      "properties": {
+        "id": 14031612300,
+        "osm_type": "node",
+        "name": "Shell",
+        "brand": "Shell"
       }
     },
     {
@@ -1969,6 +2032,54 @@
         "id": 1449275591,
         "osm_type": "way",
         "name": "Parkoil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7109416,
+          38.6356079
+        ]
+      },
+      "properties": {
+        "id": 1558146324,
+        "osm_type": "way",
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7104829,
+          38.6366198
+        ]
+      },
+      "properties": {
+        "id": 1558146325,
+        "osm_type": "way",
+        "name": "Opet",
+        "brand": "Opet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7109416,
+          38.6356079
+        ]
+      },
+      "properties": {
+        "id": 1558146333,
+        "osm_type": "way",
+        "name": "Petrol Ofisi",
+        "brand": "Petrol Ofisi"
       }
     }
   ]

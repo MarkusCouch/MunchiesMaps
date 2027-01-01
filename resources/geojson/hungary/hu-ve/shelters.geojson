@@ -96,22 +96,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.7885906,
-          47.1082645
-        ]
-      },
-      "properties": {
-        "id": 3363075774,
-        "osm_type": "node",
-        "shelter_type": "weather_shelter",
-        "url": "http://turistautak.hu/poi.php?id=39136"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           17.710919,
           47.283103
         ]
@@ -120,6 +104,22 @@
         "id": 3365742803,
         "osm_type": "node",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.7770815,
+          47.1057048
+        ]
+      },
+      "properties": {
+        "id": 3439632128,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter",
+        "url": "http://turistautak.hu/poi.php?id=76119"
       }
     },
     {
@@ -217,7 +217,8 @@
         "id": 3771844263,
         "osm_type": "node",
         "shelter_type": "weather_shelter",
-        "url": "http://turistautak.hu/poi.php?id=98750"
+        "url": "http://turistautak.hu/poi.php?id=98750",
+        "check_date": "2026-07-18"
       }
     },
     {
@@ -504,6 +505,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          17.6042417,
+          47.0788115
+        ]
+      },
+      "properties": {
+        "id": 11499558022,
+        "osm_type": "node",
+        "name": "Csinger-völgyi olvasókabin (bivakszállás)",
+        "covered": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.2923128,
           46.9336235
         ]
@@ -542,6 +559,36 @@
         "id": 12310296525,
         "osm_type": "node",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.7900973,
+          47.1054872
+        ]
+      },
+      "properties": {
+        "id": 14318724149,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4579122,
+          46.9252434
+        ]
+      },
+      "properties": {
+        "id": 14431177031,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
       }
     },
     {

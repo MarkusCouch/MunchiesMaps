@@ -6,6 +6,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.9627228,
+          43.8941957
+        ]
+      },
+      "properties": {
+        "id": 1281972903,
+        "osm_type": "node",
+        "name": "Luci și Iuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.9697203,
           43.8944987
         ]
@@ -61,21 +76,6 @@
         "osm_type": "node",
         "name": "Petrom",
         "brand": "Petrom"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.3691467,
-          44.1751961
-        ]
-      },
-      "properties": {
-        "id": 2609825574,
-        "osm_type": "node",
-        "name": "La doi pasi"
       }
     },
     {
@@ -144,15 +144,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9652465,
-          43.8993994
+          25.9043581,
+          44.320595
         ]
       },
       "properties": {
-        "id": 3118167957,
+        "id": 3570828894,
         "osm_type": "node",
-        "name": "Orient Xpress",
-        "opening_hours": "Mo-Fr 07:00-19:30; Sa 08:00-18:00; Su 08:00-12:00"
+        "name": "Magazin mixt"
       }
     },
     {
@@ -228,6 +227,23 @@
         "id": 4177474431,
         "osm_type": "node",
         "name": "Mini Market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7265149,
+          44.4753127
+        ]
+      },
+      "properties": {
+        "id": 4273752890,
+        "osm_type": "node",
+        "name": "Shop&Go",
+        "brand": "Shop&Go",
+        "opening_hours": "07:30-00:00"
       }
     },
     {
@@ -571,21 +587,6 @@
       },
       "properties": {
         "id": 4882250014,
-        "osm_type": "node",
-        "name": "Minimarket"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.1063139,
-          44.240628
-        ]
-      },
-      "properties": {
-        "id": 4884946862,
         "osm_type": "node",
         "name": "Minimarket"
       }
@@ -1020,21 +1021,6 @@
         "id": 6536519985,
         "osm_type": "node",
         "name": "Cocoa distrib"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.369134,
-          44.1753511
-        ]
-      },
-      "properties": {
-        "id": 6536589886,
-        "osm_type": "node",
-        "name": "Crivis market"
       }
     },
     {
@@ -2317,21 +2303,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.0297107,
-          44.2770519
-        ]
-      },
-      "properties": {
-        "id": 6653455988,
-        "osm_type": "node",
-        "name": "15"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.3005502,
           44.2082746
         ]
@@ -2369,36 +2340,6 @@
       "properties": {
         "id": 6653459587,
         "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.0780907,
-          44.2477375
-        ]
-      },
-      "properties": {
-        "id": 6653459588,
-        "osm_type": "node",
-        "name": "12"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.009894,
-          44.280797
-        ]
-      },
-      "properties": {
-        "id": 6653459589,
-        "osm_type": "node",
-        "name": "16"
       }
     },
     {
@@ -2496,8 +2437,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.0093214,
-          44.2936575
+          26.0093276,
+          44.2936751
         ]
       },
       "properties": {
@@ -2990,8 +2931,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.5571232,
-          44.3750098
+          25.5571512,
+          44.3749798
         ]
       },
       "properties": {
@@ -3560,8 +3501,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.0600028,
-          44.1391204
+          26.0600538,
+          44.139131
         ]
       },
       "properties": {
@@ -3905,22 +3846,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9613903,
-          43.8937452
-        ]
-      },
-      "properties": {
-        "id": 7203398587,
-        "osm_type": "node",
-        "name": "Veterra Pet Shop Farmacie Veterinară",
-        "opening_hours": "Mo-Fr 08:30-16:30; Sa 08:30-12:30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.1218358,
           43.9964396
         ]
@@ -3944,21 +3869,6 @@
         "id": 7203398785,
         "osm_type": "node",
         "name": "Branistea1"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.9610618,
-          43.8924428
-        ]
-      },
-      "properties": {
-        "id": 7203398786,
-        "osm_type": "node",
-        "name": "GR3"
       }
     },
     {
@@ -4041,8 +3951,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9613754,
-          43.89331
+          25.9613959,
+          43.8933112
         ]
       },
       "properties": {
@@ -4430,8 +4340,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9613501,
-          43.8936712
+          25.9613005,
+          43.8936901
         ]
       },
       "properties": {
@@ -4897,14 +4807,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.009319,
-          44.2936139
+          26.0093082,
+          44.2935974
         ]
       },
       "properties": {
         "id": 8383727517,
         "osm_type": "node",
-        "name": "Pley Big"
+        "name": "Play Big"
       }
     },
     {
@@ -5047,8 +4957,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.957489,
-          43.8961194
+          25.957549,
+          43.8961936
         ]
       },
       "properties": {
@@ -5160,21 +5070,6 @@
         "id": 8856543218,
         "osm_type": "node",
         "name": "New Amond"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.9600772,
-          43.8944014
-        ]
-      },
-      "properties": {
-        "id": 8856612717,
-        "osm_type": "node",
-        "name": "Super Agro Fast"
       }
     },
     {
@@ -5376,8 +5271,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9998684,
-          44.1812573
+          25.9998177,
+          44.1812724
         ]
       },
       "properties": {
@@ -6321,14 +6216,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.7915564,
-          44.2043297
+          25.7915457,
+          44.2043241
         ]
       },
       "properties": {
         "id": 11482834179,
         "osm_type": "node",
-        "name": "MyAuchan",
+        "name": "My Auchan",
+        "brand": "My Auchan",
         "opening_hours": "24/7"
       }
     },
@@ -6368,8 +6264,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9660013,
-          43.8944905
+          25.966034,
+          43.894584
         ]
       },
       "properties": {
@@ -6383,8 +6279,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.9696211,
-          43.9029344
+          25.9695986,
+          43.9029399
         ]
       },
       "properties": {
@@ -6392,7 +6288,8 @@
         "osm_type": "node",
         "name": "Shop&Go",
         "brand": "Shop&Go",
-        "opening_hours": "Mo-Su 07:00-22:00"
+        "opening_hours": "Mo-Su 07:00-22:00",
+        "check_date": "2026-08-01"
       }
     },
     {
@@ -6424,22 +6321,6 @@
         "osm_type": "node",
         "name": "La Doi Pași",
         "brand": "La Doi Pași"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.9710622,
-          43.9082891
-        ]
-      },
-      "properties": {
-        "id": 12213722172,
-        "osm_type": "node",
-        "name": "Shop&Go",
-        "brand": "Shop&Go"
       }
     },
     {
@@ -6569,6 +6450,102 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.9499458,
+          43.8861697
+        ]
+      },
+      "properties": {
+        "id": 13827276999,
+        "osm_type": "node",
+        "name": "Market La Stradă"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5905586,
+          44.4979265
+        ]
+      },
+      "properties": {
+        "id": 13869401303,
+        "osm_type": "node",
+        "name": "Lukoil",
+        "brand": "Lukoil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9697287,
+          43.9033294
+        ]
+      },
+      "properties": {
+        "id": 14067411732,
+        "osm_type": "node",
+        "name": "Dinamic Market",
+        "check_date": "2026-08-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9624729,
+          43.8989288
+        ]
+      },
+      "properties": {
+        "id": 14295122737,
+        "osm_type": "node",
+        "name": "TSV",
+        "brand": "TSV"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9618888,
+          43.8952989
+        ]
+      },
+      "properties": {
+        "id": 14295122738,
+        "osm_type": "node",
+        "name": "TSV",
+        "brand": "TSV"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.369051,
+          44.1752703
+        ]
+      },
+      "properties": {
+        "id": 14367945909,
+        "osm_type": "node",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași",
+        "opening_hours": "Mo-Su 08:00-20:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           26.046223,
           44.2517194
         ]
@@ -6578,7 +6555,7 @@
         "osm_type": "way",
         "name": "La Doi Pași",
         "brand": "La Doi Pași",
-        "opening_hours": "24/7"
+        "opening_hours": "Mo-Su 10:00-22:00"
       }
     },
     {
@@ -6596,21 +6573,6 @@
         "name": "La Doi Pași",
         "brand": "La Doi Pași",
         "opening_hours": "Mo-Fr 05:00-22:00; Sa-Su 06:00-22:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.9618884,
-          43.895297
-        ]
-      },
-      "properties": {
-        "id": 1366290263,
-        "osm_type": "way",
-        "name": "Zebra Pay"
       }
     },
     {

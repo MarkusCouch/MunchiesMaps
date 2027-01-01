@@ -68,7 +68,8 @@
       },
       "properties": {
         "id": 1080927568,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Total"
       }
     },
     {
@@ -110,7 +111,9 @@
       },
       "properties": {
         "id": 1829730767,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Kadoil",
+        "brand": "Kadoil"
       }
     },
     {
@@ -154,7 +157,7 @@
       "properties": {
         "id": 1829842588,
         "osm_type": "node",
-        "name": "7 Kıta"
+        "name": "Petroturk"
       }
     },
     {
@@ -184,8 +187,7 @@
       "properties": {
         "id": 1829842789,
         "osm_type": "node",
-        "name": "Bp",
-        "brand": "BP"
+        "name": "Balpet"
       }
     },
     {
@@ -343,7 +345,8 @@
       "properties": {
         "id": 2053194835,
         "osm_type": "node",
-        "name": "Bpet"
+        "name": "Bpet",
+        "brand": "Bpet"
       }
     },
     {
@@ -533,7 +536,7 @@
       "properties": {
         "id": 2552112763,
         "osm_type": "node",
-        "name": "Euroil"
+        "name": "Eses"
       }
     },
     {
@@ -997,7 +1000,8 @@
       "properties": {
         "id": 4714679853,
         "osm_type": "node",
-        "name": "Kadoil"
+        "name": "Kadoil",
+        "brand": "Kadoil"
       }
     },
     {
@@ -1068,13 +1072,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          40.1728958,
-          37.9180428
+          40.1728287,
+          37.9179984
         ]
       },
       "properties": {
         "id": 4719788619,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Kadoil",
+        "brand": "Kadoil"
       }
     },
     {
@@ -1396,8 +1402,8 @@
       "properties": {
         "id": 4794720516,
         "osm_type": "node",
-        "name": "Aytemiz",
-        "brand": "Aytemiz"
+        "name": "Opet",
+        "brand": "Opet"
       }
     },
     {
@@ -1525,7 +1531,8 @@
       },
       "properties": {
         "id": 4846939235,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Sunpet"
       }
     },
     {
@@ -1555,7 +1562,8 @@
       },
       "properties": {
         "id": 4846939241,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Opet"
       }
     },
     {
@@ -1718,7 +1726,8 @@
       "properties": {
         "id": 4887703635,
         "osm_type": "node",
-        "name": "Bp"
+        "name": "Shell",
+        "brand": "Shell"
       }
     },
     {
@@ -2296,7 +2305,8 @@
       },
       "properties": {
         "id": 5406960027,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "memoil"
       }
     },
     {
@@ -2408,7 +2418,8 @@
       },
       "properties": {
         "id": 5501910847,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Shell"
       }
     },
     {
@@ -2437,8 +2448,8 @@
       "properties": {
         "id": 5517039203,
         "osm_type": "node",
-        "name": "Lukoil",
-        "brand": "Lukoil"
+        "name": "Opet",
+        "brand": "Opet"
       }
     },
     {
@@ -2509,7 +2520,7 @@
       "properties": {
         "id": 5535710454,
         "osm_type": "node",
-        "name": "Bpet"
+        "name": "Soil"
       }
     },
     {
@@ -2716,7 +2727,8 @@
       "properties": {
         "id": 6092775586,
         "osm_type": "node",
-        "name": "Kadoil"
+        "name": "Kadoil",
+        "brand": "Kadoil"
       }
     },
     {
@@ -2959,7 +2971,8 @@
       "properties": {
         "id": 6814457677,
         "osm_type": "node",
-        "name": "Türkiye Petrolleri"
+        "name": "Türkiye Petrolleri",
+        "brand": "Türkiye Petrolleri"
       }
     },
     {
@@ -3415,7 +3428,8 @@
       },
       "properties": {
         "id": 12797167137,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Kadoil"
       }
     },
     {
@@ -3443,6 +3457,118 @@
       },
       "properties": {
         "id": 13178390319,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.5282265,
+          38.2575784
+        ]
+      },
+      "properties": {
+        "id": 13912073569,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.777812,
+          38.2494941
+        ]
+      },
+      "properties": {
+        "id": 13920200609,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4620703,
+          38.1202334
+        ]
+      },
+      "properties": {
+        "id": 13922757844,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.2367863,
+          37.8820536
+        ]
+      },
+      "properties": {
+        "id": 14398750444,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.4448678,
+          38.0766762
+        ]
+      },
+      "properties": {
+        "id": 14484396451,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.4443665,
+          38.1056751
+        ]
+      },
+      "properties": {
+        "id": 14484396459,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.6000455,
+          38.0628566
+        ]
+      },
+      "properties": {
+        "id": 14492179270,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.2541035,
+          37.7813864
+        ]
+      },
+      "properties": {
+        "id": 14494640980,
         "osm_type": "node"
       }
     }

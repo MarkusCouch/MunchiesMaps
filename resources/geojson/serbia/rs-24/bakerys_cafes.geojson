@@ -204,21 +204,8 @@
       "properties": {
         "id": 1089764683,
         "osm_type": "node",
-        "name": "Caffe Gorenje"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.6494759,
-          42.3092669
-        ]
-      },
-      "properties": {
-        "id": 1089767496,
-        "osm_type": "node"
+        "name": "Gorenje",
+        "outdoor_seating": "yes"
       }
     },
     {
@@ -316,14 +303,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.8975111,
-          42.5544606
+          21.8975419,
+          42.5545231
         ]
       },
       "properties": {
         "id": 5262825321,
         "osm_type": "node",
-        "name": "Belino"
+        "name": "Belino",
+        "outdoor_seating": "yes"
       }
     },
     {
@@ -473,7 +461,9 @@
       "properties": {
         "id": 5333891823,
         "osm_type": "node",
-        "name": "Alesandro"
+        "name": "Alesandro",
+        "opening_hours": "Mo-Fr 08:00-24:00; Sa-Su 09:00-01:00",
+        "outdoor_seating": "yes"
       }
     },
     {
@@ -511,30 +501,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.8988104,
-          42.5524895
+          21.8990934,
+          42.5525581
         ]
       },
       "properties": {
         "id": 5333891826,
         "osm_type": "node",
         "name": "Simple",
-        "opening_hours": "Mo-Su 08:00-23:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          21.8991183,
-          42.5525612
-        ]
-      },
-      "properties": {
-        "id": 5372465321,
-        "osm_type": "node",
-        "name": "Paragraf"
+        "opening_hours": "Mo-Su 08:00-23:00",
+        "outdoor_seating": "yes"
       }
     },
     {
@@ -666,6 +642,477 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.1711446,
+          42.6908856
+        ]
+      },
+      "properties": {
+        "id": 13943388709,
+        "osm_type": "node",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.173838,
+          42.6904328
+        ]
+      },
+      "properties": {
+        "id": 13943388710,
+        "osm_type": "node",
+        "name": "Barcaffé",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1707064,
+          42.6911287
+        ]
+      },
+      "properties": {
+        "id": 13943388715,
+        "osm_type": "node",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1712529,
+          42.6911413
+        ]
+      },
+      "properties": {
+        "id": 13943388720,
+        "osm_type": "node",
+        "name": "My Square",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1718485,
+          42.6907252
+        ]
+      },
+      "properties": {
+        "id": 13943388724,
+        "osm_type": "node",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1715623,
+          42.690971
+        ]
+      },
+      "properties": {
+        "id": 13943388731,
+        "osm_type": "node",
+        "name": "Max"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1694968,
+          42.6912503
+        ]
+      },
+      "properties": {
+        "id": 13943388739,
+        "osm_type": "node",
+        "name": "Гарден Гриммс",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.170646,
+          42.6908188
+        ]
+      },
+      "properties": {
+        "id": 13943388758,
+        "osm_type": "node",
+        "name": "Мала пекарица"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1710963,
+          42.6910748
+        ]
+      },
+      "properties": {
+        "id": 13943388761,
+        "osm_type": "node",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9001407,
+          42.554303
+        ]
+      },
+      "properties": {
+        "id": 13943933942,
+        "osm_type": "node",
+        "name": "Парк"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8978375,
+          42.5533249
+        ]
+      },
+      "properties": {
+        "id": 13943933958,
+        "osm_type": "node",
+        "name": "Неша"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.902719,
+          42.5524867
+        ]
+      },
+      "properties": {
+        "id": 13943933969,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8988356,
+          42.5448153
+        ]
+      },
+      "properties": {
+        "id": 13945887803,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8984973,
+          42.5448116
+        ]
+      },
+      "properties": {
+        "id": 13945887814,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8972284,
+          42.5543336
+        ]
+      },
+      "properties": {
+        "id": 13945887831,
+        "osm_type": "node",
+        "name": "Bard",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8995668,
+          42.5453815
+        ]
+      },
+      "properties": {
+        "id": 13945887840,
+        "osm_type": "node",
+        "name": "Old Falcon",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.898167,
+          42.5520389
+        ]
+      },
+      "properties": {
+        "id": 13945887854,
+        "osm_type": "node",
+        "name": "Tweens",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7674208,
+          42.4598198
+        ]
+      },
+      "properties": {
+        "id": 13947738104,
+        "osm_type": "node",
+        "name": "Otium",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7237251,
+          42.3373679
+        ]
+      },
+      "properties": {
+        "id": 13947954181,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7695244,
+          42.4544873
+        ]
+      },
+      "properties": {
+        "id": 13947954183,
+        "osm_type": "node",
+        "name": "Бини"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.733122,
+          42.3918673
+        ]
+      },
+      "properties": {
+        "id": 13948008745,
+        "osm_type": "node",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8321715,
+          42.4749319
+        ]
+      },
+      "properties": {
+        "id": 13948259035,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6495549,
+          42.3072187
+        ]
+      },
+      "properties": {
+        "id": 13948380220,
+        "osm_type": "node",
+        "name": "Panna's",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6495073,
+          42.3092947
+        ]
+      },
+      "properties": {
+        "id": 13948380227,
+        "osm_type": "node",
+        "name": "te Bunari",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6495533,
+          42.3081725
+        ]
+      },
+      "properties": {
+        "id": 13948380232,
+        "osm_type": "node",
+        "name": "Hasi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.649732,
+          42.3092077
+        ]
+      },
+      "properties": {
+        "id": 13948380244,
+        "osm_type": "node",
+        "name": "Sofra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6472389,
+          42.3100772
+        ]
+      },
+      "properties": {
+        "id": 13948380246,
+        "osm_type": "node",
+        "name": "n'Çarshi",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6479272,
+          42.310026
+        ]
+      },
+      "properties": {
+        "id": 13948380248,
+        "osm_type": "node",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6499797,
+          42.308873
+        ]
+      },
+      "properties": {
+        "id": 13949980370,
+        "osm_type": "node",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6504808,
+          42.3041391
+        ]
+      },
+      "properties": {
+        "id": 13949980371,
+        "osm_type": "node",
+        "name": "Gold"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.647072,
+          42.3101179
+        ]
+      },
+      "properties": {
+        "id": 13949980379,
+        "osm_type": "node",
+        "name": "Bujari 1",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.1772845,
           42.6922694
         ]
@@ -674,21 +1121,6 @@
         "id": 332399608,
         "osm_type": "way",
         "name": "Caffe bar"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.171306,
-          42.6911527
-        ]
-      },
-      "properties": {
-        "id": 332455230,
-        "osm_type": "way",
-        "name": "Caffe Blade"
       }
     },
     {

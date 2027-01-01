@@ -355,6 +355,7 @@
       "properties": {
         "id": 2501438728,
         "osm_type": "node",
+        "name": "Hogsjøhuken",
         "shelter_type": "lean_to",
         "url": "https://vindskyddskartan.se/en/places/1720/Hogsj%C3%B8huken%20"
       }
@@ -951,21 +952,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.0669964,
-          59.6251642
-        ]
-      },
-      "properties": {
-        "id": 11301380262,
-        "osm_type": "node",
-        "shelter_type": "lean_to"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.5015858,
           58.9325949
         ]
@@ -1019,6 +1005,21 @@
       },
       "properties": {
         "id": 13135691832,
+        "osm_type": "node",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7621886,
+          59.4230516
+        ]
+      },
+      "properties": {
+        "id": 14335748592,
         "osm_type": "node",
         "shelter_type": "lean_to"
       }
@@ -1480,6 +1481,51 @@
         "id": 1431642668,
         "osm_type": "way",
         "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0670196,
+          59.6251874
+        ]
+      },
+      "properties": {
+        "id": 1565687848,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1786649,
+          59.5751527
+        ]
+      },
+      "properties": {
+        "id": 1578414845,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1897444,
+          59.5914407
+        ]
+      },
+      "properties": {
+        "id": 1578417991,
+        "osm_type": "way",
+        "shelter_type": "lean_to"
       }
     }
   ]

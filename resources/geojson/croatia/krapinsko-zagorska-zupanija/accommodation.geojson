@@ -481,6 +481,71 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          15.8733262,
+          46.015117
+        ]
+      },
+      "properties": {
+        "id": 14214314681,
+        "osm_type": "node",
+        "name": "Dvorac Gjalski",
+        "tourism": "hotel",
+        "website": "https://dvoracgjalski.com/smjestaj/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.764994,
+          46.1623823
+        ]
+      },
+      "properties": {
+        "id": 14288748399,
+        "osm_type": "node",
+        "name": "Klet Krušlin",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7365105,
+          46.1694426
+        ]
+      },
+      "properties": {
+        "id": 14295416148,
+        "osm_type": "node",
+        "name": "Log home Vrhi",
+        "tourism": "chalet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8180469,
+          46.1096178
+        ]
+      },
+      "properties": {
+        "id": 14401164441,
+        "osm_type": "node",
+        "name": "Jakop Hof",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           15.9576286,
           45.9022563
         ]
@@ -576,8 +641,9 @@
         "id": 234321730,
         "osm_type": "way",
         "name": "Villa Magdalena",
-        "tourism": "apartment",
-        "website": "https://www.villa-magdalena.net/"
+        "tourism": "hotel",
+        "website": "https://www.villa-magdalena.net/",
+        "check_date": "2026-05-28"
       }
     },
     {
@@ -602,8 +668,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.9562464,
-          45.9822
+          15.9561159,
+          45.9823798
         ]
       },
       "properties": {
@@ -1232,6 +1298,21 @@
         "name": "Hotel Well",
         "tourism": "hotel",
         "website": "https://www.terme-tuhelj.hr/hr/smjestaj/hotel-well"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9178814,
+          45.9922127
+        ]
+      },
+      "properties": {
+        "id": 1562204609,
+        "osm_type": "way",
+        "tourism": "hotel"
       }
     }
   ]

@@ -104,8 +104,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9228838,
-          46.9169909
+          26.9227924,
+          46.9170013
         ]
       },
       "properties": {
@@ -168,14 +168,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9195765,
-          46.9397633
+          26.9193792,
+          46.9408427
         ]
       },
       "properties": {
         "id": 1472237834,
         "osm_type": "node",
-        "name": "Socar"
+        "name": "Socar",
+        "brand": "SOCAR"
       }
     },
     {
@@ -255,7 +256,8 @@
         "id": 2941471017,
         "osm_type": "node",
         "name": "OMV Piatra Neamt",
-        "brand": "OMV"
+        "brand": "OMV",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -534,8 +536,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.191078,
-          47.22377
+          26.1911806,
+          47.2237801
         ]
       },
       "properties": {
@@ -551,8 +553,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9196501,
-          46.9397258
+          26.9196991,
+          46.9397584
         ]
       },
       "properties": {
@@ -600,8 +602,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.4981195,
-          46.8433029
+          26.4980765,
+          46.8433244
         ]
       },
       "properties": {
@@ -623,6 +625,21 @@
         "id": 13115964516,
         "osm_type": "node",
         "name": "Briliant"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4151447,
+          47.0320598
+        ]
+      },
+      "properties": {
+        "id": 14247227203,
+        "osm_type": "node",
+        "name": "Elcora"
       }
     },
     {
@@ -736,15 +753,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.322618,
-          46.9404906
+          26.3225921,
+          46.9404169
         ]
       },
       "properties": {
         "id": 403794991,
         "osm_type": "way",
         "name": "Socar",
-        "brand": "Socar"
+        "brand": "SOCAR"
       }
     },
     {
@@ -796,15 +813,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9207161,
-          46.9359045
+          26.9207713,
+          46.9359091
         ]
       },
       "properties": {
         "id": 1085765086,
         "osm_type": "way",
         "name": "OMV",
-        "brand": "OMV"
+        "brand": "OMV",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -828,7 +846,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.9092212,
+          26.9092873,
           46.9247808
         ]
       },
@@ -850,7 +868,8 @@
         "id": 1444843017,
         "osm_type": "way",
         "name": "Petrom 14 Poiana Teiului",
-        "brand": "Petrom"
+        "brand": "Petrom",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -865,6 +884,36 @@
       "properties": {
         "id": 1459048235,
         "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9172415,
+          46.9296435
+        ]
+      },
+      "properties": {
+        "id": 1587378974,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9489928,
+          46.924461
+        ]
+      },
+      "properties": {
+        "id": 1598799221,
+        "osm_type": "way",
+        "name": "OCTANO",
+        "brand": "OCTANO"
       }
     }
   ]

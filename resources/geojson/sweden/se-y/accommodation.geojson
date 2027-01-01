@@ -32,7 +32,7 @@
         "osm_type": "node",
         "name": "Omsjö Camping",
         "tourism": "camp_site",
-        "website": "http://www.omsjocamping.se/"
+        "website": "https://www.omsjocamping.se/"
       }
     },
     {
@@ -48,7 +48,8 @@
         "id": 431825838,
         "osm_type": "node",
         "name": "Snibbens Camping & Stugby",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -90,8 +91,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.8807,
-          63.44503
+          16.8808743,
+          63.4452147
         ]
       },
       "properties": {
@@ -452,7 +453,7 @@
         "osm_type": "node",
         "name": "Nätra Motell & Restaurang",
         "tourism": "motel",
-        "phone": "+46 660-220540",
+        "phone": "+46 660 22 05 40",
         "website": "https://www.natradalen.se/"
       }
     },
@@ -519,7 +520,7 @@
         "osm_type": "node",
         "name": "Torpshammars herrgård",
         "tourism": "guest_house",
-        "phone": "+46-691-20580",
+        "phone": "+46 691 205 80",
         "website": "https://www.torpshammar.com/"
       }
     },
@@ -537,40 +538,8 @@
         "osm_type": "node",
         "name": "Sjögården Bed & Breakfast",
         "tourism": "guest_house",
-        "phone": "+46-611-21511",
+        "phone": "+46 611 215 11",
         "website": "http://www.xn--sjgrden-gxa5m.nu/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.8126166,
-          63.2572103
-        ]
-      },
-      "properties": {
-        "id": 1837037498,
-        "osm_type": "node",
-        "name": "Solbacken",
-        "tourism": "caravan_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.8122644,
-          63.2568209
-        ]
-      },
-      "properties": {
-        "id": 1837037503,
-        "osm_type": "node",
-        "name": "Solbacken",
-        "tourism": "camp_site"
       }
     },
     {
@@ -618,7 +587,7 @@
         "osm_type": "node",
         "name": "Vårsta hotell & vandrarhem",
         "tourism": "guest_house",
-        "phone": "+46-611-12711",
+        "phone": "+46 611 127 11",
         "website": "https://varsta.se/"
       }
     },
@@ -715,8 +684,9 @@
       "properties": {
         "id": 3523833707,
         "osm_type": "node",
-        "name": "Hussborg",
-        "tourism": "hotel"
+        "name": "Hussborgs herrgård",
+        "tourism": "hotel",
+        "website": "https://www.hussborg.com/"
       }
     },
     {
@@ -814,7 +784,7 @@
         "osm_type": "node",
         "name": "Hotell Ulvön",
         "tourism": "hotel",
-        "opening_hours": "by appointment",
+        "opening_hours": "\"by appointment\"",
         "phone": "+46660224009",
         "website": "https://www.ulvohotell.se/"
       }
@@ -1015,7 +985,7 @@
         "osm_type": "node",
         "name": "Mellansels Hotell & Konferens",
         "tourism": "hotel",
-        "phone": "+46 661-654410",
+        "phone": "+46 661 65 44 10",
         "website": "https://www.mellanselskonferens.se/"
       }
     },
@@ -1033,7 +1003,7 @@
         "osm_type": "node",
         "name": "Solbergets fritidsby",
         "tourism": "caravan_site",
-        "phone": "+46 661-501 75",
+        "phone": "+46 661 501 75",
         "website": "https://solbergsbacken.se/all-portfolio-list/husvagnsplatser/"
       }
     },
@@ -1051,7 +1021,7 @@
         "osm_type": "node",
         "name": "Solbergets fritidsby",
         "tourism": "camp_site",
-        "phone": "+46 661-501 75",
+        "phone": "+46 661 501 75",
         "website": "https://solbergsbacken.se/group-list/boende/"
       }
     },
@@ -1086,7 +1056,7 @@
         "osm_type": "node",
         "name": "Skorpeds Vandrarhem",
         "tourism": "hostel",
-        "phone": "+46 70-201 74 23",
+        "phone": "+46 70 201 74 23",
         "website": "https://bygdegardarna.se/skorped/boka-hyra/vandrarhem/"
       }
     },
@@ -1121,7 +1091,7 @@
         "osm_type": "node",
         "name": "Arnes Stugby",
         "tourism": "camp_site",
-        "phone": "+46 070-625 41 22",
+        "phone": "+46 70 625 41 22",
         "website": "https://www.hogakusten.com/boka/boende/433421/arnes-stugby/detaljer"
       }
     },
@@ -1139,8 +1109,8 @@
         "osm_type": "node",
         "name": "Rättargården",
         "tourism": "guest_house",
-        "phone": "+46 660-91520",
-        "website": "http://www.moliden.se/MoDomuseum/bokning.html"
+        "phone": "+46 660 915 20",
+        "website": "https://www.moliden.se/MoDomuseum/bokning.html"
       }
     },
     {
@@ -1157,7 +1127,7 @@
         "osm_type": "node",
         "name": "Villa Solberg",
         "tourism": "hostel",
-        "phone": "+46 76-7948288",
+        "phone": "+46 76 794 82 88",
         "website": "http://www.villasolberg.se/"
       }
     },
@@ -1210,7 +1180,7 @@
         "osm_type": "node",
         "name": "Skalmsjö uthyrningsstuga",
         "tourism": "chalet",
-        "phone": "+46 661-230 88",
+        "phone": "+46 661 230 88",
         "website": "https://www.ornskoldsvik.se/download/18.4118d3131382b50546d479/1477380058296/S%C3%B6dra%20Anundsj%C3%B6%C3%A5n.pdf"
       }
     },
@@ -1228,7 +1198,7 @@
         "osm_type": "node",
         "name": "Åskasjöns Naturcamping",
         "tourism": "camp_site",
-        "phone": "+46 70-286 89 44"
+        "phone": "+46 70 286 89 44"
       }
     },
     {
@@ -1245,7 +1215,7 @@
         "osm_type": "node",
         "name": "Kubbe Camp",
         "tourism": "camp_site",
-        "phone": "+46 70-286 89 44",
+        "phone": "+46 70 286 89 44",
         "website": "http://www.lillpigans.se/aktiviteter/kubbe-camp-42160253"
       }
     },
@@ -1323,7 +1293,7 @@
         "osm_type": "node",
         "name": "Johans Stugor (Långstrandsforsen)",
         "tourism": "chalet",
-        "phone": "+46 706-318320",
+        "phone": "+46 70 631 83 20",
         "website": "https://www.johansstugor.se/"
       }
     },
@@ -1341,7 +1311,7 @@
         "osm_type": "node",
         "name": "Kärrsjögården",
         "tourism": "camp_site",
-        "phone": "+46 662-461 00",
+        "phone": "+46 662 461 00",
         "website": "https://www.karrsjogarden.se/boende/"
       }
     },
@@ -1359,7 +1329,7 @@
         "osm_type": "node",
         "name": "Kvarnforsens stuguthyrning",
         "tourism": "chalet",
-        "phone": "+46 662-320 77",
+        "phone": "+46 662 320 77",
         "website": "https://visitgidealvdal.nu/boende/"
       }
     },
@@ -1377,7 +1347,7 @@
         "osm_type": "node",
         "name": "Gammbönninga bed & breakfast",
         "tourism": "guest_house",
-        "phone": "+46 70-564 47 60",
+        "phone": "+46 70 564 47 60",
         "website": "https://visitgidealvdal.nu/boende/"
       }
     },
@@ -1395,7 +1365,7 @@
         "osm_type": "node",
         "name": "Långvattnet uthyrningsstuga",
         "tourism": "chalet",
-        "phone": "+46 73-032 13 74",
+        "phone": "+46 73 032 13 74",
         "website": "https://www.ornskoldsvik.se/download/18.4118d3131382b50546d390/1489735599403/L%C3%A5ngvattnet.pdf"
       }
     },
@@ -1431,7 +1401,7 @@
         "osm_type": "node",
         "name": "Högsnäsgården",
         "tourism": "hostel",
-        "phone": "+46 660-702 44",
+        "phone": "+46 660 702 44",
         "website": "https://www.hogakusten.com/boka/boende/88482/h%C3%B6gsn%C3%A4sg%C3%A5rden-%C3%B6rnsk%C3%B6ldsvik/detaljer"
       }
     },
@@ -1505,24 +1475,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.3332229,
-          63.0669127
-        ]
-      },
-      "properties": {
-        "id": 9029617817,
-        "osm_type": "node",
-        "name": "Ställplats Gällstasjōn",
-        "tourism": "camp_site",
-        "opening_hours": "24/7",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           17.1648919,
           62.5497765
         ]
@@ -1548,7 +1500,7 @@
         "osm_type": "node",
         "name": "Körningsgården",
         "tourism": "hotel",
-        "phone": "+46 070 2973101",
+        "phone": "+46 70 297 31 01",
         "website": "https://www.korningsgarden.se"
       }
     },
@@ -1616,6 +1568,7 @@
       "properties": {
         "id": 9874226899,
         "osm_type": "node",
+        "name": "Storsjö Camping & Trädgård",
         "tourism": "camp_site"
       }
     },
@@ -1802,6 +1755,7 @@
       "properties": {
         "id": 11105705788,
         "osm_type": "node",
+        "name": "Skrattabborrtjärn",
         "tourism": "camp_site",
         "tents": "yes"
       }
@@ -2072,6 +2026,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          14.9947179,
+          62.4157285
+        ]
+      },
+      "properties": {
+        "id": 14048997201,
+        "osm_type": "node",
+        "name": "Ljungans Camping",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           17.9084176,
           62.6434393
         ]
@@ -2131,7 +2101,8 @@
         "id": 84947237,
         "osm_type": "way",
         "name": "Hotel Knaust",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-08-14"
       }
     },
     {
@@ -2314,7 +2285,7 @@
         "name": "Överhörnäs Camping",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+46 70-333 52 88",
+        "phone": "+46 70 333 52 88",
         "website": "https://www.overhornascamping.se/"
       }
     },
@@ -2332,7 +2303,7 @@
         "osm_type": "way",
         "name": "Gullviks Havsbad Camping och Stugby",
         "tourism": "camp_site",
-        "phone": "+46 660-745 82;+46 70 369 09 29",
+        "phone": "+46 660 745 82; +46 70 369 09 29",
         "website": "https://gullvikshavsbad.se/"
       }
     },
@@ -2480,17 +2451,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.3365882,
-          63.0656032
+          17.9514056,
+          62.8041702
         ]
       },
       "properties": {
-        "id": 359879844,
+        "id": 330097087,
         "osm_type": "way",
-        "tourism": "camp_site",
-        "tents": "no",
-        "phone": "+46 613 403 94",
-        "check_date": "2023-09-08"
+        "tourism": "caravan_site"
       }
     },
     {
@@ -2507,7 +2475,8 @@
         "osm_type": "way",
         "name": "Örnsköldsviks gästhamn",
         "tourism": "caravan_site",
-        "phone": "+46 660-222166"
+        "tents": "no",
+        "phone": "+46 660 22 21 66"
       }
     },
     {
@@ -2671,7 +2640,7 @@
         "osm_type": "way",
         "name": "Öhns Campingplats",
         "tourism": "camp_site",
-        "website": "http://guide.visitsundsvall.se/sv/boende/a67487/%C3%B6hns-bad-camping/detaljer"
+        "website": "https://camping.se/sv/campingar/4063/Ohns-Camping"
       }
     },
     {
@@ -2738,7 +2707,7 @@
         "osm_type": "way",
         "name": "Tjärnstugan",
         "tourism": "camp_site",
-        "phone": "+46 70-396 91 95"
+        "phone": "+46 70 396 91 95"
       }
     },
     {
@@ -2755,7 +2724,7 @@
         "osm_type": "way",
         "name": "Mellansels Camping",
         "tourism": "camp_site",
-        "phone": "+46 661-407 01",
+        "phone": "+46 661 407 01",
         "website": "http://www.mellansel.se/camping"
       }
     },
@@ -2812,7 +2781,7 @@
         "osm_type": "way",
         "name": "Mopärlan",
         "tourism": "camp_site",
-        "phone": "+46 73-0585121",
+        "phone": "+46 73 058 51 21",
         "website": "https://www.langviksmon.nu/lokaler/"
       }
     },
@@ -2830,7 +2799,7 @@
         "osm_type": "way",
         "name": "Björna Camping & Restaurang",
         "tourism": "camp_site",
-        "phone": "+46 70 - 5532035",
+        "phone": "+46 70 553 20 35",
         "website": "https://www.bjorna.eu/wwwcamhttp--wwwcampingsepingse"
       }
     },
@@ -2942,7 +2911,10 @@
       "properties": {
         "id": 823579312,
         "osm_type": "way",
-        "tourism": "camp_site"
+        "name": "Ställplats Gällstasjōn",
+        "tourism": "camp_site",
+        "opening_hours": "24/7",
+        "tents": "yes"
       }
     },
     {
@@ -3142,10 +3114,8 @@
       "properties": {
         "id": 1203863487,
         "osm_type": "way",
-        "name": "Tältplats Berg",
         "tourism": "camp_site",
-        "tents": "yes",
-        "check_date": "2023-09-08"
+        "tents": "yes"
       }
     },
     {
@@ -3161,23 +3131,6 @@
         "id": 1203863488,
         "osm_type": "way",
         "name": "Tältplats Skog",
-        "tourism": "camp_site",
-        "tents": "yes"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.3357933,
-          63.0639573
-        ]
-      },
-      "properties": {
-        "id": 1203863489,
-        "osm_type": "way",
-        "name": "Tältplats Vatten",
         "tourism": "camp_site",
         "tents": "yes"
       }
@@ -3282,22 +3235,6 @@
         "tents": "yes",
         "contact:phone": "+46 690 200 22",
         "contact:website": "https://borgsjostrand.se/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.976483,
-          62.7583305
-        ]
-      },
-      "properties": {
-        "id": 1245385069,
-        "osm_type": "way",
-        "name": "Skälsjön Camping",
-        "tourism": "camp_site"
       }
     },
     {
@@ -3588,6 +3525,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.0562672,
+          62.9361329
+        ]
+      },
+      "properties": {
+        "id": 1537622861,
+        "osm_type": "way",
+        "name": "Skoghalla Naturcamping",
+        "tourism": "camp_site",
+        "tents": "yes",
+        "phone": "+46 70 296 25 95",
+        "website": "https://book.hogakusten.com/sv/hotel/553-skoghalla-naturecamping"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.8123035,
+          63.2568467
+        ]
+      },
+      "properties": {
+        "id": 1551084942,
+        "osm_type": "way",
+        "name": "Solbacken",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.5288099,
           62.9729427
         ]
@@ -3767,6 +3739,22 @@
         "id": 14648895,
         "osm_type": "relation",
         "name": "Storsands Camping",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.976483,
+          62.7583305
+        ]
+      },
+      "properties": {
+        "id": 22473034,
+        "osm_type": "relation",
+        "name": "Skälsjön Camping",
         "tourism": "camp_site"
       }
     }

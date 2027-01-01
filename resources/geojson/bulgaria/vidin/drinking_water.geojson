@@ -262,7 +262,8 @@
       },
       "properties": {
         "id": 2898898140,
-        "osm_type": "node"
+        "osm_type": "node",
+        "check_date": "2026-07-14"
       }
     },
     {
@@ -388,20 +389,6 @@
       },
       "properties": {
         "id": 3428576794,
-        "osm_type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.8779662,
-          43.9864465
-        ]
-      },
-      "properties": {
-        "id": 3569132417,
         "osm_type": "node"
       }
     },
@@ -635,6 +622,22 @@
         "id": 3652597007,
         "osm_type": "node",
         "name": "Хайдук чешма"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7359498,
+          43.6306817
+        ]
+      },
+      "properties": {
+        "id": 3717751242,
+        "osm_type": "node",
+        "access": "yes",
+        "fee": "no"
       }
     },
     {
@@ -928,8 +931,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6862346,
-          43.6249525
+          22.6862636,
+          43.6249564
         ]
       },
       "properties": {
@@ -2360,8 +2363,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6650682,
-          43.517406
+          22.664962,
+          43.5175875
         ]
       },
       "properties": {
@@ -2742,12 +2745,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6816353,
-          43.6251875
+          22.6816988,
+          43.625155
         ]
       },
       "properties": {
-        "id": 12439463825,
+        "id": 12439463826,
         "osm_type": "node"
       }
     },
@@ -2756,12 +2759,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.6816247,
-          43.6251713
+          22.6348388,
+          44.0593565
         ]
       },
       "properties": {
-        "id": 12439463826,
+        "id": 13898563202,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8848469,
+          43.9924418
+        ]
+      },
+      "properties": {
+        "id": 14251958598,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8775061,
+          44.0365744
+        ]
+      },
+      "properties": {
+        "id": 14513145704,
         "osm_type": "node"
       }
     }

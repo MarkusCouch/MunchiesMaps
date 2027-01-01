@@ -66,23 +66,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.4925009,
-          41.6163103
-        ]
-      },
-      "properties": {
-        "id": 3723795581,
-        "osm_type": "node",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.1626052,
-          41.6638445
+          24.1626043,
+          41.6636742
         ]
       },
       "properties": {
@@ -123,6 +108,7 @@
         "id": 5823121803,
         "osm_type": "node",
         "name": "Бай Ганьо",
+        "opening_hours": "Mo-Su 06:00-19:00",
         "cuisine": "regional",
         "chain": "unknown"
       }
@@ -132,8 +118,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.4006797,
-          41.7421342
+          24.4004968,
+          41.7421198
         ]
       },
       "properties": {
@@ -198,21 +184,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.8484187,
-          41.4850528
-        ]
-      },
-      "properties": {
-        "id": 12581977642,
-        "osm_type": "node",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.9403256,
           41.4995373
         ]
@@ -244,6 +215,135 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          24.7834285,
+          41.5722511
+        ]
+      },
+      "properties": {
+        "id": 13786287220,
+        "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7831182,
+          41.5723597
+        ]
+      },
+      "properties": {
+        "id": 13786287222,
+        "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7832129,
+          41.572346
+        ]
+      },
+      "properties": {
+        "id": 13786287223,
+        "osm_type": "node",
+        "cuisine": "pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8499573,
+          41.4886432
+        ]
+      },
+      "properties": {
+        "id": 14050038232,
+        "osm_type": "node",
+        "name": "Дюнер",
+        "cuisine": "burger;pizza;hot_dog;fries;coffee_shop;sandwich;barbecue",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1590871,
+          41.6471753
+        ]
+      },
+      "properties": {
+        "id": 14162611024,
+        "osm_type": "node",
+        "name": "Elit",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1591809,
+          41.6469022
+        ]
+      },
+      "properties": {
+        "id": 14162611034,
+        "osm_type": "node",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1592693,
+          41.6463523
+        ]
+      },
+      "properties": {
+        "id": 14162611083,
+        "osm_type": "node",
+        "name": "Пилето",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6985455,
+          41.6583228
+        ]
+      },
+      "properties": {
+        "id": 14444832016,
+        "osm_type": "node",
+        "name": "Gusto'v'Ski",
+        "opening_hours": "Mo-Su 12:00-22:00",
+        "phone": "+359 89 860 9290",
+        "cuisine": "korean;noodle;jacket_potato;crepe;hot_dog",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.7288277,
           41.5701095
         ]
@@ -267,52 +367,6 @@
         "id": 550309873,
         "osm_type": "way",
         "cuisine": "pizza;grill",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.7834529,
-          41.572304
-        ]
-      },
-      "properties": {
-        "id": 1098460416,
-        "osm_type": "way",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.7831465,
-          41.572394
-        ]
-      },
-      "properties": {
-        "id": 1098460417,
-        "osm_type": "way",
-        "chain": "unknown"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          24.783243,
-          41.5723797
-        ]
-      },
-      "properties": {
-        "id": 1098460422,
-        "osm_type": "way",
-        "name": "Пицария",
         "chain": "unknown"
       }
     }

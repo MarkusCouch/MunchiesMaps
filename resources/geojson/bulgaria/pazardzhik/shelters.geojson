@@ -21,22 +21,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.1544748,
-          41.994325
-        ]
-      },
-      "properties": {
-        "id": 7371026972,
-        "osm_type": "node",
-        "name": "Hunting lodge \"Kostandovo\"",
-        "operator": "Hunting union - Kostandovo"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           24.046361,
           42.1134765
         ]
@@ -85,8 +69,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          24.2869874,
-          41.740785
+          24.2869686,
+          41.740771
         ]
       },
       "properties": {
@@ -94,6 +78,36 @@
         "osm_type": "way",
         "name": "Ловен заслон Фермата",
         "shelter_type": "basic_hut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.975708,
+          41.763236
+        ]
+      },
+      "properties": {
+        "id": 1537967795,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1544761,
+          41.9943545
+        ]
+      },
+      "properties": {
+        "id": 1547241195,
+        "osm_type": "way",
+        "name": "Hunting lodge \"Kostandovo\"",
+        "operator": "Hunting union - Kostandovo"
       }
     }
   ]

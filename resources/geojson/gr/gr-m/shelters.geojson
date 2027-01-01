@@ -51,6 +51,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.1405937,
+          35.2273785
+        ]
+      },
+      "properties": {
+        "id": 14218844839,
+        "osm_type": "node",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           24.0311654,
           35.3181348
         ]

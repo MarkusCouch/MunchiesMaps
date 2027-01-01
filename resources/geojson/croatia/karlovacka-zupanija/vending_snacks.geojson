@@ -16,6 +16,22 @@
         "name": "Mljekomat",
         "vending": "milk"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6073237,
+          45.5573901
+        ]
+      },
+      "properties": {
+        "id": 13890266214,
+        "osm_type": "node",
+        "vending": "drinks",
+        "check_date": "2026-05-22"
+      }
     }
   ]
 }

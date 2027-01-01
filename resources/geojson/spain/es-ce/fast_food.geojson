@@ -117,7 +117,43 @@
       "properties": {
         "id": 13615219901,
         "osm_type": "node",
+        "name": "Cafeteria la Columna",
         "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.3241765,
+          35.8866735
+        ]
+      },
+      "properties": {
+        "id": 13941747436,
+        "osm_type": "node",
+        "name": "Tremendo",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.3284665,
+          35.894322
+        ]
+      },
+      "properties": {
+        "id": 13947490131,
+        "osm_type": "node",
+        "name": "Burger King",
+        "brand": "Burger King",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
+        "chain": "burger_king"
       }
     },
     {

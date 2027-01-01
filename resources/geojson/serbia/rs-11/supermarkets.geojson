@@ -205,14 +205,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.1802063,
-          44.6194223
+          21.180441,
+          44.6193507
         ]
       },
       "properties": {
         "id": 13658693790,
         "osm_type": "node",
-        "name": "Idea"
+        "name": "IDEA",
+        "brand": "IDEA"
       }
     },
     {
@@ -270,6 +271,97 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          21.4192795,
+          44.3806969
+        ]
+      },
+      "properties": {
+        "id": 13983117612,
+        "osm_type": "node",
+        "name": "Maxi",
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.180178,
+          44.6183188
+        ]
+      },
+      "properties": {
+        "id": 13997683134,
+        "osm_type": "node",
+        "name": "Styline market"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3960535,
+          44.5427966
+        ]
+      },
+      "properties": {
+        "id": 14271638593,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4641128,
+          44.5741123
+        ]
+      },
+      "properties": {
+        "id": 14271774068,
+        "osm_type": "node",
+        "name": "ZZ Divan 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4682647,
+          44.5824999
+        ]
+      },
+      "properties": {
+        "id": 14271774070,
+        "osm_type": "node",
+        "name": "ZZ Divan Silosi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2101192,
+          44.4251807
+        ]
+      },
+      "properties": {
+        "id": 14271875587,
+        "osm_type": "node",
+        "name": "Dima"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.4170821,
           44.3697086
         ]
@@ -318,6 +410,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          21.1790345,
+          44.6177984
+        ]
+      },
+      "properties": {
+        "id": 1151419086,
+        "osm_type": "way",
+        "name": "Дендић"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.1931883,
           44.6193218
         ]
@@ -326,7 +433,7 @@
         "id": 1308877480,
         "osm_type": "way",
         "name": "Stilline",
-        "opening_hours": "Mo-Fr 06:30-21:00, St-Su 6:30-14:00"
+        "opening_hours": "Mo-Fr 06:30-21:00; Sa-Su 06:30-14:00"
       }
     },
     {

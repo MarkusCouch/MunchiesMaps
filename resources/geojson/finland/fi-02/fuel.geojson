@@ -323,15 +323,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.1827558,
-          61.0489105
+          28.182978,
+          61.0489634
         ]
       },
       "properties": {
         "id": 975881521,
         "osm_type": "node",
-        "name": "Shell",
-        "brand": "Shell"
+        "name": "Seo Simolantie",
+        "brand": "SEO"
       }
     },
     {
@@ -349,22 +349,6 @@
         "name": "CNG Lappeenranta Tykki",
         "brand": "Gasum",
         "opening_hours": "24/7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.80639,
-          60.9604953
-        ]
-      },
-      "properties": {
-        "id": 1046125362,
-        "osm_type": "node",
-        "name": "ABC Jurvala Aut",
-        "brand": "ABC"
       }
     },
     {
@@ -489,7 +473,8 @@
       "properties": {
         "id": 2383970384,
         "osm_type": "node",
-        "name": "ABC Lemi Kuukanniemi Autom"
+        "name": "ABC Lemi Kuukanniemi Autom",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -506,7 +491,7 @@
         "osm_type": "node",
         "name": "ABC Vuoksenniska",
         "brand": "ABC",
-        "opening_hours": "24/7 kylmäasema"
+        "opening_hours": "24/7"
       }
     },
     {
@@ -521,7 +506,7 @@
       "properties": {
         "id": 3750447034,
         "osm_type": "node",
-        "name": "Neste Truck Imatra Korvenkangas",
+        "name": "Neste Truck",
         "brand": "Neste",
         "opening_hours": "24/7"
       }
@@ -606,7 +591,7 @@
       "properties": {
         "id": 4420149379,
         "osm_type": "node",
-        "name": "Neste Lappeenranta Simolantie",
+        "name": "Neste",
         "brand": "Neste"
       }
     },
@@ -673,8 +658,9 @@
       "properties": {
         "id": 6213067845,
         "osm_type": "node",
-        "name": "Shell Imatra",
-        "opening_hours": "24/7 fuel"
+        "name": "SEO Imatra Lappeentie",
+        "brand": "SEO",
+        "opening_hours": "24/7"
       }
     },
     {
@@ -891,6 +877,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          28.7427412,
+          61.1867026
+        ]
+      },
+      "properties": {
+        "id": 13935458833,
+        "osm_type": "node",
+        "name": "Neste",
+        "brand": "Neste",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           28.1857943,
           61.0548567
         ]
@@ -980,21 +983,6 @@
         "name": "Neste Express Imatra Koulukatu",
         "brand": "Neste",
         "opening_hours": "24/7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.7542494,
-          61.1722077
-        ]
-      },
-      "properties": {
-        "id": 150400022,
-        "osm_type": "way",
-        "brand": "Shell"
       }
     },
     {
@@ -1126,23 +1114,6 @@
         "osm_type": "way",
         "name": "ABC Imatra",
         "brand": "ABC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.7427412,
-          61.1867026
-        ]
-      },
-      "properties": {
-        "id": 493074795,
-        "osm_type": "way",
-        "name": "Neste Imatra Korvenkangas",
-        "brand": "Neste",
-        "opening_hours": "24/7"
       }
     }
   ]

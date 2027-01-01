@@ -22,8 +22,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3637061,
-          44.562181
+          27.3636664,
+          44.5622083
         ]
       },
       "properties": {
@@ -46,21 +46,6 @@
         "id": 5230091121,
         "osm_type": "node",
         "name": "Pizzeria Adiela"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.3585488,
-          44.5665439
-        ]
-      },
-      "properties": {
-        "id": 5568192424,
-        "osm_type": "node",
-        "name": "Cafea Oscar"
       }
     },
     {
@@ -128,51 +113,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.366303,
-          44.5617116
-        ]
-      },
-      "properties": {
-        "id": 7739961750,
-        "osm_type": "node",
-        "name": "TBE Cafe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.3662973,
-          44.5617898
-        ]
-      },
-      "properties": {
-        "id": 7806735862,
-        "osm_type": "node",
-        "name": "TBE Cafe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.3662868,
-          44.5616502
-        ]
-      },
-      "properties": {
-        "id": 7959101113,
-        "osm_type": "node",
-        "name": "TTG coffeeshop"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           26.3836903,
           44.68297
         ]
@@ -223,14 +163,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3561839,
-          44.5601117
+          27.8228237,
+          44.4158421
         ]
       },
       "properties": {
-        "id": 652736475,
-        "osm_type": "way",
-        "name": "Covrigi gustoși"
+        "id": 14158608364,
+        "osm_type": "node",
+        "name": "La Placinte Calde",
+        "opening_hours": "Mo-Fr 07:00-18:00; Sa 07:00-15:00; Su 07:00-12:00"
       }
     },
     {
@@ -238,15 +179,92 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.3589681,
-          44.5613725
+          27.3650241,
+          44.5622315
         ]
       },
       "properties": {
-        "id": 1136041336,
-        "osm_type": "way",
-        "name": "Story",
+        "id": 14331335098,
+        "osm_type": "node",
+        "name": "Luca",
+        "brand": "Luca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3704984,
+          44.5619277
+        ]
+      },
+      "properties": {
+        "id": 14331335100,
+        "osm_type": "node",
+        "name": "WAY CUP COFFEE SHOP",
+        "opening_hours": "Mo 08:00-19:00; Tu-Fr 07:30-19:00; Sa-Su 08:00-19:00",
         "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3597944,
+          44.5651965
+        ]
+      },
+      "properties": {
+        "id": 14331360012,
+        "osm_type": "node",
+        "name": "5 to go",
+        "brand": "5 to go",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3562924,
+          44.5608321
+        ]
+      },
+      "properties": {
+        "id": 14342717988,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3606073,
+          44.561438
+        ]
+      },
+      "properties": {
+        "id": 254124240,
+        "osm_type": "way",
+        "name": "Aktas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3561244,
+          44.5601441
+        ]
+      },
+      "properties": {
+        "id": 652736475,
+        "osm_type": "way"
       }
     },
     {
@@ -262,6 +280,36 @@
         "id": 1331369216,
         "osm_type": "way",
         "name": "Simigeria Matei"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3624648,
+          44.5662496
+        ]
+      },
+      "properties": {
+        "id": 1573397797,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.369272,
+          44.5622673
+        ]
+      },
+      "properties": {
+        "id": 1575073690,
+        "osm_type": "way",
+        "name": "Luca",
+        "brand": "Luca"
       }
     }
   ]

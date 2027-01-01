@@ -85,6 +85,34 @@
         "osm_type": "node",
         "name": "WC"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.5107233,
+          38.7554365
+        ]
+      },
+      "properties": {
+        "id": 14021827221,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.9876495,
+          38.2851159
+        ]
+      },
+      "properties": {
+        "id": 14103245602,
+        "osm_type": "node"
+      }
     }
   ]
 }

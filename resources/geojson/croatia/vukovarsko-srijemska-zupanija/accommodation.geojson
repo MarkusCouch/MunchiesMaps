@@ -256,6 +256,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          18.9561295,
+          45.3773718
+        ]
+      },
+      "properties": {
+        "id": 14063846111,
+        "osm_type": "node",
+        "name": "Studio Apartman Franka",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.7655915,
           45.2624061
         ]
@@ -467,7 +483,7 @@
         "osm_type": "way",
         "name": "Dunav",
         "tourism": "hotel",
-        "website": "http://www.hoteldunavilok.com"
+        "website": "https://www.hoteldunavilok.com/"
       }
     },
     {

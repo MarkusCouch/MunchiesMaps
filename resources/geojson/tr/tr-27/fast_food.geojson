@@ -241,6 +241,9 @@
         "id": 12786705802,
         "osm_type": "node",
         "name": "Tavuk Dünyası",
+        "brand": "Tavuk Dünyası",
+        "brand:wikidata": "Q126924105",
+        "cuisine": "chicken",
         "chain": "unknown"
       }
     },
@@ -257,7 +260,44 @@
         "id": 12786717001,
         "osm_type": "node",
         "name": "Burger King",
+        "brand": "Burger King",
+        "brand:wikidata": "Q177054",
+        "cuisine": "burger",
         "chain": "burger_king"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8123255,
+          37.0137939
+        ]
+      },
+      "properties": {
+        "id": 13951482390,
+        "osm_type": "node",
+        "name": "Öküz Burger",
+        "cuisine": "burger",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3211547,
+          37.0390131
+        ]
+      },
+      "properties": {
+        "id": 14100802204,
+        "osm_type": "node",
+        "name": "Ümit Döner",
+        "cuisine": "kebab",
+        "chain": "unknown"
       }
     }
   ]

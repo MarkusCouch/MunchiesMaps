@@ -258,8 +258,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.5211835,
-          38.8976231
+          30.5212011,
+          38.8976163
         ]
       },
       "properties": {
@@ -322,7 +322,8 @@
       },
       "properties": {
         "id": 10931820581,
-        "osm_type": "node"
+        "osm_type": "node",
+        "opening_hours": "Mo-Su,PH 00:00+"
       }
     },
     {
@@ -364,6 +365,20 @@
       },
       "properties": {
         "id": 463736663,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8665277,
+          37.9286257
+        ]
+      },
+      "properties": {
+        "id": 1526840637,
         "osm_type": "way"
       }
     }

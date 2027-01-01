@@ -22,6 +22,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -9.1760103,
+          38.7334836
+        ]
+      },
+      "properties": {
+        "id": 385559699,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter",
+        "bench": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.4499619,
           38.7523639
         ]
@@ -207,6 +223,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -9.2179353,
+          38.6928687
+        ]
+      },
+      "properties": {
+        "id": 664143167,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.2176824,
+          38.692679
+        ]
+      },
+      "properties": {
+        "id": 664143168,
+        "osm_type": "way",
+        "shelter_type": "weather_shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -9.4468539,
           38.799323
         ]
@@ -293,6 +339,91 @@
         "shelter_type": "weather_shelter",
         "bench": "yes",
         "operator": "Spot Fénix Portela"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.0514298,
+          38.8619012
+        ]
+      },
+      "properties": {
+        "id": 1556263393,
+        "osm_type": "way",
+        "access": "yes",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.0518358,
+          38.8619855
+        ]
+      },
+      "properties": {
+        "id": 1556263396,
+        "osm_type": "way",
+        "access": "yes",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.0518244,
+          38.8618481
+        ]
+      },
+      "properties": {
+        "id": 1556263397,
+        "osm_type": "way",
+        "access": "yes",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.0523492,
+          38.8614568
+        ]
+      },
+      "properties": {
+        "id": 1556263398,
+        "osm_type": "way",
+        "access": "yes",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.052299,
+          38.8617998
+        ]
+      },
+      "properties": {
+        "id": 1556263400,
+        "osm_type": "way",
+        "access": "yes",
+        "shelter_type": "weather_shelter",
+        "bench": "yes"
       }
     }
   ]

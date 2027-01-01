@@ -315,6 +315,64 @@
         "id": 11652637089,
         "osm_type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8927961,
+          40.9841823
+        ]
+      },
+      "properties": {
+        "id": 14055758303,
+        "osm_type": "node",
+        "operator": "Ordu Belediyesi",
+        "check_date": "2026-07-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.527618,
+          40.5498918
+        ]
+      },
+      "properties": {
+        "id": 14520249422,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5690671,
+          40.5512532
+        ]
+      },
+      "properties": {
+        "id": 14520345914,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5739581,
+          40.5485183
+        ]
+      },
+      "properties": {
+        "id": 14520345954,
+        "osm_type": "node"
+      }
     }
   ]
 }

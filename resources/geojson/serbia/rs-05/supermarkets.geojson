@@ -6,29 +6,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.1118686,
-          45.7728757
-        ]
-      },
-      "properties": {
-        "id": 312063697,
-        "osm_type": "node",
-        "name": "Maxi",
-        "brand": "Maxi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.1275028,
-          45.5339793
+          19.1277488,
+          45.5341889
         ]
       },
       "properties": {
         "id": 969213793,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Niš",
+        "opening_hours": "Mo-Su 06:00-22:00"
       }
     },
     {
@@ -62,7 +48,7 @@
         "osm_type": "node",
         "name": "Maxi",
         "brand": "Maxi",
-        "opening_hours": "Mo-Sa 07:30-21:00; Su 07:29-15:00"
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-15:00"
       }
     },
     {
@@ -70,29 +56,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.1120018,
-          45.7747662
-        ]
-      },
-      "properties": {
-        "id": 4442877812,
-        "osm_type": "node",
-        "name": "IDEA Super",
-        "brand": "IDEA Super"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          18.9331091,
-          45.9196316
+          18.9328925,
+          45.9195871
         ]
       },
       "properties": {
         "id": 4445891291,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Zlatno sunce",
+        "opening_hours": "Mo-Sa 06:30-20:00; Su 06:30-10:00"
       }
     },
     {
@@ -106,7 +78,9 @@
       },
       "properties": {
         "id": 5775833607,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Idea",
+        "check_date": "2026-12-20"
       }
     },
     {
@@ -207,21 +181,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.5495468,
-          45.6047615
-        ]
-      },
-      "properties": {
-        "id": 8740589881,
-        "osm_type": "node",
-        "name": "MB Shopping Centar"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           19.120835,
           45.7709558
         ]
@@ -311,7 +270,8 @@
         "id": 11869242348,
         "osm_type": "node",
         "name": "Maxi",
-        "brand": "Maxi"
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su off"
       }
     },
     {
@@ -352,15 +312,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.1155419,
-          45.7713663
+          19.1148344,
+          45.7733497
         ]
       },
       "properties": {
         "id": 12501153219,
         "osm_type": "node",
         "name": "IDEA Super",
-        "brand": "IDEA Super"
+        "brand": "IDEA Super",
+        "opening_hours": "Mo-Su 07:30-21:30; Su 08:00-15:00"
       }
     },
     {
@@ -391,7 +352,8 @@
         "id": 13226739142,
         "osm_type": "node",
         "name": "Maxi",
-        "brand": "Maxi"
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-15:00"
       }
     },
     {
@@ -450,6 +412,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.5493585,
+          45.6049347
+        ]
+      },
+      "properties": {
+        "id": 13850421950,
+        "osm_type": "node",
+        "name": "Cash & Carry PLUS",
+        "opening_hours": "Mo-Su 07:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1178757,
+          45.7858044
+        ]
+      },
+      "properties": {
+        "id": 14248007985,
+        "osm_type": "node",
+        "name": "Maxi",
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-15:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5308445,
+          45.6108857
+        ]
+      },
+      "properties": {
+        "id": 14507064985,
+        "osm_type": "node",
+        "name": "DTL Persu",
+        "opening_hours": "Mo-Sa 07:00-21:30",
+        "check_date": "2026-12-24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           18.9873801,
           45.6862421
         ]
@@ -474,7 +486,8 @@
         "id": 292447314,
         "osm_type": "way",
         "name": "Univerexport",
-        "brand": "Univerexport"
+        "brand": "Univerexport",
+        "check_date": "2026-12-25"
       }
     },
     {
@@ -498,6 +511,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          19.1244134,
+          45.7651159
+        ]
+      },
+      "properties": {
+        "id": 679223304,
+        "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           19.2571493,
           45.5081029
         ]
@@ -506,21 +533,6 @@
         "id": 850555916,
         "osm_type": "way",
         "name": "Дуцко маркет"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          19.5494009,
-          45.6046915
-        ]
-      },
-      "properties": {
-        "id": 888636712,
-        "osm_type": "way",
-        "name": "Cash & Carry PLUS"
       }
     }
   ]

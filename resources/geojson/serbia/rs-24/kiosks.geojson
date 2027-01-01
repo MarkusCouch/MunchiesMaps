@@ -26,7 +26,8 @@
       },
       "properties": {
         "id": 1016520779,
-        "osm_type": "node"
+        "osm_type": "node",
+        "name": "Shitorja Cukark"
       }
     },
     {
@@ -355,7 +356,8 @@
         "id": 6800378144,
         "osm_type": "node",
         "name": "IDEA",
-        "brand": "IDEA"
+        "brand": "IDEA",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-18:00"
       }
     },
     {
@@ -422,21 +424,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          22.1479417,
-          42.7009143
-        ]
-      },
-      "properties": {
-        "id": 9919271137,
-        "osm_type": "node",
-        "name": "DriveCafe"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           22.0613766,
           42.7069642
         ]
@@ -491,6 +478,21 @@
         "id": 10152484714,
         "osm_type": "node",
         "name": "C-store"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6510607,
+          42.3033326
+        ]
+      },
+      "properties": {
+        "id": 10154822061,
+        "osm_type": "node",
+        "name": "Demax"
       }
     },
     {
@@ -572,6 +574,653 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.1710284,
+          42.6910776
+        ]
+      },
+      "properties": {
+        "id": 13943388707,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1713876,
+          42.6905687
+        ]
+      },
+      "properties": {
+        "id": 13943388712,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.130739,
+          42.6610198
+        ]
+      },
+      "properties": {
+        "id": 13943388721,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1877897,
+          42.6894595
+        ]
+      },
+      "properties": {
+        "id": 13943388736,
+        "osm_type": "node",
+        "name": "Мимар"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9828427,
+          42.5680162
+        ]
+      },
+      "properties": {
+        "id": 13943388742,
+        "osm_type": "node",
+        "name": "Јутро",
+        "brand": "Јутро"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.173327,
+          42.6905072
+        ]
+      },
+      "properties": {
+        "id": 13943388746,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1488186,
+          42.6892454
+        ]
+      },
+      "properties": {
+        "id": 13943388747,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1647187,
+          42.6915642
+        ]
+      },
+      "properties": {
+        "id": 13943388748,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1303252,
+          42.661368
+        ]
+      },
+      "properties": {
+        "id": 13943388754,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1698453,
+          42.6911267
+        ]
+      },
+      "properties": {
+        "id": 13943388756,
+        "osm_type": "node",
+        "name": "Јабука",
+        "opening_hours": "Mo-Sa 06:00-22:00; Su 07:00-15:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.196154,
+          42.690316
+        ]
+      },
+      "properties": {
+        "id": 13943388763,
+        "osm_type": "node",
+        "name": "Мимар"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1644699,
+          42.6917544
+        ]
+      },
+      "properties": {
+        "id": 13943388767,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9052897,
+          42.552583
+        ]
+      },
+      "properties": {
+        "id": 13943933936,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8989925,
+          42.5538599
+        ]
+      },
+      "properties": {
+        "id": 13943933945,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9002633,
+          42.5524687
+        ]
+      },
+      "properties": {
+        "id": 13943933965,
+        "osm_type": "node",
+        "name": "Леон"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9036766,
+          42.5525108
+        ]
+      },
+      "properties": {
+        "id": 13943933971,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9130173,
+          42.5514107
+        ]
+      },
+      "properties": {
+        "id": 13944074643,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9162467,
+          42.550644
+        ]
+      },
+      "properties": {
+        "id": 13944074646,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9822626,
+          42.5677246
+        ]
+      },
+      "properties": {
+        "id": 13944074656,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1493548,
+          42.6896762
+        ]
+      },
+      "properties": {
+        "id": 13944074692,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1638843,
+          42.6916172
+        ]
+      },
+      "properties": {
+        "id": 13944074696,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1793956,
+          42.6898251
+        ]
+      },
+      "properties": {
+        "id": 13944074699,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.18281,
+          42.6899572
+        ]
+      },
+      "properties": {
+        "id": 13944074700,
+        "osm_type": "node",
+        "name": "Junior"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9000997,
+          42.5457508
+        ]
+      },
+      "properties": {
+        "id": 13945682387,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.89963,
+          42.5458334
+        ]
+      },
+      "properties": {
+        "id": 13945682388,
+        "osm_type": "node",
+        "name": "Спринт"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8983493,
+          42.5520341
+        ]
+      },
+      "properties": {
+        "id": 13945682391,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8970443,
+          42.5545349
+        ]
+      },
+      "properties": {
+        "id": 13945682394,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8954641,
+          42.5506745
+        ]
+      },
+      "properties": {
+        "id": 13945887802,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8992385,
+          42.5488425
+        ]
+      },
+      "properties": {
+        "id": 13945887829,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8990762,
+          42.5489869
+        ]
+      },
+      "properties": {
+        "id": 13945887855,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7669079,
+          42.4598777
+        ]
+      },
+      "properties": {
+        "id": 13947707297,
+        "osm_type": "node",
+        "name": "Тринки"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7673048,
+          42.4597017
+        ]
+      },
+      "properties": {
+        "id": 13947954180,
+        "osm_type": "node",
+        "name": "Спринт"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7687673,
+          42.455168
+        ]
+      },
+      "properties": {
+        "id": 13947954186,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.767158,
+          42.4579839
+        ]
+      },
+      "properties": {
+        "id": 13947954192,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7690725,
+          42.4551719
+        ]
+      },
+      "properties": {
+        "id": 13947963307,
+        "osm_type": "node",
+        "name": "Плус"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7690313,
+          42.454407
+        ]
+      },
+      "properties": {
+        "id": 13947963308,
+        "osm_type": "node",
+        "name": "Спринт"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8183653,
+          42.4908678
+        ]
+      },
+      "properties": {
+        "id": 13948008740,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8339156,
+          42.4768274
+        ]
+      },
+      "properties": {
+        "id": 13948008741,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6529651,
+          42.3127639
+        ]
+      },
+      "properties": {
+        "id": 13948217569,
+        "osm_type": "node",
+        "name": "MPB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8076307,
+          42.507024
+        ]
+      },
+      "properties": {
+        "id": 13948259056,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8761651,
+          42.5453523
+        ]
+      },
+      "properties": {
+        "id": 13948259059,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.649625,
+          42.3075491
+        ]
+      },
+      "properties": {
+        "id": 13948380217,
+        "osm_type": "node",
+        "name": "Eurora"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6487541,
+          42.3095468
+        ]
+      },
+      "properties": {
+        "id": 13948380231,
+        "osm_type": "node",
+        "name": "Tuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6496927,
+          42.3063239
+        ]
+      },
+      "properties": {
+        "id": 13948380251,
+        "osm_type": "node",
+        "name": "Ema"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6463514,
+          42.3101117
+        ]
+      },
+      "properties": {
+        "id": 13949980365,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.9104637,
           42.550551
         ]
@@ -580,7 +1229,8 @@
         "id": 587589590,
         "osm_type": "way",
         "name": "Maxi",
-        "brand": "Maxi"
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su 08:00-15:00"
       }
     },
     {

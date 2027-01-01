@@ -561,8 +561,8 @@
       "properties": {
         "id": 10048649017,
         "osm_type": "node",
-        "name": "Aspava Döner",
-        "phone": "+90 488 214 52 72",
+        "name": "Şahin Usta Döner",
+        "phone": "+90 488 213 2530",
         "cuisine": "turkish",
         "chain": "unknown"
       }
@@ -892,6 +892,57 @@
         "id": 13390390601,
         "osm_type": "node",
         "name": "Chef Döner",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.1253666,
+          37.8993647
+        ]
+      },
+      "properties": {
+        "id": 14024453801,
+        "osm_type": "node",
+        "name": "Bambu Burger & Pizza",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.0845095,
+          37.834007
+        ]
+      },
+      "properties": {
+        "id": 14432827202,
+        "osm_type": "node",
+        "name": "Tostçu Reis & Haskeyf Çiğ Köfte",
+        "opening_hours": "24/7",
+        "phone": "+90 530 819 21 72",
+        "cuisine": "burger;hotdog;local;sausage;tea;turkish",
+        "chain": "unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.1253987,
+          37.8988796
+        ]
+      },
+      "properties": {
+        "id": 14455681102,
+        "osm_type": "node",
+        "name": "Palegg Pizza & Burger",
         "chain": "unknown"
       }
     }

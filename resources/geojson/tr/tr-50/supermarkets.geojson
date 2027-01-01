@@ -367,8 +367,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.8460114,
-          38.7119374
+          34.8459551,
+          38.7119855
         ]
       },
       "properties": {
@@ -708,7 +708,7 @@
       "properties": {
         "id": 10732775982,
         "osm_type": "node",
-        "name": "Migros",
+        "name": "5M Migros",
         "brand": "Migros"
       }
     },
@@ -777,14 +777,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.6994707,
-          38.6402891
+          34.69964,
+          38.6405291
         ]
       },
       "properties": {
         "id": 11276811365,
         "osm_type": "node",
-        "name": "Migros"
+        "name": "Migros",
+        "brand": "Migros"
       }
     },
     {
@@ -1165,6 +1166,268 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          34.8452613,
+          38.7127133
+        ]
+      },
+      "properties": {
+        "id": 13922724683,
+        "osm_type": "node",
+        "name": "Migros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.847104,
+          38.7112577
+        ]
+      },
+      "properties": {
+        "id": 14106940798,
+        "osm_type": "node",
+        "name": "Migros",
+        "brand": "Şok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.6983006,
+          38.6410131
+        ]
+      },
+      "properties": {
+        "id": 14143151962,
+        "osm_type": "node",
+        "name": "BİM",
+        "brand": "BİM",
+        "opening_hours": "09:00-21:30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.6979905,
+          38.6407427
+        ]
+      },
+      "properties": {
+        "id": 14143151963,
+        "osm_type": "node",
+        "name": "A101",
+        "brand": "A101",
+        "opening_hours": "09:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.735895,
+          38.6694028
+        ]
+      },
+      "properties": {
+        "id": 14364509901,
+        "osm_type": "node",
+        "name": "Bim",
+        "check_date": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7355477,
+          38.6688118
+        ]
+      },
+      "properties": {
+        "id": 14364547901,
+        "osm_type": "node",
+        "name": "Şok",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "check_date": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7357713,
+          38.6620098
+        ]
+      },
+      "properties": {
+        "id": 14364657404,
+        "osm_type": "node",
+        "name": "Şok",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "check_date": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7348755,
+          38.6629861
+        ]
+      },
+      "properties": {
+        "id": 14364660901,
+        "osm_type": "node",
+        "name": "A101",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "check_date": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7395836,
+          38.6645796
+        ]
+      },
+      "properties": {
+        "id": 14364696403,
+        "osm_type": "node",
+        "name": "A101",
+        "opening_hours": "Mo-Su 09:00-21:30",
+        "check_date": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7372869,
+          38.667924
+        ]
+      },
+      "properties": {
+        "id": 14366606102,
+        "osm_type": "node",
+        "name": "Şok",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "check_date": "2026-11-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.732366,
+          38.647762
+        ]
+      },
+      "properties": {
+        "id": 14377676501,
+        "osm_type": "node",
+        "name": "A101",
+        "opening_hours": "Mo-Su 09:00-21:30",
+        "check_date": "2026-11-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8334135,
+          38.6474428
+        ]
+      },
+      "properties": {
+        "id": 14405192101,
+        "osm_type": "node",
+        "name": "Migros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7972916,
+          38.6280209
+        ]
+      },
+      "properties": {
+        "id": 14409042801,
+        "osm_type": "node",
+        "name": "Migros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7336331,
+          38.6564324
+        ]
+      },
+      "properties": {
+        "id": 14436643001,
+        "osm_type": "node",
+        "name": "Şok",
+        "check_date": "2026-11-28"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7356016,
+          38.6542683
+        ]
+      },
+      "properties": {
+        "id": 14436643003,
+        "osm_type": "node",
+        "name": "Taşdirek AVM",
+        "check_date": "2026-12-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7390964,
+          38.6693433
+        ]
+      },
+      "properties": {
+        "id": 14486169501,
+        "osm_type": "node",
+        "name": "Migros Jet",
+        "opening_hours": "Mo-Su 09:00-22:00",
+        "check_date": "2026-12-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           34.8613552,
           38.7108028
         ]
@@ -1231,21 +1494,6 @@
       "properties": {
         "id": 1307307890,
         "osm_type": "way"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.7252953,
-          38.630187
-        ]
-      },
-      "properties": {
-        "id": 1343813680,
-        "osm_type": "way",
-        "name": "Grosser"
       }
     }
   ]

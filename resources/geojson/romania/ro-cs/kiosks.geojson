@@ -391,6 +391,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.0970706,
+          44.8739891
+        ]
+      },
+      "properties": {
+        "id": 8760515269,
+        "osm_type": "node",
+        "name": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.0960931,
           45.2272458
         ]
@@ -595,6 +610,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.0970947,
+          44.8745012
+        ]
+      },
+      "properties": {
+        "id": 13888652424,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.4119898,
+          44.8757283
+        ]
+      },
+      "properties": {
+        "id": 14026433373,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           21.6498532,
           45.2985271
         ]
@@ -762,6 +805,37 @@
       "properties": {
         "id": 985617243,
         "osm_type": "way"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5606755,
+          45.182643
+        ]
+      },
+      "properties": {
+        "id": 1546253551,
+        "osm_type": "way",
+        "name": "La Doi Pași",
+        "brand": "La Doi Pași"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9448026,
+          44.7542034
+        ]
+      },
+      "properties": {
+        "id": 1551713289,
+        "osm_type": "way",
+        "name": "Banátské bylinky od Mislavky"
       }
     }
   ]

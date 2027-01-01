@@ -29,8 +29,10 @@
       "properties": {
         "id": 3332863744,
         "osm_type": "node",
+        "access": "yes",
         "shelter_type": "lean_to",
-        "description": "All shelters along the trails here are same. Good against the wind, but not heavy rain. Only got a very loose thach roof to protect against the sun. (If this is an exception, please adjust this description.) However, these places are good to pitch a tent."
+        "description": "All shelters along the trails here are same. Good against the wind, but not heavy rain. Only got a very loose thach roof to protect against the sun. (If this is an exception, please adjust this description.) However, these places are good to pitch a tent.",
+        "check_date": "2026-09-04"
       }
     },
     {
@@ -291,23 +293,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -16.6293783,
-          28.2742993
-        ]
-      },
-      "properties": {
-        "id": 9511753253,
-        "osm_type": "node",
-        "name": "Altavista Shelter",
-        "shelter_type": "basic_hut",
-        "description": "6 bunk beds and a closable door. There is potentially space for 3 more people with mattresses on the floor. This place seems to be always accessible, even without the Altavista Refugio running. When we slept there the room smellt of cleaning products👍 ."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -16.8485419,
           28.2707825
         ]
@@ -453,6 +438,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -17.9365523,
+          28.8269908
+        ]
+      },
+      "properties": {
+        "id": 13906624601,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.629375,
+          28.2741333
+        ]
+      },
+      "properties": {
+        "id": 85423015,
+        "osm_type": "way",
+        "name": "Refugio de Altavista",
+        "access": "permit",
+        "shelter_type": "basic_hut",
+        "capacity": "54"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -16.4956711,
           28.31414
         ]
@@ -577,8 +594,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -17.8460751,
-          28.7037372
+          -17.8460749,
+          28.7037369
         ]
       },
       "properties": {

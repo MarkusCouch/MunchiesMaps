@@ -6,6 +6,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.2083007,
+          44.0099838
+        ]
+      },
+      "properties": {
+        "id": 833094427,
+        "osm_type": "node",
+        "name": "Пролетер"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.457053,
           44.0217963
         ]
@@ -37,8 +52,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.3314315,
-          43.8830918
+          20.3314455,
+          43.8830873
         ]
       },
       "properties": {
@@ -188,23 +203,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.3546861,
-          43.8956687
-        ]
-      },
-      "properties": {
-        "id": 6358028681,
-        "osm_type": "node",
-        "name": "Lidl",
-        "brand": "Lidl",
-        "opening_hours": "Mo-Sa 07:30-22:00; Su 08:00-22:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           20.3344507,
           43.9053959
         ]
@@ -269,8 +267,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          20.3495491,
-          43.8908327
+          20.3496175,
+          43.8908201
         ]
       },
       "properties": {
@@ -356,7 +354,8 @@
         "id": 12279338522,
         "osm_type": "node",
         "name": "Maxi",
-        "brand": "Maxi"
+        "brand": "Maxi",
+        "opening_hours": "Mo-Sa 07:30-21:00; Su off"
       }
     },
     {
@@ -390,23 +389,6 @@
         "osm_type": "node",
         "name": "Metalac Proleter",
         "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-15:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          20.3301546,
-          43.8838707
-        ]
-      },
-      "properties": {
-        "id": 13604245734,
-        "osm_type": "node",
-        "name": "Lidl",
-        "brand": "Lidl",
-        "opening_hours": "Mo-Sa 07:30-22:00; Su 08:00-22:00"
       }
     },
     {
@@ -456,7 +438,37 @@
         "id": 13659431873,
         "osm_type": "node",
         "name": "Металац Пролетер",
-        "opening_hours": "Mo-Sа 07:00-21:00; "
+        "opening_hours": "Mo-Sa 07:00-21:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2063325,
+          44.0613856
+        ]
+      },
+      "properties": {
+        "id": 14077386565,
+        "osm_type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1315599,
+          43.8620128
+        ]
+      },
+      "properties": {
+        "id": 14209199145,
+        "osm_type": "node",
+        "name": "Merica",
+        "opening_hours": "Mo-Sa 07:00-22:00; Su 07:00-15:00"
       }
     },
     {
@@ -608,6 +620,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          20.3547636,
+          43.8959442
+        ]
+      },
+      "properties": {
+        "id": 1346007981,
+        "osm_type": "way",
+        "name": "Lidl",
+        "brand": "Lidl",
+        "opening_hours": "Mo-Sa 07:30-22:00; Su 08:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           20.330156,
           43.8841102
         ]
@@ -615,9 +644,26 @@
       "properties": {
         "id": 1466782701,
         "osm_type": "way",
-        "name": "ДИС",
-        "brand": "ДИС",
-        "opening_hours": "Mo-Su 7:00-22:00"
+        "name": "Lidl",
+        "brand": "Lidl",
+        "opening_hours": "Mo-Sa 07:30-22:00; Su 08:00-22:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3715138,
+          43.8892836
+        ]
+      },
+      "properties": {
+        "id": 1540100558,
+        "osm_type": "way",
+        "name": "Maxi",
+        "brand": "Maxi",
+        "opening_hours": "Mo-Su 08:00-22:00"
       }
     }
   ]

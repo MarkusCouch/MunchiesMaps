@@ -98,7 +98,7 @@
         "name": "Kvarntorget Hotell & Hostel",
         "tourism": "hostel",
         "website": "https://kvarntorgethotell.se/",
-        "check_date": "2024-07-18"
+        "check_date": "2026-08-04"
       }
     },
     {
@@ -115,9 +115,9 @@
         "osm_type": "node",
         "name": "Hotell Botanika",
         "tourism": "hotel",
-        "phone": "+46(0)18-8880600",
+        "phone": "+46 18 888 06 00",
         "website": "https://hotellbotanika.se/",
-        "check_date": "2025-03-22"
+        "check_date": "2026-10-02"
       }
     },
     {
@@ -142,22 +142,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          18.38013,
-          60.26302
-        ]
-      },
-      "properties": {
-        "id": 431824691,
-        "osm_type": "node",
-        "name": "Klackskärs Camping",
-        "tourism": "camp_site"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           18.0691835,
           60.482241
         ]
@@ -166,7 +150,8 @@
         "id": 431824710,
         "osm_type": "node",
         "name": "Ängskärs HavsCamping",
-        "tourism": "camp_site"
+        "tourism": "camp_site",
+        "tents": "yes"
       }
     },
     {
@@ -201,7 +186,8 @@
         "name": "Grand Hotel Hörnan",
         "tourism": "hotel",
         "phone": "+46 18 139380",
-        "website": "https://www.grandhotellhornan.com/"
+        "website": "https://www.grandhotellhornan.com/",
+        "check_date": "2026-08-29"
       }
     },
     {
@@ -218,7 +204,8 @@
         "osm_type": "node",
         "name": "First Hotel Park Astoria",
         "tourism": "hotel",
-        "website": "https://www.firsthotels.com/en/Our-hotels/Sweden/Enkoping/First-Hotel-Park-Astoria/"
+        "website": "https://www.firsthotels.com/en/Our-hotels/Sweden/Enkoping/First-Hotel-Park-Astoria/",
+        "check_date": "2026-10-04"
       }
     },
     {
@@ -235,7 +222,7 @@
         "osm_type": "node",
         "name": "Strandhotellet",
         "tourism": "hotel",
-        "contact:phone": "+46173-316 00",
+        "contact:phone": "+46 173 316 00",
         "contact:website": "http://www.strandhotellet.nu/",
         "check_date": "2025-10-18"
       }
@@ -289,7 +276,9 @@
         "id": 888420561,
         "osm_type": "node",
         "name": "Särsta Wärdshus",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "website": "https://sarsta.se/",
+        "check_date": "2026-06-07"
       }
     },
     {
@@ -355,7 +344,7 @@
         "osm_type": "node",
         "name": "Clarion Hotel Gillet",
         "tourism": "hotel",
-        "check_date": "2025-03-22"
+        "check_date": "2026-07-25"
       }
     },
     {
@@ -371,7 +360,8 @@
         "id": 983772280,
         "osm_type": "node",
         "name": "Hotell Fyrislund",
-        "tourism": "hotel"
+        "tourism": "hotel",
+        "check_date": "2026-10-05"
       }
     },
     {
@@ -388,7 +378,7 @@
         "osm_type": "node",
         "name": "Anno 1799",
         "tourism": "guest_house",
-        "phone": "+46-732-145901",
+        "phone": "+46 73 214 59 01",
         "website": "http://anno1799.se/"
       }
     },
@@ -545,9 +535,9 @@
         "name": "Hotell & Vandrarhem Centralstationen",
         "tourism": "hostel",
         "opening_hours": "24/7",
-        "phone": "+46-184442010",
+        "phone": "+46 18 444 20 10",
         "website": "https://hotellcentralstation.se/",
-        "check_date": "2024-10-15"
+        "check_date": "2026-12-28"
       }
     },
     {
@@ -645,7 +635,7 @@
         "osm_type": "node",
         "name": "Hotell & Vandrarhem Kungsängstorg",
         "tourism": "hotel",
-        "phone": "+46 18 - 444 20 10",
+        "phone": "+46 18 444 20 10",
         "website": "http://www.hotellkungsangstorg.se",
         "check_date": "2026-03-17"
       }
@@ -665,7 +655,7 @@
         "name": "Best Western Uppsala",
         "tourism": "hotel",
         "website": "https://bestwesternuppsala.se/",
-        "check_date": "2025-12-03"
+        "check_date": "2026-05-12"
       }
     },
     {
@@ -673,26 +663,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.6139385,
-          59.8610945
-        ]
-      },
-      "properties": {
-        "id": 3639344312,
-        "osm_type": "node",
-        "name": "Stay by George.se",
-        "tourism": "hotel",
-        "phone": "+46 18 550008",
-        "website": "http://staybygeorge.com/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.6470615,
-          59.8554167
+          17.647125,
+          59.8553428
         ]
       },
       "properties": {
@@ -700,7 +672,8 @@
         "osm_type": "node",
         "name": "Duvan Hotel",
         "tourism": "hotel",
-        "website": "https://duvanhotell.se/"
+        "website": "https://duvanhotell.se/",
+        "check_date": "2025-02-28"
       }
     },
     {
@@ -734,7 +707,7 @@
         "osm_type": "node",
         "name": "Golf Uppsala",
         "tourism": "hotel",
-        "phone": "+46-184301970"
+        "phone": "+46 18 430 19 70"
       }
     },
     {
@@ -769,21 +742,6 @@
         "osm_type": "node",
         "name": "Marieberg",
         "tourism": "hotel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.6276566,
-          59.858916
-        ]
-      },
-      "properties": {
-        "id": 5942420454,
-        "osm_type": "node",
-        "tourism": "apartment"
       }
     },
     {
@@ -850,7 +808,7 @@
         "osm_type": "node",
         "name": "Home Hotel Uppsala",
         "tourism": "hotel",
-        "check_date": "2024-07-23"
+        "check_date": "2026-09-22"
       }
     },
     {
@@ -868,23 +826,6 @@
         "name": "Gräsö Gårds Vandrarhem",
         "tourism": "hostel",
         "website": "http://grasogard.se/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.647143,
-          59.8553316
-        ]
-      },
-      "properties": {
-        "id": 10100423917,
-        "osm_type": "node",
-        "name": "Duvan Hotel",
-        "tourism": "hotel",
-        "check_date": "2025-02-28"
       }
     },
     {
@@ -956,15 +897,49 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          17.6524422,
-          59.8282439
+          18.3747526,
+          60.2578548
         ]
       },
       "properties": {
-        "id": 13673670312,
+        "id": 14004288201,
         "osm_type": "node",
-        "name": "Ewa Lagerwalls korttidsboende",
-        "tourism": "motel"
+        "name": "Johanssons Gårdshotell",
+        "tourism": "hotel",
+        "check_date": "2026-07-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9837474,
+          60.6375649
+        ]
+      },
+      "properties": {
+        "id": 14097652762,
+        "osm_type": "node",
+        "tourism": "camp_site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6495892,
+          59.8487816
+        ]
+      },
+      "properties": {
+        "id": 14320325016,
+        "osm_type": "node",
+        "name": "Foundry Hotel Apartments",
+        "tourism": "hotel",
+        "phone": "+46 18 10 01 51",
+        "website": "https://foundryhotel.se/"
       }
     },
     {
@@ -1030,7 +1005,7 @@
         "osm_type": "way",
         "name": "Elite Hotel Academia",
         "tourism": "hotel",
-        "phone": "+46 771-788 789",
+        "phone": "+46 77 178 87 89",
         "website": "https://www.elite.se/sv/hotell/uppsala/hotel-academia/",
         "check_date": "2024-07-19"
       }
@@ -1205,7 +1180,7 @@
         "osm_type": "way",
         "name": "Sejour Skokloster Wärdshus",
         "tourism": "hotel",
-        "phone": "+46-18-38 61 00",
+        "phone": "+46 18 38 61 00",
         "website": "https://www.sejour.se/"
       }
     },
@@ -1273,6 +1248,7 @@
       "properties": {
         "id": 237814062,
         "osm_type": "way",
+        "name": "Klackskärs Camping",
         "tourism": "camp_site"
       }
     },
@@ -1533,7 +1509,7 @@
         "tourism": "hotel",
         "phone": "+4618350025",
         "website": "https://www.arenahotellet.se/",
-        "check_date": "2025-04-19"
+        "check_date": "2026-09-03"
       }
     },
     {
@@ -1601,7 +1577,8 @@
         "id": 762927905,
         "osm_type": "way",
         "name": "Quick stop",
-        "tourism": "caravan_site"
+        "tourism": "caravan_site",
+        "tents": "yes"
       }
     },
     {
@@ -1666,7 +1643,7 @@
         "osm_type": "way",
         "name": "Hårsbäcks Bed & Breakfast",
         "tourism": "guest_house",
-        "phone": "0706-20 14 30",
+        "phone": "+46 70 620 14 30",
         "website": "https://www.fjardhundraland.se/plats/harsbacks-bed-breakfast/"
       }
     },
@@ -1978,7 +1955,7 @@
         "osm_type": "way",
         "tourism": "camp_site",
         "tents": "yes",
-        "phone": "+4672-007 32 16",
+        "phone": "+46 72 007 32 16",
         "website": "https://www.berkinge.se/camping"
       }
     },
@@ -2011,6 +1988,38 @@
         "osm_type": "way",
         "name": "Villa Granvik",
         "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9853923,
+          60.638933
+        ]
+      },
+      "properties": {
+        "id": 1550001365,
+        "osm_type": "way",
+        "name": "Fyrvakterbostaden",
+        "tourism": "guest_house",
+        "website": "https://www.upplandsstiftelsen.se/hitta-ut/bo/fyrvaktarbostaden/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1450673,
+          59.7227792
+        ]
+      },
+      "properties": {
+        "id": 1553972201,
+        "osm_type": "way",
+        "tourism": "chalet"
       }
     },
     {

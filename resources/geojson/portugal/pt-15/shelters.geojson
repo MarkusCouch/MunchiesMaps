@@ -21,21 +21,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -9.1450317,
-          38.64913
-        ]
-      },
-      "properties": {
-        "id": 13668792301,
-        "osm_type": "node",
-        "name": "Casa"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -9.1572469,
           38.670561
         ]
@@ -90,6 +75,22 @@
         "id": 986370974,
         "osm_type": "way",
         "shelter_type": "lean_to"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1757143,
+          38.4853776
+        ]
+      },
+      "properties": {
+        "id": 1571391955,
+        "osm_type": "way",
+        "name": "Eco Beach House",
+        "access": "customers"
       }
     }
   ]
