@@ -243,6 +243,10 @@ export function setupGpxExportButton() {
         showMapToast('Refreshing and saving offline route…');
         const result = await saveCurrentRouteToCache({
           onProgress: (progress) => {
+            if (progress?.phase === 'pois') {
+              setOfflineSaveProgress(`Loading POIs along the route… ${progress.done}/${progress.total}`);
+              return;
+            }
             if (progress?.phase === 'planning') {
               const total = Number(progress?.totalPlanned || 0);
               const snapshotZoom = progress?.snapshotZoom ? ` at zoom ${progress.snapshotZoom}` : '';
@@ -283,6 +287,18 @@ export function setupGpxExportButton() {
             showMapToast('Route saved without offline map tiles.');
             setOfflineSaveProgress('Route saved without offline map tiles.');
           }
+          if (result.keptOfflineMap) {
+            const message = "Route saved. You're offline, so the saved offline map was kept.";
+            showMapToast(message);
+            setOfflineSaveProgress(message);
+          }
+          if (result.failedAreas > 0) {
+            // Saved, but some POIs are missing: say so; the route tools offer to save again.
+            const areas = result.failedAreas === 1 ? '1 area' : `${result.failedAreas} areas`;
+            const message = `Route saved, but the POIs of ${areas} could not be loaded. Save again with a better connection.`;
+            showMapToast(message);
+            setOfflineSaveProgress(message);
+          }
         } else {
           console.warn('[offline-route] save failed reason', result?.reason);
           if (result?.reason === 'quota-exceeded' || result?.reason === 'storage-failed') {
@@ -292,6 +308,11 @@ export function setupGpxExportButton() {
               : (result.reason === 'quota-exceeded'
                 ? 'Not enough storage. Your saved route is kept – delete it to save this one.'
                 : 'Not enough storage to save this route. Your saved route is kept.');
+            showMapToast(message);
+            setOfflineSaveProgress(message);
+          } else if (result?.reason === 'offline-kept') {
+            // Offline, no offline map could be downloaded: the saved route with its map stays.
+            const message = "You're offline. Your saved route is kept; save again when you're online.";
             showMapToast(message);
             setOfflineSaveProgress(message);
           } else if (result?.reason === 'no-route' || result?.reason === 'no-raw-gpx') {

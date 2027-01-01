@@ -78,7 +78,8 @@ reordered regions in the manifest cannot break a link.
   0.1 km steps), written only when > 0; a package without them means 0. `pois` still holds every POI near
   the route, the values are applied when the route is shown. Since 2027-01 `pois` holds the POIs near the
   whole route for the selected categories, from all regions along it (before: only regions in view at
-  save time); the format is unchanged.
+  save time), and `filters.regions` the regions those POIs come from (before: the regions in view;
+  metadata, not read back); the format is unchanged.
 
 ### Cache Storage (service worker)
 

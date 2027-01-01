@@ -30,6 +30,9 @@ links and bookmarks, route backups, saved routes, settings in `localStorage`, PO
   `region bit order` and `expected/region-order.json` were removed.
 - **Zoom hint in English**: the toast "Zoome weiter hinein, um POIs anzuzeigen." is now "Zoom in to see
   POIs." (`expected/link-invalid-values.json`, the only value changed).
+- **Regions of a saved route package**: `filters.regions` now lists the regions the stored POIs come from
+  (metadata, the app does not read it back), not the regions in view when saving: `["de-be"]` instead of
+  `["de-be", "de-bb"]` in `expected/save-route-package.json`. The package format is unchanged.
 
 Values that follow the POI data of the day are compared by their form only: the cluster threshold the
 app derives from the visible POIs, the POI snapshot in an exported backup and the waypoints of a GPX

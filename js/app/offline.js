@@ -9,7 +9,7 @@ import { computeExpandedBBox, computeLatLngBBox, downsamplePoints } from './geo.
 import { activeBaseLayer, applyTheme, baseLayers, setActiveBaseLayer } from './theme.js';
 import { showMapToast } from './ui.js';
 import { markerLabel } from './icons.js';
-import { categoryLabelMap, collectRoutePois } from './data.js';
+import { categoryLabelMap, collectRoutePois, regionIdsInManifestOrder, regionOfPoint } from './data.js';
 import { activePoints, clearPoiLayers, markerCache, rebuildGridIndex, setActivePoints } from './poi-layer.js';
 import {
   getCurrentFavoritePoiIdsArray, getRouteTrimFields, restoreFavoritePoiIds, setRouteTrimKm,
@@ -75,12 +75,41 @@ function freezePoiForOffline(point) {
   };
 }
 
-/** @param {string} rawText @param {{ onProgress?: (progress: any) => void }} [options] */
-async function buildOfflineRoutePackage(rawText, { onProgress } = {}) {
+/** The package has an offline map of real tiles (not only the grid drawn without a map). */
+function hasTileTexture(pkg) {
+  return pkg?.mapTexture?.type === 'tiles' && Array.isArray(pkg.mapTexture.tiles) && pkg.mapTexture.tiles.length > 0;
+}
+
+/**
+ * Builds the package of the current route. `reuse` (offline, the saved package of this route): its
+ * offline map and POIs are kept, as neither can be downloaded now; the POIs on the map are added.
+ * @param {string} rawText
+ * @param {{ onProgress?: (progress: any) => void, reuse?: OfflineRoutePackage | null }} [options]
+ * @returns {Promise<{ pkg: OfflineRoutePackage, failedRegions: string[] } | null>}
+ */
+async function buildOfflineRoutePackage(rawText, { onProgress, reuse = null } = {}) {
   const latlngs = (appState.gpxTrackLatLngs || []).map((pt) => [pt.lat ?? pt[0], pt.lng ?? pt[1]]).filter((pt) => Number.isFinite(pt[0]) && Number.isFinite(pt[1]));
   if (!latlngs.length) return null;
-  // All POIs along the route, not only those of the regions in view (collectRoutePois).
-  const pois = (await collectRoutePois()).map(freezePoiForOffline).filter(Boolean);
+  let pois;
+  let regions;
+  let failedRegions = [];
+  if (reuse) {
+    const byId = new Map();
+    const unnamed = [];
+    [...(Array.isArray(reuse.pois) ? reuse.pois : []), ...activePoints.map(freezePoiForOffline)].forEach((poi) => {
+      if (!poi) return;
+      if (poi.id == null) unnamed.push(poi);
+      else if (!byId.has(poi.id)) byId.set(poi.id, poi);
+    });
+    pois = [...byId.values(), ...unnamed];
+    regions = regionIdsInManifestOrder(new Set(pois.map(regionOfPoint).filter(Boolean)));
+  } else {
+    // All POIs along the route, not only those of the regions in view (collectRoutePois).
+    const collected = await collectRoutePois({ onProgress: (progress) => onProgress?.({ phase: 'pois', ...progress }) });
+    pois = collected.points.map(freezePoiForOffline).filter(Boolean);
+    regions = collected.regions;
+    failedRegions = collected.failedRegions;
+  }
   const routeBBox = computeLatLngBBox(latlngs);
   const detail = getOfflineMapDetailSetting();
   const preset = getEffectiveOfflineMapDetailPreset(detail);
@@ -88,7 +117,9 @@ async function buildOfflineRoutePackage(rawText, { onProgress } = {}) {
     ? preset.snapshotZoom
     : OFFLINE_TILE_SNAPSHOT_ZOOM;
   let mapTexture = buildGridTexturePackage();
-  if (!preset.enabled) {
+  if (reuse) {
+    mapTexture = reuse.mapTexture || buildGridTexturePackage();
+  } else if (!preset.enabled) {
     mapTexture.detail = detail;
     mapTexture.snapshotZoom = null;
   } else {
@@ -110,7 +141,7 @@ async function buildOfflineRoutePackage(rawText, { onProgress } = {}) {
       mapTexture.snapshotZoom = mapTexture.snapshotZoom ?? mapTexture.baseZoom ?? snapshotZoom;
     }
   }
-  return {
+  const pkg = {
     id: `route-${Date.now().toString(36)}`,
     createdAt: Date.now(),
     version: OFFLINE_PACKAGE_VERSION,
@@ -123,19 +154,21 @@ async function buildOfflineRoutePackage(rawText, { onProgress } = {}) {
     view: { center: [map.getCenter().lat, map.getCenter().lng], zoom: map.getZoom() },
     filters: {
       categories: Array.from(filterState.kategorien || []),
-      regions: Array.from(filterState.bundeslaender || [])
+      // The regions the stored POIs come from (metadata, not read back).
+      regions
     },
     hiddenPoiIds: Array.from(poiVisibilityState.hiddenPoiIds || []),
     favoritePoiIds: getCurrentFavoritePoiIdsArray(),
     ...getRouteTrimFields(),
     pois,
     mapTexture,
-    offlineSaveMeta: {
+    offlineSaveMeta: reuse?.offlineSaveMeta || {
       detail,
       snapshotZoom: preset.enabled ? snapshotZoom : null,
       iosSafeMode: Boolean(preset.iosSafeMode)
     }
   };
+  return { pkg, failedRegions };
 }
 
 /**
@@ -180,11 +213,19 @@ export async function saveCurrentRouteToCache({ onProgress } = {}) {
   if (!rawText) return { ok: false, reason: 'no-raw-gpx' };
   const previousRows = await listSavedOfflineRoutes();
   const hasPreviousRoute = previousRows.length > 0;
+  // Offline, no map tiles and POI data can be downloaded. The saved package of this route keeps its
+  // offline map and POIs; a saved offline map of another route is never replaced by one without tiles.
+  let reuse = null;
+  if (navigator.onLine === false) {
+    reuse = previousRows.find((row) => String(row?.route?.gpxRaw || '').trim() === rawText) || null;
+    if (!reuse && previousRows.some(hasTileTexture)) return { ok: false, reason: 'offline-kept', hasPreviousRoute };
+  }
   try {
     // The previous package stays until the new one is written: building can fail (tiles, memory)
     // and so can writing (storage quota).
-    const pkg = await buildOfflineRoutePackage(rawText, { onProgress });
-    if (!pkg) return { ok: false, reason: 'package-failed' };
+    const built = await buildOfflineRoutePackage(rawText, { onProgress, reuse });
+    if (!built) return { ok: false, reason: 'package-failed' };
+    const { pkg, failedRegions } = built;
     let stored;
     try {
       stored = await window.offlineRouteStore.saveOfflineRoute(pkg, { replace: true });
@@ -216,8 +257,9 @@ export async function saveCurrentRouteToCache({ onProgress } = {}) {
     } catch (err) {
       console.warn('[offline-route] could not delete older saved routes', err);
     }
-    // Everything (route, hidden POIs, favorites, hidden first / last km) is persisted now.
-    poiVisibilityState.unsavedChanges = false;
+    // Everything (route, hidden POIs, favorites, hidden first / last km) is persisted now. With POIs
+    // of some regions missing, the route tools keep offering to save again ("Update saved route").
+    poiVisibilityState.unsavedChanges = failedRegions.length > 0;
     await listSavedOfflineRoutes();
     setGpxUiMode('cache-found');
     refreshGpxUiState();
@@ -232,7 +274,11 @@ export async function saveCurrentRouteToCache({ onProgress } = {}) {
       textureType: pkg.mapTexture?.type || 'grid',
       detail,
       snapshotZoom: pkg.mapTexture?.snapshotZoom || pkg.mapTexture?.baseZoom || null,
-      iosSafeMode: Boolean(pkg.offlineSaveMeta?.iosSafeMode)
+      iosSafeMode: Boolean(pkg.offlineSaveMeta?.iosSafeMode),
+      // Regions whose POIs could not be loaded (their POIs may be missing), and whether the offline
+      // map of the saved package was kept because the app is offline.
+      failedAreas: failedRegions.length,
+      keptOfflineMap: Boolean(reuse)
     };
   } catch (err) {
     console.error('[offline-route] save failed', err);
