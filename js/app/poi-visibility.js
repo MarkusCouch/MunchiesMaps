@@ -43,6 +43,8 @@ export function togglePoiFavorite(poiId) {
   } else {
     poiVisibilityState.favoritePoiIds.add(poiId);
   }
+  // Favorites are saved with the route, like hidden POIs ("Save changes", "Update saved route").
+  if (hasActiveRoute()) poiVisibilityState.unsavedChanges = true;
   return poiVisibilityState.favoritePoiIds.has(poiId);
 }
 export function updatePopupFavoriteButtonState(buttonEl, isFavorite) {

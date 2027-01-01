@@ -9,7 +9,7 @@ import { getBadgeType, normalizeOpeningHours } from './badges.js';
 import { popupHtml } from './popup.js';
 import { hasActiveRoute, isPoiFavorite, isPoiTrimmed } from './poi-visibility.js';
 import { shouldShowPoisAtCurrentZoom, viewportClusterThreshold } from './controls.js';
-import { applyCurrentMapFiltersAndClustering } from './route.js';
+import { applyCurrentMapFiltersAndClustering, refreshGpxUiState } from './route.js';
 
 let zoomHintActive = false;
 
@@ -102,6 +102,7 @@ function markerFromPoint(point) {
     }
     marker.closePopup();
     applyCurrentMapFiltersAndClustering();
+    refreshGpxUiState();
   });
   marker.bindPopup(() => popupHtml(propsRef, categoryId, lat, lng, id));
   marker.options.poiData = {

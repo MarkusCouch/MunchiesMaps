@@ -88,6 +88,7 @@ map.on('popupopen', (e) => {
       poiVisibilityState.unsavedChanges = true;
       map.closePopup();
       applyCurrentMapFiltersAndClustering();
+      refreshGpxUiState();
     });
   }
   const favoriteBtn = popupEl.querySelector('.popup-favorite-toggle');
@@ -101,6 +102,7 @@ map.on('popupopen', (e) => {
       const isFavorite = togglePoiFavorite(poiId);
       updatePopupFavoriteButtonState(favoriteBtn, isFavorite);
       applyCurrentMapFiltersAndClustering();
+      refreshGpxUiState();
     });
   }
   const link = /** @type {HTMLAnchorElement | null} */ (popupEl.querySelector('a.open-gmaps'));
@@ -321,6 +323,8 @@ on(qs('#poiHideMenu'), 'click', async (event) => {
   }
   applyCurrentMapFiltersAndClustering();
   updatePoiHideControlsVisibility();
+  // "Restore hidden" and "Save changes" change what is unsaved: the route tools show it.
+  refreshGpxUiState();
 });
 updatePoiHideControlsVisibility();
 

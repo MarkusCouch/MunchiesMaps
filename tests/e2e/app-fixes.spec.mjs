@@ -3,7 +3,9 @@
 import { test, expect } from '@playwright/test';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { closeDrawer, getRouteState, importGpx, openApp, openDrawerSection } from './helpers.mjs';
+import {
+  closeDrawer, closePopup, getRouteState, importGpx, openApp, openDrawerSection, openPoiPopup
+} from './helpers.mjs';
 
 const BACKUP_V1 = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fixtures', 'compat', 'inputs', 'route-backup-v1.json');
 
@@ -65,4 +67,41 @@ test('opening the drawer closes the hide menu, which would cover its close butto
   await page.evaluate(() => document.getElementById('layerDrawerToggle').click());
   await expect(page.locator('#poiHideMenu')).toBeHidden();
   await expect(page.locator('#layerDrawerClose')).toBeFocused();
+});
+
+test('a favorite or a hidden POI on a saved route shows "Update saved route"', async ({ page }) => {
+  await openApp(page);
+  await importGpx(page);
+  await page.selectOption('#offlineMapDetailSelect', 'off');
+  await page.click('#gpxSaveBtn');
+  const saveButton = page.locator('#gpxSaveBtn');
+  await expect(saveButton).toHaveText('Saved', { timeout: 30_000 });
+  await closeDrawer(page);
+
+  // Favorite from a popup.
+  await openPoiPopup(page, { startIndex: 3 });
+  await page.locator('.leaflet-popup .popup-favorite-toggle').click();
+  await expect.poll(async () => (await getRouteState(page)).unsavedChanges).toBe(true);
+  await expect(saveButton).toHaveText('Update saved route');
+  await expect(saveButton).toBeEnabled();
+  if (await page.locator('.leaflet-popup').count()) await closePopup(page);
+
+  // "Save changes" in the hide menu stores it: the route tools say so at once.
+  await page.click('#poiHideToggleBtn');
+  await page.click('#poiHideMenu [data-action="save-hidden"]');
+  await expect(saveButton).toHaveText('Saved');
+
+  // Hide from a popup (hide mode is on while the menu is open).
+  await openPoiPopup(page, { startIndex: 8 });
+  await page.locator('.leaflet-popup .popup-hide-pill').click();
+  await expect(saveButton).toHaveText('Update saved route');
+  await page.click('#poiHideMenu [data-action="save-hidden"]');
+  await expect(saveButton).toHaveText('Saved');
+
+  // Hide with "Hide multiple" (one tap on a marker).
+  await page.click('#poiHideMenu [data-action="hide-multiple"]');
+  const hiddenBefore = (await getRouteState(page)).hidden.length;
+  await page.locator('.leaflet-marker-icon.mm-marker-wrap').nth(5).click({ force: true });
+  await expect.poll(async () => (await getRouteState(page)).hidden.length).toBe(hiddenBefore + 1);
+  await expect(saveButton).toHaveText('Update saved route');
 });
