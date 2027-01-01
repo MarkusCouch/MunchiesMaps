@@ -15,7 +15,8 @@
     "perf": "node scripts/perf-measure.mjs",
     "compat-fixtures": "node scripts/compat-fixtures.mjs",
     "lint": "eslint .",
-    "typecheck": "tsc -p tsconfig.json"
+    "typecheck": "tsc -p tsconfig.json",
+    "docs:screenshots": "node scripts/docs-screenshots.mjs"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "6.5.2",
