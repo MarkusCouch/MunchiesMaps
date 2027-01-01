@@ -14,9 +14,14 @@
 // 3D terrain from the tile servers (used by the GitHub run); keep such runs rare (OpenStreetMap tile
 // policy). Every other external request is blocked in both modes.
 //
-// The script starts its own static server (scripts/serve-static.mjs) and stops it at the end.
-// Images are PNG at device scale factor 2; if ImageMagick is installed they are reduced to 256
-// colours afterwards (smaller files, no visible difference for UI screenshots).
+// Some images are made only with --tiles real (REAL_TILES_ONLY, e.g. the 3D view, which looks flat on the
+// plain map). A full run without failures deletes the images no scenario wrote any more; a run with
+// blocked tiles keeps the real-tiles-only ones.
+//
+// The script starts its own static server (scripts/serve-static.mjs) and stops it at the end; set
+// PW_CHROMIUM_PATH to use a pre-installed Chromium. Images are PNG at device scale factor 2; if
+// ImageMagick is installed they are reduced to 256 colours afterwards (smaller files, no visible
+// difference for UI screenshots).
 import { chromium, devices } from 'playwright';
 import { spawn, spawnSync } from 'node:child_process';
 import { mkdirSync, readdirSync, rmSync, statSync } from 'node:fs';
@@ -270,6 +275,7 @@ async function openPage(browser, { device, theme = 'light', firstVisit = false, 
 }
 
 const TILE_HOSTS = /tile\.openstreetmap\.org|basemaps\.cartocdn\.com|elevation-tiles-prod/;
+const TILE_USER_AGENT = 'MunchiesMaps-docs-screenshots/1.0 (https://nightrides.cc/munchiesmaps/)';
 
 // Playwright uses the route registered last first: the catch-all below only gets what no other handles.
 async function mockExternalHosts(context) {
@@ -277,7 +283,11 @@ async function mockExternalHosts(context) {
   // Nothing else leaves this machine (analytics, feedback, anything new the app may request).
   await context.route((url) => url.hostname !== 'localhost', (route) => route.abort());
   if (args.tiles === 'real') {
-    await context.route(TILE_HOSTS, (route) => route.continue());
+    // Tile servers ask automated clients to name themselves (OpenStreetMap tile usage policy). Only the
+    // tile requests get it: the app itself must see the browser's own user agent (e.g. iPhone).
+    await context.route(TILE_HOSTS, (route) => route.continue({
+      headers: { ...route.request().headers(), 'user-agent': TILE_USER_AGENT }
+    }));
   } else {
     await context.route(/tile\.openstreetmap\.org/, (route) => route.fulfill({ contentType: 'image/png', body: LIGHT_TILE }));
     await context.route(/basemaps\.cartocdn\.com/, (route) => route.fulfill({ contentType: 'image/png', body: DARK_TILE }));
@@ -427,30 +437,54 @@ async function openPopupById(page, poiId) {
   await page.waitForTimeout(400);
 }
 
+/** Shows the whole route, as right after the import. */
+async function fitRoute(page) {
+  await page.evaluate(() => window.map.fitBounds(window.appState.gpxLayer.getBounds(), { padding: [28, 28], animate: false }));
+  await settle(page);
+}
+
+/** The screen area of the route line (page coordinates). */
+async function routeBox(page) {
+  return page.evaluate(() => {
+    const bounds = window.appState.gpxLayer.getBounds();
+    const a = window.map.latLngToContainerPoint(bounds.getNorthWest());
+    const b = window.map.latLngToContainerPoint(bounds.getSouthEast());
+    const rect = window.map.getContainer().getBoundingClientRect();
+    return { x: rect.x + a.x, y: rect.y + a.y, width: b.x - a.x, height: b.y - a.y };
+  });
+}
+
 // ---------------------------------------------------------------------------------------------
 // Screenshots
 // ---------------------------------------------------------------------------------------------
 
 const written = [];
 
+/** `pad`: one number for all sides, or `{ top, right, bottom, left }` (missing sides: 0). */
 function clampClip(page, box, pad = 0) {
   const viewport = page.viewportSize();
-  const x = Math.max(0, Math.floor(box.x - pad));
-  const y = Math.max(0, Math.floor(box.y - pad));
-  const right = Math.min(viewport.width, Math.ceil(box.x + box.width + pad));
-  const bottom = Math.min(viewport.height, Math.ceil(box.y + box.height + pad));
+  const p = typeof pad === 'number' ? { top: pad, right: pad, bottom: pad, left: pad } : { top: 0, right: 0, bottom: 0, left: 0, ...pad };
+  const x = Math.max(0, Math.floor(box.x - p.left));
+  const y = Math.max(0, Math.floor(box.y - p.top));
+  const right = Math.min(viewport.width, Math.ceil(box.x + box.width + p.right));
+  const bottom = Math.min(viewport.height, Math.ceil(box.y + box.height + p.bottom));
   return { x, y, width: right - x, height: bottom - y };
 }
 
-/** Writes docs/guide/images/<name>.png: the viewport, a clip, or the area around some elements. */
-async function shoot(page, name, { clip = null, around = null, pad = 10 } = {}) {
+/**
+ * Writes docs/guide/images/<name>.png: the viewport, a clip, or the area around all elements matching
+ * `around` plus the extra `boxes` (page coordinates), with `pad` around it.
+ */
+async function shoot(page, name, { clip = null, around = null, boxes: extraBoxes = [], pad = 10 } = {}) {
   if (!wanted(name)) return;
   let area = clip;
-  if (around) {
-    const boxes = [];
-    for (const selector of [].concat(around)) {
-      const box = await page.locator(selector).first().boundingBox();
-      if (box) boxes.push(box);
+  if (around || extraBoxes.length) {
+    const boxes = [...extraBoxes];
+    for (const selector of [].concat(around || [])) {
+      for (const element of await page.locator(selector).all()) {
+        const box = await element.boundingBox();
+        if (box && box.width > 0 && box.height > 0) boxes.push(box);
+      }
     }
     if (!boxes.length) throw new Error(`${name}: nothing to capture (${around})`);
     const left = Math.min(...boxes.map((b) => b.x));
@@ -460,7 +494,7 @@ async function shoot(page, name, { clip = null, around = null, pad = 10 } = {}) 
     area = { x: left, y: top, width: right - left, height: bottom - top };
   }
   const file = path.join(OUT_DIR, `${name}.png`);
-  await page.screenshot({ path: file, clip: area ? clampClip(page, area, around ? pad : 0) : undefined, animations: 'disabled' });
+  await page.screenshot({ path: file, clip: area ? clampClip(page, area, clip ? 0 : pad) : undefined, animations: 'disabled' });
   written.push(file);
   console.log(`  ${path.relative(repoRoot, file)}`);
 }
@@ -508,6 +542,9 @@ async function holdToast(page, text) {
 // ---------------------------------------------------------------------------------------------
 // Scenarios: each one starts a fresh context; `images` lists what it writes (for --only).
 // ---------------------------------------------------------------------------------------------
+
+// Made only with --tiles real (they show nothing useful on the plain placeholder map).
+const REAL_TILES_ONLY = ['3d-view-desktop-light'];
 
 const scenarios = [
   {
@@ -624,8 +661,7 @@ const scenarios = [
       await page.evaluate(() => window.map.closePopup());
 
       // The whole route again, to show the start and the end without POIs.
-      await page.evaluate(() => window.map.zoomOut(1, { animate: false }));
-      await settle(page);
+      await fitRoute(page);
       await page.click('#poiHideMenu [data-action="route-trim"]');
       await page.waitForSelector('.route-trim-dialog');
       await page.fill('#poiTrimStartKm', '1.5');
@@ -634,7 +670,10 @@ const scenarios = [
       await page.waitForTimeout(200);
       await shoot(page, 'routes-trim-dialog-phone-light', { around: '.route-trim-dialog', pad: 12 });
       await page.click('.route-trim-dialog [data-trim-action="apply"]');
-      await holdToast(page, 'near start/end');
+      // Without the message, which would cover the buttons at the bottom right.
+      await page.waitForSelector('#mapToast.is-visible');
+      await page.waitForFunction(() => !document.getElementById('mapToast').classList.contains('is-visible'), null, { timeout: 10_000 });
+      await settle(page);
       await shoot(page, 'routes-trim-applied-phone-light');
       return page;
     }
@@ -649,24 +688,37 @@ const scenarios = [
       await importGpx(page);
       await closeDrawer(page);
       await settle(page);
-      await shoot(page, 'routes-route-desktop-light');
-      await shoot(page, 'getting-started-controls-desktop-light', { around: '.map-controls-br', pad: 6 });
+      // The route and the buttons at the bottom right, legible on a phone: move the route next to the
+      // buttons first, so the picture has little empty map.
+      const route = await routeBox(page);
+      const controls = await page.locator('.map-controls-br').boundingBox();
+      const moveRight = controls.x - 48 - (route.x + route.width);
+      const moveDown = (controls.y + controls.height / 2) - (route.y + route.height / 2);
+      await page.evaluate(([dx, dy]) => window.map.panBy([-dx, -dy], { animate: false }), [moveRight, moveDown]);
+      await settle(page);
+      await shoot(page, 'routes-route-desktop-light', {
+        around: ['.map-controls-br', '.leaflet-marker-icon'], boxes: [await routeBox(page)], pad: 16
+      });
+      // No padding below: the map attribution starts right under the last button.
+      await shoot(page, 'getting-started-controls-desktop-light', { around: '.map-controls-br', pad: { top: 6, right: 6, left: 6, bottom: 1 } });
 
       await page.click('#shareMainBtn');
       await page.click('#shareLinkAction');
       // "Link copied." hides itself after 2 s: take the screenshot right away.
       await page.waitForSelector('#shareLinkStatus:not(.is-hidden)');
-      await shoot(page, 'sharing-popover-desktop-light', { around: ['#sharePopover', '#shareMainBtn'], pad: 12 });
+      // Little padding on top: the buttons above the popover would peek out.
+      await shoot(page, 'sharing-popover-desktop-light', { around: ['#sharePopover', '#shareMainBtn'], pad: { top: 2, right: 12, bottom: 12, left: 12 } });
       await page.keyboard.press('Escape');
 
-      if (wanted('3d-view-desktop-light')) {
+      // Only with real tiles: on the plain placeholder map the 3D view looks flat.
+      if (wanted('3d-view-desktop-light') && args.tiles === 'real') {
         if (await page.locator('#map3dBtn').isHidden()) {
           console.warn('  3d-view-desktop-light skipped: no WebGL in this browser');
         } else {
           await page.click('#map3dBtn');
           await page.waitForSelector('#map3d canvas.maplibregl-canvas', { state: 'visible' });
           await page.waitForFunction(() => (window.MunchiesMap3D.getPoiCount() || 0) > 10, null, { timeout: 30_000 });
-          await page.waitForTimeout(args.tiles === 'real' ? 6000 : 2500); // tiles, terrain and markers
+          await page.waitForTimeout(6000); // tiles, terrain and markers
           await shoot(page, '3d-view-desktop-light');
         }
       }
@@ -723,7 +775,11 @@ const scenarios = [
       await page.click('#rainRadarBtn');
       await page.waitForSelector('#rainRadarMotion:not([hidden])', { timeout: 30_000 });
       await settle(page, { quietMs: 1500 });
-      await shoot(page, 'rain-radar-desktop-light');
+      // The legend and the arrow with its marks.
+      // Little padding on the left: the zoom buttons would be cut in half.
+      await shoot(page, 'rain-radar-desktop-light', {
+        around: ['#rainRadarLegend', '.rain-motion-tip', '.rain-motion-marker'], pad: { top: 24, right: 24, bottom: 24, left: 8 }
+      });
       return page;
     }
   },
@@ -765,15 +821,25 @@ function compress(files) {
   }
 }
 
+/**
+ * After a full run without failures: deletes the images no scenario wrote (removed or renamed ones).
+ * Images that only a run with real tiles makes are kept by a run with blocked tiles.
+ */
+function removeStaleImages() {
+  const keep = new Set(written.map((file) => path.basename(file)));
+  if (args.tiles !== 'real') REAL_TILES_ONLY.forEach((name) => keep.add(`${name}.png`));
+  for (const file of readdirSync(OUT_DIR).filter((f) => f.endsWith('.png') && !keep.has(f))) {
+    rmSync(path.join(OUT_DIR, file));
+    console.log(`  removed stale ${file}`);
+  }
+}
+
 async function main() {
   mkdirSync(OUT_DIR, { recursive: true });
-  if (!onlyPattern) {
-    // A full run writes every image again; images of removed scenarios must not stay behind.
-    readdirSync(OUT_DIR).filter((f) => f.endsWith('.png')).forEach((f) => rmSync(path.join(OUT_DIR, f)));
-  }
   console.log(`Map tiles: ${args.tiles}${args.tiles === 'blocked' ? ' (plain background, no external requests)' : ''}`);
   const server = await startServer(args.port);
-  const browser = await chromium.launch();
+  // A pre-installed Chromium, e.g. in sandboxed dev containers (like playwright.config.mjs).
+  const browser = await chromium.launch(process.env.PW_CHROMIUM_PATH ? { executablePath: process.env.PW_CHROMIUM_PATH } : {});
   let failed = 0;
   try {
     for (const scenario of scenarios) {
@@ -794,6 +860,7 @@ async function main() {
     server.kill();
   }
   if (args.compress) compress(written);
+  if (!onlyPattern && !failed) removeStaleImages();
   const sizes = written.map((file) => statSync(file).size);
   const total = sizes.reduce((sum, size) => sum + size, 0);
   console.log(`${written.length} images, ${(total / 1024).toFixed(0)} KB in ${path.relative(repoRoot, OUT_DIR)}`);
