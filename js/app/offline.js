@@ -75,6 +75,18 @@ function freezePoiForOffline(point) {
   };
 }
 
+/** Stored POIs of both lists, each id once (the first list wins). */
+function mergeStoredPois(first, second) {
+  const byId = new Map();
+  const unnamed = [];
+  [...(Array.isArray(first) ? first : []), ...(Array.isArray(second) ? second : [])].forEach((poi) => {
+    if (!poi) return;
+    if (poi.id == null) unnamed.push(poi);
+    else if (!byId.has(poi.id)) byId.set(poi.id, poi);
+  });
+  return [...byId.values(), ...unnamed];
+}
+
 /** The package has an offline map of real tiles (not only the grid drawn without a map). */
 function hasTileTexture(pkg) {
   return pkg?.mapTexture?.type === 'tiles' && Array.isArray(pkg.mapTexture.tiles) && pkg.mapTexture.tiles.length > 0;
@@ -85,7 +97,7 @@ function hasTileTexture(pkg) {
  * offline map and POIs are kept, as neither can be downloaded now; the POIs on the map are added.
  * @param {string} rawText
  * @param {{ onProgress?: (progress: any) => void, reuse?: OfflineRoutePackage | null }} [options]
- * @returns {Promise<{ pkg: OfflineRoutePackage, failedRegions: string[] } | null>}
+ * @returns {Promise<{ pkg: OfflineRoutePackage, failedRegions: string[], tilesFailed: boolean } | null>}
  */
 async function buildOfflineRoutePackage(rawText, { onProgress, reuse = null } = {}) {
   const latlngs = (appState.gpxTrackLatLngs || []).map((pt) => [pt.lat ?? pt[0], pt.lng ?? pt[1]]).filter((pt) => Number.isFinite(pt[0]) && Number.isFinite(pt[1]));
@@ -94,14 +106,7 @@ async function buildOfflineRoutePackage(rawText, { onProgress, reuse = null } = 
   let regions;
   let failedRegions = [];
   if (reuse) {
-    const byId = new Map();
-    const unnamed = [];
-    [...(Array.isArray(reuse.pois) ? reuse.pois : []), ...activePoints.map(freezePoiForOffline)].forEach((poi) => {
-      if (!poi) return;
-      if (poi.id == null) unnamed.push(poi);
-      else if (!byId.has(poi.id)) byId.set(poi.id, poi);
-    });
-    pois = [...byId.values(), ...unnamed];
+    pois = mergeStoredPois(reuse.pois, activePoints.map(freezePoiForOffline));
     regions = regionIdsInManifestOrder(new Set(pois.map(regionOfPoint).filter(Boolean)));
   } else {
     // All POIs along the route, not only those of the regions in view (collectRoutePois).
@@ -117,6 +122,7 @@ async function buildOfflineRoutePackage(rawText, { onProgress, reuse = null } = 
     ? preset.snapshotZoom
     : OFFLINE_TILE_SNAPSHOT_ZOOM;
   let mapTexture = buildGridTexturePackage();
+  let tilesFailed = false;
   if (reuse) {
     mapTexture = reuse.mapTexture || buildGridTexturePackage();
   } else if (!preset.enabled) {
@@ -133,6 +139,9 @@ async function buildOfflineRoutePackage(rawText, { onProgress, reuse = null } = 
       onProgress
     });
     if (!mapTexture || mapTexture.type !== 'tiles' || !Array.isArray(mapTexture.tiles) || !mapTexture.tiles.length) {
+      // Tiles were asked for, but not one could be downloaded (no network, even if the browser
+      // thinks it is online).
+      tilesFailed = true;
       mapTexture = buildGridTexturePackage();
       mapTexture.detail = detail;
       mapTexture.snapshotZoom = null;
@@ -168,7 +177,7 @@ async function buildOfflineRoutePackage(rawText, { onProgress, reuse = null } = 
       iosSafeMode: Boolean(preset.iosSafeMode)
     }
   };
-  return { pkg, failedRegions };
+  return { pkg, failedRegions, tilesFailed };
 }
 
 /**
@@ -225,7 +234,22 @@ export async function saveCurrentRouteToCache({ onProgress } = {}) {
     // and so can writing (storage quota).
     const built = await buildOfflineRoutePackage(rawText, { onProgress, reuse });
     if (!built) return { ok: false, reason: 'package-failed' };
-    const { pkg, failedRegions } = built;
+    const { pkg, failedRegions, tilesFailed } = built;
+    // No map tile could be downloaded although the browser reported a network: as offline, the saved
+    // offline map of this route is kept (with its POIs), and one of another route is not replaced.
+    let keptOfflineMap = Boolean(reuse);
+    if (tilesFailed) {
+      const sameRoute = previousRows.find((row) => hasTileTexture(row) && String(row?.route?.gpxRaw || '').trim() === rawText);
+      if (sameRoute) {
+        pkg.mapTexture = sameRoute.mapTexture;
+        pkg.offlineSaveMeta = sameRoute.offlineSaveMeta || pkg.offlineSaveMeta;
+        pkg.pois = mergeStoredPois(pkg.pois, sameRoute.pois);
+        pkg.filters.regions = regionIdsInManifestOrder(new Set(pkg.pois.map(regionOfPoint).filter(Boolean)));
+        keptOfflineMap = true;
+      } else if (previousRows.some(hasTileTexture)) {
+        return { ok: false, reason: 'tiles-failed-kept', hasPreviousRoute };
+      }
+    }
     let stored;
     try {
       stored = await window.offlineRouteStore.saveOfflineRoute(pkg, { replace: true });
@@ -278,7 +302,9 @@ export async function saveCurrentRouteToCache({ onProgress } = {}) {
       // Regions whose POIs could not be loaded (their POIs may be missing), and whether the offline
       // map of the saved package was kept because the app is offline.
       failedAreas: failedRegions.length,
-      keptOfflineMap: Boolean(reuse)
+      keptOfflineMap,
+      // Tiles were asked for but none could be downloaded (the map was kept or left out).
+      tilesFailed
     };
   } catch (err) {
     console.error('[offline-route] save failed', err);

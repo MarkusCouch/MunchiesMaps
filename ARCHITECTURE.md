@@ -78,8 +78,9 @@ shown active and a dot on the eye button shows it also while the menu is closed.
 route package to IndexedDB (`js/offline-route-store.js`) with map tiles from `offline-tiles.js` and the
 POIs near the whole route, from all regions along it, whatever the map view shows (`data.js`
 `collectRoutePois`; datasets not loaded yet are fetched for this and not kept; if some cannot be loaded,
-the save says so and offers to save again). Offline, saving the saved route again keeps its offline map
-and POIs, and a saved offline map is never replaced by a route without one. The previously saved
+the save says so and offers to save again). Offline, or when not one map tile can be downloaded
+although the browser reports a network, saving the saved route again keeps its offline map and POIs,
+and a saved offline map is never replaced by a route without one. The previously saved
 package is deleted only once the new one is stored (the localStorage fallback without IndexedDB swaps it
 in one write). `export.js` writes GPX exports and JSON route backups
 (`js/route-state.js`).
