@@ -43,6 +43,8 @@ export function togglePoiFavorite(poiId) {
   } else {
     poiVisibilityState.favoritePoiIds.add(poiId);
   }
+  // Favorites are saved with the route, like hidden POIs ("Save changes", "Update saved route").
+  if (hasActiveRoute()) poiVisibilityState.unsavedChanges = true;
   return poiVisibilityState.favoritePoiIds.has(poiId);
 }
 export function updatePopupFavoriteButtonState(buttonEl, isFavorite) {
@@ -372,9 +374,12 @@ export function focusPoiHideMenu() {
   /** @type {HTMLElement | null} */ (qs('#poiHideMenu button'))?.focus();
 }
 
-/** Closes the hide menu (Esc); the focus goes back to the eye button that opens it. */
-export function closePoiHideMenu() {
-  /** @type {HTMLElement | null} */ (qs('#poiHideToggleBtn'))?.focus();
+/**
+ * Closes the hide menu (Esc, or the drawer opening); with `returnFocus` the focus goes back to the
+ * eye button that opens it.
+ */
+export function closePoiHideMenu({ returnFocus = true } = {}) {
+  if (returnFocus) /** @type {HTMLElement | null} */ (qs('#poiHideToggleBtn'))?.focus();
   poiVisibilityState.hideModeActive = false;
   updatePoiHideControlsVisibility();
   applyCurrentMapFiltersAndClustering();
@@ -433,7 +438,13 @@ export function updatePoiHideControlsVisibility() {
   syncPoiHideMenuState();
   syncRouteTrimControls();
 }
-export function showRestoreHiddenConfirmation() {
+/**
+ * Asks before all hidden POIs are restored (modal: the focus stays in it, Esc is No, and the focus
+ * goes back to `returnFocusTo` when it closes).
+ * @param {{ returnFocusTo?: HTMLElement | null }} [options]
+ * @returns {Promise<boolean>}
+ */
+export function showRestoreHiddenConfirmation({ returnFocusTo = null } = {}) {
   return new Promise((resolve) => {
     const backdrop = document.createElement('div');
     backdrop.className = 'intro-backdrop';
@@ -476,13 +487,20 @@ export function showRestoreHiddenConfirmation() {
     const cleanup = (value) => {
       document.removeEventListener('keydown', onKeyDown, true);
       backdrop.remove();
+      if (returnFocusTo?.isConnected) returnFocusTo.focus();
       resolve(value);
     };
 
     const onKeyDown = (event) => {
       if (event.key === 'Escape') {
         event.preventDefault();
+        event.stopPropagation();
         cleanup(false);
+      } else if (event.key === 'Tab') {
+        // Keep the focus in the dialog (No, Yes).
+        event.preventDefault();
+        const next = document.activeElement === noBtn ? yesBtn : noBtn;
+        next.focus();
       }
     };
 

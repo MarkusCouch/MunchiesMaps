@@ -263,10 +263,13 @@
     el.addEventListener('click', function (event) {
       event.stopPropagation();
       if (popup) popup.remove();
-      popup = new maplibre.Popup({ maxWidth: '320px', className: 'map3d-popup', offset: 16 })
+      var opened = new maplibre.Popup({ maxWidth: '320px', className: 'map3d-popup', offset: 16 })
         .setLngLat([pt.lng, pt.lat])
         .setHTML(bridge.popupHtml(pt))
         .addTo(map3d);
+      popup = opened;
+      // The app wires the popup's buttons (favorite, Hide) as for the 2D popups.
+      if (bridge.onPopupOpen) bridge.onPopupOpen(opened.getElement(), { close: function () { opened.remove(); } });
     });
     return new maplibre.Marker({ element: el, anchor: 'center' }).setLngLat(coords);
   }

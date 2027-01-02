@@ -74,7 +74,6 @@ export function setMinPoiZoom(value) {
 // filterState.kategorien at render time.
 export function renderCategoryChecklist() {
   const categories = manifestData.categories;
-  const selected = filterState.kategorien;
   const container = document.getElementById('catList');
   container.innerHTML = '';
   categories.forEach((item, idx) => {
@@ -83,9 +82,11 @@ export function renderCategoryChecklist() {
     const cb = document.createElement('input');
     cb.type = 'checkbox';
     cb.value = item.id;
-    cb.checked = selected.has(item.id);
+    cb.checked = filterState.kategorien.has(item.id);
     cb.id = `cat-${idx}`;
     cb.addEventListener('change', (e) => {
+      // The selection in use now (a backup import replaces the Set).
+      const selected = filterState.kategorien;
       if (/** @type {HTMLInputElement} */ (e.target).checked) {
         selected.add(item.id);
       } else {

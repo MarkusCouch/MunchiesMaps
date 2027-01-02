@@ -22,7 +22,7 @@ results recorded from that version (see [its fixtures](../../tests/e2e/fixtures/
 | Route | Hide POIs (single / multiple tap), show hidden, restore hidden (confirm dialog), favorites, favorites only, save hidden, hide POIs near the first / last km of the route ("Hide POIs near start/end" opens a dialog; favorites stay; entry active and a dot on `#poiHideToggleBtn` while applied), Esc closes the menu | `#poiHideMenu` |
 | Route | Save route offline (IndexedDB) incl. tile snapshot (`Offline Map detail`), load / delete saved route | `#gpxSaveBtn` |
 | Route | GPX export of visible POIs, JSON route backup export / import | `#gpxExportBtn`, `#exportRouteBackupBtn`, `#loadRouteBackupBtn` |
-| Sharing | Share popover: copy link, export GPX; compact URL state (see below); shared-view prompt | `#shareMainBtn`, `#sharedViewPrompt` |
+| Sharing | Share popover: copy link, export GPX; compact URL state (see below); a shared link opens at its view | `#shareMainBtn` |
 | Weather | Rain mode: RainViewer radar in Rainy's 5 classes, legend + time, motion arrow (+1 h … +4 h), wind fallback | `#rainRadarBtn` |
 | Location | Locate button, initial geolocation, last known location fallback, accuracy circle | `#locateButton` |
 | UI | Drawer with accordions, dark mode toggle, cluster threshold, min POI zoom, reset all, visible POI count | `#layerDrawer` |
@@ -76,7 +76,10 @@ reordered regions in the manifest cannot break a link.
 - Offline route package `version: '1.2.0'`: `{ id, createdAt, version, route: { gpxRaw, latlngs, bbox, radius }, view, filters, hiddenPoiIds, favoritePoiIds, pois, mapTexture, … }`.
   Optional since 2026-12: `hidePoisStartKm`, `hidePoisEndKm` ("Hide first / last … km", numbers in km,
   0.1 km steps), written only when > 0; a package without them means 0. `pois` still holds every POI near
-  the route, the values are applied when the route is shown.
+  the route, the values are applied when the route is shown. Since 2027-01 `pois` holds the POIs near the
+  whole route for the selected categories, from all regions along it (before: only regions in view at
+  save time), and `filters.regions` the regions those POIs come from (before: the regions in view;
+  metadata, not read back); the format is unchanged.
 
 ### Cache Storage (service worker)
 

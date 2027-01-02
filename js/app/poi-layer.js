@@ -9,7 +9,7 @@ import { getBadgeType, normalizeOpeningHours } from './badges.js';
 import { popupHtml } from './popup.js';
 import { hasActiveRoute, isPoiFavorite, isPoiTrimmed } from './poi-visibility.js';
 import { shouldShowPoisAtCurrentZoom, viewportClusterThreshold } from './controls.js';
-import { applyCurrentMapFiltersAndClustering } from './route.js';
+import { applyCurrentMapFiltersAndClustering, refreshGpxUiState } from './route.js';
 
 let zoomHintActive = false;
 
@@ -102,6 +102,7 @@ function markerFromPoint(point) {
     }
     marker.closePopup();
     applyCurrentMapFiltersAndClustering();
+    refreshGpxUiState();
   });
   marker.bindPopup(() => popupHtml(propsRef, categoryId, lat, lng, id));
   marker.options.poiData = {
@@ -370,7 +371,7 @@ export function updateClusteringForViewport({ viewportOnly = false } = {}) {
     updateVisiblePoiCountStatus(0);
     clearPoiLayers();
     if (!zoomHintActive) {
-      showMapToast('Zoome weiter hinein, um POIs anzuzeigen.');
+      showMapToast('Zoom in to see POIs.');
       zoomHintActive = true;
     }
     return;

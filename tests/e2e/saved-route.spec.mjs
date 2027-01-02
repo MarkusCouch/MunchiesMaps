@@ -3,9 +3,10 @@
 import { test, expect } from '@playwright/test';
 import { writeFile } from 'node:fs/promises';
 import {
-  closeDrawer, getRouteState, importGpx, openApp, openDrawerSection, poiMarkers
+  closeDrawer, getRouteState, importGpx, openApp, openDrawerSection, openPoiPopup, poiMarkers
 } from './helpers.mjs';
 import { readInput, readOfflineDb, seedOfflineDb } from './compat-lib.mjs';
+import { LIGHT_TILE } from '../regression/tiles.mjs';
 
 const START_URL = 'index.html?v=2&a=52.52000&o=13.40500&z=12';
 const CACHED_ROUTE_KEY = 'munchiesmaps_cached_gpx_route_v2';
@@ -300,5 +301,203 @@ test('a legacy saved route stays until it could be migrated', async ({ page }) =
   expect(await page.evaluate((key) => localStorage.getItem(key), legacyKey)).not.toBeNull();
   expect(await page.evaluate(() => localStorage.getItem('munchiesmaps.offlineRoutes'))).toBeNull();
   expect(await page.evaluate(() => window.__toasts)).not.toContain(RESET_NOTICE);
+  expect(pageErrors).toEqual([]);
+});
+
+/**
+ * Berlin (de-be) to Leipzig (de-sn), 1501 points: zoomed in on Berlin, Saxony is not in view, so its
+ * POIs are not loaded for the map. Imports it and zooms in on the start.
+ */
+async function importBerlinLeipzigZoomedIn(page, testInfo) {
+  const count = 1500;
+  const lines = [];
+  for (let i = 0; i <= count; i += 1) {
+    const t = i / count;
+    lines.push(`<trkpt lat="${(52.52 - 1.18 * t).toFixed(6)}" lon="${(13.40 - 1.03 * t).toFixed(6)}"></trkpt>`);
+  }
+  const gpxPath = testInfo.outputPath('berlin-leipzig.gpx');
+  await writeFile(gpxPath, `<?xml version="1.0"?><gpx version="1.1" creator="e2e"><trk><trkseg>\n${lines.join('\n')}\n</trkseg></trk></gpx>`);
+  await openDrawerSection(page, 'gpxBody');
+  await page.click('#gpxImportNewBtn');
+  await page.setInputFiles('#gpxFileInput', gpxPath);
+  await page.click('#gpxApplyBtn');
+  await expect.poll(async () => (await getRouteState(page)).trackPoints).toBe(count + 1);
+  await closeDrawer(page);
+  await page.evaluate(() => map.setView([52.52, 13.40], 15, { animate: false }));
+  // The map shows only regions in view now (de-be, de-bb): no POI south of Brandenburg.
+  await expect.poll(() => page.evaluate(() => filterState.bundeslaender.has('de-sn'))).toBe(false);
+  await page.waitForTimeout(1500);
+}
+
+/** Clicks the save button and waits until the save progress shows `expected`. */
+async function saveAndExpect(page, expected) {
+  await openDrawerSection(page, 'gpxBody');
+  await page.click('#gpxSaveBtn');
+  await expect(page.locator('#offlineSaveProgress')).toHaveText(expected, { timeout: 60_000 });
+}
+
+test('a saved route holds the POIs of the whole route, also when saved zoomed in on its start', async ({ page }, testInfo) => {
+  test.slow();
+  await saveWithoutTiles(page);
+  const { pageErrors } = await openApp(page, { url: START_URL });
+  await importBerlinLeipzigZoomedIn(page, testInfo);
+  const markersBefore = await poiMarkers(page).count();
+
+  expect(await clickSave(page)).toBe('Route saved without offline map tiles.');
+  const pkg = (await readOfflineDb(page)).routes[0];
+  const regionsInPackage = new Set(pkg.pois.map((poi) => poi.id.split('__')[0]));
+  expect([...regionsInPackage]).toContain('de-sn');
+  // POIs around Leipzig, south of Brandenburg's bbox (51.366° N), are in the package.
+  expect(pkg.pois.filter((poi) => poi.lat < 51.36).length).toBeGreaterThan(0);
+  // The map itself did not change.
+  expect(await poiMarkers(page).count()).toBe(markersBefore);
+  expect(await page.evaluate(() => filterState.bundeslaender.has('de-sn'))).toBe(false);
+  expect(pageErrors).toEqual([]);
+});
+
+test('a dataset that cannot be loaded: the save says so and offers to save again', async ({ page }, testInfo) => {
+  test.slow();
+  await saveWithoutTiles(page);
+  // Saxony's POIs fail (server error) from the start, so they are not loaded for the map either. The
+  // answers come after a short delay, so the POI progress of the save can be seen.
+  const failSaxony = async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 300));
+    await route.fulfill({ status: 503, body: 'unavailable' });
+  };
+  await page.route(/resources\/geojson\/germany\/de-sn\//, failSaxony);
+  const { pageErrors } = await openApp(page, { url: START_URL });
+  await importBerlinLeipzigZoomedIn(page, testInfo);
+  await openDrawerSection(page, 'gpxBody');
+  await page.click('#gpxSaveBtn');
+  await expect(page.locator('#offlineSaveProgress')).toHaveText(/^Loading POIs along the route… \d+\/\d+$/);
+  const message = 'Route saved, but the POIs of 1 area could not be loaded. Save again with a better connection.';
+  await expect(page.locator('#offlineSaveProgress')).toHaveText(message, { timeout: 60_000 });
+  const pkg = (await readOfflineDb(page)).routes[0];
+  expect(pkg.pois.some((poi) => poi.id.startsWith('de-sn__'))).toBe(false);
+  expect(pkg.filters.regions).not.toContain('de-sn');
+  await expect(page.locator('#gpxSaveBtn')).toHaveText('Update saved route');
+  await expect(page.locator('#gpxSaveBtn')).toBeEnabled();
+
+  // With the connection back, saving again completes the package.
+  await page.unroute(/resources\/geojson\/germany\/de-sn\//, failSaxony);
+  await saveAndExpect(page, 'Route saved without offline map tiles.');
+  const saved = (await readOfflineDb(page)).routes[0];
+  expect(saved.pois.some((poi) => poi.id.startsWith('de-sn__'))).toBe(true);
+  expect(saved.filters.regions).toContain('de-sn');
+  await expect(page.locator('#gpxSaveBtn')).toHaveText('Saved');
+  expect(pageErrors).toEqual([]);
+});
+
+/** Gives the saved package an offline map of one tile (the tests cannot download real tiles). */
+async function giveSavedPackageATile(page) {
+  await page.evaluate(() => new Promise((resolve, reject) => {
+    const req = indexedDB.open('munchiesmaps-offline');
+    req.onerror = () => reject(req.error);
+    req.onsuccess = () => {
+      const db = req.result;
+      const store = db.transaction('routes', 'readwrite').objectStore('routes');
+      const all = store.getAll();
+      all.onsuccess = () => {
+        const pkg = all.result[0];
+        pkg.mapTexture = {
+          type: 'tiles',
+          tileSize: 256,
+          snapshotZoom: 13,
+          detail: 'standard',
+          tiles: [{ z: 13, x: 4400, y: 2686, role: 'route', dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==' }]
+        };
+        const put = store.put(pkg);
+        put.onsuccess = () => { db.close(); resolve(); };
+        put.onerror = () => reject(put.error);
+      };
+    };
+  }));
+}
+
+test('offline, "Update saved route" keeps the offline map; another route does not replace it', async ({ page, context }, testInfo) => {
+  await saveWithoutTiles(page);
+  const { pageErrors } = await openApp(page, { url: START_URL });
+  await importGpx(page);
+  expect(await clickSave(page)).toBe('Route saved without offline map tiles.');
+  await giveSavedPackageATile(page);
+  const before = (await readOfflineDb(page)).routes[0];
+
+  await context.setOffline(true);
+  await closeDrawer(page);
+  await openPoiPopup(page, { startIndex: 3 });
+  await page.locator('.leaflet-popup .popup-favorite-toggle').click();
+  await expect(page.locator('#gpxSaveBtn')).toHaveText('Update saved route');
+  await saveAndExpect(page, "Route saved. You're offline, so the saved offline map was kept.");
+  const after = (await readOfflineDb(page)).routes;
+  expect(after).toHaveLength(1);
+  expect(after[0].mapTexture).toEqual(before.mapTexture);
+  expect(after[0].favoritePoiIds).toHaveLength(1);
+  expect(after[0].pois.length).toBe(before.pois.length);
+
+  // Another route, offline: no offline map can be made for it, the saved route stays.
+  const lines = Array.from({ length: 50 }, (_, i) => `<trkpt lat="${(52.45 + i * 0.001).toFixed(6)}" lon="13.300000"></trkpt>`);
+  const other = testInfo.outputPath('other.gpx');
+  await writeFile(other, `<?xml version="1.0"?><gpx version="1.1" creator="e2e"><trk><trkseg>\n${lines.join('\n')}\n</trkseg></trk></gpx>`);
+  await openDrawerSection(page, 'gpxBody');
+  await page.click('#gpxImportNewBtn');
+  await page.setInputFiles('#gpxFileInput', other);
+  await page.click('#gpxApplyBtn');
+  await expect.poll(async () => (await getRouteState(page)).trackPoints).toBe(50);
+  await saveAndExpect(page, "You're offline. Your saved route is kept; save again when you're online.");
+  const kept = (await readOfflineDb(page)).routes;
+  expect(kept.map((route) => route.id)).toEqual([after[0].id]);
+  expect(kept[0].mapTexture).toEqual(before.mapTexture);
+  expect(pageErrors).toEqual([]);
+});
+
+test('no map tile can be downloaded although the browser reports a network: the offline map is kept', async ({ page }, testInfo) => {
+  test.slow();
+  // Dead Wi-Fi or a captive portal: navigator.onLine stays true, but every request fails.
+  let networkDown = false;
+  await page.route(/tile\.openstreetmap\.org|basemaps\.cartocdn\.com/, (route) => (networkDown
+    ? route.abort('internetdisconnected')
+    : route.fulfill({ contentType: 'image/png', body: LIGHT_TILE })));
+  await page.route(/\.geojson/, (route) => (networkDown ? route.abort('internetdisconnected') : route.continue()));
+  const { pageErrors } = await openApp(page, { url: START_URL });
+  await importGpx(page);
+  await page.selectOption('#offlineMapDetailSelect', 'basic');
+  await saveAndExpect(page, /^Saved \d+ route tiles and \d+ context tiles/);
+  const before = (await readOfflineDb(page)).routes[0];
+  expect(before.mapTexture.type).toBe('tiles');
+  expect(before.mapTexture.tiles.length).toBeGreaterThan(0);
+
+  networkDown = true;
+  expect(await page.evaluate(() => navigator.onLine)).toBe(true);
+  await closeDrawer(page);
+  await openPoiPopup(page, { startIndex: 4 });
+  await page.locator('.leaflet-popup .popup-favorite-toggle').click();
+  await expect(page.locator('#gpxSaveBtn')).toHaveText('Update saved route');
+  await saveAndExpect(page, 'Map tiles could not be downloaded. The saved offline map was kept.');
+  const after = (await readOfflineDb(page)).routes;
+  expect(after).toHaveLength(1);
+  expect(after[0].mapTexture).toEqual(before.mapTexture);
+  expect(after[0].favoritePoiIds).toHaveLength(1);
+  expect(after[0].pois.length).toBeGreaterThanOrEqual(before.pois.length);
+  await expect(page.locator('#gpxSaveBtn')).toHaveText('Saved');
+
+  // Another route: no offline map can be made for it, the saved route with its map stays.
+  const lines = Array.from({ length: 50 }, (_, i) => `<trkpt lat="${(52.45 + i * 0.001).toFixed(6)}" lon="13.300000"></trkpt>`);
+  const other = testInfo.outputPath('other.gpx');
+  await writeFile(other, `<?xml version="1.0"?><gpx version="1.1" creator="e2e"><trk><trkseg>\n${lines.join('\n')}\n</trkseg></trk></gpx>`);
+  await openDrawerSection(page, 'gpxBody');
+  await page.click('#gpxImportNewBtn');
+  await page.setInputFiles('#gpxFileInput', other);
+  await page.click('#gpxApplyBtn');
+  await expect.poll(async () => (await getRouteState(page)).trackPoints).toBe(50);
+  await saveAndExpect(page, 'Map tiles could not be downloaded. Your saved route is kept; save again with a better connection.');
+  const kept = (await readOfflineDb(page)).routes;
+  expect(kept.map((route) => route.id)).toEqual([after[0].id]);
+  expect(kept[0].mapTexture).toEqual(before.mapTexture);
+
+  // Without a saved offline map, the route is saved without one, and the message says why.
+  await page.click('#gpxDeleteSavedBtn');
+  await expect.poll(async () => (await readOfflineDb(page)).routes.length).toBe(0);
+  await saveAndExpect(page, /^Map tiles could not be downloaded\. Route saved without an offline map\./);
+  expect((await readOfflineDb(page)).routes[0].mapTexture.type).not.toBe('tiles');
   expect(pageErrors).toEqual([]);
 });

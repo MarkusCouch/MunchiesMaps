@@ -16,7 +16,8 @@
     "compat-fixtures": "node scripts/compat-fixtures.mjs",
     "lint": "eslint .",
     "typecheck": "tsc -p tsconfig.json",
-    "docs:screenshots": "node scripts/docs-screenshots.mjs"
+    "docs:screenshots": "node scripts/docs-screenshots.mjs",
+    "docs:diagrams": "node scripts/docs-diagrams.mjs"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "6.5.2",
@@ -35,6 +36,7 @@
     "@types/suncalc": "1.9.2",
     "eslint": "10.17.0",
     "globals": "17.15.1",
+    "mermaid": "12.4.1",
     "typescript": "7.1.2"
   },
   "overrides": {

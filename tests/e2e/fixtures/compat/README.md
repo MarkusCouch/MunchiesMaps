@@ -18,7 +18,7 @@ links and bookmarks, route backups, saved routes, settings in `localStorage`, PO
   - `legacy-saved-gpx-route.json`: `munchiesmaps.savedGpxRoute`, which versions before IndexedDB wrote
     (`{ rawText }`); the app migrates it on start.
 - **`expected/`**: what the version before the refactor showed and stored in each scenario (URL, view,
-  filters, route, favorites, stored values, toasts, …), with one deliberate change since (below).
+  filters, route, favorites, stored values, toasts, …), with the deliberate changes since (below).
 
 ## Deliberate changes
 
@@ -28,6 +28,11 @@ links and bookmarks, route backups, saved routes, settings in `localStorage`, PO
   "2 region(s) along the route activated." after loading a route is gone; `link-v2-regions-country-off`
   (`s=de:0`, all of Germany off) now has the regions in view active (`de-bb`, `de-be`). The test
   `region bit order` and `expected/region-order.json` were removed.
+- **Zoom hint in English**: the toast "Zoome weiter hinein, um POIs anzuzeigen." is now "Zoom in to see
+  POIs." (`expected/link-invalid-values.json`, the only value changed).
+- **Regions of a saved route package**: `filters.regions` now lists the regions the stored POIs come from
+  (metadata, the app does not read it back), not the regions in view when saving: `["de-be"]` instead of
+  `["de-be", "de-bb"]` in `expected/save-route-package.json`. The package format is unchanged.
 
 Values that follow the POI data of the day are compared by their form only: the cluster threshold the
 app derives from the visible POIs, the POI snapshot in an exported backup and the waypoints of a GPX

@@ -93,6 +93,44 @@ function isGPXIntersectingRegion(gpxLayer, regionGeoJson) {
   return bboxIntersects(gpxBbox, regionBbox);
 }
 
+/**
+ * Ids of the manifest regions (in manifest order) whose bbox, widened by the route radius, contains
+ * a point of the sampled track: the regions that POIs near the route can come from, whatever the map
+ * view shows (the offline route package loads them all).
+ * @param {any} data The manifest (`regions[]` with `bbox`).
+ * @param {{ lat: number, lon: number }[]} sampledPoints
+ * @param {number} radiusMeters
+ */
+export function getRegionsAlongRoute(data, sampledPoints, radiusMeters) {
+  const found = new Set();
+  const points = Array.isArray(sampledPoints) ? sampledPoints : [];
+  if (!points.length) return found;
+  // Metres per degree of the haversine rule (Earth radius 6371 km); the longitude buffer uses the
+  // cosine of the region's latitude farthest from the equator, so it is wide enough at that edge too.
+  const METERS_PER_DEGREE = 111195;
+  const latBuffer = radiusMeters / METERS_PER_DEGREE;
+  const items = Array.isArray(data?.regions) ? data.regions : [];
+  items.forEach((entry) => {
+    const bbox = getRegionBBox(entry);
+    if (!bbox) return;
+    const [west, south, east, north] = bbox;
+    const maxAbsLatRad = Math.max(Math.abs(south), Math.abs(north)) * (Math.PI / 180);
+    const lonBuffer = radiusMeters / (METERS_PER_DEGREE * Math.max(Math.cos(maxAbsLatRad), 0.0001));
+    const minLat = south - latBuffer;
+    const maxLat = north + latBuffer;
+    const minLon = west - lonBuffer;
+    const maxLon = east + lonBuffer;
+    for (let i = 0; i < points.length; i += 1) {
+      const { lat, lon } = points[i];
+      if (lat >= minLat && lat <= maxLat && lon >= minLon && lon <= maxLon) {
+        found.add(entry.id);
+        return;
+      }
+    }
+  });
+  return found;
+}
+
 export function buildCombosForStates(stateIdsSet, categoryIdsSet) {
   const combos = [];
   stateIdsSet.forEach((regionId) => {

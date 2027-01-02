@@ -67,9 +67,10 @@ Verified: six full runs of identical code without a single difference; a border 
   ([Phase 2](../../docs/refactor/README.md#phase-2-incremental-panning-intended-ui-change)): a pan keeps the
   markers in view, so the popup stays open.
 - Toggling a favorite in a popup closes the popup (the favorite change rebuilds the marker layer).
-- Popups list the internal field `categoryLabel` (e.g. "categoryLabel: Bakerys & Cafes") because only `id`,
+- Popups list the internal field `categoryLabel` (e.g. "categoryLabel: Bakeries & Cafes") because only `id`,
   `osm_type`, `bundeslandId` and `categoryId` are filtered.
 - Under CPU load, cluster counts differed slightly between runs of identical code (with a running clock);
   with the paused clock they never do. Likely cause: `chunkedLoading` cuts marker chunks by elapsed time,
   and a new render can start while the previous one is still adding chunks – so slow phones may see it.
-- The open hide menu (`#poiHideMenu`) covers the drawer's close button.
+- ~~The open hide menu (`#poiHideMenu`) covers the drawer's close button.~~ Changed: opening the drawer
+  closes the hide menu.

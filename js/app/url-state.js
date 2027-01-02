@@ -243,37 +243,7 @@ export function updateUrlFromCurrentState({ replace = true } = {}) {
   }
 }
 
-export function updateSharedViewPromptVisibility() {
-  const promptEl = document.getElementById('sharedViewPrompt');
-  if (!promptEl) return;
-  if (pendingSharedView && !pendingSharedViewSeen) {
-    promptEl.style.display = 'block';
-  } else {
-    promptEl.style.display = 'none';
-  }
-}
-
-export function setupSharedViewPrompt() {
-  const promptEl = document.getElementById('sharedViewPrompt');
-  const goBtn = document.getElementById('goSharedViewBtn');
-  const dismissBtn = document.getElementById('dismissSharedViewBtn');
-  if (!promptEl || !goBtn || !dismissBtn) return;
-
-  goBtn.addEventListener('click', () => {
-    if (!pendingSharedView || !map) return;
-    map.setView([pendingSharedView.lat, pendingSharedView.lng], pendingSharedView.z, { animate: true });
-    pendingSharedViewSeen = true;
-    updateSharedViewPromptVisibility();
-  });
-
-  dismissBtn.addEventListener('click', () => {
-    pendingSharedViewSeen = true;
-    updateSharedViewPromptVisibility();
-  });
-}
 export let pendingSharedView = null;
-let pendingSharedViewSeen = false;
-export function setPendingSharedViewSeen(value) { pendingSharedViewSeen = value; }
 
 export function hasPendingSharedView() {
   return Boolean(

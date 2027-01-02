@@ -9,11 +9,11 @@ import {
   setBaseLayers, setupThemeToggle
 } from './theme.js';
 import {
-  setAccordionHandlers, setAppVersion, setupDrawer, setupDrawerWidthMeasurement, showMapToast
+  setAccordionHandlers, setAppVersion, setDrawerOpenListener, setupDrawer, setupDrawerWidthMeasurement,
+  showMapToast
 } from './ui.js';
 import {
   applyShareStateFromUrl, debouncedUrlUpdate, hasPendingSharedView, pendingSharedView,
-  setPendingSharedViewSeen, setupSharedViewPrompt, updateSharedViewPromptVisibility,
   updateUrlFromCurrentState
 } from './url-state.js';
 import { setupIntroPopup } from './intro.js';
@@ -71,11 +71,16 @@ Object.assign(window, {
 });
 Object.defineProperty(window, 'activeRouteSource', { get: () => activeRouteSource, configurable: true });
 
-map.on('popupopen', (e) => {
-  const popupEl = e.popup && e.popup.getElement ? e.popup.getElement() : null;
-  if (!popupEl) return;
+/**
+ * Wires the buttons of a POI popup (favorite star, Hide / Restore, Google Maps link) — for the
+ * Leaflet popups and for the popups of the 3D view (js/map3d.js, through its bridge).
+ * @param {HTMLElement} popupEl
+ * @param {{ closePopup: () => void }} options
+ */
+function wirePoiPopupActions(popupEl, { closePopup }) {
   const hideActionBtn = popupEl.querySelector('.popup-hide-pill');
-  if (hideActionBtn) {
+  if (hideActionBtn && !hideActionBtn.__hideBound) {
+    hideActionBtn.__hideBound = true;
     hideActionBtn.addEventListener('click', (event) => {
       event.preventDefault();
       event.stopPropagation();
@@ -85,8 +90,9 @@ map.on('popupopen', (e) => {
       if (action === 'restore') poiVisibilityState.hiddenPoiIds.delete(poiId);
       else poiVisibilityState.hiddenPoiIds.add(poiId);
       poiVisibilityState.unsavedChanges = true;
-      map.closePopup();
+      closePopup();
       applyCurrentMapFiltersAndClustering();
+      refreshGpxUiState();
     });
   }
   const favoriteBtn = popupEl.querySelector('.popup-favorite-toggle');
@@ -100,11 +106,11 @@ map.on('popupopen', (e) => {
       const isFavorite = togglePoiFavorite(poiId);
       updatePopupFavoriteButtonState(favoriteBtn, isFavorite);
       applyCurrentMapFiltersAndClustering();
+      refreshGpxUiState();
     });
   }
   const link = /** @type {HTMLAnchorElement | null} */ (popupEl.querySelector('a.open-gmaps'));
   if (!link) return;
-
   if (link.__gmapsBound) return;
   link.__gmapsBound = true;
 
@@ -151,6 +157,12 @@ map.on('popupopen', (e) => {
       }, 1200);
     }
   }, { passive: false });
+}
+
+map.on('popupopen', (e) => {
+  const popupEl = e.popup && e.popup.getElement ? e.popup.getElement() : null;
+  if (!popupEl) return;
+  wirePoiPopupActions(popupEl, { closePopup: () => map.closePopup() });
 });
 LIGHT_TILES.on('tileerror', handleTileLayerError);
 DARK_TILES.on('tileerror', handleTileLayerError);
@@ -221,6 +233,8 @@ if (window.MunchiesMap3D) {
       return { html: opts.html, className: opts.className, size: /** @type {L.Point} */ (opts.iconSize).x };
     },
     popupHtml: (point) => popupHtml(point.propsRef, point.categoryId, point.lat, point.lng, point.id),
+    // The popup buttons (favorite, Hide) work in 3D too; the markers follow through notifyDataChanged.
+    onPopupOpen: (popupEl, { close }) => wirePoiPopupActions(popupEl, { closePopup: close }),
     isDark: () => document.documentElement.dataset.theme === 'dark',
     toast: (message) => showMapToast(message),
     updateUrl: () => updateUrlFromCurrentState({ replace: true }),
@@ -248,6 +262,16 @@ document.addEventListener('keydown', (event) => {
   closePoiHideMenu();
 });
 
+// The hide menu lies above the drawer: opening the drawer closes it, so it cannot cover the drawer's
+// close button and the route tools. A focus inside the menu moves to the drawer.
+setDrawerOpenListener(() => {
+  if (!poiVisibilityState.hideModeActive) return;
+  const menu = qs('#poiHideMenu');
+  const focusWasInMenu = Boolean(menu?.contains(document.activeElement));
+  closePoiHideMenu({ returnFocus: false });
+  if (focusWasInMenu) /** @type {HTMLElement | null} */ (qs('#layerDrawerClose'))?.focus();
+});
+
 on(qs('#poiHideMenu'), 'click', async (event) => {
   const action = event?.target?.getAttribute?.('data-action');
   if (!action) return;
@@ -270,7 +294,7 @@ on(qs('#poiHideMenu'), 'click', async (event) => {
     poiVisibilityState.favoritesOnlyActive = !poiVisibilityState.favoritesOnlyActive;
   }
   if (action === 'restore-hidden') {
-    const shouldRestore = await showRestoreHiddenConfirmation();
+    const shouldRestore = await showRestoreHiddenConfirmation({ returnFocusTo: event.target });
     if (!shouldRestore) return;
     poiVisibilityState.hiddenPoiIds.clear();
     poiVisibilityState.unsavedChanges = true;
@@ -310,6 +334,8 @@ on(qs('#poiHideMenu'), 'click', async (event) => {
   }
   applyCurrentMapFiltersAndClustering();
   updatePoiHideControlsVisibility();
+  // "Restore hidden" and "Save changes" change what is unsaved: the route tools show it.
+  refreshGpxUiState();
 });
 updatePoiHideControlsVisibility();
 
@@ -354,7 +380,6 @@ updatePoiHideControlsVisibility();
   setupGpxExportButton();
   setupQuickFeedbackForm();
   setupSharePopover();
-  setupSharedViewPrompt();
 
   if (!navigator.onLine) {
     appState.isOfflineMode = true;
@@ -384,8 +409,6 @@ updatePoiHideControlsVisibility();
     map.whenReady(() => {
       map.setView([pendingSharedView.lat, pendingSharedView.lng], pendingSharedView.z, { animate: false });
     });
-    setPendingSharedViewSeen(true);
-    updateSharedViewPromptVisibility();
   } else {
     const initialFix = await tryGetInitialGeolocation();
     if (initialFix) {

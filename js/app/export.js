@@ -14,6 +14,7 @@ import {
   setGpxUiMode
 } from './route.js';
 import { hasSavedGpxRoute } from './route-storage.js';
+import { renderCategoryChecklist } from './controls.js';
 import { formatOfflineSaveProgress } from './offline-tiles.js';
 import {
   activeRouteSource, clearSavedRouteCache, loadSavedRouteFromCache, saveCurrentRouteToCache
@@ -208,7 +209,6 @@ function buildRouteBackupPayload() {
 export function setupGpxExportButton() {
   const exportBtn = document.getElementById('gpxExportBtn');
   const saveBtn = /** @type {HTMLButtonElement} */ (document.getElementById('gpxSaveBtn'));
-  const refreshTilesBtn = /** @type {HTMLButtonElement} */ (document.getElementById('gpxRefreshTilesBtn'));
   const loadSavedBtn = document.getElementById('gpxLoadSavedBtn');
   const deleteSavedBtn = document.getElementById('gpxDeleteSavedBtn');
   const importNewBtn = document.getElementById('gpxImportNewBtn');
@@ -238,12 +238,15 @@ export function setupGpxExportButton() {
         if (progressEl) progressEl.textContent = text;
       };
       saveBtn.disabled = true;
-      if (refreshTilesBtn) refreshTilesBtn.disabled = true;
       try {
         setOfflineSaveProgress('Preparing offline route package…');
         showMapToast('Refreshing and saving offline route…');
         const result = await saveCurrentRouteToCache({
           onProgress: (progress) => {
+            if (progress?.phase === 'pois') {
+              setOfflineSaveProgress(`Loading POIs along the route… ${progress.done}/${progress.total}`);
+              return;
+            }
             if (progress?.phase === 'planning') {
               const total = Number(progress?.totalPlanned || 0);
               const snapshotZoom = progress?.snapshotZoom ? ` at zoom ${progress.snapshotZoom}` : '';
@@ -284,6 +287,24 @@ export function setupGpxExportButton() {
             showMapToast('Route saved without offline map tiles.');
             setOfflineSaveProgress('Route saved without offline map tiles.');
           }
+          // What could not be downloaded; the first message is also the toast.
+          const notes = [];
+          if (result.tilesFailed) {
+            notes.push(result.keptOfflineMap
+              ? 'Map tiles could not be downloaded. The saved offline map was kept.'
+              : 'Map tiles could not be downloaded. Route saved without an offline map.');
+          } else if (result.keptOfflineMap) {
+            notes.push("Route saved. You're offline, so the saved offline map was kept.");
+          }
+          if (result.failedAreas > 0) {
+            // Saved, but some POIs are missing: say so; the route tools offer to save again.
+            const areas = result.failedAreas === 1 ? '1 area' : `${result.failedAreas} areas`;
+            notes.push(`Route saved, but the POIs of ${areas} could not be loaded. Save again with a better connection.`);
+          }
+          if (notes.length) {
+            showMapToast(notes[0]);
+            setOfflineSaveProgress(notes.join('\n'));
+          }
         } else {
           console.warn('[offline-route] save failed reason', result?.reason);
           if (result?.reason === 'quota-exceeded' || result?.reason === 'storage-failed') {
@@ -293,6 +314,16 @@ export function setupGpxExportButton() {
               : (result.reason === 'quota-exceeded'
                 ? 'Not enough storage. Your saved route is kept – delete it to save this one.'
                 : 'Not enough storage to save this route. Your saved route is kept.');
+            showMapToast(message);
+            setOfflineSaveProgress(message);
+          } else if (result?.reason === 'tiles-failed-kept') {
+            // No map tile could be downloaded: the saved route with its offline map stays.
+            const message = 'Map tiles could not be downloaded. Your saved route is kept; save again with a better connection.';
+            showMapToast(message);
+            setOfflineSaveProgress(message);
+          } else if (result?.reason === 'offline-kept') {
+            // Offline, no offline map could be downloaded: the saved route with its map stays.
+            const message = "You're offline. Your saved route is kept; save again when you're online.";
             showMapToast(message);
             setOfflineSaveProgress(message);
           } else if (result?.reason === 'no-route' || result?.reason === 'no-raw-gpx') {
@@ -306,13 +337,9 @@ export function setupGpxExportButton() {
         refreshGpxUiState();
       } finally {
         saveBtn.disabled = false;
-        if (refreshTilesBtn) refreshTilesBtn.disabled = false;
       }
     };
     saveBtn.addEventListener('click', () => handleSaveRoute());
-    if (refreshTilesBtn) {
-      refreshTilesBtn.addEventListener('click', () => handleSaveRoute());
-    }
   }
   if (loadSavedBtn) {
     loadSavedBtn.addEventListener('click', () => {
@@ -406,7 +433,11 @@ export function setupGpxExportButton() {
             const radiusInput = /** @type {HTMLInputElement} */ (document.getElementById('gpxRadiusKm'));
             if (radiusInput) radiusInput.value = radiusKm.toFixed(1);
           }
-          if (backup.selectedCategories) filterState.kategorien = new Set(backup.selectedCategories);
+          if (backup.selectedCategories) {
+            filterState.kategorien = new Set(backup.selectedCategories);
+            // The checkboxes show (and change) the restored selection.
+            renderCategoryChecklist();
+          }
           // Backups still carry the active regions (format compatibility). Restoring them is harmless:
           // the regions follow the viewport again at the next map move (debouncedAutoRegionUpdate).
           if (backup.selectedRegions) filterState.bundeslaender = new Set(backup.selectedRegions);
