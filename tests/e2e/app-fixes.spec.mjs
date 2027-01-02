@@ -115,3 +115,27 @@ test('no dead controls: no hidden "Refresh offline map tiles" button, no shared-
   // A shared link still opens at its view.
   await expect.poll(() => page.evaluate(() => [map.getZoom(), map.getCenter().lat.toFixed(2), map.getCenter().lng.toFixed(2)])).toEqual([14, '52.52', '13.41']);
 });
+
+test('the restore confirmation keeps the focus, Esc cancels and the focus returns to the menu', async ({ page }) => {
+  await openApp(page);
+  await importGpx(page);
+  await closeDrawer(page);
+  await page.click('#poiHideToggleBtn');
+  const restore = page.locator('#poiHideMenu [data-action="restore-hidden"]');
+  await restore.click();
+  const dialog = page.locator('.intro-modal[aria-modal="true"]');
+  await expect(dialog).toBeVisible();
+  const no = dialog.getByRole('button', { name: 'No' });
+  const yes = dialog.getByRole('button', { name: 'Yes' });
+  await expect(no).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(yes).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(no).toBeFocused(); // not the page behind it
+  await page.keyboard.press('Shift+Tab');
+  await expect(yes).toBeFocused();
+  await page.keyboard.press('Escape');
+  await expect(dialog).toHaveCount(0);
+  await expect(page.locator('#poiHideMenu')).toBeVisible();
+  await expect(restore).toBeFocused();
+});

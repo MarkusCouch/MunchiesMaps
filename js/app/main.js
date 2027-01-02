@@ -294,7 +294,7 @@ on(qs('#poiHideMenu'), 'click', async (event) => {
     poiVisibilityState.favoritesOnlyActive = !poiVisibilityState.favoritesOnlyActive;
   }
   if (action === 'restore-hidden') {
-    const shouldRestore = await showRestoreHiddenConfirmation();
+    const shouldRestore = await showRestoreHiddenConfirmation({ returnFocusTo: event.target });
     if (!shouldRestore) return;
     poiVisibilityState.hiddenPoiIds.clear();
     poiVisibilityState.unsavedChanges = true;
