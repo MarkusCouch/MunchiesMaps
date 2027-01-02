@@ -27,6 +27,8 @@ If something goes wrong:
   have a better connection.
 - "You're offline. Your saved route is kept; save again when you're online.": a new route can only be
   saved with a network.
+- "Map tiles could not be downloaded…": the connection is too weak for the map (for example hotel Wi-Fi
+  with a login page). Your saved offline map is kept; save again with a better connection.
 
 ## Use the app without a network
 
