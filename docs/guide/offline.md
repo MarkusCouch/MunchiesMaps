@@ -16,16 +16,26 @@ Save your route before the ride, and the app shows the route, its POIs and a map
    - **Medium – balanced**: most roads and streets (default).
    - **High – more detail** and **Very high – maximum detail**: small roads and paths; take longer and
      need more space.
-3. Tap **Save Route** and wait until the button reads **Saved**.
+3. Tap **Save Route** and wait until the button reads **Saved**. First you see
+   "Loading POIs along the route… 3/12", then the map is saved.
 
 Good to know: you can save one route at a time; saving another one replaces it. Save on Wi-Fi if you can.
+
+If something goes wrong:
+
+- "Route saved, but the POIs of 1 area could not be loaded…": tap **Update saved route** again when you
+  have a better connection.
+- "You're offline. Your saved route is kept; save again when you're online.": a new route can only be
+  saved with a network.
 
 ## Use the app without a network
 
 <img src="images/offline-mode-phone-dark.png" width="300" alt="Phone without a network: Offline mode active at the top right, the saved route and its POIs, a dark grid beyond the saved map.">
 
 Open the app. **Offline mode active** appears at the top right and your saved route loads by itself.
-Favorites and hiding POIs work as usual. The rain radar and the 3D view need a network.
+Favorites and hiding POIs work as usual; **Update saved route** saves them and keeps your offline map
+("Route saved. You're offline, so the saved offline map was kept."). The rain radar and the 3D view need a
+network.
 
 Tip: test it before the ride with airplane mode on.
 

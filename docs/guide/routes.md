@@ -65,7 +65,8 @@ Good to know: POIs you pass again later on the route stay visible, and favorites
 
 - Route not saved yet: tap **Save Route** in **Route tools** ([Offline use](offline.md#save-a-route-for-offline-use)).
 - Route already saved: after hiding POIs, marking favorites or changing start/end values, tap
-  **Save changes** in the hide menu, or **Update saved route** in **Route tools**.
+  **Save changes** in the hide menu, or **Update saved route** in **Route tools**. This also works
+  offline; the offline map is kept ([Offline use](offline.md#use-the-app-without-a-network)).
 
 ## Export the route with its POIs as GPX
 
